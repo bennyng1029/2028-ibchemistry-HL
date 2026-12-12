@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 18 Organic reactions in the laboratory | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 3.4: oxidize alcohols by reflux and by distillation, test for alkenes with bromine water, and make and purify an ester, then work out the percentage yield and discuss the errors.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 18. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.org-chart { margin-top: 0.75rem; }
+.org-table { margin: 0.75rem 0 0; }
+.org-table table { margin: 0; font-size: 0.9rem; }
+.org-table .data th, .org-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+.org-obs { margin-top: 0.75rem; }
+.org-obs:empty { display: none; }
+.org-obs table { margin: 0; font-size: 0.9rem; }
+.org-msg { margin-top: 0.75rem; padding: 0.6rem 0.8rem; border: 1px solid var(--line-strong); border-left-width: 4px; background: var(--surface-2); max-width: 44rem; }
+.org-msg p { margin: 0 0 0.4rem; max-width: none; }
+.org-msg p:last-child { margin-bottom: 0; }
+.org-msg[data-tone="ok"] { border-left-color: var(--ok); background: var(--ok-soft); }
+.org-msg[data-tone="bad"] { border-left-color: var(--bad); background: var(--bad-soft); }
+.org-msg[data-tone="note"] { border-left-color: var(--accent); }
+.org-check { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-end; flex: 1 1 100%; }
+.org-check .input { width: 9rem; font-family: var(--font-mono); }
+.org-check__fb { flex: 1 1 100%; margin: 0; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+.org-table .data td, .org-obs .data td { overflow-wrap: anywhere; }
+</style>
+</head>
+<body data-page="lab-organic">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-organic"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 18 · Reactivity 3.4</p>
+      <h1>Organic reactions in the laboratory</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How do the choice of reagent and apparatus decide which organic product you get, and how do you show what you have made and how much of it?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab covers three typical school practicals. Parts A and B are SL and HL core: the oxidation of alcohols (Reactivity 3.2.9) and the bromine water test (Reactivity 3.4.5). Part C, making an ester, is practical technique and percentage yield (Reactivity 2.1.4), with the equilibrium idea from Reactivity 2.3. One block, on the mechanism behind the bromine test, is Additional HL and is marked. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-organic">
+          <li data-id="classify" data-level="sl">Classify an alcohol as primary, secondary or tertiary, and say which of them are oxidized by acidified potassium dichromate(VI).</li>
+          <li data-id="observe" data-level="sl">Give the observation for a positive test: orange to green for dichromate(VI), and orange to colourless for bromine water.</li>
+          <li data-id="apparatus" data-level="sl">Choose reflux or distillation, and say why: reflux gives the carboxylic acid, distillation gives the aldehyde.</li>
+          <li data-id="safety" data-level="sl">Explain the safe choices: granules against bumping, a mantle or water bath instead of a flame, cold water in at the bottom of the condenser.</li>
+          <li data-id="equations" data-level="sl">Write equations with [O] for each oxidation, and name the organic product.</li>
+          <li data-id="alkene" data-level="sl">Use bromine water to tell an alkene from an alkane, and say why the test is shaken in the dark.</li>
+          <li data-id="purify" data-level="sl">Describe how a liquid product is purified: wash, dry, distil, and say what each step removes.</li>
+          <li data-id="yield" data-level="sl">Work out a theoretical yield from the limiting reagent and a percentage yield, with its uncertainty, and give reasons why it is below 100 %.</li>
+          <li data-id="evaluate" data-level="sl">Identify random and systematic errors and suggest improvements that fix them.</li>
+          <li data-id="mechanism" data-level="ahl">Explain the bromine test with the mechanism of electrophilic addition: the induced dipole in Br<sub>2</sub> and the carbocation.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 3.2.9 · 3.4.5 · 2.1.4</span>
+        <h2>The chemistry behind it</h2>
+        <h3>A. Oxidation of alcohols</h3>
+        <p>What happens depends on the class of the alcohol. Acidified potassium dichromate(VI) is an oxidizing agent, written [O] in equations. The orange dichromate(VI) ion is reduced, and the colour changes to green as chromium(III) forms.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Oxidation with acidified potassium dichromate(VI)</caption>
+            <thead><tr><th scope="col">Alcohol</th><th scope="col">Apparatus</th><th scope="col">Product</th><th scope="col">Equation</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ethanol (primary)</th><td>distillation</td><td>ethanal</td><td data-i18n="off"><span class="chem">CH3CH2OH + [O] -> CH3CHO + H2O</span></td></tr>
+              <tr><th scope="row">ethanol (primary)</th><td>reflux</td><td>ethanoic acid</td><td data-i18n="off"><span class="chem">CH3CH2OH + 2[O] -> CH3COOH + H2O</span></td></tr>
+              <tr><th scope="row">propan-2-ol (secondary)</th><td>either</td><td>propanone</td><td data-i18n="off"><span class="chem">CH3CH(OH)CH3 + [O] -> CH3COCH3 + H2O</span></td></tr>
+              <tr><th scope="row">2-methylpropan-2-ol (tertiary)</th><td>either</td><td>no reaction</td><td>the mixture stays orange</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The aldehyde boils at a much lower temperature than the alcohol, because it cannot form hydrogen bonds with itself (ethanal about 20 °C, ethanol about 78 °C, ethanoic acid about 118 °C; textbook values). That is why the choice of apparatus matters. In <strong>distillation</strong> the ethanal vapour leaves the flask as soon as it forms, so it is not oxidized further, and it is collected in a receiver kept in ice. Under <strong>reflux</strong> a vertical condenser sends everything back into the flask, so the ethanal stays in the hot oxidizing mixture and goes on to ethanoic acid. For the full story see <a href="../topics/r3-2.html#alcohol-oxidation">oxidation of alcohols</a> in Reactivity 3.2.</p>
+
+        <h3>B. The bromine water test</h3>
+        <p>Bromine water is orange. An <strong>alkene</strong> decolourizes it: the bromine adds across the C=C bond, so the colour changes from orange to colourless. An <strong>alkane</strong> does not decolourize it in the dark, because there is no C=C bond to add to. Bromine is more soluble in the organic layer than in water, so when an alkane is shaken with bromine water the upper (organic) layer takes the orange-brown colour and the lower layer becomes paler. In strong light an alkane does react slowly by radical substitution (<a href="../topics/r3-3.html">Reactivity 3.3</a>), giving a bromoalkane and misty fumes of hydrogen bromide, so the test should be done in the dark or in dim light. See <a href="../topics/r3-4.html#addition">electrophilic addition</a> in Reactivity 3.4.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH2=CH(CH2)3CH3 + Br2 -> CH2BrCHBr(CH2)3CH3</span></div></div>
+        <p>Hex-1-ene reacts to give 1,2-dibromohexane.</p>
+
+        <div data-level="ahl">
+          <h4>Why bromine adds to an alkene (Additional HL)</h4>
+          <p>Bromine is not polar, but the electrons in the C=C bond repel the electrons in the Br–Br bond as the molecule approaches, which <strong>induces a dipole</strong>. The nearer Br becomes δ+. The pair of electrons in the C=C bond forms a new bond to this Br, and the Br–Br bond breaks heterolytically, giving Br<sup>−</sup> and a <strong>carbocation</strong>. The bromide ion then uses a lone pair to attack the carbocation. The alkene is the nucleophile and bromine is the electrophile. This is the same mechanism as for hydrogen bromide, described in <a href="../topics/r3-4h.html#addition">electrophilic addition mechanisms</a>.</p>
+          <p>An alkane has no region of high electron density, so Br<sub>2</sub> is not polarized and there is no ionic reaction. This is why an alkane does not decolourize bromine water in the dark.</p>
+        </div>
+
+        <h3>C. Making an ester</h3>
+        <p>An alcohol and a carboxylic acid react to make an ester and water. A few drops of concentrated sulfuric acid act as a catalyst, and also take up some of the water. Ethanol and ethanoic acid give ethyl ethanoate:</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH3CH2OH + CH3COOH &lt;=&gt; CH3COOCH2CH3 + H2O</span></div></div>
+        <p>The reaction is reversible. The equilibrium constant is about 4 for this reaction (a textbook value), so with equal amounts of each reactant only about two thirds of them can turn into ester (<a href="../topics/r2-3.html">Reactivity 2.3</a>). Using an excess of one reagent shifts the equilibrium to the right. Heating under reflux makes the reaction fast enough to reach equilibrium in a lesson, and keeps the volatile ethanol and ester in the flask.</p>
+        <p>The mixture after reflux contains the ester, unreacted ethanol, unreacted ethanoic acid, water and sulfuric acid. Each is removed in turn: sodium hydrogencarbonate solution neutralizes the acids (carbon dioxide forms) and washes out most of the ethanol, drying removes water, and distillation separates the ester (boiling point about 77 °C) from anything less volatile. Ethanol boils at almost the same temperature as the ester, so distillation cannot separate them: they must be washed out first.</p>
+        <aside class="callout callout--scope">
+          <p>Part C is here for the practical skills (Tool 1: reflux, separating, drying, distillation) and for percentage yield and equilibrium. You do not need to learn the mechanism of esterification, or the values used for losses in this virtual rig.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> (A) to find out how the class of an alcohol and the apparatus decide the product of oxidation; (B) to use bromine water to tell an alkene from an alkane; (C) to make ethyl ethanoate, purify it, and find the percentage yield.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables (typical school practicals)</caption>
+            <thead><tr><th scope="col">Part</th><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">A</th><td>Independent</td><td>class of alcohol; reflux or distillation</td><td>chosen in turn: ethanol, propan-2-ol, 2-methylpropan-2-ol</td></tr>
+              <tr><th scope="row">A</th><td>Dependent</td><td>colour of the mixture; temperature at the still head; product</td><td>observation; thermometer (1 °C divisions, ±0.5 °C); test of the product</td></tr>
+              <tr><th scope="row">A</th><td>Controlled</td><td>volume of alcohol, volume and concentration of oxidizing mixture, heating time, heat source</td><td>measuring cylinder, same stock solution, stopwatch, same mantle setting</td></tr>
+              <tr><th scope="row">B</th><td>Independent</td><td>the sample (alkane or alkene)</td><td>2 cm<sup>3</sup> of each sample</td></tr>
+              <tr><th scope="row">B</th><td>Dependent</td><td>colour of each layer</td><td>observation, against a white background</td></tr>
+              <tr><th scope="row">B</th><td>Controlled</td><td>volume of bromine water, shaking, light, time</td><td>same 2 cm<sup>3</sup>; same number of shakes; tubes kept in the dark</td></tr>
+              <tr><th scope="row">C</th><td>Independent</td><td>amount of one reactant, time under reflux, work-up steps</td><td>measuring cylinder (±0.1 cm<sup>3</sup>), stopwatch</td></tr>
+              <tr><th scope="row">C</th><td>Dependent</td><td>mass of product, boiling range, appearance</td><td>balance (±0.01 g), thermometer</td></tr>
+              <tr><th scope="row">C</th><td>Controlled</td><td>catalyst, heat source, washing volumes</td><td>same acid, same number of drops, same wash volume</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Round-bottomed flask (50 or 100 cm<sup>3</sup>), anti-bumping granules, Liebig condenser with rubber tubing, clamps and stand, electric heating mantle or hot water bath</li>
+          <li>For distillation: still head, thermometer, a receiver (conical flask) standing in an ice bath</li>
+          <li>Test tubes with stoppers, dropping pipettes, 10 cm<sup>3</sup> measuring cylinders, separating funnel, anhydrous sodium sulfate, balance (±0.01 g)</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear chemical splash goggles and gloves. Acidified potassium dichromate(VI) is toxic, corrosive and a suspected carcinogen: avoid skin contact and keep all chromium waste in a labelled container, never down the sink. Ethanol, ethanal, the alkenes and ethyl ethanoate are highly flammable, and ethanal boils at about 20 °C and is harmful, so there must be no naked flames: heat with an electric mantle or a hot water bath, and keep the receiver in ice. Never heat a closed apparatus: the top of the condenser stays open. Always add anti-bumping granules before heating, or the liquid can boil suddenly and throw hot acid out. Bromine water is toxic and corrosive, and its vapour irritates the lungs: use it in a fume cupboard and keep the tubes stoppered. Concentrated sulfuric acid and glacial ethanoic acid are corrosive: add the acid to the alcohol slowly and with swirling. In the separating funnel, sodium hydrogencarbonate makes carbon dioxide with the acids: swirl before stoppering, then release the pressure by opening the tap often, with the funnel held upside down and pointing away from people.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method">
+        <h2>Method</h2>
+        <h3>Part A: oxidation of alcohols</h3>
+        <ol>
+          <li>Put about 2 cm<sup>3</sup> of the alcohol and 10 cm<sup>3</sup> of acidified potassium dichromate(VI) solution into a round-bottomed flask, and add a few anti-bumping granules. <em>Why:</em> granules give small bubbles a place to form, so the liquid boils steadily and does not bump.</li>
+          <li><strong>Reflux:</strong> fit a vertical condenser, with cold water entering at the bottom and leaving at the top, and heat gently with a mantle or hot water bath for about 20 minutes. <em>Why:</em> water enters at the bottom so the jacket fills completely; the condenser returns vapours to the flask, so the aldehyde cannot escape and is oxidized to the acid.</li>
+          <li><strong>Distillation:</strong> fit a still head with a thermometer, a downward condenser and a receiver in an ice bath. Heat until the temperature at the head is steady, and collect the liquid that distils at that temperature. <em>Why:</em> the aldehyde is the most volatile compound present, so it distils off before it is oxidized further. The thermometer bulb must be level with the side arm to read the boiling point of the vapour.</li>
+          <li>Record the colour at the start and the end, the time at which green is first seen, the temperature at the head, and the smell of the product (by wafting, never by sniffing the tube).</li>
+          <li>Repeat with the other alcohols.</li>
+        </ol>
+        <h3>Part B: bromine water test</h3>
+        <ol>
+          <li>Put 2 cm<sup>3</sup> of the sample in a test tube. In a fume cupboard, add 2 cm<sup>3</sup> of bromine water.</li>
+          <li>Stopper the tube and shake it well, then stand it in a rack in the dark. <em>Why:</em> the sample and the water do not mix, so shaking is needed to bring the bromine and the sample into contact. Dark conditions prevent the slow reaction of alkanes with bromine in light.</li>
+          <li>Record the colour of the upper and lower layers after 1 minute, and again after 15 minutes. Repeat with the other samples.</li>
+        </ol>
+        <h3>Part C: ethyl ethanoate</h3>
+        <ol>
+          <li>Measure 5.0 cm<sup>3</sup> of ethanol and 6.0 cm<sup>3</sup> of glacial ethanoic acid into a dry flask. Add a few drops of concentrated sulfuric acid slowly, swirling, and add granules. <em>Why:</em> the acid is a catalyst, so the reaction reaches equilibrium in minutes instead of days.</li>
+          <li>Heat under reflux for 30 minutes. <em>Why:</em> ethanol and the ester are volatile and flammable; reflux keeps them in the flask.</li>
+          <li>Cool, then pour into a separating funnel. Add 20 cm<sup>3</sup> of saturated sodium hydrogencarbonate solution, swirl, stopper and invert, releasing the pressure often. Run off the lower aqueous layer. Repeat until there is no more fizzing. <em>Why:</em> this neutralizes the ethanoic acid and sulfuric acid, and washes out the ethanol.</li>
+          <li>Pour the upper ester layer into a dry flask and add anhydrous sodium sulfate until it no longer clumps. <em>Why:</em> it takes up the dissolved water.</li>
+          <li>Decant into a dry distillation flask with granules. Distil, collecting the fraction that boils at 74–80 °C. <em>Why:</em> this separates the ester from the non-volatile residue.</li>
+          <li>Weigh the product in a pre-weighed flask. Record the boiling range and the smell of the product.</li>
+        </ol>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Each widget is a virtual version of one part. Every new run gives slightly different random results, as in a real lab. Unsafe or poor choices have consequences, as they would in a real lab.</p>
+
+        <h3>Part A: oxidation of alcohols</h3>
+        <figure data-s1-widget="lab-organic.rig" data-title="Oxidation rig">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. You choose an alcohol (primary, secondary or tertiary), the reagent, reflux or distillation, the heat source and the heating time. The rig shows the colour change from orange to green, the temperature at the still head and the observations, and asks what was made.</p>
+          <figcaption>The drawing shows the apparatus you chose. The graph appears for a distillation: it plots the temperature at the still head. Make a choice, press “Heat the mixture”, decide what was made, then check. Percentages in the answer are values from the model.</figcaption>
+        </figure>
+        <h4>Runs to try</h4>
+        <ol>
+          <li>Ethanol, reflux, 20 min. What is the product, and what does it smell of?</li>
+          <li>Ethanol, distillation. What does the thermometer read while the product distils, and what happens to the reading later?</li>
+          <li>Propan-2-ol, reflux and then distillation. Does the apparatus change the product?</li>
+          <li>2-Methylpropan-2-ol, and ethanol with dilute sulfuric acid only (the control).</li>
+          <li>Heat without granules, then with a Bunsen flame. What goes wrong?</li>
+        </ol>
+
+        <h3>Part B: the bromine water test</h3>
+        <figure data-s1-widget="lab-organic.bromine" data-title="Bromine water test">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. You add bromine water to hexane, cyclohexane, hex-1-ene, cyclohexene or an unknown, shaken or not, in the dark or in strong light, and record the colour of each layer.</p>
+          <figcaption>Each test is added to your table. Choose “Unknown X”, test it, then decide whether it is an alkene or an alkane. Try “Do not shake” and “Strong light” to see why the method says what it says.</figcaption>
+        </figure>
+
+        <h3>Part C: making and purifying ethyl ethanoate</h3>
+        <figure data-s1-widget="lab-organic.ester" data-title="Ester preparation">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. You choose the amounts of ethanol and ethanoic acid, the catalyst, the time under reflux, the number of washes, drying and distillation. It gives the mass of product, the observations and a graph of the mass of ester left at each stage, and checks your percentage yield.</p>
+          <figcaption>The theoretical yield uses the limiting reagent. A real chemist cannot see the “mass of ester” at each stage: they only see the final mass and its properties, so an impure or wet product can look like a good yield. Compare the percentage yield you work out from the balance with the true ester content that is revealed.</figcaption>
+        </figure>
+        <h4>Runs to try</h4>
+        <ol>
+          <li>Use the default settings. Work out the percentage yield from the mass on the balance.</li>
+          <li>Leave out the catalyst, then use 2 cm<sup>3</sup>. What changes, and what is the side effect of a large amount?</li>
+          <li>Shorten the time under reflux to 10 min, then lengthen it to 60 min. Does the yield keep rising?</li>
+          <li>Use 8.0 cm<sup>3</sup> of ethanoic acid with 5.0 cm<sup>3</sup> of ethanol. Why is the yield higher?</li>
+          <li>Leave out the washes, then the drying, then the distillation. Look at the mass, the smell, the boiling range and the pH paper.</li>
+        </ol>
+
+        <aside class="callout callout--key">
+          <p>The apparatus decides the product of an oxidation: distillation takes the aldehyde out of the reaction, reflux keeps it in. A tertiary alcohol never reacts because it has no hydrogen atom on the carbon bonded to the OH group.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+        <p>For Parts A and B the results are observations, and you must give them in full: “orange to green”, “orange to colourless”, not “it changed colour”. For Part C you also have measurements.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Raw data for the preparation of ethyl ethanoate</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col" class="num">Value</th><th scope="col">Uncertainty</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">volume of ethanol</th><td class="num">5.0 cm<sup>3</sup></td><td>±0.1 cm<sup>3</sup></td></tr>
+              <tr><th scope="row">volume of ethanoic acid</th><td class="num">6.0 cm<sup>3</sup></td><td>±0.1 cm<sup>3</sup></td></tr>
+              <tr><th scope="row">time under reflux</th><td class="num">30 min</td><td>±1 min</td></tr>
+              <tr><th scope="row">mass of empty flask</th><td class="num">52.34 g</td><td>±0.01 g</td></tr>
+              <tr><th scope="row">mass of flask and product</th><td class="num">55.96 g</td><td>±0.01 g</td></tr>
+              <tr><th scope="row">boiling range of the product</th><td class="num">76.5 to 77.5 °C</td><td>±0.5 °C</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Textbook values: density of ethanol 0.789 g cm<sup>−3</sup>, density of glacial ethanoic acid 1.05 g cm<sup>−3</sup>. Molar masses: ethanol 46.07, ethanoic acid 60.05, ethyl ethanoate 88.11 g mol<sup>−1</sup>.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The percentage yield of ethyl ethanoate</h3>
+          <div class="worked__problem">
+            <p>Use the table above. The equation is <span class="chem">CH3CH2OH + CH3COOH &lt;=&gt; CH3COOCH2CH3 + H2O</span>. Find the limiting reagent, the theoretical yield and the percentage yield.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Amount of each reactant">
+              <p class="worked__why">Mass = volume × density, then <i>n</i> = <i>m</i> ÷ <i>M</i>.</p>
+              <div class="worked__math"><i>n</i>(ethanol) = 5.0 × 0.789 ÷ 46.07 = 0.0856 mol</div>
+              <div class="worked__math"><i>n</i>(ethanoic acid) = 6.0 × 1.05 ÷ 60.05 = 0.105 mol</div>
+            </li>
+            <li data-title="Limiting reagent">
+              <p class="worked__why">The ratio is 1 : 1, so the smaller amount runs out first.</p>
+              <div class="worked__math">ethanol is limiting (0.0856 mol &lt; 0.105 mol)</div>
+            </li>
+            <li data-title="Theoretical yield">
+              <p class="worked__why">1 mol of ethanol could make at most 1 mol of ester.</p>
+              <div class="worked__math">0.0856 mol × 88.11 g mol<sup>−1</sup> = 7.54 g</div>
+            </li>
+            <li data-title="Actual yield">
+              <p class="worked__why">The mass of the product is the difference between two balance readings.</p>
+              <div class="worked__math">55.96 − 52.34 = 3.62 g</div>
+            </li>
+            <li data-title="Percentage yield">
+              <p class="worked__why">Actual ÷ theoretical × 100.</p>
+              <div class="worked__math">3.62 ÷ 7.54 × 100 = <b>48.0 %</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Ethanol is limiting. Theoretical yield 7.54 g, percentage yield 48.0 %.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Taking the limiting reagent by volume (6.0 cm<sup>3</sup> is more than 5.0 cm<sup>3</sup>, so “ethanoic acid is in excess”) happens to work here, but only by luck. Compare <em>amounts in mol</em>: densities and molar masses differ. Also, a yield above 100 % does not mean the reaction made extra product: it means the product is wet or impure.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="55.39" data-tolerance="2%" data-sigfigs="2-3" data-unit="%">
+          <div class="tryit__q">
+            <p>In a second run, 8.0 cm<sup>3</sup> of ethanol and 6.0 cm<sup>3</sup> of ethanoic acid are refluxed with the catalyst. The mass of purified ester is 5.12 g. Calculate the percentage yield. Use the density and molar mass values above.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Find the amount in mol of each reactant, then decide which is limiting.</li>
+            <li><i>n</i>(ethanol) = 0.137 mol and <i>n</i>(ethanoic acid) = 0.105 mol, so the acid is limiting. Now use 0.105 mol × 88.11.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(ethanol) = 8.0 × 0.789 ÷ 46.07 = 0.137 mol; <i>n</i>(acid) = 6.0 × 1.05 ÷ 60.05 = 0.105 mol</div>
+            <div class="worked__math">theoretical yield = 0.105 × 88.11 = 9.24 g</div>
+            <div class="worked__math">% yield = 5.12 ÷ 9.24 × 100 = 55.4 %</div>
+            <p>The limiting reagent is the acid, not the ethanol, because the amount of ethanol is larger. The yield is higher than in the worked example because an excess of ethanol pushes the equilibrium to the right.</p>
+          </div>
+        </div>
+
+        <h3>Why is the yield below 100 %?</h3>
+        <p>With 5.0 cm<sup>3</sup> of ethanol and 6.0 cm<sup>3</sup> of acid and <i>K</i><sub>c</sub> = 4, the equilibrium could give at most about 73 % conversion of ethanol, which is 5.5 g of ester (a model value, from the equilibrium expression). The measured 48 % is lower still, because of losses in the washes, in the separating funnel, in the drying agent and in the distillation flask and condenser, plus some time under reflux that was too short to reach equilibrium. These are all losses of product, not errors in the data.</p>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>The 10 cm<sup>3</sup> measuring cylinder is read to ±0.1 cm<sup>3</sup>, the balance to ±0.01 g, and the thermometer (1 °C divisions) to ±0.5 °C.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Uncertainties for the ethyl ethanoate result</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">How the uncertainty is found</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Volume of ethanol</th><td><span class="mono">5.0 ± 0.1 cm³</span></td><td><span class="mono">0.1 ÷ 5.0 × 100 = 2.0 %</span></td></tr>
+              <tr><th scope="row">Mass of product</th><td><span class="mono">3.62 ± 0.02 g</span></td><td>a difference of two readings: add the absolute uncertainties, 0.01 + 0.01</td></tr>
+              <tr><th scope="row">Percentage uncertainty in the mass</th><td><span class="mono">0.55 %</span></td><td><span class="mono">0.02 ÷ 3.62 × 100</span></td></tr>
+              <tr><th scope="row">Percentage yield</th><td><span class="mono">48 ± 1 %</span></td><td>a quotient: add the percentage uncertainties, 2.0 % + 0.55 % = 2.6 %; 2.6 % of 48.0 is 1.2, which is given as ±1 %</td></tr>
+              <tr><th scope="row">Boiling range</th><td><span class="mono">77.0 ± 0.5 °C</span></td><td>the mid-point of 76.5 to 77.5 °C; one reading is ±0.5 °C</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The literature boiling point of ethyl ethanoate is about 77 °C, so the boiling range agrees with it within the uncertainty of the thermometer (percentage uncertainty 0.5 ÷ 77.0 × 100 = 0.65 %). A narrow range close to the literature value is evidence of purity, but it does not prove it.</p>
+        <p>The uncertainty in the percentage yield (±1 %) is small compared with the gap between the percentage yield and 100 % (52 %). The gap is therefore caused by incomplete reaction and by losses, not by the instruments. For the same reason, a student cannot blame “measuring error” for a low yield.</p>
+        <aside class="callout callout--exam">
+          <p>Give the absolute uncertainty to one significant figure, and the value to the same decimal place. For a mass found by difference, add the absolute uncertainties of both readings. For a product or quotient, add the percentage uncertainties.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter results both ways. <dfn data-def="Errors that shift every result in the same direction, for example a product that is always wet. Repeating does not reduce them.">Systematic errors</dfn> push every result the same way. In preparations, most of the reasons for a low yield are not errors in measuring but losses of product, so you must say what was lost and where.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Oxidation: heated too long during distillation</td><td>The head temperature rises, and unreacted alcohol (and some water) distils over. The distillate is not pure aldehyde.</td><td>Stop collecting when the head temperature rises above the boiling point of the aldehyde; add the dichromate to the hot alcohol slowly.</td></tr>
+              <tr><td>Oxidation: reflux time too short</td><td>The aldehyde has not all reached the acid, so the product is a mixture.</td><td>Reflux for longer, until the smell of the aldehyde has gone.</td></tr>
+              <tr><td>Bromine test: not shaken</td><td>The bromine and the alkene do not mix, so the colour fades only slowly at the boundary and the test looks negative.</td><td>Stopper the tube and shake well.</td></tr>
+              <tr><td>Bromine test: done in strong light</td><td>Alkanes react slowly by radical substitution, so the colour fades and the alkane may be mistaken for an alkene.</td><td>Keep the tubes in the dark, and compare with a tube that has not been shaken.</td></tr>
+              <tr><td>Ester: equilibrium not complete (time too short, no catalyst)</td><td>Systematic: yield is lower than the equilibrium limit.</td><td>Reflux for 30 min or longer, and use the catalyst.</td></tr>
+              <tr><td>Ester: reaction is reversible</td><td>Systematic: yield is limited to about 70 % even with perfect technique.</td><td>Use an excess of one cheap reagent, or remove the water.</td></tr>
+              <tr><td>Ester: product left in the funnel and glassware</td><td>Loss of product, so the yield is too low. Some ester also dissolves in the aqueous layer.</td><td>Use saturated hydrogencarbonate solution (the ester is less soluble in it), drain the layers carefully, avoid unnecessary transfers and do not wash more than needed.</td></tr>
+              <tr><td>Ester: not washed or not dried</td><td>The product contains ethanol, acid or water, so its mass is too high and the yield looks too high; the boiling range is wide, or the liquid is cloudy.</td><td>Wash until no more gas forms, dry until the drying agent no longer clumps, then distil.</td></tr>
+              <tr><td>Ester: heated in an open flask</td><td>The ethanol and ester evaporate, so the yield is lower, and the flammable vapour is a fire risk.</td><td>Always use reflux.</td></tr>
+              <tr><td>Reading the cylinder or balance</td><td>Random, small compared with the losses above.</td><td>Read at eye level; use a pipette for small volumes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Human error” earns no marks. Say what was lost or what was present (for example water or ethanol in the product), say which way it moves the percentage yield, and give an improvement that fixes it.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiments you have just done. Work on paper first, then check. Questions that use the Additional HL mechanism are marked.</p>
+        <div data-s1-quiz data-topic="lab-organic" data-count="0" data-title="Lab 18 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>You do not need the mechanism of the oxidation or the full ionic equation with dichromate(VI) ions: the equation with [O] is enough. At SL you do not need the mechanism of the addition of bromine. Esterification is used in this lab for technique and for yield; check what your teacher expects you to know about the reaction itself.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-organic.js"></script>
+<script src="../assets/js/widgets-lab-organic.js"></script>
+</body>
+</html>

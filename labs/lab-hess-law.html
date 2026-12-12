@@ -32,6 +32,8 @@
 .hs-svg .hs-svg__num { font-family: var(--font-mono); font-size: 11px; font-weight: 600; }
 .hs-svg .hs-svg__num--accent, .hs-svg .hs-svg__strong { fill: var(--accent-ink); }
 .hs-svg .hs-svg__strong { font-family: var(--font-mono); font-size: 12px; font-weight: 600; }
+.hs-eqs { padding-left: 1.4rem; }
+.hs-eqs li { margin: 0.4rem 0; overflow-wrap: anywhere; }
 .hs-fig { max-width: 34rem; margin: 1rem 0; }
 </style>
 </head>
@@ -86,18 +88,12 @@
         <p>Divide <i>q</i> in joules by 1000 to get kilojoules. The temperature rises, so the reaction releases energy to the solution: it is exothermic, and Δ<i>H</i> is negative.</p>
 
         <h3>The three equations</h3>
-        <div class="table-scroll">
-          <table class="data">
-            <caption>Equations to combine</caption>
-            <thead><tr><th scope="col">Equation</th><th scope="col">Δ<i>H</i></th><th scope="col">Where it comes from</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">(1) <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></th><td>Δ<i>H</i><sub>1</sub></td><td>Experiment 1</td></tr>
-              <tr><th scope="row">(2) <span class="chem">MgO(s) + 2HCl(aq) -> MgCl2(aq) + H2O(l)</span></th><td>Δ<i>H</i><sub>2</sub></td><td>Experiment 2</td></tr>
-              <tr><th scope="row">(3) <span class="chem">H2(g) + ½O2(g) -> H2O(l)</span></th><td>−286 kJ mol<sup>−1</sup></td><td>textbook value, not measured here</td></tr>
-              <tr><th scope="row">Target: <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span></th><td>Δ<i>H</i> = ?</td><td>equation (1) − (2) + (3)</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <ol class="hs-eqs">
+          <li><span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span><br>Δ<i>H</i><sub>1</sub>, measured in Experiment 1</li>
+          <li><span class="chem">MgO(s) + 2HCl(aq) -> MgCl2(aq) + H2O(l)</span><br>Δ<i>H</i><sub>2</sub>, measured in Experiment 2</li>
+          <li><span class="chem">H2(g) + ½O2(g) -> H2O(l)</span><br>Δ<i>H</i> = −286 kJ mol<sup>−1</sup>, a textbook value, not measured here</li>
+        </ol>
+        <p>Target: <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span>, Δ<i>H</i> = ?, which is equation (1) − (2) + (3).</p>
         <p>To build the target, keep (1) because Mg is a reactant. Reverse (2), because MgO is a product in the target but a reactant in (2), so its Δ<i>H</i> changes sign. Keep (3) to put ½O<sub>2</sub> on the left. Add them, and <span class="chem">MgCl2(aq)</span>, <span class="chem">H2(g)</span>, <span class="chem">H2O(l)</span> and <span class="chem">2HCl(aq)</span> all cancel:</p>
         <div class="eq">
           <div class="eq__formula">Δ<i>H</i> = Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub> + Δ<i>H</i>(3)</div>

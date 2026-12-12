@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 13 Investigating rates of reaction | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 2.2: follow marble chips and hydrochloric acid with a gas syringe or a balance, time the sodium thiosulfate disappearing cross, change concentration, temperature and surface area, find rates from tangents and initial rates, and (Additional HL) find orders and the activation energy.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for the rates lab. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.rt-chart { margin-top: 0.75rem; }
+.rt-table { margin: 0.75rem 0 0; max-height: 16rem; overflow-y: auto; }
+.rt-table table { margin: 0; }
+.rt-table .data th, .rt-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+</style>
+</head>
+<body data-page="lab-rates">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-rates"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 13 · Reactivity 2.2</p>
+      <h1>Investigating rates of reaction</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can we measure how fast a reaction goes, and what do changes in the rate tell us about the collisions between particles?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab practises the skills behind Reactivity 2.2.1 to 2.2.4. That part is SL and HL core. The parts marked Additional HL (orders from initial rates, and the Arrhenius plot, Reactivity 2.2.9 to 2.2.12) are hidden in “SL core only” mode. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-rates">
+          <li data-id="plan" data-level="sl">Plan a rate investigation: name the independent, dependent and controlled variables, and give real safety precautions.</li>
+          <li data-id="follow" data-level="sl">Choose a property to follow (gas volume, mass lost, time for a cross to disappear) and say why it works for that reaction.</li>
+          <li data-id="record" data-level="sl">Record readings in a table with headings, units and the uncertainty of each instrument.</li>
+          <li data-id="graph" data-level="sl">Plot volume (or mass lost) against time and draw a smooth curve of best fit.</li>
+          <li data-id="tangent" data-level="sl">Find the rate at a given time, and the initial rate, from the gradient of a tangent, and give its unit.</li>
+          <li data-id="factors" data-level="sl">Compare runs that differ in concentration, temperature or surface area, and explain each result with collision theory.</li>
+          <li data-id="uncertainty" data-level="sl">Work out percentage uncertainties and a percentage error, and say whether random error can explain a difference.</li>
+          <li data-id="evaluate" data-level="sl">Identify random and systematic errors in a rate experiment, say which way each moves the result, and suggest improvements.</li>
+          <li data-id="orders" data-level="ahl">Use initial rates from experiments that change one concentration at a time to find an order of reaction.</li>
+          <li data-id="arrhenius" data-level="ahl">Plot ln(1/<i>t</i>) (or ln <i>k</i>) against 1/<i>T</i> and use the gradient, −<i>E</i><sub>a</sub>/<i>R</i>, to find the activation energy.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 2.2.1–2.2.4</span>
+        <h2>The chemistry behind it</h2>
+        <p>The <dfn data-def="The change in concentration of a particular reactant or product per unit time.">rate of reaction</dfn> is the change in concentration of a reactant or product per unit time. You rarely measure concentration directly. Instead you follow a property that changes as the reaction goes on, and use it as a measure of the rate. This lab uses three.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Two reactions and what is measured</caption>
+            <thead><tr><th scope="col">Reaction</th><th scope="col">Property followed</th><th scope="col">Why it works</th></tr></thead>
+            <tbody>
+              <tr><td><span class="chem">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></td><td>volume of CO<sub>2</sub> in a gas syringe</td><td>one gas is made, and it is not very soluble, so the volume grows as the reaction goes</td></tr>
+              <tr><td>(same reaction)</td><td>mass lost from an open flask on a balance</td><td>CO<sub>2</sub> escapes, so the mass falls (a cotton wool plug stops acid spray escaping)</td></tr>
+              <tr><td><span class="chem">Na2S2O3(aq) + 2HCl(aq) -> 2NaCl(aq) + S(s) + SO2(g) + H2O(l)</span></td><td>time for a cross under the flask to disappear</td><td>fine sulfur makes the mixture cloudy; the same amount of sulfur hides the cross each time</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>A rate from gas volume is in <span class="unit">cm3 s-1</span> and from mass loss in <span class="unit">g s-1</span>. These are proportional to the rate in <span class="unit">mol dm-3 s-1</span>, so they are fine for comparing runs. In the clock reaction the same amount of reaction (the same cloudiness) has happened when the cross vanishes, so the average rate is proportional to 1/<i>t</i>. This is only a measure of the rate, not a rate in mol dm<sup>−3</sup> s<sup>−1</sup>.</p>
+
+        <h3>Average rate, rate at an instant, initial rate</h3>
+        <ul>
+          <li>The <b>average rate</b> over an interval is the change in the measured property divided by the time: the gradient of a chord joining two points on the curve.</li>
+          <li>The <b>rate at time <i>t</i></b> is the gradient of the <dfn data-def="A straight line that touches a curve at one point and has the same direction as the curve there.">tangent</dfn> to the curve at that time.</li>
+          <li>The <b>initial rate</b> is the gradient of the tangent at <i>t</i> = 0, when every concentration is known exactly. It is what you use to compare experiments.</li>
+        </ul>
+
+        <h3>Collision theory in this lab</h3>
+        <p>Particles react when they collide with enough energy (at least the <dfn data-def="The minimum energy that colliding particles must have for the collision to lead to a reaction.">activation energy</dfn>, <i>E</i><sub>a</sub>) and with a suitable orientation. Each factor you change affects either how often particles collide or what fraction of the collisions are successful.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Factors, collision theory and what you will see</caption>
+            <thead><tr><th scope="col">You change</th><th scope="col">Effect on the particles</th><th scope="col">In the graph</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Concentration of HCl</th><td>More H<sup>+</sup> ions in each cm<sup>3</sup>, so more frequent collisions with the surface of the solid. The fraction of collisions with energy of at least <i>E</i><sub>a</sub> is unchanged.</td><td>Steeper at the start. Same final volume (CaCO<sub>3</sub> is limiting).</td></tr>
+              <tr><th scope="row">Surface area of CaCO<sub>3</sub></th><td>More CaCO<sub>3</sub> particles exposed to the acid, so more collisions per second. Same fraction successful.</td><td>Much steeper at the start. Same final volume.</td></tr>
+              <tr><th scope="row">Temperature</th><td>Particles move faster, so collisions are a little more frequent. The main effect is that a much larger fraction of collisions have energy of at least <i>E</i><sub>a</sub>.</td><td>Steeper at the start. Same final volume.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The full story is on the topic page: <a href="../topics/r2-2.html#rate">rate and tangents</a>, <a href="../topics/r2-2.html#collisions">collision theory</a>, <a href="../topics/r2-2.html#factors">factors that change the rate</a> and <a href="../topics/r2-2.html#maxwell-boltzmann">activation energy and the Maxwell–Boltzmann distribution</a>.</p>
+
+        <div data-level="ahl">
+          <h3>Additional HL: rate equations and the Arrhenius equation</h3>
+          <p>The <dfn data-def="The exponent to which the concentration of a reactant is raised in the rate equation.">order</dfn> with respect to a reactant is found from experiments, not from the balanced equation. In the initial-rates method you change one starting concentration at a time and compare the initial rates. If doubling a concentration doubles the rate, the order is 1. If it multiplies the rate by 4, the order is 2. If it does nothing, the order is 0.</p>
+          <p>The rate constant <i>k</i> depends on temperature. The Arrhenius equation, <i>k</i> = <i>A</i>e<sup>−<i>E</i><sub>a</sub>/<i>RT</i></sup>, has a straight-line form that you plot.</p>
+          <div class="eq">
+            <div class="eq__formula">ln <i>k</i> = −<span class="frac"><span><i>E</i><sub>a</sub></span><span><i>R</i></span></span> × <span class="frac"><span>1</span><span><i>T</i></span></span> + ln <i>A</i></div>
+            <dl class="eq__legend">
+              <div><dt>gradient</dt><dd>−<i>E</i><sub>a</sub>/<i>R</i> <span class="unit">K</span> (a graph of ln <i>k</i> against 1/<i>T</i>)</dd></div>
+              <div><dt>R</dt><dd>gas constant, 8.31 <span class="unit">J K-1 mol-1</span></dd></div>
+              <div><dt>T</dt><dd>temperature <span class="unit">K</span></dd></div>
+            </dl>
+          </div>
+          <aside class="callout callout--booklet">
+            <p>The data booklet gives the Arrhenius equation and its logarithmic (straight-line) form, and the gas constant <i>R</i> = 8.31 <span class="unit">J K-1 mol-1</span>. Check your own copy. You need to know how to use them, not to memorize them.</p>
+          </aside>
+          <p>In the clock reaction the same amount of reaction happens in the time <i>t</i>, so the rate constant is proportional to 1/<i>t</i>. A graph of ln(1/<i>t</i>) against 1/<i>T</i> therefore has the same gradient, −<i>E</i><sub>a</sub>/<i>R</i>, as a graph of ln <i>k</i>. See <a href="../topics/r2-2h.html#rate-equations">rate equations</a>, <a href="../topics/r2-2h.html#orders">orders</a> and <a href="../topics/r2-2h.html#arrhenius">the Arrhenius equation</a>.</p>
+        </div>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to measure how the rate of a reaction depends on the concentration of a reactant, the temperature and the surface area of a solid, and to explain the results with collision theory. These are typical school practicals; your teacher may use a different set.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables: marble chips and hydrochloric acid</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>one of: [HCl], temperature, form of CaCO<sub>3</sub></td><td>change one at a time: 0.50 to 2.00 <span class="unit">mol dm-3</span>; 20 to 50 °C; large chips, small chips, powder</td></tr>
+              <tr><th scope="row">Dependent</th><td>volume of CO<sub>2</sub> (or mass lost) against time</td><td>gas syringe (±0.5 <span class="unit">cm3</span>) or balance (±0.01 g), and a stopwatch</td></tr>
+              <tr><th scope="row">Controlled</th><td>mass of CaCO<sub>3</sub></td><td>0.250 g each time, on the same balance</td></tr>
+              <tr><th scope="row">Controlled</th><td>volume of acid</td><td>50.0 <span class="unit">cm3</span> in a measuring cylinder; acid is in excess, so the final volume is the same</td></tr>
+              <tr><th scope="row">Controlled</th><td>the other two factors</td><td>for example, when changing [HCl], keep 20 °C and the same chips</td></tr>
+              <tr><th scope="row">Controlled</th><td>same apparatus and same observer</td><td>same flask, syringe and bung; the same person reads and times</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables: sodium thiosulfate and hydrochloric acid</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>volume (so concentration) of thiosulfate, or temperature</td><td>10 to 50 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, made up to 50.0 <span class="unit">cm3</span> with water; 20 to 50 °C</td></tr>
+              <tr><th scope="row">Dependent</th><td>time, <i>t</i>, for the cross to disappear</td><td>stopwatch; the rate is judged from 1/<i>t</i></td></tr>
+              <tr><th scope="row">Controlled</th><td>total volume, and the acid added</td><td>always 50.0 <span class="unit">cm3</span> of solution and 5.0 <span class="unit">cm3</span> of 1.0 <span class="unit">mol dm-3</span> HCl</td></tr>
+              <tr><th scope="row">Controlled</th><td>the cross, the flask and the observer</td><td>same paper, same flask, same person, same lighting, looking from directly above</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Conical flask (100 or 250 <span class="unit">cm3</span>), one-hole bung and 100 <span class="unit">cm3</span> gas syringe (or a balance reading to 0.01 g and cotton wool)</li>
+          <li>Marble chips (large and small) and powdered CaCO<sub>3</sub>; hydrochloric acid, 0.50 to 2.00 <span class="unit">mol dm-3</span></li>
+          <li>0.100 <span class="unit">mol dm-3</span> sodium thiosulfate solution, 1.0 <span class="unit">mol dm-3</span> hydrochloric acid, paper with a black cross</li>
+          <li>Measuring cylinders, water bath, thermometer (±0.5 °C) or temperature probe, stopwatch</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection. Hydrochloric acid at 1 to 2 <span class="unit">mol dm-3</span> irritates the skin and eyes: wipe up spills at once and rinse splashes with plenty of water. The reaction of thiosulfate with acid gives off sulfur dioxide, a toxic gas that can trigger asthma. Use only the small volumes in the method, work in a well-ventilated room or fume cupboard, keep your face away from the flask, and put the finished mixtures in the waste container your teacher gives you (the sulfur does not dissolve and can block a sink). Fit the bung quickly and keep the gas syringe plunger moving freely; a stuck plunger can pop the bung out or crack the glass. Warm water baths (up to 50 °C here) can scald, so hold flasks with a cloth or tongs, and never heat the acid directly in a flame.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method">
+        <h2>Method</h2>
+        <h3>A. Gas syringe: marble chips and hydrochloric acid</h3>
+        <ol>
+          <li>Set up the flask, bung and gas syringe. Check for leaks: seal the flask, push the plunger in a little and release it. It should spring back. <em>Why:</em> gas that leaks is never measured.</li>
+          <li>Weigh 0.250 g of CaCO<sub>3</sub> on a balance that reads to 0.01 g. <em>Why:</em> the same mass gives the same total volume of gas, so differences are due to the rate.</li>
+          <li>Measure 50.0 <span class="unit">cm3</span> of hydrochloric acid into the flask. For the temperature runs, warm the acid in a water bath and check it with a thermometer before you start. <em>Why:</em> the starting temperature must be known and steady.</li>
+          <li>Add the CaCO<sub>3</sub>, fit the bung at once and start the stopwatch. <em>Why:</em> the reaction starts on contact, so every second spent fitting the bung is gas not measured.</li>
+          <li>Read the syringe every 10 s (every 5 s or less for powder) until the volume stops rising. <em>Why:</em> the curve must have enough points to show its shape and where it flattens.</li>
+          <li>Repeat, changing one thing: the acid concentration (0.50, 1.00, 1.50, 2.00 <span class="unit">mol dm-3</span>), the temperature, or the form of CaCO<sub>3</sub>.</li>
+        </ol>
+        <h3>B. Balance: mass lost</h3>
+        <ol>
+          <li>Place the flask with the acid on the balance with a loose cotton wool plug in the neck. Add the CaCO<sub>3</sub> and plug the flask. <em>Why:</em> cotton wool lets CO<sub>2</sub> out but keeps acid spray in.</li>
+          <li>Press the balance to zero (or note the reading), start the stopwatch and record the mass at fixed intervals. The mass lost is the first reading minus the later ones.</li>
+        </ol>
+        <h3>C. Disappearing cross: sodium thiosulfate and hydrochloric acid</h3>
+        <ol>
+          <li>Put the flask on the paper cross. Measure <i>V</i> <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> sodium thiosulfate into it and add water to make 50.0 <span class="unit">cm3</span>. <em>Why:</em> the total volume is fixed, so the volume of thiosulfate stands for its concentration.</li>
+          <li>For temperature runs, bring the flask to the chosen temperature in a water bath and record it.</li>
+          <li>Add 5.0 <span class="unit">cm3</span> of 1.0 <span class="unit">mol dm-3</span> hydrochloric acid, swirl once and start the stopwatch together.</li>
+          <li>Look straight down through the mixture. Stop the stopwatch when the cross can no longer be seen. <em>Why:</em> by then the same amount of sulfur has formed each time, so 1/<i>t</i> is a measure of the rate.</li>
+          <li>Repeat each condition, and take a mean of the times that agree.</li>
+        </ol>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Choose the conditions, then press Start. The stopwatch runs faster than real time. Readings go into the table and the graph. Every new run gives slightly different data, just as in a real lab: the model has a different small random error and some systematic effects each time.</p>
+
+        <figure data-s1-widget="lab-rates.rig" data-title="Marble chips and hydrochloric acid">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It reacts 0.250 g of calcium carbonate with 50.0 cm³ of hydrochloric acid, records the volume of carbon dioxide (or the mass lost) at fixed times, plots the graph and lets you draw a tangent and log initial rates.</p>
+          <figcaption>Choose a method, the acid concentration, the temperature and the form of CaCO₃, then Start. Use “Show best-fit curve” and “Show tangent”, and move the slider: the gradient is worked out from the triangle on the graph. “Log the initial rate” stores the tangent at 0 s, and the lower graph plots the logged runs. The model hides its true initial rate until you press the reveal button. In the model the gas is read at room temperature, and some of it is lost before the bung is on and some stays dissolved, as in a real syringe.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>1.00 <span class="unit">mol dm-3</span>, 20 °C, large chips, gas syringe. Draw the best-fit curve and a tangent at 0 s and at 100 s. Why are the two gradients different?</li>
+          <li>Repeat at 0.50, 1.50 and 2.00 <span class="unit">mol dm-3</span>, logging each initial rate. Compare the final volumes, then compare the initial rates with the concentrations. How many times faster is 2.00 than 0.50?</li>
+          <li>Change to small chips, then powder (use a shorter reading interval). What happens to the shape of the curve and to the final volume?</li>
+          <li>Change the temperature to 30, 40 and 50 °C. Does a rise of 10 °C always change the rate by the same factor?</li>
+          <li>Switch to the balance. How many different values does the mass lost take? Why is the gradient less certain than with the syringe?</li>
+        </ol>
+
+        <figure data-s1-widget="lab-rates.clock" data-title="Sodium thiosulfate and hydrochloric acid: disappearing cross">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It mixes sodium thiosulfate solution with hydrochloric acid, times how long the cross takes to disappear, and plots 1/t against concentration.</p>
+          <figcaption>Choose the volume of thiosulfate and the temperature, then add the acid. When the cross vanishes the time goes into the table. Plot 1/<i>t</i> against concentration for one temperature and add the line of best fit. Each new batch has a slightly different set of hidden constants. The model judges the end point with about 4 % random scatter and lets the mixture cool a little during the run.</figcaption>
+        </figure>
+
+        <aside class="callout callout--key">
+          <p>Rate and time are inverse: a faster reaction takes a shorter time. In a clock experiment plot 1/<i>t</i> (or compare ratios of 1/<i>t</i>), not <i>t</i>. A straight line through the origin for 1/<i>t</i> against concentration shows the rate is proportional to the concentration.</p>
+        </aside>
+
+        <div data-level="ahl">
+          <h3>Additional HL: a temperature series</h3>
+          <figure data-s1-widget="lab-rates.arrhenius" data-title="Arrhenius plot from the clock reaction" data-level="ahl" data-no-badge>
+            <p class="widget__fallback">An interactive temperature series appears here when JavaScript is on. It times the thiosulfate clock at several temperatures with 50.0 cm³ of thiosulfate each time and plots ln(1/t) against 1/T; the gradient is −Eₐ/R.</p>
+            <figcaption>Each run gives a time at a different temperature. The table converts it to 1/<i>T</i> and ln(1/<i>t</i>). Add the line of best fit, then calculate <i>E</i><sub>a</sub> = −gradient × <i>R</i> before you compare with the model. Try the narrow temperature range: why is the result less reliable?</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+        <p>On a volume–time graph the curve is steepest at the start and becomes flat when the limiting reactant (here CaCO<sub>3</sub>) is used up. Draw a smooth curve through the points, not a join-the-dots line. To find a rate at one time, draw a tangent, make it long, pick two points <em>on the line</em> that are far apart, and divide the change in <i>y</i> by the change in <i>x</i>.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>CO<sub>2</sub> from 0.250 g of large marble chips and 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> HCl at 20 °C (syringe ±0.5 cm<sup>3</sup>)</caption>
+            <thead><tr><th scope="col" class="num">Time / s</th><th scope="col" class="num">Volume / cm<sup>3</sup></th><th scope="col" class="num">Time / s</th><th scope="col" class="num">Volume / cm<sup>3</sup></th></tr></thead>
+            <tbody>
+              <tr><td class="num">0</td><td class="num">0</td><td class="num">160</td><td class="num">53</td></tr>
+              <tr><td class="num">20</td><td class="num">11</td><td class="num">180</td><td class="num">55</td></tr>
+              <tr><td class="num">40</td><td class="num">21</td><td class="num">200</td><td class="num">57</td></tr>
+              <tr><td class="num">60</td><td class="num">29</td><td class="num">220</td><td class="num">58</td></tr>
+              <tr><td class="num">80</td><td class="num">36</td><td class="num">240</td><td class="num">59</td></tr>
+              <tr><td class="num">100</td><td class="num">41</td><td class="num">260</td><td class="num">59</td></tr>
+              <tr><td class="num">120</td><td class="num">46</td><td class="num">280</td><td class="num">60</td></tr>
+              <tr><td class="num">140</td><td class="num">50</td><td class="num">300</td><td class="num">60</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Rate at 60 s from a tangent</h3>
+          <div class="worked__problem">
+            <p>Use the table above. A smooth curve is drawn through the points. The tangent to the curve at 60 s passes through (20 s, 13 <span class="unit">cm3</span>) and (100 s, 44 <span class="unit">cm3</span>). (a) Find the rate of formation of CO<sub>2</sub> at 60 s in <span class="unit">cm3 s-1</span>. (b) Compare it with the average rate over the first 60 s. (c) Express (a) as a rate of loss of HCl in <span class="unit">mol dm-3 s-1</span>, using 24.0 <span class="unit">dm3 mol-1</span> for the molar volume of a gas at room temperature (a textbook value).</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Take the gradient of the tangent">
+              <p class="worked__why">The rate at an instant is the gradient of the tangent there. Use two points far apart on the tangent, not two data points.</p>
+              <div class="worked__math">gradient = Δ<i>V</i> ÷ Δ<i>t</i> = (44 − 13) ÷ (100 − 20) = 31 ÷ 80 = 0.3875 <span class="unit">cm3 s-1</span></div>
+            </li>
+            <li data-title="Round to the data">
+              <p class="worked__why">The points are read from a graph to about 2 significant figures.</p>
+              <div class="worked__math">rate at 60 s = <b>0.39 <span class="unit">cm3 s-1</span></b></div>
+            </li>
+            <li data-title="Find the average rate for 0 to 60 s">
+              <p class="worked__why">The average rate is the gradient of the chord from the start to 60 s.</p>
+              <div class="worked__math">average rate = (29 − 0) ÷ (60 − 0) = 0.483 → <b>0.48 <span class="unit">cm3 s-1</span></b></div>
+              <p>The average over the first minute is higher than the rate at 60 s, because the rate keeps falling as acid and CaCO<sub>3</sub> are used up and the surface of the chips shrinks.</p>
+            </li>
+            <li data-title="Change cm³ of gas into moles of HCl">
+              <p class="worked__why">The equation gives 1 mol of CO<sub>2</sub> for every 2 mol of HCl, so HCl is used twice as fast as CO<sub>2</sub> is made.</p>
+              <div class="worked__math"><i>n</i>(CO<sub>2</sub>) per second = 0.3875 × 10<sup>−3</sup> <span class="unit">dm3 s-1</span> ÷ 24.0 <span class="unit">dm3 mol-1</span> = 1.615 × 10<sup>−5</sup> <span class="unit">mol s-1</span></div>
+              <div class="worked__math"><i>n</i>(HCl) used per second = 2 × 1.615 × 10<sup>−5</sup> = 3.229 × 10<sup>−5</sup> <span class="unit">mol s-1</span></div>
+            </li>
+            <li data-title="Divide by the volume of acid">
+              <p class="worked__why">Rate in <span class="unit">mol dm-3 s-1</span> is the change in concentration per second. The acid volume is 50.0 <span class="unit">cm3</span> = 0.0500 <span class="unit">dm3</span>.</p>
+              <div class="worked__math">rate = 3.229 × 10<sup>−5</sup> ÷ 0.0500 = 6.458 × 10<sup>−4</sup> → <b>6.5 × 10<sup>−4</sup> <span class="unit">mol dm-3 s-1</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>(a) 0.39 <span class="unit">cm3 s-1</span>; (b) the average rate for 0 to 60 s is 0.48 <span class="unit">cm3 s-1</span>, which is higher; (c) 6.5 × 10<sup>−4</sup> <span class="unit">mol dm-3 s-1</span> (rate of loss of HCl).</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two common slips: using the average rate (total volume ÷ total time) when the question asks for the rate at a time, and drawing a tangent that cuts the curve instead of just touching it. Make the tangent long and read two points on the line.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="2.951e-5" data-tolerance="2%" data-sigfigs="2-3" data-unit="mol s-1">
+          <div class="tryit__q">
+            <p>On a volume–time graph for CaCO<sub>3</sub> and hydrochloric acid, the tangent at 0 s passes through (0 s, 0 <span class="unit">cm3</span>) and (24 s, 17 <span class="unit">cm3</span>). Calculate the initial rate of formation of CO<sub>2</sub> in <span class="unit">mol s-1</span>. Use 24.0 <span class="unit">dm3 mol-1</span> for the molar volume of the gas.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>First find the gradient in <span class="unit">cm3 s-1</span>.</li>
+            <li>The gradient is 17 ÷ 24 = 0.708 <span class="unit">cm3 s-1</span>. Convert cm<sup>3</sup> to dm<sup>3</sup>, then divide by 24.0.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">gradient = 17 ÷ 24 = 0.7083 <span class="unit">cm3 s-1</span> = 7.083 × 10<sup>−4</sup> <span class="unit">dm3 s-1</span></div>
+            <div class="worked__math"><i>n</i> per second = 7.083 × 10<sup>−4</sup> ÷ 24.0 = 2.95 × 10<sup>−5</sup> <span class="unit">mol s-1</span></div>
+          </div>
+        </div>
+
+        <h3>The clock reaction</h3>
+        <p>In the clock experiment the rate is compared as 1/<i>t</i>. Use ratios: if <i>t</i> halves, the rate doubles.</p>
+        <div data-s1-numeric data-answer="1.947" data-tolerance="2%" data-sigfigs="2-3" data-unit="times">
+          <div class="tryit__q">
+            <p>In a thiosulfate clock experiment the cross disappears after 74 s at 30 °C and after 38 s at 40 °C. By what factor does the rate increase when the temperature rises from 30 °C to 40 °C?</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>The rate is proportional to 1/<i>t</i>.</li>
+            <li>rate at 40 °C ÷ rate at 30 °C = (1/38) ÷ (1/74) = 74 ÷ 38.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">rate ratio = (1 ÷ 38) ÷ (1 ÷ 74) = 74 ÷ 38 = 1.95</div>
+            <p>The rate is about 1.9 times faster. Notice it is not exactly 2: the “doubles every 10 K” rule is only a rough guide.</p>
+          </div>
+        </div>
+
+        <div data-level="ahl">
+          <h3>Additional HL: the order from initial rates</h3>
+          <p>Compare two experiments in which <em>only one</em> concentration differs. Here are initial rates for CaCO<sub>3</sub> and hydrochloric acid at 20 °C with the same chips.</p>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Initial rates, large chips, 20 °C</caption>
+              <thead><tr><th scope="col" class="num">[HCl] / mol dm<sup>−3</sup></th><th scope="col" class="num">Initial rate / cm<sup>3</sup> s<sup>−1</sup></th></tr></thead>
+              <tbody>
+                <tr><td class="num">0.50</td><td class="num">0.29</td></tr>
+                <tr><td class="num">1.00</td><td class="num">0.58</td></tr>
+                <tr><td class="num">2.00</td><td class="num">1.15</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="worked" data-s1-worked data-level="ahl" data-no-badge>
+            <h3 class="worked__title">Order with respect to HCl</h3>
+            <div class="worked__problem">
+              <p>Use the table to deduce the order with respect to HCl, and write the rate equation. The unit of the rate is <span class="unit">cm3 s-1</span>.</p>
+            </div>
+            <ol class="worked__steps">
+              <li data-title="Pick two experiments">
+                <p class="worked__why">Only [HCl] changes, and the chips, temperature and acid volume are the same.</p>
+                <div class="worked__math">0.50 and 2.00 <span class="unit">mol dm-3</span> (the biggest change gives the clearest ratio)</div>
+              </li>
+              <li data-title="Find the two factors">
+                <p class="worked__why">Compare how many times the concentration and the rate have increased.</p>
+                <div class="worked__math">concentration: 2.00 ÷ 0.50 = 4.0; rate: 1.15 ÷ 0.29 = 3.97 ≈ 4.0</div>
+              </li>
+              <li data-title="Deduce the order">
+                <p class="worked__why">If concentration × 4 gives rate × 4, then 4<sup>order</sup> = 4.</p>
+                <div class="worked__math">4<sup><i>n</i></sup> = 4, so <i>n</i> = <b>1</b>: first order with respect to HCl</div>
+              </li>
+              <li data-title="Write the rate equation">
+                <p class="worked__why">Only the reactants whose order is not 0 appear. The surface area of the solid is kept the same in every run, so it is included in <i>k</i>.</p>
+                <div class="worked__math">rate = <i>k</i>[HCl] (for this surface area of CaCO<sub>3</sub>)</div>
+              </li>
+            </ol>
+            <div class="worked__answer"><p>First order with respect to HCl: rate = <i>k</i>[HCl]. The rate constant <i>k</i> includes the surface area of the chips, so it changes if the chips change.</p></div>
+          </div>
+
+          <h3>Additional HL: activation energy from a temperature series</h3>
+          <p>In the thiosulfate clock, 50.0 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> thiosulfate was timed at four temperatures. Rate ∝ 1/<i>t</i>.</p>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Temperature series (thermometer ±0.5 °C, times ±1 s)</caption>
+              <thead><tr><th scope="col" class="num">Temperature / °C</th><th scope="col" class="num"><i>T</i> / K</th><th scope="col" class="num">1/<i>T</i> / 10<sup>−3</sup> K<sup>−1</sup></th><th scope="col" class="num"><i>t</i> / s</th><th scope="col" class="num">ln(1/<i>t</i>)</th></tr></thead>
+              <tbody>
+                <tr><td class="num">20.0</td><td class="num">293.15</td><td class="num">3.411</td><td class="num">61.2</td><td class="num">−4.114</td></tr>
+                <tr><td class="num">30.0</td><td class="num">303.15</td><td class="num">3.299</td><td class="num">31.0</td><td class="num">−3.434</td></tr>
+                <tr><td class="num">40.0</td><td class="num">313.15</td><td class="num">3.193</td><td class="num">16.4</td><td class="num">−2.797</td></tr>
+                <tr><td class="num">50.0</td><td class="num">323.15</td><td class="num">3.095</td><td class="num">9.1</td><td class="num">−2.208</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="worked" data-s1-worked data-level="ahl" data-no-badge>
+            <h3 class="worked__title">Activation energy from the gradient</h3>
+            <div class="worked__problem">
+              <p>A graph of ln(1/<i>t</i>) against 1/<i>T</i> for the data above has a straight line of best fit. Two points on the line, far apart, are (3.10 × 10<sup>−3</sup> <span class="unit">K-1</span>, −2.24) and (3.40 × 10<sup>−3</sup> <span class="unit">K-1</span>, −4.05). Determine the activation energy in <span class="unit">kJ mol-1</span>.</p>
+            </div>
+            <ol class="worked__steps">
+              <li data-title="Link the graph to the equation">
+                <p class="worked__why">The rate constant is proportional to 1/<i>t</i>, so ln(1/<i>t</i>) = −(<i>E</i><sub>a</sub>/<i>R</i>)(1/<i>T</i>) + a constant. The gradient is −<i>E</i><sub>a</sub>/<i>R</i>.</p>
+                <div class="worked__math">gradient = −<i>E</i><sub>a</sub> ÷ <i>R</i></div>
+              </li>
+              <li data-title="Calculate the gradient">
+                <p class="worked__why">Use two points on the line, in the order (second − first) for both <i>y</i> and <i>x</i>.</p>
+                <div class="worked__math">gradient = (−4.05 − (−2.24)) ÷ (3.40 × 10<sup>−3</sup> − 3.10 × 10<sup>−3</sup>) = −1.81 ÷ 3.0 × 10<sup>−4</sup> = −6.03 × 10<sup>3</sup> K</div>
+              </li>
+              <li data-title="Find E_a">
+                <p class="worked__why"><i>E</i><sub>a</sub> = −gradient × <i>R</i>, with <i>R</i> = 8.31 <span class="unit">J K-1 mol-1</span>. The answer is in <span class="unit">J mol-1</span>.</p>
+                <div class="worked__math"><i>E</i><sub>a</sub> = 6.033 × 10<sup>3</sup> × 8.31 = 5.01 × 10<sup>4</sup> <span class="unit">J mol-1</span></div>
+              </li>
+              <li data-title="Convert and round">
+                <p class="worked__why">The question asks for <span class="unit">kJ mol-1</span>. Divide by 1000 and give 3 significant figures, as the gradient has.</p>
+                <div class="worked__math"><i>E</i><sub>a</sub> = <b>50.1 <span class="unit">kJ mol-1</span></b></div>
+              </li>
+            </ol>
+            <div class="worked__answer"><p><i>E</i><sub>a</sub> ≈ 50.1 <span class="unit">kJ mol-1</span>. It is positive: the gradient is negative, and the minus sign in −<i>E</i><sub>a</sub>/<i>R</i> cancels it.</p></div>
+          </div>
+
+          <div data-s1-numeric data-level="ahl" data-no-badge data-answer="50.64" data-tolerance="2%" data-sigfigs="2-3" data-unit="kJ mol-1">
+            <div class="tryit__q">
+              <p>Another clock experiment gives <i>t</i> = 62 s at 20.0 °C and <i>t</i> = 9.0 s at 50.0 °C. Rate ∝ 1/<i>t</i>. Use ln(<i>k</i><sub>2</sub>/<i>k</i><sub>1</sub>) = (<i>E</i><sub>a</sub>/<i>R</i>)(1/<i>T</i><sub>1</sub> − 1/<i>T</i><sub>2</sub>) to calculate <i>E</i><sub>a</sub> in <span class="unit">kJ mol-1</span>.</p>
+            </div>
+            <ol class="tryit__hints">
+              <li>Convert both temperatures to kelvin. <i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = <i>t</i><sub>1</sub>/<i>t</i><sub>2</sub> = 62 ÷ 9.0.</li>
+              <li><i>E</i><sub>a</sub> = <i>R</i> × ln(<i>k</i><sub>2</sub>/<i>k</i><sub>1</sub>) ÷ (1/<i>T</i><sub>1</sub> − 1/<i>T</i><sub>2</sub>). Divide by 1000 at the end.</li>
+            </ol>
+            <div class="tryit__solution">
+              <div class="worked__math">ln(62 ÷ 9.0) = ln 6.889 = 1.930; 1/293.15 − 1/323.15 = 3.167 × 10<sup>−4</sup> <span class="unit">K-1</span></div>
+              <div class="worked__math"><i>E</i><sub>a</sub> = 8.31 × 1.930 ÷ 3.167 × 10<sup>−4</sup> = 5.06 × 10<sup>4</sup> <span class="unit">J mol-1</span> = 50.6 <span class="unit">kJ mol-1</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>A gas syringe with 1 <span class="unit">cm3</span> divisions is read to ±0.5 <span class="unit">cm3</span>. A balance that shows two decimal places is ±0.01 g. A glass thermometer with 1 °C divisions is ±0.5 °C. A stopwatch reads to 0.01 s, but starting and stopping it by hand adds about a few tenths of a second, so ±1 s is a fair uncertainty for the readings above.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Uncertainties for the gas syringe experiment</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">How the uncertainty is found</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Final volume of gas</th><td><span class="mono">56 ± 0.5 cm³</span></td><td>one syringe reading; percentage uncertainty 0.5 ÷ 56 × 100 = 0.9 %</td></tr>
+              <tr><th scope="row">Volume made between two readings</th><td><span class="mono">36 ± 1.0 cm³</span></td><td>a difference of two readings: add the absolute uncertainties, 0.5 + 0.5</td></tr>
+              <tr><th scope="row">Mass of CaCO<sub>3</sub></th><td><span class="mono">0.250 ± 0.01 g</span></td><td>balance; percentage uncertainty 0.01 ÷ 0.250 × 100 = 4.0 %</td></tr>
+              <tr><th scope="row">Mass lost, balance method</th><td><span class="mono">0.11 ± 0.02 g</span></td><td>two balance readings subtracted: 0.01 + 0.01; percentage uncertainty 0.02 ÷ 0.11 × 100 = 18 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The last row shows why the gas syringe is better here: the total mass lost is only about 0.11 g, so a balance reading to 0.01 g gives a large percentage uncertainty. A balance reading to 0.001 g would help.</p>
+
+        <h3>Is the difference from the theoretical value real?</h3>
+        <p>0.250 g of CaCO<sub>3</sub> (<i>M</i> = 100.09 <span class="unit">g mol-1</span>) is 2.498 × 10<sup>−3</sup> mol. At 24.0 <span class="unit">dm3 mol-1</span> it should give 2.498 × 10<sup>−3</sup> × 24 000 = 59.9 <span class="unit">cm3</span> of CO<sub>2</sub>. A student collects 56 <span class="unit">cm3</span>.</p>
+        <ul>
+          <li><strong>Percentage error:</strong> (59.9 − 56) ÷ 59.9 × 100 = 6.5 %.</li>
+          <li><strong>Percentage uncertainty (mass + volume):</strong> 4.0 % + 0.9 % = 4.9 %. This is smaller than the percentage error, so random error in the measurements does not explain all of the shortfall.</li>
+          <li><strong>Conclusion:</strong> a systematic error is likely. CO<sub>2</sub> is lost before the bung goes in, and some dissolves in the water in the flask. Both make the volume low.</li>
+        </ul>
+
+        <h3>Uncertainty in a rate</h3>
+        <p>The uncertainty in a rate from a tangent is mainly the uncertainty in where you draw the line. Draw the steepest and the shallowest tangent that still look reasonable; half the difference of the gradients is the absolute uncertainty. For example, tangents of 0.62 and 0.54 <span class="unit">cm3 s-1</span> give a rate of 0.58 ± 0.04 <span class="unit">cm3 s-1</span>, which is 7 %.</p>
+
+        <div data-level="ahl">
+          <h3>Additional HL: uncertainty in <i>E</i><sub>a</sub></h3>
+          <p>The same method works for the Arrhenius plot: draw the steepest and shallowest lines that pass through the points (or their error bars), find both gradients, and take half the difference. Because <i>E</i><sub>a</sub> = −gradient × <i>R</i> and <i>R</i> is a constant, the percentage uncertainty in <i>E</i><sub>a</sub> equals the percentage uncertainty in the gradient. A narrow temperature range gives a short line, so the gradient is much less certain. In kelvin the 0.5 K uncertainty is only about 0.2 % of 1/<i>T</i>, but over a 10 K range the whole change in 1/<i>T</i> is only about 3 %, so random scatter in <i>t</i> matters a lot.</p>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>Give an absolute uncertainty to one significant figure, and the value to the same number of decimal places. When asked whether random error can explain a difference, compare the percentage error with the percentage uncertainty, and say which is larger.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter readings both ways, so repeats and means reduce them. <dfn data-def="Errors that shift every reading in the same direction. Repeating does not reduce them.">Systematic errors</dfn> push every result the same way, so you must change the method or the apparatus.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Gas escapes while the bung is fitted</td><td>Systematic. The first part of the curve is missing, so the initial rate is too low and the final volume too small.</td><td>Hold the CaCO<sub>3</sub> in a small tube inside the flask and tip it into the acid after the bung is on, or use a flask with a side arm.</td></tr>
+              <tr><td>CO<sub>2</sub> dissolves in the water</td><td>Systematic. The volume (and the rate) are too low; more is lost when the solution is cooler.</td><td>Use warm acid only if that is the variable being tested; reduce the volume of liquid; compare the final volume with the theoretical value and say so.</td></tr>
+              <tr><td>Syringe plunger sticks or leaks</td><td>Systematic or random. The readings jump, or the volume is low.</td><td>Lubricate and tap the syringe, check the seal before every run, or use a pressure sensor.</td></tr>
+              <tr><td>Starting temperature not controlled, or the acid cools or warms during the run</td><td>Systematic for the temperature runs. The true temperature is lower than stated, so the rate is lower than expected at high temperature.</td><td>Keep the flask in a water bath, record the temperature at the start and the end, and use the mean.</td></tr>
+              <tr><td>Chips differ in size and shape between runs</td><td>Random (between runs). The surface area is not the same, so the rate changes by an unwanted factor.</td><td>Use chips from one batch of similar size, or weigh the same mass and repeat; use powder for a reproducible surface area.</td></tr>
+              <tr><td>Readings too far apart</td><td>The start of the curve and the initial rate are poorly defined, especially for powder.</td><td>Read every 2 to 5 s at the start, or use a gas pressure sensor and data logger.</td></tr>
+              <tr><td>Balance with 0.01 g resolution</td><td>Random. The mass lost is only about 0.11 g, so each reading is about 9 % uncertain and the graph is a staircase.</td><td>Use a balance to 0.001 g, or a larger mass of CaCO<sub>3</sub> and acid.</td></tr>
+              <tr><td>Mass method: acid spray or water vapour leaves the flask</td><td>Systematic. The mass loss is too large, more so at high temperature.</td><td>Use a cotton wool plug and a narrow-necked flask.</td></tr>
+              <tr><td>Clock: judging when the cross disappears</td><td>Random. Different observers choose different moments, giving about ±5 % scatter in <i>t</i>.</td><td>Use the same observer and lighting, repeat, or use a light sensor and data logger.</td></tr>
+              <tr><td>Clock: the mixture cools (or warms) during the run</td><td>Systematic. At high temperature the mixture is cooler than the starting value, so <i>t</i> is too long and the rate too low.</td><td>Use an insulated or smaller container, take the temperature at the start and the end and use the mean.</td></tr>
+              <tr><td>Clock: times under about 10 s</td><td>The reaction time of the observer is a large percentage of <i>t</i>.</td><td>Use lower concentrations so that times are longer, or an automatic timer.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Human error” earns no marks. Name the error, say which way it moves the result, and give an improvement that fixes that error, not just “be more careful”.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiments you have just done. Work on paper first, then check. The last three questions are Additional HL.</p>
+        <div data-s1-quiz data-topic="lab-rates" data-count="0" data-title="Lab 13 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>Half-lives, integrated rate equations and ln[A] against time plots are not in the course. At HL only whole-number orders are assessed. The mechanisms of heterogeneous catalysis are not assessed, and this lab does not use a catalyst.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-rates.js"></script>
+<script src="../assets/js/widgets-lab-rates.js"></script>
+</body>
+</html>

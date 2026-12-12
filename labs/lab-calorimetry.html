@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 11 Measuring enthalpy changes with a calorimeter | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 1.1: measure the enthalpy change of neutralization and of combustion, extrapolate a temperature–time graph to correct for heat loss, calculate ΔH with its sign, and evaluate the percentage error and the uncertainties.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 11. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.cal-chart { margin-top: 0.75rem; }
+.cal-meas { margin: 0.5rem 0 0; }
+.cal-meas table, .cal-table table { margin: 0; }
+.cal-table { margin: 0.75rem 0 0; max-height: 18rem; overflow-y: auto; }
+.cal-table .data th, .cal-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+.cal-msg { margin: 0.5rem 0 0; color: var(--ink-2); }
+</style>
+</head>
+<body data-page="lab-calorimetry">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-calorimetry"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 11 · Reactivity 1.1</p>
+      <h1>Measuring enthalpy changes with a calorimeter</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What can be deduced from the temperature change that accompanies a chemical change?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab practises the skills behind Reactivity 1.1.4. All of it is SL and HL core. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-calorimetry">
+          <li data-id="plan" data-level="sl">Plan a calorimetry experiment (neutralization or combustion): name the independent, dependent and controlled variables, and give real safety precautions.</li>
+          <li data-id="record" data-level="sl">Record temperature and time in a table with headings, units and uncertainties, including readings <em>before</em> the reaction starts.</li>
+          <li data-id="plot" data-level="sl">Plot temperature against time, draw a line of best fit through the cooling readings and extrapolate it back to the time of mixing (or of flame-out).</li>
+          <li data-id="dt" data-level="sl">Read the corrected temperature change, Δ<i>T</i>, from the extrapolated line and the steady starting temperature.</li>
+          <li data-id="calc" data-level="sl">Use <i>Q</i> = <i>mc</i>Δ<i>T</i> and Δ<i>H</i> = −<i>Q</i>/<i>n</i> to find Δ<i>H</i> in <span class="unit">kJ mol-1</span> with the correct sign, choosing <i>m</i> and <i>n</i> correctly.</li>
+          <li data-id="error" data-level="sl">Calculate a percentage error against a literature value and a percentage uncertainty for Δ<i>T</i> and Δ<i>H</i>, and compare the two.</li>
+          <li data-id="evaluate" data-level="sl">Explain why a measured enthalpy change is smaller in size than the literature value (especially for combustion), say whether each error is random or systematic, and suggest realistic improvements.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 1.1.4</span>
+        <h2>The chemistry behind it</h2>
+        <p>An exothermic reaction transfers energy from the system to the surroundings, so the surroundings get warmer. If the surroundings are a known mass of water, the temperature rise tells us how much energy was transferred. Divide by the amount of reactant that reacted and you have the enthalpy change per mole.</p>
+        <div class="eq">
+          <div class="eq__formula"><i>Q</i> = <i>mc</i>Δ<i>T</i> &nbsp;&nbsp; Δ<i>H</i> = −<span class="frac"><span><i>Q</i></span><span><i>n</i></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>Q</dt><dd>heat gained by the water or solution <span class="unit">J</span> (divide by 1000 for kJ)</dd></div>
+            <div><dt>m</dt><dd>mass of the water or solution that is heated <span class="unit">g</span></dd></div>
+            <div><dt>c</dt><dd>specific heat capacity of water, 4.18 <span class="unit">J g-1 K-1</span></dd></div>
+            <div><dt>ΔT</dt><dd>temperature change <span class="unit">K</span> (the same number as in °C)</dd></div>
+            <div><dt>n</dt><dd>amount of the limiting reactant, or of the fuel burned <span class="unit">mol</span></dd></div>
+          </dl>
+        </div>
+        <p>The minus sign matters. If the water warms up, <i>Q</i> is positive and Δ<i>H</i> is negative: the reaction is exothermic.</p>
+        <p>Two typical school practicals use this idea. In a <strong>neutralization</strong>, a strong acid and a strong base react in solution. The reaction is essentially <span class="chem">H+(aq) + OH-(aq) -> H2O(l)</span>, so any strong acid with any strong base gives nearly the same Δ<i>H</i>, about −57 <span class="unit">kJ mol-1</span> (textbook value). In a <strong>combustion</strong>, a spirit burner heats water in a metal can, and the fuel burned is found from the loss in mass.</p>
+        <p>For the full story, see <a href="../topics/r1-1.html#calorimetry">calorimetry</a> and <a href="../topics/r1-1.html#heat-loss">heat loss and the cooling-curve correction</a> in Reactivity 1.1.</p>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to determine the enthalpy change of neutralization of hydrochloric acid with sodium hydroxide, and the enthalpy change of combustion of an alcohol, from temperature changes, and to find how much heat loss affects each result.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables: neutralization in a polystyrene cup</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>time</td><td>stopwatch, reading every 30 s; the alkali is added at a fixed time</td></tr>
+              <tr><th scope="row">Dependent</th><td>temperature of the solution</td><td>thermometer or probe in the solution, stirred</td></tr>
+              <tr><th scope="row">Controlled</th><td>volumes and concentrations</td><td>the same measuring cylinders (±0.5 cm<sup>3</sup>); solutions from the same bottles</td></tr>
+              <tr><th scope="row">Controlled</th><td>starting temperatures</td><td>both solutions left in the room together, so they start at the same temperature</td></tr>
+              <tr><th scope="row">Controlled</th><td>container, lid and stirring</td><td>same cup, lid on, stir continuously</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables: combustion of an alcohol</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>time (or, when comparing, the alcohol)</td><td>stopwatch; burn for a fixed time</td></tr>
+              <tr><th scope="row">Dependent</th><td>temperature of the water, and mass of fuel burned</td><td>thermometer; burner weighed before and after (balance ±0.01 g)</td></tr>
+              <tr><th scope="row">Controlled</th><td>mass of water</td><td>weigh about 100 g into the can each time</td></tr>
+              <tr><th scope="row">Controlled</th><td>distance from flame to can; draught shield; same can</td><td>clamp the can at a fixed height; same shield each run</td></tr>
+              <tr><th scope="row">Controlled</th><td>stirring; starting temperature</td><td>stir throughout; start each run with water at room temperature</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Neutralization: polystyrene cup in a beaker for support, lid with holes, two 50 cm<sup>3</sup> measuring cylinders, 1.00 mol dm<sup>-3</sup> <span class="chem">HCl(aq)</span> and <span class="chem">NaOH(aq)</span>, digital temperature probe (±0.1 °C) or thermometer, stirrer, stopwatch</li>
+          <li>Combustion: spirit burner with an alcohol, copper (or metal) can, clamp and stand, about 100 g of water, draught shield, thermometer, stirrer, balance (±0.01 g), stopwatch</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection. Sodium hydroxide solution at 1 mol dm<sup>-3</sup> can damage the eyes and irritate the skin, and hydrochloric acid at this concentration is an irritant: wash any splashes off with plenty of water and tell your teacher. The alcohols are flammable, and their vapour can ignite: keep the fuel bottle capped and away from the flame, never refill a burner that is lit or still hot, and put the flame out by putting the cap on the burner. Tie back long hair, clear the bench, and have a damp cloth or fire blanket available. The can, the clamp and the water become hot, so let them cool before you touch them. Do not use the alcohols near other flames, and never taste or smell the solutions or fuels.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method" data-toc="Method">
+        <h2>Method</h2>
+        <h3>Neutralization (temperature–time graph)</h3>
+        <ol>
+          <li>Measure 50.0 cm<sup>3</sup> of the hydrochloric acid into the polystyrene cup, put on the lid and put in the probe and stirrer. Leave the sodium hydroxide solution beside it. <em>Why:</em> both solutions reach the same temperature, so there is a single starting temperature.</li>
+          <li>Start the stopwatch and record the temperature every 30 s for 2.5 min, stirring gently. <em>Why:</em> a run of steady readings before mixing gives a reliable starting temperature and shows that nothing is drifting.</li>
+          <li>At 150 s, add 50.0 cm<sup>3</sup> of the sodium hydroxide solution quickly and replace the lid. Do not record a reading at this moment. <em>Why:</em> the time of mixing is the point you will extrapolate back to, so it must be known.</li>
+          <li>Keep stirring and record the temperature every 30 s until 10 min. <em>Why:</em> you need several readings on the cooling part of the graph to draw a good line.</li>
+          <li>Plot temperature (y-axis) against time (x-axis). Draw a line of best fit through the cooling readings and extend it back to the time of mixing. Read the extrapolated temperature there.</li>
+          <li>Calculate Δ<i>T</i>, then <i>Q</i>, then Δ<i>H</i>. Repeat the whole experiment and compare.</li>
+        </ol>
+        <h3>Combustion of an alcohol</h3>
+        <ol>
+          <li>Weigh about 100 g of water into the can (record the mass to 0.1 g). Clamp the can above the burner with the draught shield in place. Weigh the burner and its fuel and record the mass to 0.01 g. <em>Why:</em> the mass lost is the fuel burned, and the mass of water is the <i>m</i> in <i>Q</i> = <i>mc</i>Δ<i>T</i>.</li>
+          <li>Stir and record the water temperature every 30 s for 1 min. <em>Why:</em> this gives the starting temperature.</li>
+          <li>Light the burner and note the time. Stir all the time and keep recording. Put out the flame after the chosen time by putting the cap on the burner, and note that time too. <em>Why:</em> capping stops further burning and stops fuel evaporating.</li>
+          <li>Weigh the burner and fuel straight away. Keep stirring and record the temperature for another 5 min while the water cools slowly.</li>
+          <li>Plot temperature against time. Draw a line of best fit through the cooling readings and extend it back to the time the flame was put out. <em>Why:</em> this estimates the temperature rise with no heat loss after the burner was capped.</li>
+          <li>Calculate Δ<i>T</i>, <i>Q</i>, the amount of fuel <i>n</i> = mass burned ÷ <i>M</i>, and Δ<sub>c</sub><i>H</i>.</li>
+        </ol>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Choose an experiment and the apparatus, then press Start. The stopwatch runs faster than real time. Readings are logged at the interval you choose and go into the table and onto the graph. Every new run gives slightly different results, just as in a real lab. When the run has finished, the analysis tool in the next section uses your data.</p>
+
+        <figure data-s1-widget="lab-calorimetry.rig" data-title="Calorimetry rig" data-experiment="neut">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It simulates a neutralization of hydrochloric acid with sodium hydroxide in a cup, or the combustion of an alcohol in a spirit burner under a can of water, logs the temperature against time and plots it.</p>
+          <figcaption>The drawing shows the thermometer level and, for combustion, whether the flame is lit. The model is simplified: each run has random scatter in the readings and small differences in the volumes, concentrations and masses, and the heat loss depends on the apparatus you choose.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>Neutralization, polystyrene cup with a lid, digital probe, readings every 30 s. Run to the end and look at the graph.</li>
+          <li>Repeat with the glass beaker. How does the cooling part of the graph change? What happens to the extrapolated Δ<i>T</i>?</li>
+          <li>Change to the glass thermometer (±0.5 °C). Do the points scatter more? How does this change the percentage uncertainty?</li>
+          <li>Combustion of ethanol with the draught shield, burning for 180 s. Compare the highest temperature with the extrapolated one.</li>
+          <li>Repeat without the draught shield, and then with propan-1-ol and butan-1-ol. Which alcohol gives Δ<sub>c</sub><i>H</i> closest to the literature value, and why is every result so far from it?</li>
+        </ol>
+
+        <aside class="callout callout--key">
+          <p>For the neutralization, the highest reading is lower than the temperature the solution would have reached with no heat loss, because heat starts leaking away the moment the reaction begins. The cooling line, extended back to the time of mixing, estimates that no-loss temperature. For the combustion, the extrapolation corrects only for loss <em>after</em> the flame is out. The energy that escaped to the air while the flame was burning is not recovered.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <span class="section-code">Tool 3</span>
+        <h2>Processing the data</h2>
+        <p>Use the analysis tool below on a finished run: choose the part of the cooling curve to fit, and the tool draws the line of best fit, extends it back to the time of mixing (or flame-out), and works out Δ<i>T</i>, <i>Q</i> and Δ<i>H</i> both ways. Do the calculation yourself first, then use the tool to check it.</p>
+
+        <figure data-s1-widget="lab-calorimetry.analyse" data-title="Graph analysis: extrapolating to the time of mixing">
+          <p class="widget__fallback">An interactive graph tool appears here when JavaScript is on. It takes the finished run from the experiment above, fits a straight line to the part of the cooling curve you choose, extends it back to the time of mixing or flame-out, and shows the corrected temperature change and enthalpy change.</p>
+          <figcaption>Fit the line only to the cooling readings after the temperature has peaked and settled into a steady fall. Readings taken just after mixing or just after the flame goes out are still affected by the thermometer lag and the hot apparatus, and are not on the straight part.</figcaption>
+        </figure>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Neutralization: 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>-3</sup> HCl + 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>-3</sup> NaOH (digital probe, ±0.1 °C)</caption>
+            <thead><tr><th scope="col" class="num">Time / s</th><th scope="col" class="num">Temperature / °C</th><th scope="col">Note</th></tr></thead>
+            <tbody>
+              <tr><td class="num">0</td><td class="num">21.2</td><td>acid in the cup</td></tr>
+              <tr><td class="num">30</td><td class="num">21.2</td><td></td></tr>
+              <tr><td class="num">60</td><td class="num">21.3</td><td></td></tr>
+              <tr><td class="num">90</td><td class="num">21.2</td><td></td></tr>
+              <tr><td class="num">120</td><td class="num">21.2</td><td></td></tr>
+              <tr><td class="num">150</td><td class="num">–</td><td>NaOH added, no reading</td></tr>
+              <tr><td class="num">180</td><td class="num">27.4</td><td>still rising</td></tr>
+              <tr><td class="num">210</td><td class="num">27.6</td><td>highest reading</td></tr>
+              <tr><td class="num">240</td><td class="num">27.5</td><td>cooling</td></tr>
+              <tr><td class="num">270</td><td class="num">27.4</td><td></td></tr>
+              <tr><td class="num">300</td><td class="num">27.3</td><td></td></tr>
+              <tr><td class="num">330</td><td class="num">27.2</td><td></td></tr>
+              <tr><td class="num">360</td><td class="num">27.1</td><td></td></tr>
+              <tr><td class="num">390</td><td class="num">27.0</td><td></td></tr>
+              <tr><td class="num">420</td><td class="num">26.9</td><td></td></tr>
+              <tr><td class="num">450</td><td class="num">26.8</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Δ<i>H</i> of neutralization from a temperature–time graph</h3>
+          <div class="worked__problem">
+            <p>Use the table above. Find the enthalpy change of neutralization, in <span class="unit">kJ mol-1</span>, using the extrapolated temperature rise. The textbook value is −57 <span class="unit">kJ mol-1</span>. Calculate the percentage error. Assume the solutions have density 1.00 g cm<sup>-3</sup> and the specific heat capacity of water.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the starting temperature">
+              <p class="worked__why">The readings before 150 s are steady, so their mean is the temperature at the moment of mixing.</p>
+              <div class="worked__math">mean = (21.2 + 21.2 + 21.3 + 21.2 + 21.2) ÷ 5 = 21.22, so <i>T</i><sub>start</sub> = 21.2 °C</div>
+            </li>
+            <li data-title="Extrapolate the cooling line">
+              <p class="worked__why">From 240 s the readings fall by 0.1 °C every 30 s, a straight line. Extend it back 90 s to the time of mixing, 150 s.</p>
+              <div class="worked__math">fall in 90 s = 3 × 0.1 = 0.3 °C, so <i>T</i> at 150 s = 27.5 + 0.3 = 27.8 °C</div>
+            </li>
+            <li data-title="Find the temperature change">
+              <p class="worked__why">Corrected Δ<i>T</i> is the extrapolated temperature minus the starting temperature.</p>
+              <div class="worked__math">Δ<i>T</i> = 27.8 − 21.2 = 6.6 K</div>
+            </li>
+            <li data-title="Calculate the heat gained, Q">
+              <p class="worked__why">The whole solution is heated: 50.0 cm<sup>3</sup> + 50.0 cm<sup>3</sup> = 100.0 cm<sup>3</sup>, which is 100.0 g. It is not the mass of the acid alone.</p>
+              <div class="worked__math"><i>Q</i> = <i>mc</i>Δ<i>T</i> = 100.0 g × 4.18 J g<sup>-1</sup> K<sup>-1</sup> × 6.6 K = 2759 J = 2.76 kJ</div>
+            </li>
+            <li data-title="Find the amount that reacted">
+              <p class="worked__why">The equation is 1 : 1 and both solutions have the same amount, so either one gives <i>n</i>.</p>
+              <div class="worked__math"><i>n</i>(HCl) = 1.00 mol dm<sup>-3</sup> × 0.0500 dm<sup>3</sup> = 0.0500 mol</div>
+            </li>
+            <li data-title="Calculate ΔH, with its sign, and the error">
+              <p class="worked__why">Δ<i>H</i> = −<i>Q</i>/<i>n</i>. The solution warmed, so the reaction was exothermic and Δ<i>H</i> is negative. Give 3 significant figures, as for the data.</p>
+              <div class="worked__math">Δ<i>H</i> = −2.759 kJ ÷ 0.0500 mol = <b>−55.2 kJ mol<sup>-1</sup></b></div>
+              <div class="worked__math">% error = (57 − 55.2) ÷ 57 × 100 = <b>3.2 %</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i> = −55.2 <span class="unit">kJ mol-1</span>, 3.2 % less exothermic than the textbook value.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Using the highest reading (27.6 °C) gives Δ<i>T</i> = 6.4 K and Δ<i>H</i> = −53.5 kJ mol<sup>-1</sup>, an error of 6.1 %. The extrapolation roughly halves the error here because it puts back the heat that leaked out while the temperature was still rising.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="-463.6" data-tolerance="1.5%" data-sigfigs="2-4" data-unit="kJ mol-1">
+          <div class="tryit__q">
+            <p>A student burns ethanol, <span class="chem">C2H5OH</span> (<i>M</i> = 46.08 g mol<sup>-1</sup>), in a spirit burner to heat 100.0 g of water in a can. The extrapolated temperature rise is 20.7 K. The burner and ethanol have a mass of 120.50 g before and 119.64 g after. Calculate the enthalpy change of combustion of ethanol, in <span class="unit">kJ mol-1</span>, with its sign.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>First find <i>Q</i> for the water, in kJ, and the amount of ethanol burned from the loss in mass.</li>
+            <li><i>Q</i> = 100.0 × 4.18 × 20.7 = 8653 J. The mass burned is 0.86 g, so <i>n</i> = 0.86 ÷ 46.08. Then Δ<i>H</i> = −<i>Q</i>/<i>n</i>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>Q</i> = 100.0 × 4.18 × 20.7 = 8653 J = 8.653 kJ</div>
+            <div class="worked__math"><i>n</i> = (120.50 − 119.64) ÷ 46.08 = 0.86 ÷ 46.08 = 0.01866 mol</div>
+            <div class="worked__math">Δ<sub>c</sub><i>H</i> = −8.653 ÷ 0.01866 = −464 kJ mol<sup>-1</sup></div>
+            <p>The textbook value is −1367 <span class="unit">kJ mol-1</span>, so the percentage error is (1367 − 464) ÷ 1367 × 100 = 66 %. Only about a third of the energy released reached the water. That is typical for a spirit burner.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>Every measuring instrument has an uncertainty. Typical values for this lab are a digital probe ±0.1 °C, a glass thermometer with 1 °C divisions ±0.5 °C, a 50 cm<sup>3</sup> measuring cylinder ±0.5 cm<sup>3</sup>, and a balance ±0.01 g.</p>
+
+        <h3>Uncertainty in ΔT</h3>
+        <p>Δ<i>T</i> is a difference of two temperatures, so the absolute uncertainties add. With the digital probe: Δ<i>T</i> = 6.6 ± 0.2 K, which is 0.2 ÷ 6.6 × 100 = 3.0 %. With a glass thermometer, Δ<i>T</i> = 6.6 ± 1.0 K, which is 15 %. The temperature rise is small, so the thermometer matters.</p>
+
+        <h3>Uncertainty in the final answer</h3>
+        <p>Δ<i>H</i> = −<i>mc</i>Δ<i>T</i>/<i>n</i> is a product and a quotient, so the percentage uncertainties add. Take <i>c</i> as exact.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Percentage uncertainty in ΔH of neutralization (digital probe)</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Value ± absolute uncertainty</th><th scope="col" class="num">Percentage uncertainty</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ΔT</th><td><span class="mono">6.6 ± 0.2 K</span> (two temperatures, 0.1 + 0.1)</td><td class="num">3.0 %</td></tr>
+              <tr><th scope="row"><i>m</i> (total volume)</th><td><span class="mono">100.0 ± 1.0 g</span> (two cylinders, 0.5 + 0.5)</td><td class="num">1.0 %</td></tr>
+              <tr><th scope="row"><i>n</i> (from one volume)</th><td><span class="mono">0.0500 mol</span>, volume 50.0 ± 0.5 cm<sup>3</sup></td><td class="num">1.0 %</td></tr>
+              <tr><th scope="row">ΔH</th><td><span class="mono">−55.2 ± 2.8 kJ mol<sup>-1</sup></span></td><td class="num">5.0 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Percentage uncertainty in Δ<i>H</i> = 3.0 + 1.0 + 1.0 = 5.0 %, and 5.0 % of 55.2 is 2.8. The percentage error against −57 was 3.2 %. That is <em>smaller</em> than the percentage uncertainty (5.0 %), so the result agrees with the textbook value within its uncertainty.</p>
+
+        <div data-s1-numeric data-answer="17.15" data-tolerance="3%" data-sigfigs="2-3" data-unit="%">
+          <div class="tryit__q">
+            <p>A student repeats the neutralization with a glass thermometer (±0.5 °C). The temperature rise is again 6.6 K, and the volumes are 50.0 ± 0.5 cm<sup>3</sup> as above. Calculate the percentage uncertainty in Δ<i>H</i>.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Δ<i>T</i> is the difference of two readings, so add two uncertainties of ±0.5 °C.</li>
+            <li>Percentage uncertainty of Δ<i>T</i> = 1.0 ÷ 6.6 × 100. Then add the 1.0 % for <i>m</i> and the 1.0 % for <i>n</i>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>T</i> = 6.6 ± 1.0 K, which is 1.0 ÷ 6.6 × 100 = 15.2 %</div>
+            <div class="worked__math">total = 15.2 + 1.0 + 1.0 = 17.2 %</div>
+            <p>About 17 %: far larger than with the digital probe. The choice of thermometer dominates the uncertainty.</p>
+          </div>
+        </div>
+
+        <h3>Percentage error compared with percentage uncertainty</h3>
+        <ul>
+          <li><strong>Neutralization:</strong> percentage error 3.2 % is smaller than the percentage uncertainty 5.0 %, so random error in the readings could explain it. The extrapolation has done its job.</li>
+          <li><strong>Combustion (Try it):</strong> percentage error 66 % is far larger than the percentage uncertainty (with a digital probe: Δ<i>T</i> 1.0 %, mass of water 0.1 %, mass of fuel 0.02 ÷ 0.86 × 100 = 2.3 %, a total of 3.4 %). The difference is a <strong>systematic</strong> error: most of the heat never reached the water.</li>
+        </ul>
+
+        <aside class="callout callout--exam">
+          <p>Give an absolute uncertainty to one significant figure, with the value to the same decimal place. When asked whether the difference from the literature value is explained by uncertainty, compare the percentage error with the percentage uncertainty and say which is larger. If the error is larger, name a systematic error and say which way it moves the result.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter readings both ways, so repeating and averaging reduces them. <dfn data-def="Errors that shift every result in the same direction, for example heat lost to the air. Repeating does not reduce them.">Systematic errors</dfn> push every result the same way, so you must change the method or the apparatus. Heat loss is the big one in calorimetry, and the reason that measured values of Δ<i>H</i> are usually smaller in size than literature values.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on |ΔH|</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Neutralization: heat lost from the solution to the cup and the air after mixing</td><td>Systematic. Highest reading is too low, so Δ<i>T</i> and |Δ<i>H</i>| are too small.</td><td>Polystyrene cup with a lid; extrapolate the cooling line back to the time of mixing</td></tr>
+              <tr><td>The cup and thermometer absorb some energy, which is ignored in <i>mc</i>Δ<i>T</i></td><td>Systematic. Δ<i>T</i> too small; larger with a glass beaker than with polystyrene.</td><td>Use polystyrene, which has a small heat capacity and is a good insulator</td></tr>
+              <tr><td>Assuming density 1.00 g cm<sup>-3</sup> and <i>c</i> = 4.18 J g<sup>-1</sup> K<sup>-1</sup> for the solution</td><td>Small, either way (the true <i>c</i> of the solution is a little lower)</td><td>Accepted simplification; keep solutions dilute</td></tr>
+              <tr><td>Measuring cylinder volumes (±0.5 cm<sup>3</sup>) and the stated concentrations</td><td>Random and systematic. <i>n</i> and <i>m</i> are not exactly as assumed, so |Δ<i>H</i>| can come out too high or too low.</td><td>Use a pipette or burette; standardise the solutions</td></tr>
+              <tr><td>Glass thermometer read to ±0.5 °C, so Δ<i>T</i> has a large percentage uncertainty</td><td>Random. Scatter in Δ<i>T</i> in either direction.</td><td>Digital probe (±0.1 °C) or a data logger; a bigger Δ<i>T</i> from more concentrated solutions</td></tr>
+              <tr><td>Combustion: most of the heat from the flame goes into the air, not the water</td><td>Systematic and large. Δ<i>T</i> far too small, so |Δ<sub>c</sub><i>H</i>| much too low (often a third to a half of the literature value).</td><td>Draught shield; clamp the can close to the flame; lid on the can; stir; use a copper can</td></tr>
+              <tr><td>Incomplete combustion (soot on the can)</td><td>Systematic. Less energy released per mole, and soot insulates the can. |Δ<sub>c</sub><i>H</i>| too low.</td><td>Adjust the wick; ensure a good air supply; clean the can between runs</td></tr>
+              <tr><td>Fuel evaporates from the wick after the flame is out</td><td>Systematic. Mass lost is more than mass burned, so <i>n</i> too big and |Δ<sub>c</sub><i>H</i>| too low.</td><td>Cap the burner at once and weigh immediately</td></tr>
+              <tr><td>Water formed leaves as vapour, so the energy released as it condenses is not collected</td><td>Systematic. The literature value is for liquid water, so |Δ<sub>c</sub><i>H</i>| too low.</td><td>Cannot be fixed with a burner; state it as a limitation</td></tr>
+              <tr><td>Heat absorbed by the metal can, not included in <i>mc</i>Δ<i>T</i> of the water</td><td>Systematic. |Δ<sub>c</sub><i>H</i>| too low, but small by comparison with the heat lost to the air.</td><td>Use a thin can; or find the can’s heat capacity separately (beyond the course)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Human error” earns no marks, and “heat loss” on its own earns little. Say what is lost and where it goes, which way it moves the result, and give an improvement that tackles that cause. Remember too that repeating the experiment does not reduce heat loss.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiments you have just done. Work on paper first, then check.</p>
+        <div data-s1-quiz data-topic="lab-calorimetry" data-count="0" data-title="Lab 11 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>The heat capacity of the calorimeter itself (a calorimeter constant), bomb calorimetry and the difference between Δ<i>H</i> and Δ<i>U</i> are not in the course. In this lab <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water or solution only. The two experiments here are typical school practicals, not a required list. Calculations of enthalpy changes from enthalpies of formation or combustion tables are Additional HL, in Reactivity 1.2.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-calorimetry.js"></script>
+<script src="../assets/js/widgets-lab-calorimetry.js"></script>
+</body>
+</html>

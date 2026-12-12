@@ -367,7 +367,7 @@
 
     from = w.slider({ label: t('Fit the line from'), min: 0, max: 600, step: 30, value: 240, unit: 's', onInput: function () { keep('from'); draw(); } });
     to = w.slider({ label: t('Fit the line to'), min: 0, max: 600, step: 30, value: 600, unit: 's', onInput: function () { keep('to'); draw(); } });
-    w.button(t('Choose a sensible part of the curve'), function () { defaults(); draw(); });
+    w.button(t('Choose a sensible part of the curve'), function () { if (!run) return; defaults(); draw(); });
 
     function keep(which) {
       if (!run) return;

@@ -76,7 +76,7 @@
     };
   }
   function fillFlask(ctx, w, k, x0, y0, wd, ht) {
-    var surf = w.color('--surface'), amberS = w.color('--amber-soft'), amberL = w.color('--amber-line'), badS = w.color('--bad-soft');
+    var surf = w.color('--surface-2'), amberS = w.color('--amber-soft'), amberL = w.color('--amber-line'), badS = w.color('--bad-soft');
     var base = { red: badS, orred: badS, orange: amberS, yellow: amberS, none: surf, pale: surf, pink: badS }[k] || surf;
     ctx.fillStyle = base; ctx.fillRect(x0, y0, wd, ht);
     var over = k === 'orred' ? [amberS, 0.55] : k === 'orange' ? [amberL, 0.5] : k === 'pale' ? [badS, 0.55] : null;
@@ -124,7 +124,7 @@
     var workBox = el('div', { class: 'lt-work' });
     w.stage.appendChild(workBox);
 
-    function sys() { return { type: EXP[exp].type, cf: run.c, vf: run.vp, cb: CB }; }
+    function sys() { return { type: EXP[exp].type, cf: run.c, vf: run.vp, cb: run.cb }; }
     function stopText() {
       var base = EXP[exp].type === 'sb-sa', mo = ind === 'mo';
       if (!base && !mo) return t('the first pale pink that stays for 30 s');
@@ -135,7 +135,9 @@
 
     function newRun() {
       var c = Math.round(rand(0.0800, 0.1200) * 10000) / 10000;
-      run = { c: c, vp: Math.max(24.94, Math.min(25.06, 25.00 + gauss() * 0.02)), start: q05(rand(0, 1.0)), rows: [], n: 0 };
+      run = { c: c, vp: Math.max(24.94, Math.min(25.06, 25.00 + gauss() * 0.03)),
+        cb: exp === 'naoh' ? CB : CB * (1 - rand(0, 0.007)),     // NaOH in the burette has absorbed a little CO2 and water: a little weaker than its label
+        start: q05(rand(0, 1.0)), rows: [], n: 0 };
       vol = 0; sl.set(0); summary = null; workBox.innerHTML = '';
       update(); table();
     }
@@ -155,7 +157,7 @@
 
     function record(rough) {
       if (vol < 1) { setRes(t('Add some titrant first.')); return; }
-      var fin = q05(run.start + vol + gauss() * 0.015), ini = run.start;
+      var fin = q05(run.start + vol + gauss() * 0.03), ini = run.start;
       run.n++;
       run.rows.push({ n: run.n, rough: rough, ini: ini, fin: fin, titre: Math.round((fin - ini) * 100) / 100, col: IND[ind].state(curPH()).n });
       run.start = q05(rand(0, 1.0)); vol = 0; sl.set(0); summary = null; workBox.innerHTML = '';
@@ -230,6 +232,7 @@
       ctx.beginPath(); ctx.moveTo(fx - 8, ft); ctx.lineTo(fx - fw, fb); ctx.lineTo(fx + fw, fb); ctx.lineTo(fx + 8, ft); ctx.closePath(); ctx.clip();
       fillFlask(ctx, w, st.k, fx - fw, ft + 26, fw * 2, fb - ft);
       ctx.restore();
+      ctx.strokeStyle = ink2; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(fx - fw * 0.62, ft + 26.5); ctx.lineTo(fx + fw * 0.62, ft + 26.5); ctx.stroke();
       ctx.strokeStyle = ink; ctx.lineWidth = 1.8;
       ctx.beginPath(); ctx.moveTo(fx - 8, ft - 6); ctx.lineTo(fx - 8, ft); ctx.lineTo(fx - fw, fb); ctx.lineTo(fx + fw, fb); ctx.lineTo(fx + 8, ft); ctx.lineTo(fx + 8, ft - 6); ctx.stroke();
       // right-hand panel
@@ -381,7 +384,7 @@
     }
     cv.draw(function (ctx, W, H) {
       var ink = w.color('--ink'), ink2 = w.color('--ink-2'), ink3 = w.color('--ink-3'), accent = w.color('--accent'), line = w.color('--line-strong');
-      var max = Math.max(2, Math.ceil(Math.max(pTot, err) + 0.2)), x0 = 6, pw = W - x0 - 10;
+      var max = Math.max(2, Math.ceil(Math.max(pTot, err) + 0.2)), x0 = 14, pw = W - x0 - 10;
       ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
       function bar(y, v, label, col) {
         ctx.fillStyle = col; ctx.fillRect(x0, y, Math.max(2, v / max * pw), 18);

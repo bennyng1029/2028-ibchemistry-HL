@@ -81,7 +81,7 @@
 
     function newRun() {
       var tab = sample === 'tablet', hcl = acid === 'hcl';
-      R = { tab: tab, hcl: hcl, cMn: C_MN * rand(0.985, 1.003), vAl: V_AL + gauss() * 0.02, vFl: V_FL + gauss() * 0.06 };
+      R = { tab: tab, hcl: hcl, cMn: C_MN * rand(0.972, 1.004), vAl: V_AL + gauss() * 0.02, vFl: V_FL + gauss() * 0.06 };
       if (tab) {
         R.feTab = Math.round(65 * rand(0.97, 1.02) * 10) / 10;                 // mg of Fe(II) per tablet (certificate value)
         R.mTrue = N_TAB * rand(0.325, 0.355);                                  // g
@@ -212,15 +212,15 @@
         e1 = Math.abs(val - ref) / ref * 100;
         pu = 0.10 / cr.mean * 100 + 0.06 / V_AL * 100 + 0.2 / V_FL * 100;
         var refPct = R.feTab * N_TAB / 1000 / R.mTrue * 100, e2 = Math.abs(res.pct - refPct) / refPct * 100, pu2 = pu + 0.01 / R.mMeas * 100;
-        h = t('Supplier certificate: {a} mg of iron per tablet (the label says 65 mg). Your value {b} mg: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(ref, 3), b: fmt(val, 3), e: fmt(e1, 2), u: fmt(pu, 2) }) + '<br>';
-        h += t('Iron by mass: accepted {a} %, yours {b} %: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(refPct, 3), b: fmt(res.pct, 3), e: fmt(e2, 2), u: fmt(pu2, 2) }) + '<br>';
+        h = t('Supplier certificate: {a} mg of iron per tablet (the label says 65 mg). Your value {b} mg: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(ref, 3), b: fmt(val, 3), e: f2(e1), u: f2(pu) }) + '<br>';
+        h += t('Iron by mass: accepted {a} %, yours {b} %: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(refPct, 3), b: fmt(res.pct, 3), e: f2(e2), u: f2(pu2) }) + '<br>';
         h += e2 > pu2 ? t('The error is larger than the uncertainty, so a systematic error is likely: see the evaluation section.') : t('The error is smaller than the uncertainty: your result agrees with the accepted value within the uncertainty of the measurements.');
         return h;
       }
       ref = R.cTrue; val = res.c;
       e1 = Math.abs(val - ref) / ref * 100;
       pu = 0.10 / cr.mean * 100 + 0.06 / V_AL * 100;
-      h = t('Prepared concentration {a} mol dm⁻³. Your value {b} mol dm⁻³: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(ref, 3), b: fmt(val, 3), e: fmt(e1, 2), u: fmt(pu, 2) }) + '<br>';
+      h = t('Prepared concentration {a} mol dm⁻³. Your value {b} mol dm⁻³: percentage error {e} %, percentage uncertainty {u} %.', { a: fmt(ref, 3), b: fmt(val, 3), e: f2(e1), u: f2(pu) }) + '<br>';
       h += e1 > pu ? t('The error is larger than the uncertainty, so a systematic error is likely: see the evaluation section.') : t('The error is smaller than the uncertainty: your result agrees with the accepted value within the uncertainty of the measurements.');
       return h;
     }
@@ -343,8 +343,8 @@
       if (what === 'tablet') { items.push({ name: t('100.0 cm³ flask'), v: uf / V_FL * 100 }); items.push({ name: t('balance (one reading)'), v: um / m * 100 }); }
       var tot = 0, big = items[0];
       items.forEach(function (i) { tot += i.v; if (i.v > big.v) big = i; });
-      setTot(t('{p} %', { p: fmt(tot, 2) }));
-      setBig(t('{n}: {p} %', { n: big.name, p: fmt(big.v, 2) }));
+      setTot(t('{p} %', { p: f2(tot) }));
+      setBig(t('{n}: {p} %', { n: big.name, p: f2(big.v) }));
       setNote(t('The uncertainty in the concentration of the manganate(VII) solution is left out. A percentage uncertainty is the absolute uncertainty ÷ the measured value × 100, and for a result found by multiplying and dividing these are added.'));
       items.push({ name: t('total'), v: tot, total: true });
       cv.draw();
@@ -362,7 +362,7 @@
         ctx.fillText(it.name, padL, y + 11);
         var bw = Math.max(1, it.v / max * barW);
         ctx.fillStyle = it.total ? ink2 : accent; ctx.fillRect(padL, y + 16, bw, 10);
-        ctx.fillStyle = ink; ctx.font = font(w, 12, true, true); ctx.fillText(fmt(it.v, 2) + ' %', padL + bw + 6, y + 26);
+        ctx.fillStyle = ink; ctx.font = font(w, 12, true, true); ctx.fillText(f2(it.v) + ' %', padL + bw + 6, y + 26);
       });
     });
 
