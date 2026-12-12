@@ -585,7 +585,7 @@
         M('−1367 = [2(−394) + 3(−286)] − [<i>x</i> + 3(0)]') +
         M('−1367 = −1646 − <i>x</i>') +
         M('<i>x</i> = −1646 + 1367 = <strong>−279 ' + KJ + '</strong>') +
-        P('The trick is to see the combustion reaction as just another reaction whose Δ<i>H</i> is known, then solve for the missing formation value.')
+        P('The trick is to see the combustion reaction as just another reaction whose Δ<i>H</i> is known, then solve for the missing formation value. Tables list −278 kJ mol<sup>−1</sup>; the one-unit gap comes from rounding in the data.')
     },
     {
       id: 'r1-2-q037', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
