@@ -18,7 +18,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "How are chemical equations used to calculate reacting ratios?": "如何利用化學方程式計算反應物的比例？",
 
     // What you need to be able to do > h2
-    "What you need to be able to do": "你需要做到的事",
+    "What you need to be able to do": "你要做得到的事",
 
     // What you need to be able to do > p
     "Structure 1.4 taught you to turn a mass, a gas volume or a solution into moles. This topic adds the chemical equation: it tells you how the moles of one substance are linked to the moles of another. All of Reactivity 2.1 is SL and HL core. There is no Additional HL content here.": "Structure 1.4 教了你把質量、氣體體積或溶液轉換成摩爾。這個課題加入了化學方程式：它說明一種物質的摩爾數和另一種物質的摩爾數有甚麼關係。Reactivity 2.1 全部屬於 SL 和 HL 核心內容，沒有 HL 附加內容。",
@@ -175,7 +175,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "You do not need to balance redox equations with half-equations here: that is Reactivity 3.2. Ionic equations for precipitation and neutralization appear in Reactivity 3, but the counting rule is the same.": "這裏不需要用半反應式來平衡氧化還原方程式：那是 Reactivity 3.2 的內容。沉澱和中和的離子方程式出現在 Reactivity 3，但數算的規則相同。",
 
     // Balanced equations > data-title attribute
-    "Balanced equations: quick check": "平衡方程式：快速檢查",
+    "Balanced equations: quick check": "平衡方程式：快速小測",
 
     // Reacting masses from the mole ratio > data-toc attribute
     "Reacting masses": "反應質量",
@@ -325,7 +325,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "Use the relative atomic masses to two decimal places from the periodic table in the data booklet (H 1.01, C 12.01, O 16.00 …). <i>n</i> = <i>m</i> / <i>M</i> is printed there too.": "使用數據手冊週期表中取兩位小數的相對原子質量（H 1.01、C 12.01、O 16.00 ⋯⋯）。手冊也印有 <i>n</i> = <i>m</i> / <i>M</i>。",
 
     // Reacting masses from the mole ratio > data-title attribute
-    "Reacting masses: quick check": "反應質量：快速檢查",
+    "Reacting masses: quick check": "反應質量：快速小測",
 
     // Reacting gas volumes > data-toc attribute
     // Reacting gas volumes > h2
@@ -423,7 +423,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "In a gas question, write the conditions next to the volume (“at STP”). If water is a product, check its state symbol: <span class=\"chem\">H2O(l)</span> has no gas volume.": "在氣體題目中，要把條件寫在體積旁邊（「在 STP 下」）。如果水是生成物，要檢查它的物態符號：<span class=\"chem\">H2O(l)</span> 沒有氣體體積。",
 
     // Reacting gas volumes > data-title attribute
-    "Reacting gas volumes: quick check": "反應氣體體積：快速檢查",
+    "Reacting gas volumes: quick check": "反應氣體體積：快速小測",
 
     // Reacting solutions and titration calculations > data-toc attribute
     "Solutions and titrations": "溶液和滴定",
@@ -585,7 +585,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "Back titrations are not named in the guide, and the acid–base theory behind indicators belongs to Reactivity 3.1. Here you only need the calculation: amounts from <i>n</i> = <i>CV</i>, the mole ratio, and a concentration or volume at the end.": "反滴定沒有列入課程指引，而指示劑背後的酸鹼理論屬於 Reactivity 3.1。這裏你只需要懂得計算：由 <i>n</i> = <i>CV</i> 求出物質的量，使用摩爾比，最後求出濃度或體積。",
 
     // Reacting solutions and titration calculations > data-title attribute
-    "Solutions and titrations: quick check": "溶液和滴定：快速檢查",
+    "Solutions and titrations: quick check": "溶液和滴定：快速小測",
 
     // Limiting and excess reactants > data-toc attribute
     // widget string (assets/js/widgets-r2-1.js)
@@ -746,7 +746,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "“Identify the limiting reactant” earns no mark for the name alone. Show both amounts in moles and compare them using the mole ratio, then name it.": "「找出限量反應物」只寫出名稱是不會得分的。要列出兩個以摩爾表示的量，用摩爾比比較，然後才指出是哪一種。",
 
     // Limiting and excess reactants > data-title attribute
-    "Limiting reactant: quick check": "限量反應物：快速檢查",
+    "Limiting reactant: quick check": "限量反應物：快速小測",
 
     // Percentage yield > data-toc attribute
     // Percentage yield > h2
@@ -911,7 +911,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "“Suggest why the yield is less than 100 %” wants a reason that fits the method described: name the step where product is lost or the reason the reaction is incomplete. A general phrase such as “human error” earns nothing.": "「提出產率少於 100 % 的原因」需要一個符合所述方法的原因：指出損失產物的步驟，或反應不完全的原因。籠統地寫「人為錯誤」是不會得分的。",
 
     // Percentage yield > data-title attribute
-    "Percentage yield: quick check": "百分產率：快速檢查",
+    "Percentage yield: quick check": "百分產率：快速小測",
 
     // Atom economy and green chemistry > data-toc attribute
     // Atom economy and green chemistry > table > th
@@ -1077,7 +1077,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "The twelve principles of green chemistry and other green metrics, such as the E-factor, are not required. Atom economy is the only quantitative green measure in the guide.": "綠色化學十二原則和其他綠色指標，例如 E 因子，不在課程要求之內。原子經濟是課程指引中唯一的綠色定量量度。",
 
     // Atom economy and green chemistry > data-title attribute
-    "Atom economy: quick check": "原子經濟：快速檢查",
+    "Atom economy: quick check": "原子經濟：快速小測",
 
     // Where this topic stops > data-toc attribute
     "What is not in 2.1": "2.1 不包括的內容",
@@ -1182,10 +1182,10 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "2.1 foundation": "2.1 基礎",
 
     // Exam-style practice > h3
-    "Exam standard": "考試水平",
+    "Exam standard": "考試程度",
 
     // Exam-style practice > data-title attribute
-    "2.1 exam standard": "2.1 考試水平",
+    "2.1 exam standard": "2.1 考試程度",
 
     // Exam-style practice > h3
     "Challenge: level 7 stretch": "挑戰：第 7 級延伸",
