@@ -23,9 +23,9 @@
 .r12-table { font-size: 0.92rem; }
 .r12-svg { max-width: 34rem; display: block; margin: 0.5rem auto 0; }
 .r12-svg--bh { max-width: 36rem; }
-.r12-svg--bh .r12-svg__label { font-size: 13px; }
-.r12-svg--bh .r12-svg__val { font-size: 12px; }
-.r12-svg--bh .r12-svg__num { font-size: 11.5px; }
+.r12-svg.r12-svg--bh .r12-svg__label { font-size: 13px; }
+.r12-svg.r12-svg--bh .r12-svg__val { font-size: 12px; }
+.r12-svg.r12-svg--bh .r12-svg__num { font-size: 11.5px; }
 .r12-svg text { font-family: var(--font-body); fill: var(--ink); }
 .r12-svg .r12-svg__label { font-size: 11.5px; }
 .r12-svg .r12-svg__small { font-size: 10.5px; fill: var(--ink-2); }
@@ -48,6 +48,8 @@
 .r12-work { margin-top: 0.5rem; }
 .r12-dim th, .r12-dim td { color: var(--ink-3); }
 .r12-legend td .chem { font-size: 0.9rem; }
+table.data.r12-legend tbody th { min-width: 0; }
+table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
 .r12-answer { margin: 0 0 0.5rem; }
 .r12-answer__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.25rem; }
 .r12-answer__row .input { width: 9rem; font-family: var(--font-mono); }
