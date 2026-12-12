@@ -498,10 +498,10 @@
       // comparison table
       function row(x, chosen, side) {
         var eq = side === 'c' ? (x.water ? redArrow(BY.h2o) : redArrow(x.c)) : x.eq;
-        return '<tr' + (chosen ? ' class="r32h-chosen"' : '') + '><td>' + eq + (x.electrode ? ' ' + t('(the anode itself)') : '') +
-          '</td><td class="num">' + eVu(x.c.E) + '</td><td>' + (chosen ? '<b>' + t('✓ happens') + '</b>' : '') + '</td></tr>';
+        return '<tr' + (chosen ? ' class="r32h-chosen"' : '') + '><td>' + (chosen ? '<b>' + t('✓ happens:') + '</b> ' : '') + eq + (x.electrode ? ' ' + t('(the anode itself)') : '') +
+          '</td><td class="num">' + eVu(x.c.E) + '</td></tr>';
       }
-      var head = '<thead><tr><th scope="col">' + t('Possible reaction') + '</th><th scope="col" class="num">E⦵</th><th scope="col"><span class="sr-only">' + t('Result') + '</span></th></tr></thead>';
+      var head = '<thead><tr><th scope="col">' + t('Possible reaction') + '</th><th scope="col" class="num">E⦵</th></tr></thead>';
       var html = '<p class="r32h-cap">' + t('At the cathode (−): the most positive E⦵ is reduced.') + '</p><div class="table-scroll"><table class="data r32h-table">' + head + '<tbody>' +
         d.catC.map(function (x) { return row(x, x === d.cat, 'c'); }).join('') + '</tbody></table></div>';
       html += '<p class="r32h-cap">' + t('At the anode (+): the least positive E⦵ is oxidized.') + '</p>';
