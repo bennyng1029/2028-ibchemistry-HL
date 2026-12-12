@@ -222,7 +222,7 @@
       marker(A.value, 'A', true);
       // linear comparison bars
       var hA = Math.pow(10, -A.value), hB = Math.pow(10, -B.value), big = Math.max(hA, hB);
-      var by = y + bh + 52, barH = 18, gap = W < 480 ? 50 : 46;
+      var by = y + bh + 64, barH = 18, gap = W < 480 ? 50 : 46;
       ctx.font = '12px ' + body; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'; ctx.fillStyle = ink;
       ctx.fillText(t('[H⁺] drawn to a linear scale (longest bar = full width)'), x0, by - 6);
       [[hA, 'A', true], [hB, 'B', false]].forEach(function (row, i) {
@@ -233,8 +233,8 @@
         ctx.fillStyle = ink2; ctx.font = '12px ' + mono; ctx.textBaseline = 'top'; ctx.textAlign = 'left';
         var mant = chem.toSig(row[0] / Math.pow(10, Math.floor(log10(row[0]) + 1e-9)), 2), ex = Math.floor(log10(row[0]) + 1e-9);
         var txt = row[1] + ': [H⁺] = ' + mant + ' × 10' + supText(ex);
-        if (tiny) txt += '  ' + t('(too small to see at this scale)');
         ctx.fillText(txt, x0, yy + barH + 4);
+        if (tiny) { ctx.fillStyle = ink3; ctx.font = '11px ' + body; ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(t('too small to see'), x1 - 4, yy + barH / 2); }
       });
     });
 
@@ -306,9 +306,9 @@
         for (var i = 0; i < N; i++) {
           if (i < ionized) { items.push('pos'); items.push('neg'); } else items.push('mol');
         }
-        var cw = (bw - 12) / 6, ch = (bh - 26) / 4, rad = Math.max(7, Math.min(12, cw * 0.32));
+        var cw = (bw - 12) / 6, ch = (bh - 26) / 4, rad = Math.max(6, Math.min(12, cw * 0.32));
         items.forEach(function (it, j) {
-          var s = SLOTS[order[j % 24]], cx = bx + 6 + (s.c + 0.5) * cw + s.jx * cw * 0.3, cy = top + 20 + (s.r + 0.5) * ch + s.jy * ch * 0.3;
+          var jit = it === 'mol' ? 0.12 : 0.3, s = SLOTS[order[j % 24]], cx = bx + 6 + (s.c + 0.5) * cw + s.jx * cw * jit, cy = top + 20 + (s.r + 0.5) * ch + s.jy * ch * 0.3;
           var filledIsPos = state.isAcid;   // acids: H3O+ filled; bases: OH− filled
           if (it === 'mol') {
             ctx.fillStyle = surf; ctx.strokeStyle = ink2; ctx.lineWidth = 1.5;
@@ -406,14 +406,23 @@
       ctx.save(); ctx.translate(12, m.t + ph / 2); ctx.rotate(-Math.PI / 2); ctx.textBaseline = 'middle'; ctx.fillText('pH', 0, 0); ctx.restore();
 
       var ve = veq(), cur = vol.value;
+      function tag(lines2, x, y, align) {
+        ctx.font = '12px ' + body; ctx.textBaseline = 'middle';
+        var tw = Math.max.apply(null, lines2.map(function (s2) { return ctx.measureText(s2).width; })) + 8, th = lines2.length * 15 + 4;
+        var left = align === 'right' ? x - tw : x;
+        left = Math.max(m.l + 2, Math.min(W - m.r - tw, left));
+        var topY = Math.max(m.t, Math.min(m.t + ph - th, y - th / 2));
+        ctx.globalAlpha = 0.9; ctx.fillStyle = surf; ctx.fillRect(left, topY, tw, th); ctx.globalAlpha = 1;
+        ctx.fillStyle = ink; ctx.textAlign = 'left';
+        lines2.forEach(function (s2, i) { ctx.fillText(s2, left + 4, topY + 9 + i * 15); });
+      }
       // equivalence guides
       if (showAll || cur >= ve - 0.001) {
         ctx.setLineDash([4, 4]); ctx.strokeStyle = ink2; ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(X(ve), m.t + ph); ctx.lineTo(X(ve), Y(7)); ctx.lineTo(m.l, Y(7)); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillStyle = ink; ctx.font = '12px ' + body; ctx.textBaseline = 'middle';
-        var right = X(ve) + 8 + 130 < W - m.r;
-        ctx.textAlign = right ? 'left' : 'right';
-        ctx.fillText(t('equivalence point: {v} cm³, pH 7.00', { v: chem.fixed(ve, 2) }), right ? X(ve) + 8 : X(ve) - 8, Y(7) + (mode.value === 'a' ? 16 : -16));
+        var eqLines = [t('equivalence point'), t('{v} cm³, pH 7.00', { v: chem.fixed(ve, 2) })];
+        var roomRight = W - m.r - X(ve) > 150;
+        tag(eqLines, roomRight ? X(ve) + 8 : X(ve) - 8, Y(7) + (mode.value === 'a' ? 26 : -26), roomRight ? 'left' : 'right');
       }
       // full curve (dashed) when asked
       function path(v0, v1) { ctx.beginPath(); for (var v2 = v0, first = true; v2 <= v1 + 1e-9; v2 += 0.02) { var yv = Y(pHat(v2)); if (first) { ctx.moveTo(X(v2), yv); first = false; } else ctx.lineTo(X(v2), yv); } }
@@ -421,8 +430,7 @@
       if (cur > 0) { ctx.strokeStyle = acc; ctx.lineWidth = 2.5; ctx.lineJoin = 'round'; path(0, cur); ctx.lineTo(X(cur), Y(pHat(cur))); ctx.stroke(); }
       // start label
       var p0 = pHat(0);
-      ctx.fillStyle = ink2; ctx.font = '12px ' + body; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-      ctx.fillText(t('start: pH {p}', { p: pHtext(p0) }), m.l + 8, Y(p0) + (mode.value === 'a' ? -12 : 12));
+      tag([t('start: pH {p}', { p: pHtext(p0) })], m.l + 8, Y(p0) + (mode.value === 'a' ? -20 : 20), 'left');
       // current point
       var pc = pHat(cur);
       ctx.beginPath(); ctx.arc(X(cur), Y(pc), 5.5, 0, Math.PI * 2); ctx.fillStyle = acc; ctx.fill(); ctx.strokeStyle = surf; ctx.lineWidth = 2; ctx.stroke();
@@ -447,8 +455,11 @@
         var exN = Math.abs(ex), cEx = exN / (Vt / 1000);
         setEx(chem.sci(exN, 3) + ' mol ' + chem.formula(exSpecies));
         lines.push(t('excess {s} = {n} mol in {V} cm³', { s: chem.formula(exSpecies), n: chem.sci(exN, 3), V: chem.fixed(Vt, 2) }));
-        if (exSpecies === 'H+') lines.push('[H<sup>+</sup>] = ' + chem.sci(exN, 3) + ' / ' + chem.fixed(Vt / 1000, 5) + ' = ' + conc(cEx) + '; pH = ' + pHtext(-log10(cEx)));
-        else lines.push('[OH<sup>−</sup>] = ' + conc(cEx) + '; [H<sup>+</sup>] = 1.00 × 10<sup>−14</sup> / [OH<sup>−</sup>] = ' + conc(KW / cEx) + '; pH = ' + pHtext(-log10(KW / cEx)));
+        if (exSpecies === 'H+') lines.push('[H<sup>+</sup>] = ' + chem.sci(exN, 3) + ' / ' + chem.fixed(Vt / 1000, 5) + ' = ' + chem.fmt(cEx, 3) + ' ' + MOLDM + '; pH = ' + pHtext(-log10(cEx)));
+        else {
+          lines.push('[OH<sup>−</sup>] = ' + chem.sci(exN, 3) + ' / ' + chem.fixed(Vt / 1000, 5) + ' = ' + chem.fmt(cEx, 3) + ' ' + MOLDM);
+          lines.push('[H<sup>+</sup>] = 1.00 × 10<sup>−14</sup> / ' + chem.fmt(cEx, 3) + ' = ' + conc(KW / cEx) + '; pH = ' + pHtext(-log10(KW / cEx)));
+        }
         var near = Math.abs(v - ve) <= 0.6;
         if (v < ve) setStage(near ? t('Just before the equivalence point: on the steep section. One more drop changes the pH a lot.') : v === 0 ? t('Nothing added yet: the pH is that of the {x} alone.', { x: nm.flask }) : t('Before the equivalence point: the {x} in the flask is in excess, so the pH changes slowly.', { x: nm.flask }));
         else setStage(near ? t('Just past the equivalence point: still on the steep section.') : t('After the equivalence point: the {x} from the burette is in excess, and the curve levels off.', { x: nm.bur }));

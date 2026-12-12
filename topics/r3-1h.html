@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1 Proton transfer reactions: Additional HL | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.1, Additional HL: pOH, Ka, Kb, pKa and pKb, weak acid and weak base calculations, Ka × Kb = Kw, pH of salt solutions, pH curves for all four acid–base combinations, indicators, and buffer solutions.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.1 Additional HL. Existing tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.widget__controls > .control[hidden] { display: none; }
+.r31h-steps { list-style: none; margin: 0 auto; padding: 0; max-width: 44rem; counter-reset: r31h; }
+.r31h-step { counter-increment: r31h; position: relative; padding: 0.55rem 0 0.65rem 2.4rem; border-bottom: 1px solid var(--line); }
+.r31h-step::before { content: counter(r31h); position: absolute; left: 0; top: 0.6rem; width: 1.7rem; height: 1.7rem; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 600; border: 1.5px solid var(--accent); color: var(--accent-ink); background: var(--surface); }
+.r31h-step__title { margin: 0; font-weight: 700; }
+.r31h-step__why { margin: 0.15rem 0 0.35rem; color: var(--ink-2); font-size: 0.95rem; }
+.r31h-chart { width: 100%; }
+.r31h-ind { display: block; max-width: 34rem; margin: 0 auto; }
+.r31h-log { margin: 0.5rem 0 0; color: var(--ink-2); }
+</style>
+</head>
+<body data-page="r3-1h">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-1h"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.1 · Additional HL</p>
+      <h1>Proton transfer reactions: Additional HL</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when protons are transferred?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-1h">
+          <li data-id="poh-calc" data-level="ahl">Calculate pOH from [OH<sup>−</sup>] and back, and use pH + pOH = 14.00 at 298 K.</li>
+          <li data-id="ka-kb-expr" data-level="ahl">Write <i>K</i><sub>a</sub> and <i>K</i><sub>b</sub> expressions for weak acids and weak bases.</li>
+          <li data-id="ka-rank" data-level="ahl">Compare the strengths of weak acids and bases from <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> or p<i>K</i><sub>b</sub> values.</li>
+          <li data-id="weak-calc" data-level="ahl">Calculate the pH of a weak acid or weak base, and <i>K</i><sub>a</sub> or <i>K</i><sub>b</sub> from a pH, using the approximation that ionization is small.</li>
+          <li data-id="kakb-kw" data-level="ahl">Use <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> and p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.</li>
+          <li data-id="salt-hydrolysis" data-level="ahl">Write hydrolysis equations for NH<sub>4</sub><sup>+</sup>, RCOO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup> and HCO<sub>3</sub><sup>−</sup>, and predict whether a salt solution is acidic, neutral or basic.</li>
+          <li data-id="curve-shapes" data-level="ahl">Sketch and recognize the pH curves for all four combinations of strong and weak acids and bases.</li>
+          <li data-id="curve-features" data-level="ahl">Read the initial pH, equivalence point, buffer region and half-equivalence point (pH = p<i>K</i><sub>a</sub> or pOH = p<i>K</i><sub>b</sub>) from a pH curve.</li>
+          <li data-id="indicator-eq" data-level="ahl">Use the equilibrium HIn ⇌ H<sup>+</sup> + In<sup>−</sup> to explain why an indicator changes colour near its p<i>K</i><sub>a</sub>.</li>
+          <li data-id="indicator-choose" data-level="ahl">Choose a suitable indicator for a titration, and tell the end point from the equivalence point.</li>
+          <li data-id="buffer-comp" data-level="ahl">Describe the composition of acidic and basic buffers, including those made by partial neutralization.</li>
+          <li data-id="buffer-action" data-level="ahl">Explain, with equations, how a buffer resists changes in pH.</li>
+          <li data-id="buffer-calc" data-level="ahl">Calculate the pH of a buffer, or the composition needed for a given pH.</li>
+          <li data-id="buffer-dilute" data-level="ahl">Explain the effect of dilution on the pH of a buffer.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ BEFORE -->
+      <section class="topic-section" id="before" data-toc="Before you start">
+        <h2>Before you start</h2>
+        <p>This page builds on the SL and HL core content of Reactivity 3.1. Check that you can do these things first. If one is not secure, go back to <a href="r3-1.html">3.1 Proton transfer reactions</a>.</p>
+        <ul>
+          <li>Identify the <strong>Brønsted–Lowry acid</strong> (proton donor) and <strong>base</strong> (proton acceptor) in an equation, and the two <strong>conjugate acid–base pairs</strong>.</li>
+          <li>Convert between pH and [H<sup>+</sup>]: pH = −log[H<sup>+</sup>] and [H<sup>+</sup>] = 10<sup>−pH</sup>.</li>
+          <li>Use <span class="mono"><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup></span> at 298 K.</li>
+          <li>Explain that a <strong>strong</strong> acid or base is fully ionized in water and a <strong>weak</strong> one is only partly ionized.</li>
+          <li>Sketch the pH curve for a strong acid titrated with a strong base, with its equivalence point at pH 7.</li>
+        </ul>
+        <p>The core page treats weak acids in words. This page puts numbers on them: how weak, what pH, and what happens to the pH during a titration. It then uses those ideas to explain indicators and buffers. You will also need equilibrium constants from Reactivity 2.3.</p>
+      </section>
+
+      <!-- ============================================================ 3.1.9 -->
+      <section class="topic-section" id="poh" data-toc="pOH">
+        <span class="section-code">Reactivity 3.1.9</span>
+        <h2>The pOH scale</h2>
+        <p>pH is a log scale for [H<sup>+</sup>]. The <dfn data-def="pOH = −log[OH⁻]. A log scale for the concentration of hydroxide ions.">pOH</dfn> scale does the same job for hydroxide ions. It is handy whenever you start from a base, because you meet [OH<sup>−</sup>] first.</p>
+
+        <div class="eq">
+          <div class="eq__formula">pOH = −log<sub>10</sub>[OH<sup>−</sup>]   and   [OH<sup>−</sup>] = 10<sup>−pOH</sup></div>
+          <dl class="eq__legend">
+            <div><dt>[OH<sup>−</sup>]</dt><dd>concentration of hydroxide ions <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+
+        <p>Take logs of <i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> and change the signs. You get a simple sum that holds in every aqueous solution at 298 K:</p>
+        <div class="eq">
+          <div class="eq__formula">pH + pOH = 14.00   (at 298 K)</div>
+          <dl class="eq__legend">
+            <div><dt>pH</dt><dd>−log[H<sup>+</sup>], no unit</dd></div>
+            <div><dt>pOH</dt><dd>−log[OH<sup>−</sup>], no unit</dd></div>
+          </dl>
+        </div>
+        <p>A neutral solution has pH = pOH = 7.00. An acidic solution has pOH above 7. An alkaline solution has pOH below 7.</p>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet gives pH = −log[H<sup>+</sup>], pOH = −log[OH<sup>−</sup>] and <i>K</i><sub>w</sub> = 1.00 × 10<sup>−14</sup> at 298 K. The value 14.00 is p<i>K</i><sub>w</sub> at 298 K. At other temperatures <i>K</i><sub>w</sub> changes, so the sum is not 14.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 1">
+          <h3 class="worked__title">pOH and pH of a strong base</h3>
+          <div class="worked__problem"><p>Calculate the pOH and the pH of 0.0250 mol dm<sup>−3</sup> sodium hydroxide at 298 K.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Find [OH⁻]">
+              <p class="worked__why">NaOH is a strong base: every formula unit gives one OH<sup>−</sup> ion.</p>
+              <div class="worked__math">[OH<sup>−</sup>] = 0.0250 mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="Find pOH">
+              <p class="worked__why">pOH is minus the log of [OH<sup>−</sup>].</p>
+              <div class="worked__math">pOH = −log(0.0250) = 1.602</div>
+            </li>
+            <li data-title="Find pH">
+              <p class="worked__why">At 298 K, pH + pOH = 14.00. Give pH to 2 decimal places.</p>
+              <div class="worked__math">pH = 14.00 − 1.602 = <b>12.40</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pOH = 1.60, pH = 12.40</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="11.602" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>A solution has [OH<sup>−</sup>] = 4.0 × 10<sup>−3</sup> mol dm<sup>−3</sup> at 298 K. Calculate its pH to 2 decimal places.</p></div>
+          <ol class="tryit__hints">
+            <li>Start with pOH, because you are given [OH<sup>−</sup>].</li>
+            <li>pOH = −log(4.0 × 10<sup>−3</sup>). Then subtract it from 14.00.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">pOH = −log(4.0 × 10<sup>−3</sup>) = 2.398</div>
+            <div class="worked__math">pH = 14.00 − 2.398 = <b>11.60</b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “pH = −log[OH<sup>−</sup>] for a base.” That number is the pOH. Students often stop there and report a pH of 1.60 for an alkali. Always ask whether your answer makes sense: an alkali has a pH above 7.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.9" data-count="3" data-title="pOH: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.10 -->
+      <section class="topic-section" id="ka-kb" data-toc="Ka, Kb and weak acid pH">
+        <span class="section-code">Reactivity 3.1.10</span>
+        <h2>K<sub>a</sub>, K<sub>b</sub>, pK<sub>a</sub> and pK<sub>b</sub></h2>
+        <p>“Weak” covers a wide range. Ethanoic acid and methanoic acid are both weak, but methanoic acid ionizes about ten times more. To compare them we need a number. Because a weak acid sets up an equilibrium, that number is an equilibrium constant.</p>
+
+        <h3>Weak acids: K<sub>a</sub></h3>
+        <p>For a weak acid HA in water:</p>
+        <p><span class="chem">HA(aq) <=> H+(aq) + A-(aq)</span></p>
+        <div class="eq">
+          <div class="eq__formula"><i>K</i><sub>a</sub> = <span class="frac"><span>[H<sup>+</sup>][A<sup>−</sup>]</span><span>[HA]</span></span>   p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub></div>
+          <dl class="eq__legend">
+            <div><dt>K<sub>a</sub></dt><dd>acid dissociation constant <span class="unit">mol dm-3</span> (units usually left out)</dd></div>
+            <div><dt>[H<sup>+</sup>], [A<sup>−</sup>], [HA]</dt><dd>equilibrium concentrations <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+        <p>The <dfn data-def="The equilibrium constant for the ionization of a weak acid, HA ⇌ H⁺ + A⁻.">acid dissociation constant</dfn>, <i>K</i><sub>a</sub>, is larger for a stronger acid, because more of it is ionized. p<i>K</i><sub>a</sub> runs the other way: the <strong>smaller</strong> the p<i>K</i><sub>a</sub>, the stronger the acid. A difference of 1 in p<i>K</i><sub>a</sub> is a factor of 10 in <i>K</i><sub>a</sub>.</p>
+
+        <h3>Weak bases: K<sub>b</sub></h3>
+        <p>A weak base B takes a proton from water:</p>
+        <p><span class="chem">B(aq) + H2O(l) <=> BH+(aq) + OH-(aq)</span></p>
+        <div class="eq">
+          <div class="eq__formula"><i>K</i><sub>b</sub> = <span class="frac"><span>[BH<sup>+</sup>][OH<sup>−</sup>]</span><span>[B]</span></span>   p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub></div>
+          <dl class="eq__legend">
+            <div><dt>K<sub>b</sub></dt><dd>base dissociation constant <span class="unit">mol dm-3</span></dd></div>
+            <div><dt>[BH<sup>+</sup>], [OH<sup>−</sup>], [B]</dt><dd>equilibrium concentrations <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+        <p>Water is the solvent. Its concentration hardly changes, so it does not appear in either expression. Ammonia, <span class="chem">NH3</span>, and amines such as methylamine, <span class="chem">CH3NH2</span>, are the usual weak bases.</p>
+
+        <aside class="callout callout--key">
+          <p>Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>. Stronger base: larger <i>K</i><sub>b</sub>, smaller p<i>K</i><sub>b</sub>. Convert every value to the same form before you compare.</p>
+        </aside>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet lists p<i>K</i><sub>a</sub> values for some weak acids and p<i>K</i><sub>b</sub> values for some weak bases. You do not learn them. On this page the values are always given in the question. Ethanoic acid, for example, is used with p<i>K</i><sub>a</sub> = 4.76.</p>
+        </aside>
+
+        <h3>Calculating the pH of a weak acid</h3>
+        <p>You cannot use pH = −log(concentration) for a weak acid, because most of it is not ionized. Use <i>K</i><sub>a</sub> and two simplifications:</p>
+        <ol>
+          <li>Each HA that ionizes makes one H<sup>+</sup> and one A<sup>−</sup>, so <span class="mono">[H<sup>+</sup>] = [A<sup>−</sup>]</span>. (The H<sup>+</sup> from water is negligible.)</li>
+          <li>So little HA ionizes that <span class="mono">[HA]<sub>equilibrium</sub> ≈ [HA]<sub>initial</sub></span>.</li>
+        </ol>
+        <p>Then <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA]<sub>initial</sub>, which you can solve with one square root. There is no need for a quadratic equation.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">pH of a weak acid</h3>
+          <div class="worked__problem"><p>Calculate the pH of 0.100 mol dm<sup>−3</sup> ethanoic acid, <span class="chem">CH3COOH</span>. p<i>K</i><sub>a</sub> = 4.76.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Convert pKa to Ka">
+              <p class="worked__why">The expression needs <i>K</i><sub>a</sub>, not p<i>K</i><sub>a</sub>.</p>
+              <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−4.76</sup> = 1.738 × 10<sup>−5</sup></div>
+            </li>
+            <li data-title="Write Ka with the approximations">
+              <p class="worked__why">[H<sup>+</sup>] = [CH<sub>3</sub>COO<sup>−</sup>], and [CH<sub>3</sub>COOH] ≈ 0.100 mol dm<sup>−3</sup>.</p>
+              <div class="worked__math">1.738 × 10<sup>−5</sup> = [H<sup>+</sup>]<sup>2</sup> / 0.100</div>
+            </li>
+            <li data-title="Solve for [H⁺]">
+              <p class="worked__why">Multiply both sides by 0.100, then take the square root.</p>
+              <div class="worked__math">[H<sup>+</sup>] = √(1.738 × 10<sup>−6</sup>) = 1.318 × 10<sup>−3</sup> mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="Find the pH">
+              <p class="worked__why">Round pH to 2 decimal places.</p>
+              <div class="worked__math">pH = −log(1.318 × 10<sup>−3</sup>) = <b>2.88</b></div>
+            </li>
+            <li data-title="Check the approximation">
+              <p class="worked__why">The approximation is good if only a small fraction of the acid has ionized.</p>
+              <div class="worked__math">1.318 × 10<sup>−3</sup> ÷ 0.100 × 100 = 1.3 % ionized</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 2.88. A strong acid of the same concentration has pH 1.00.</p></div>
+        </div>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 3">
+          <h3 class="worked__title">K<sub>a</sub> from a measured pH</h3>
+          <div class="worked__problem"><p>A 0.0500 mol dm<sup>−3</sup> solution of a weak acid HA has pH 3.12. Calculate <i>K</i><sub>a</sub> and p<i>K</i><sub>a</sub>.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Find [H⁺]">
+              <p class="worked__why">Reverse the pH definition.</p>
+              <div class="worked__math">[H<sup>+</sup>] = 10<sup>−3.12</sup> = 7.586 × 10<sup>−4</sup> mol dm<sup>−3</sup> = [A<sup>−</sup>]</div>
+            </li>
+            <li data-title="Substitute into Ka">
+              <p class="worked__why">[HA] ≈ 0.0500 mol dm<sup>−3</sup>, because only 1.5 % has ionized.</p>
+              <div class="worked__math"><i>K</i><sub>a</sub> = (7.586 × 10<sup>−4</sup>)<sup>2</sup> / 0.0500 = <b>1.15 × 10<sup>−5</sup></b></div>
+            </li>
+            <li data-title="Find pKa">
+              <p class="worked__why">p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>.</p>
+              <div class="worked__math">p<i>K</i><sub>a</sub> = −log(1.15 × 10<sup>−5</sup>) = <b>4.94</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i><sub>a</sub> = 1.15 × 10<sup>−5</sup>, p<i>K</i><sub>a</sub> = 4.94</p></div>
+        </div>
+
+        <h3>Calculating the pH of a weak base</h3>
+        <p>The method is the same, with <i>K</i><sub>b</sub> and [OH<sup>−</sup>] in place of <i>K</i><sub>a</sub> and [H<sup>+</sup>]. It takes one extra step at the end: pOH to pH.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 4">
+          <h3 class="worked__title">pH of a weak base</h3>
+          <div class="worked__problem"><p>Calculate the pH of 0.200 mol dm<sup>−3</sup> aqueous ammonia at 298 K. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Convert pKb to Kb">
+              <p class="worked__why">Same conversion as for an acid.</p>
+              <div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−4.75</sup> = 1.778 × 10<sup>−5</sup></div>
+            </li>
+            <li data-title="Find [OH⁻]">
+              <p class="worked__why">[NH<sub>4</sub><sup>+</sup>] = [OH<sup>−</sup>] and [NH<sub>3</sub>] ≈ 0.200 mol dm<sup>−3</sup>.</p>
+              <div class="worked__math">[OH<sup>−</sup>] = √(1.778 × 10<sup>−5</sup> × 0.200) = 1.886 × 10<sup>−3</sup> mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="pOH, then pH">
+              <p class="worked__why">pH + pOH = 14.00 at 298 K.</p>
+              <div class="worked__math">pOH = −log(1.886 × 10<sup>−3</sup>) = 2.724</div>
+              <div class="worked__math">pH = 14.00 − 2.724 = <b>11.28</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 11.28</p></div>
+        </div>
+
+        <figure data-s1-widget="r3-1h.weakacid" data-title="Weak acid and weak base calculator" data-kicker="Step by step">
+          <p class="widget__fallback">For a weak acid, [H⁺] = √(Ka × c) and pH = −log[H⁺]. For a weak base, [OH⁻] = √(Kb × c), then pH = 14.00 − pOH. To find Ka from a pH, Ka = [H⁺]² ÷ c.</p>
+          <figcaption>Choose the calculation, the concentration and the p<i>K</i> value, then reveal the working one step at a time. The last step checks the approximation: the readout compares your answer with the exact value. You are not expected to calculate the exact value.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="2.799" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>Calculate the pH of 0.0400 mol dm<sup>−3</sup> benzoic acid, <span class="chem">C6H5COOH</span>. p<i>K</i><sub>a</sub> = 4.20. Give the pH to 2 decimal places.</p></div>
+          <ol class="tryit__hints">
+            <li><i>K</i><sub>a</sub> = 10<sup>−4.20</sup>. Assume [H<sup>+</sup>] = [C<sub>6</sub>H<sub>5</sub>COO<sup>−</sup>] and [C<sub>6</sub>H<sub>5</sub>COOH] ≈ 0.0400.</li>
+            <li>[H<sup>+</sup>] = √(6.31 × 10<sup>−5</sup> × 0.0400).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−4.20</sup> = 6.31 × 10<sup>−5</sup></div>
+            <div class="worked__math">[H<sup>+</sup>] = √(6.31 × 10<sup>−5</sup> × 0.0400) = 1.589 × 10<sup>−3</sup> mol dm<sup>−3</sup></div>
+            <div class="worked__math">pH = −log(1.589 × 10<sup>−3</sup>) = <b>2.80</b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Three slips cost most marks here. Using the initial concentration as [H<sup>+</sup>] (that treats the acid as strong). Forgetting to square [H<sup>+</sup>]. Using <i>K</i><sub>a</sub> where the question gives a base and <i>K</i><sub>b</sub>.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>Weak-acid calculations usually earn one mark for [H<sup>+</sup>] (or [OH<sup>−</sup>]), one for the expression with values substituted, and one for the answer, with pH to 2 decimal places. If asked for an assumption, state it in words: “the ionization of the acid is negligible, so [HA]<sub>eqm</sub> ≈ [HA]<sub>initial</sub>”, or “[H<sup>+</sup>] = [A<sup>−</sup>]”.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to solve the quadratic equation for an exact weak-acid pH. The approximation is expected. You also do not need <i>K</i><sub>a</sub> values for the second or third ionization of polyprotic acids.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.10" data-count="4" data-title="Ka and weak acid pH: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.11 -->
+      <section class="topic-section" id="conjugate" data-toc="Ka × Kb = Kw">
+        <span class="section-code">Reactivity 3.1.11</span>
+        <h2>K<sub>a</sub> × K<sub>b</sub> = K<sub>w</sub> for a conjugate pair</h2>
+        <p>Every weak acid HA has a conjugate base A<sup>−</sup>, and A<sup>−</sup> is itself a weak base. Its two equilibria are linked. Multiply their expressions and almost everything cancels:</p>
+        <div class="worked__math"><i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <span class="frac"><span>[H<sup>+</sup>][A<sup>−</sup>]</span><span>[HA]</span></span> × <span class="frac"><span>[HA][OH<sup>−</sup>]</span><span>[A<sup>−</sup>]</span></span> = [H<sup>+</sup>][OH<sup>−</sup>] = <i>K</i><sub>w</sub></div>
+        <div class="eq">
+          <div class="eq__formula"><i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub>   p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 (298 K)</div>
+          <dl class="eq__legend">
+            <div><dt>K<sub>a</sub></dt><dd>of the acid in the pair</dd></div>
+            <div><dt>K<sub>b</sub></dt><dd>of its conjugate base</dd></div>
+            <div><dt>K<sub>w</sub></dt><dd>1.00 × 10<sup>−14</sup> at 298 K</dd></div>
+          </dl>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>The stronger the acid, the weaker its conjugate base, and the other way round. Ethanoic acid (p<i>K</i><sub>a</sub> 4.76) has a conjugate base with p<i>K</i><sub>b</sub> = 9.24. Ammonia (p<i>K</i><sub>b</sub> 4.75) has a conjugate acid, NH<sub>4</sub><sup>+</sup>, with p<i>K</i><sub>a</sub> = 9.25.</p>
+        </aside>
+
+        <p>This is why the conjugate base of a strong acid, such as Cl<sup>−</sup> or NO<sub>3</sub><sup>−</sup>, has no measurable basic strength in water. It also tells you that the anion of a weak acid, such as CH<sub>3</sub>COO<sup>−</sup>, is a weak base. The next section uses this.</p>
+
+        <div data-s1-numeric data-answer="2.188e-11" data-tolerance="2%" data-sigfigs="2-3" data-label="Ka of CH3NH3+">
+          <div class="tryit__q"><p>Methylamine, <span class="chem">CH3NH2</span>, has p<i>K</i><sub>b</sub> = 3.34. Calculate <i>K</i><sub>a</sub> of its conjugate acid, <span class="chem">CH3NH3+</span>, at 298 K.</p></div>
+          <ol class="tryit__hints">
+            <li>Find p<i>K</i><sub>a</sub> first: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.</li>
+            <li><i>K</i><sub>a</sub> = 10<sup>−10.66</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">p<i>K</i><sub>a</sub> = 14.00 − 3.34 = 10.66</div>
+            <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−10.66</sup> = <b>2.19 × 10<sup>−11</sup></b></div>
+          </div>
+        </div>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.11" data-count="3" data-title="Conjugate pairs: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.12 -->
+      <section class="topic-section" id="salts" data-toc="pH of salt solutions">
+        <span class="section-code">Reactivity 3.1.12</span>
+        <h2>The pH of salt solutions</h2>
+        <p>A salt is not always neutral. Dissolve sodium ethanoate and the pH is about 9. Dissolve ammonium chloride and it is about 5. The reason is that some ions react with water. This is called <dfn data-def="Reaction of an ion of a salt with water, producing H₃O⁺ or OH⁻ and changing the pH.">salt hydrolysis</dfn>.</p>
+        <p>Look at each ion and ask which acid or base it came from:</p>
+        <ul>
+          <li>The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, SO<sub>4</sub><sup>2−</sup>) does not react with water. It has no effect on the pH.</li>
+          <li>The anion of a <strong>weak acid</strong> is a weak base. It accepts a proton from water and makes OH<sup>−</sup>. The solution is basic.</li>
+          <li>The cation of a <strong>weak base</strong> is a weak acid. It donates a proton to water and makes H<sub>3</sub>O<sup>+</sup>. The solution is acidic.</li>
+        </ul>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Hydrolysis of the ions you need to know</caption>
+            <thead><tr><th scope="col">Ion</th><th scope="col">Hydrolysis equation</th><th scope="col">Effect</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="chem">NH4+</span></th><td><span class="chem">NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)</span></td><td>acidic</td></tr>
+              <tr><th scope="row"><span class="chem">RCOO-</span>, e.g. <span class="chem">CH3COO-</span></th><td><span class="chem">CH3COO-(aq) + H2O(l) <=> CH3COOH(aq) + OH-(aq)</span></td><td>basic</td></tr>
+              <tr><th scope="row"><span class="chem">CO3^2-</span></th><td><span class="chem">CO3^2-(aq) + H2O(l) <=> HCO3-(aq) + OH-(aq)</span></td><td>basic</td></tr>
+              <tr><th scope="row"><span class="chem">HCO3-</span></th><td><span class="chem">HCO3-(aq) + H2O(l) <=> H2CO3(aq) + OH-(aq)</span></td><td>weakly basic</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Hydrogencarbonate is amphiprotic: it could also lose a proton. In water it acts more strongly as a base than as an acid, so sodium hydrogencarbonate solution is weakly basic (pH about 8).</p>
+
+        <aside class="callout callout--key">
+          <p>Strong acid + strong base salt: neutral (NaCl). Weak acid + strong base salt: basic (CH<sub>3</sub>COONa, Na<sub>2</sub>CO<sub>3</sub>). Strong acid + weak base salt: acidic (NH<sub>4</sub>Cl). Weak acid + weak base salt: compare <i>K</i><sub>a</sub> of the cation with <i>K</i><sub>b</sub> of the anion (ammonium ethanoate is close to neutral, because 9.25 and 9.24 are almost equal).</p>
+        </aside>
+
+        <aside class="callout callout--mistake">
+          <p>Two common slips: leaving water out of the hydrolysis equation, and writing H<sup>+</sup> as a product for a carbonate or ethanoate. A basic ion takes a proton <em>from</em> water, so the product is OH<sup>−</sup>.</p>
+        </aside>
+
+        <p>You can also put a number on the pH of a salt solution. It is the weak acid or weak base method again, with <i>K</i> from <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub>. This is useful because it is the pH at the equivalence point of a titration.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 5">
+          <h3 class="worked__title">pH of a salt of a weak acid</h3>
+          <div class="worked__problem"><p>Calculate the pH of 0.100 mol dm<sup>−3</sup> sodium ethanoate at 298 K. p<i>K</i><sub>a</sub>(<span class="chem">CH3COOH</span>) = 4.76.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Identify the active ion">
+              <p class="worked__why">Na<sup>+</sup> does nothing. CH<sub>3</sub>COO<sup>−</sup> is a weak base.</p>
+              <div class="worked__math"><span class="chem">CH3COO- + H2O <=> CH3COOH + OH-</span></div>
+            </li>
+            <li data-title="Find Kb of the ion">
+              <p class="worked__why">p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for the conjugate pair.</p>
+              <div class="worked__math">p<i>K</i><sub>b</sub> = 14.00 − 4.76 = 9.24, so <i>K</i><sub>b</sub> = 5.754 × 10<sup>−10</sup></div>
+            </li>
+            <li data-title="Find [OH⁻]">
+              <p class="worked__why">Same approximations as for any weak base.</p>
+              <div class="worked__math">[OH<sup>−</sup>] = √(5.754 × 10<sup>−10</sup> × 0.100) = 7.586 × 10<sup>−6</sup> mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="pOH, then pH">
+              <p class="worked__why">pH + pOH = 14.00.</p>
+              <div class="worked__math">pOH = 5.12, so pH = 14.00 − 5.12 = <b>8.88</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 8.88: basic, as predicted.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="8.2245" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>Calculate the pH of 0.0500 mol dm<sup>−3</sup> sodium methanoate, <span class="chem">HCOONa</span>, at 298 K. p<i>K</i><sub>a</sub>(<span class="chem">HCOOH</span>) = 3.75.</p></div>
+          <ol class="tryit__hints">
+            <li>HCOO<sup>−</sup> is a weak base. Its p<i>K</i><sub>b</sub> is 14.00 − 3.75.</li>
+            <li>[OH<sup>−</sup>] = √(10<sup>−10.25</sup> × 0.0500). Then pOH, then pH.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−10.25</sup> = 5.62 × 10<sup>−11</sup></div>
+            <div class="worked__math">[OH<sup>−</sup>] = √(5.62 × 10<sup>−11</sup> × 0.0500) = 1.68 × 10<sup>−6</sup> mol dm<sup>−3</sup></div>
+            <div class="worked__math">pOH = 5.78, pH = <b>8.22</b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>The acidity of hydrated metal ions, such as [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> or Al<sup>3+</sup>(aq), is not required. Only the ions in the table above are expected.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.12" data-count="4" data-title="Salt solutions: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.13 -->
+      <section class="topic-section" id="curves" data-toc="pH curves">
+        <span class="section-code">Reactivity 3.1.13</span>
+        <h2>pH curves for all four combinations</h2>
+        <p>At SL you met one pH curve: a strong acid with a strong base. Now the acid, the base or both can be weak. Each combination gives a curve with its own shape, and you should be able to tell them apart at a glance.</p>
+
+        <h3>Five features to read from any curve</h3>
+        <ol>
+          <li><strong>Initial pH.</strong> About 1 for 0.1 mol dm<sup>−3</sup> strong acid, about 3 for a weak acid; about 13 for a strong base, about 11 for a weak base.</li>
+          <li><strong>Equivalence point.</strong> The middle of the steep section. Its volume follows from the stoichiometry. Its pH is the pH of the salt solution: 7 for strong + strong, above 7 if the acid is weak, below 7 if the base is weak.</li>
+          <li><strong>Steep section.</strong> Long for strong + strong, shorter if one partner is weak, and missing for weak + weak.</li>
+          <li><strong>Buffer region.</strong> When a weak acid is in the flask, the early part of the curve is almost flat. Both HA and A<sup>−</sup> are present, so the mixture is a buffer.</li>
+          <li><strong>Half-equivalence point.</strong> Halfway to equivalence, half of the weak acid has become A<sup>−</sup>. So [HA] = [A<sup>−</sup>], and the <i>K</i><sub>a</sub> expression gives <span class="mono"><i>K</i><sub>a</sub> = [H<sup>+</sup>]</span>, that is <strong>pH = p<i>K</i><sub>a</sub></strong>. For a weak base in the flask, <strong>pOH = p<i>K</i><sub>b</sub></strong> at half-equivalence.</li>
+        </ol>
+
+        <figure data-s1-widget="r3-1h.titration" data-title="pH curve explorer" data-combo="wa-sb">
+          <p class="widget__fallback">25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (pKa 4.76) titrated with 0.100 mol dm⁻³ NaOH: initial pH 2.88, half-equivalence at 12.50 cm³ with pH 4.76, equivalence at 25.00 cm³ with pH 8.73, steep section from about pH 6.9 to 10.6.</p>
+          <figcaption>25.0 cm<sup>3</sup> is in the flask. Choose the combination, which solution is in the burette, the concentrations and the p<i>K</i> values. The curve is calculated exactly. The shaded band is the buffer region. Pick an indicator to see where its colour changes, which is used in the indicator sections below.</figcaption>
+        </figure>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The four curves, for 0.100 mol dm<sup>−3</sup> solutions with base added to 25.0 cm<sup>3</sup> of acid</caption>
+            <thead><tr><th scope="col">Acid + base</th><th scope="col" class="num">Initial pH</th><th scope="col" class="num">pH at equivalence</th><th scope="col">Steep section</th><th scope="col">Buffer region</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">strong + strong (HCl + NaOH)</th><td class="num">1.00</td><td class="num">7.00</td><td>long, about pH 3 to 11</td><td>none</td></tr>
+              <tr><th scope="row">weak + strong (CH<sub>3</sub>COOH + NaOH)</th><td class="num">2.88</td><td class="num">8.73</td><td>about pH 7 to 11</td><td>before equivalence; pH = p<i>K</i><sub>a</sub> = 4.76 at 12.5 cm<sup>3</sup></td></tr>
+              <tr><th scope="row">strong + weak (HCl + NH<sub>3</sub>)</th><td class="num">1.00</td><td class="num">5.28</td><td>about pH 3 to 7</td><td>after equivalence (excess NH<sub>3</sub> with NH<sub>4</sub><sup>+</sup>)</td></tr>
+              <tr><th scope="row">weak + weak (CH<sub>3</sub>COOH + NH<sub>3</sub>)</th><td class="num">2.88</td><td class="num">about 7</td><td>no sharp jump</td><td>before and after equivalence</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “p<i>K</i><sub>a</sub> is the pH at the equivalence point.” It is the pH at the <em>half</em>-equivalence point. At equivalence there is no HA left, only A<sup>−</sup>.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 6">
+          <h3 class="worked__title">K<sub>a</sub> from a pH curve</h3>
+          <div class="worked__problem"><p>A pH curve for 20.0 cm<sup>3</sup> of a weak acid titrated with sodium hydroxide shows the equivalence point at 18.0 cm<sup>3</sup>. At 9.0 cm<sup>3</sup> the pH is 3.90. Determine <i>K</i><sub>a</sub>.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Spot the half-equivalence point">
+              <p class="worked__why">9.0 cm<sup>3</sup> is half of 18.0 cm<sup>3</sup>, so half of the acid has been neutralized.</p>
+              <div class="worked__math">[HA] = [A<sup>−</sup>], so p<i>K</i><sub>a</sub> = pH = 3.90</div>
+            </li>
+            <li data-title="Convert to Ka">
+              <p class="worked__why">The question asks for <i>K</i><sub>a</sub>, not p<i>K</i><sub>a</sub>.</p>
+              <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−3.90</sup> = <b>1.26 × 10<sup>−4</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i><sub>a</sub> = 1.26 × 10<sup>−4</sup> (p<i>K</i><sub>a</sub> 3.90). The volume of acid and the concentrations are not needed.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="4.60" data-tolerance="0.02" data-label="pKb">
+          <div class="tryit__q"><p>A weak base B is titrated with hydrochloric acid. Halfway to the equivalence point the pH is 9.40. What is p<i>K</i><sub>b</sub> of B?</p></div>
+          <ol class="tryit__hints">
+            <li>At half-equivalence, [B] = [BH<sup>+</sup>], so pOH = p<i>K</i><sub>b</sub>.</li>
+            <li>Convert the pH to pOH first.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">pOH = 14.00 − 9.40 = 4.60 = p<i>K</i><sub>b</sub></div>
+            <p>p<i>K</i><sub>b</sub> = <b>4.60</b>. Equivalently, p<i>K</i><sub>a</sub> of BH<sup>+</sup> is 9.40.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>When you sketch a curve, label the axes (pH; volume of titrant / cm<sup>3</sup>), mark the initial pH, the equivalence volume and its pH, and draw the steep section vertically at that volume. For a weak acid, mark the half-equivalence volume and write “pH = p<i>K</i><sub>a</sub>”.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>Only monoprotic acids and bases are assessed. You do not need pH curves with two equivalence points (for example H<sub>3</sub>PO<sub>4</sub> or Na<sub>2</sub>CO<sub>3</sub> titrated to two end points). For weak + weak you only interpret the general shape. No calculation is expected.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.13" data-count="4" data-title="pH curves: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.14 -->
+      <section class="topic-section" id="indicators" data-toc="Indicators">
+        <span class="section-code">Reactivity 3.1.14</span>
+        <h2>How indicators work</h2>
+        <p>An <dfn data-def="A weak acid (HIn) whose un-ionized form and conjugate base (In⁻) have different colours.">acid–base indicator</dfn> is a weak acid, HIn. The acid form HIn and its conjugate base In<sup>−</sup> have different colours. Only a few drops are used, so the indicator does not change the pH of the solution. The solution changes the indicator.</p>
+        <p><span class="chem">HIn(aq) <=> H+(aq) + In-(aq)</span></p>
+        <p>Apply Le Chatelier’s principle from Reactivity 2.3:</p>
+        <ul>
+          <li>In acid, [H<sup>+</sup>] is high. The equilibrium lies to the left, and you see the colour of HIn.</li>
+          <li>In alkali, OH<sup>−</sup> removes H<sup>+</sup>. The equilibrium shifts to the right, and you see the colour of In<sup>−</sup>.</li>
+        </ul>
+        <p>Rearranging <i>K</i><sub>a</sub> for the indicator shows exactly where the change happens:</p>
+        <div class="worked__math"><span class="frac"><span>[In<sup>−</sup>]</span><span>[HIn]</span></span> = <span class="frac"><span><i>K</i><sub>a</sub>(HIn)</span><span>[H<sup>+</sup>]</span></span></div>
+        <p>When pH = p<i>K</i><sub>a</sub>, [H<sup>+</sup>] = <i>K</i><sub>a</sub>, so the two forms are equal and you see a mixed colour. This is the <dfn data-def="The point in a titration at which the indicator changes colour. Its pH is about the pKa of the indicator.">end point</dfn> of the indicator. The eye sees one pure colour only when one form is about ten times the other. So the visible colour change happens over roughly p<i>K</i><sub>a</sub> ± 1.</p>
+
+        <aside class="callout callout--key">
+          <p>The pH at the end point of an indicator is approximately equal to its p<i>K</i><sub>a</sub>.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-1h.indicator" data-title="Inside an indicator">
+          <p class="widget__fallback">For methyl orange (pKa 3.7), at pH 3.7 the ratio [In⁻] : [HIn] is 1 : 1 and the colour is orange. At pH 2.7 the ratio is 0.1 : 1 (red); at pH 4.7 it is 10 : 1 (yellow).</p>
+          <figcaption>Move the pH and watch the ratio of the two forms. Each unit of pH changes the ratio ten times. The colours of each form are given as words in the labels and readout.</figcaption>
+        </figure>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Common indicators</caption>
+            <thead><tr><th scope="col">Indicator</th><th scope="col" class="num">p<i>K</i><sub>a</sub></th><th scope="col" class="num">pH range</th><th scope="col">Colour in acid → in alkali</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">methyl orange</th><td class="num">3.7</td><td class="num">3.1–4.4</td><td>red → yellow</td></tr>
+              <tr><th scope="row">bromophenol blue</th><td class="num">4.2</td><td class="num">3.0–4.6</td><td>yellow → blue</td></tr>
+              <tr><th scope="row">methyl red</th><td class="num">5.1</td><td class="num">4.4–6.2</td><td>red → yellow</td></tr>
+              <tr><th scope="row">bromothymol blue</th><td class="num">7.0</td><td class="num">6.0–7.6</td><td>yellow → blue</td></tr>
+              <tr><th scope="row">phenol red</th><td class="num">7.9</td><td class="num">6.8–8.4</td><td>yellow → red</td></tr>
+              <tr><th scope="row">phenolphthalein</th><td class="num">9.6</td><td class="num">8.3–10.0</td><td>colourless → pink</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet has a table of indicators with p<i>K</i><sub>a</sub>, pH range and colours. Use the booklet in the exam; you do not need to learn the values.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.14" data-count="2" data-title="Indicators: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.15 -->
+      <section class="topic-section" id="choosing" data-toc="Choosing an indicator">
+        <span class="section-code">Reactivity 3.1.15</span>
+        <h2>Choosing an indicator</h2>
+        <p>Two points in a titration have similar names but different meanings. The <dfn data-def="The point at which stoichiometrically equivalent amounts of acid and base have reacted.">equivalence point</dfn> is where the amounts of acid and base match the equation. The end point is where the indicator changes colour. A good indicator makes the two happen at the same volume.</p>
+        <p>That works when the indicator’s pH range lies within the steep section of the pH curve. In the steep section one drop of titrant changes the pH by several units, so the whole colour change happens in that one drop.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Suitable indicators</caption>
+            <thead><tr><th scope="col">Titration</th><th scope="col">Steep section</th><th scope="col">Suitable</th><th scope="col">Unsuitable</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">strong acid + strong base</th><td>about pH 3–11</td><td>almost any: methyl orange, bromothymol blue, phenolphthalein</td><td>—</td></tr>
+              <tr><th scope="row">weak acid + strong base</th><td>about pH 7–11</td><td>phenolphthalein (phenol red)</td><td>methyl orange, methyl red: they change in the buffer region</td></tr>
+              <tr><th scope="row">strong acid + weak base</th><td>about pH 3–7</td><td>methyl orange, methyl red</td><td>phenolphthalein: it changes in the buffer region</td></tr>
+              <tr><th scope="row">weak acid + weak base</th><td>none</td><td>no indicator gives a sharp end point</td><td>all; use a pH meter instead</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Go back to the pH curve explorer above and try it. Choose “weak acid + strong base” and methyl orange: the readout shows the colour changing after only a few cm<sup>3</sup>. Change to phenolphthalein: the end point falls within a drop of equivalence. Then dilute both solutions to 0.010 mol dm<sup>−3</sup> and watch the steep section shrink.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 7">
+          <h3 class="worked__title">Justify a choice of indicator</h3>
+          <div class="worked__problem"><p>Methanoic acid is titrated with potassium hydroxide solution. The equivalence point is at pH 8.2. Choose an indicator from the table and explain why methyl red is unsuitable.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Find the steep section">
+              <p class="worked__why">A weak acid with a strong base gives an equivalence pH above 7 and a steep section from about 7 to 11.</p>
+              <div class="worked__math">steep section ≈ pH 7–11; equivalence pH 8.2</div>
+            </li>
+            <li data-title="Match an indicator">
+              <p class="worked__why">The range must lie within the steep section, around the equivalence pH.</p>
+              <div class="worked__math">phenolphthalein, range 8.3–10.0: <b>suitable</b></div>
+            </li>
+            <li data-title="Reject methyl red">
+              <p class="worked__why">Compare its range with the curve.</p>
+              <p>Methyl red changes between pH 4.4 and 6.2. On this curve that pH is reached in the buffer region, well before equivalence, and the pH there changes slowly. The colour would change gradually and too early.</p>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Phenolphthalein. Methyl red’s range is below the steep section.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “choose the indicator that changes at pH 7.” The indicator must change at the pH of the <em>equivalence point</em>, which is 7 only for strong + strong.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>For “suitable indicator” marks, say that the indicator’s pH range (or p<i>K</i><sub>a</sub>) lies within the steep / vertical part of the curve, or includes the equivalence point pH. A name alone, without the reason, often earns only one mark.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.15" data-count="3" data-title="Choosing an indicator: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.16 -->
+      <section class="topic-section" id="buffers" data-toc="Buffer solutions">
+        <span class="section-code">Reactivity 3.1.16</span>
+        <h2>Buffer solutions</h2>
+        <p>Add one drop of 1 mol dm<sup>−3</sup> hydrochloric acid to a beaker of pure water and the pH falls from 7 to about 3. Add it to blood and the pH hardly moves. Blood is a buffer.</p>
+        <p>A <dfn data-def="A solution that resists changes in pH when small amounts of acid or alkali are added.">buffer solution</dfn> resists changes in pH when small amounts of acid or alkali are added. It contains a weak acid and its conjugate base, <strong>both in large amounts</strong>.</p>
+        <ul>
+          <li>An <strong>acidic buffer</strong> (pH below 7): a weak acid and a salt of its conjugate base, for example ethanoic acid and sodium ethanoate.</li>
+          <li>A <strong>basic buffer</strong> (pH above 7): a weak base and a salt of its conjugate acid, for example ammonia and ammonium chloride.</li>
+        </ul>
+
+        <h3>How a buffer works</h3>
+        <p>Take the ethanoic acid / ethanoate buffer. Each component deals with one kind of addition:</p>
+        <ul>
+          <li>Added acid is removed by the conjugate base: <span class="chem">CH3COO-(aq) + H+(aq) -> CH3COOH(aq)</span></li>
+          <li>Added alkali is removed by the weak acid: <span class="chem">CH3COOH(aq) + OH-(aq) -> CH3COO-(aq) + H2O(l)</span></li>
+        </ul>
+        <p>Each reaction turns a little of one form into the other. Because both forms are present in large amounts, their ratio, and so the pH, changes very little. For the ammonia buffer, <span class="chem">NH3</span> removes added H<sup>+</sup> and <span class="chem">NH4+</span> removes added OH<sup>−</sup>.</p>
+
+        <figure data-s1-widget="r3-1h.buffer" data-title="Buffer simulator">
+          <p class="widget__fallback">100 cm³ of a buffer, 0.100 mol dm⁻³ ethanoic acid and 0.100 mol dm⁻³ sodium ethanoate, has pH 4.76. After 1.0 cm³ of 1.00 mol dm⁻³ HCl it is 4.67; 100 cm³ of pure water given the same acid falls to pH 2.00.</p>
+          <figcaption>Add small portions of acid or alkali to the buffer and to the same volume of pure water, or dilute both. Keep adding acid to see what happens when the base form runs out. The pH values are calculated exactly; the line below the chart gives the usual approximate estimate.</figcaption>
+        </figure>
+
+        <h3>Making a buffer by partial neutralization</h3>
+        <p>You do not need a bottle of the salt. Add a strong base to an <strong>excess</strong> of a weak acid. Part of the acid is converted into its conjugate base, and what is left is a mixture of both. For example, 50 cm<sup>3</sup> of 0.10 mol dm<sup>−3</sup> ethanoic acid with 25 cm<sup>3</sup> of 0.10 mol dm<sup>−3</sup> NaOH leaves equal amounts of CH<sub>3</sub>COOH and CH<sub>3</sub>COO<sup>−</sup>. This is exactly the buffer region of the weak acid pH curve. In the same way, a weak base with less than one equivalent of a strong acid makes a basic buffer.</p>
+
+        <aside class="callout callout--mistake">
+          <p>A strong acid with its salt (HCl + NaCl) is not a buffer. Cl<sup>−</sup> cannot remove added H<sup>+</sup>. And a buffer does not keep the pH constant: it only keeps the change small, until one component is used up.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>To explain buffer action, give an equation for added H<sup>+</sup>, an equation for added OH<sup>−</sup>, and say that both components are present in large amounts (a large reservoir), so their ratio and the pH change only slightly.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.16" data-count="3" data-title="Buffers: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.17 -->
+      <section class="topic-section" id="buffer-ph" data-toc="Buffer pH">
+        <span class="section-code">Reactivity 3.1.17</span>
+        <h2>The pH of a buffer</h2>
+        <p>The pH of a buffer depends on two things: the p<i>K</i><sub>a</sub> of its weak acid (or p<i>K</i><sub>b</sub> of its weak base), and the ratio of the two components. Rearrange the <i>K</i><sub>a</sub> expression:</p>
+        <div class="worked__math">[H<sup>+</sup>] = <i>K</i><sub>a</sub> × <span class="frac"><span>[HA]</span><span>[A<sup>−</sup>]</span></span></div>
+        <p>In a buffer, [HA] and [A<sup>−</sup>] are both large, and the small ionization hardly changes them. So you can use the amounts you put in. Taking −log of both sides gives a form that many books use:</p>
+        <div class="eq">
+          <div class="eq__formula">pH = p<i>K</i><sub>a</sub> + log<sub>10</sub> <span class="frac"><span>[A<sup>−</sup>]</span><span>[HA]</span></span></div>
+          <dl class="eq__legend">
+            <div><dt>pK<sub>a</sub></dt><dd>of the weak acid in the buffer</dd></div>
+            <div><dt>[A<sup>−</sup>], [HA]</dt><dd>concentrations (or amounts, since the volume cancels) of the conjugate base and the weak acid <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+        <p>For a basic buffer, use p<i>K</i><sub>a</sub> of the conjugate acid (p<i>K</i><sub>a</sub> = 14.00 − p<i>K</i><sub>b</sub>), or the same form with pOH: <span class="mono">pOH = p<i>K</i><sub>b</sub> + log([BH<sup>+</sup>]/[B])</span>.</p>
+
+        <aside class="callout callout--key">
+          <p>Equal amounts of HA and A<sup>−</sup> give pH = p<i>K</i><sub>a</sub>. So to make a buffer of a chosen pH, pick a weak acid whose p<i>K</i><sub>a</sub> is close to that pH, then adjust the ratio.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 8">
+          <h3 class="worked__title">pH of a buffer from its composition</h3>
+          <div class="worked__problem"><p>A buffer contains 0.200 mol dm<sup>−3</sup> ethanoic acid and 0.150 mol dm<sup>−3</sup> sodium ethanoate. p<i>K</i><sub>a</sub> = 4.76. Calculate its pH.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Write Ka and rearrange">
+              <p class="worked__why">The concentrations in a buffer are the ones you made it with.</p>
+              <div class="worked__math">[H<sup>+</sup>] = <i>K</i><sub>a</sub> × [CH<sub>3</sub>COOH] / [CH<sub>3</sub>COO<sup>−</sup>]</div>
+            </li>
+            <li data-title="Substitute">
+              <p class="worked__why"><i>K</i><sub>a</sub> = 10<sup>−4.76</sup> = 1.738 × 10<sup>−5</sup>.</p>
+              <div class="worked__math">[H<sup>+</sup>] = 1.738 × 10<sup>−5</sup> × 0.200 / 0.150 = 2.317 × 10<sup>−5</sup> mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="Find the pH">
+              <p class="worked__why">Check with the log form: 4.76 + log(0.150 / 0.200) = 4.76 − 0.125.</p>
+              <div class="worked__math">pH = −log(2.317 × 10<sup>−5</sup>) = <b>4.64</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 4.64: a little below p<i>K</i><sub>a</sub>, because there is more acid than conjugate base.</p></div>
+        </div>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 9">
+          <h3 class="worked__title">A buffer made by partial neutralization</h3>
+          <div class="worked__problem"><p>50.0 cm<sup>3</sup> of 0.200 mol dm<sup>−3</sup> ethanoic acid is mixed with 20.0 cm<sup>3</sup> of 0.200 mol dm<sup>−3</sup> sodium hydroxide. p<i>K</i><sub>a</sub> = 4.76. Calculate the pH of the mixture.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Amounts mixed">
+              <p class="worked__why">Work in moles first. Convert cm<sup>3</sup> to dm<sup>3</sup>.</p>
+              <div class="worked__math"><i>n</i>(CH<sub>3</sub>COOH) = 0.200 × 0.0500 = 0.0100 mol</div>
+              <div class="worked__math"><i>n</i>(OH<sup>−</sup>) = 0.200 × 0.0200 = 0.00400 mol</div>
+            </li>
+            <li data-title="React">
+              <p class="worked__why">OH<sup>−</sup> is the limiting reactant. It turns an equal amount of acid into ethanoate.</p>
+              <div class="worked__math"><span class="chem">CH3COOH + OH- -> CH3COO- + H2O</span></div>
+              <div class="worked__math">left: CH<sub>3</sub>COOH 0.00600 mol, CH<sub>3</sub>COO<sup>−</sup> 0.00400 mol</div>
+            </li>
+            <li data-title="Use the ratio">
+              <p class="worked__why">Both are in the same 70.0 cm<sup>3</sup>, so the volume cancels.</p>
+              <div class="worked__math">pH = 4.76 + log(0.00400 / 0.00600) = 4.76 − 0.176 = <b>4.58</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 4.58</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="8.949" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>A buffer contains 0.100 mol dm<sup>−3</sup> ammonia and 0.200 mol dm<sup>−3</sup> ammonium chloride. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Calculate its pH at 298 K.</p></div>
+          <ol class="tryit__hints">
+            <li>Either use pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>]), or convert to p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 9.25.</li>
+            <li>pH = 9.25 + log(0.100 / 0.200).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 14.00 − 4.75 = 9.25</div>
+            <div class="worked__math">pH = 9.25 + log(0.100 / 0.200) = 9.25 − 0.301 = <b>8.95</b></div>
+          </div>
+        </div>
+
+        <h3>Diluting a buffer</h3>
+        <p>Add water to a buffer and both [HA] and [A<sup>−</sup>] fall by the same factor. Their ratio stays the same, so the pH stays almost the same. Compare a strong acid: diluting it ten times raises the pH by a whole unit.</p>
+        <p>Dilution does change one thing. Each cm<sup>3</sup> now holds less HA and A<sup>−</sup>, so a smaller amount of added acid or alkali is enough to use one of them up. Try it in the buffer simulator: dilute, then add acid.</p>
+
+        <aside class="callout callout--mistake">
+          <p>In partial neutralization problems, the most common error is to use the amounts <em>before</em> the reaction. React first, then use the amounts that are left.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>The guide does not name the Henderson–Hasselbalch equation. You may use the log form above, but you can always work from the <i>K</i><sub>a</sub> expression, and it may not be in the data booklet. Calculations of buffer capacity and the chemistry of blood buffers are not required.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.17" data-count="4" data-title="Buffer pH: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>These questions connect this page to other topics. Here are short answers.</p>
+
+        <h3>Why are log scales useful for [H<sup>+</sup>], [OH<sup>−</sup>] and K<sub>a</sub>?</h3>
+        <p>These quantities span many powers of ten: [H<sup>+</sup>] runs from about 1 to 10<sup>−14</sup> mol dm<sup>−3</sup>, and <i>K</i><sub>a</sub> values from 10<sup>−2</sup> to 10<sup>−10</sup> and beyond. A log scale turns them into small, easy numbers, and makes ratios into differences: one unit of pH or p<i>K</i><sub>a</sub> is a factor of ten. Structure 1.3 uses log scales in the same way for successive ionization energies.</p>
+
+        <h3>How do the common polyatomic anions relate to the acids they come from?</h3>
+        <p>Many polyatomic anions (Structure 2.1) are conjugate bases: ethanoate from ethanoic acid, carbonate and hydrogencarbonate from carbonic acid, nitrate from nitric acid. The stronger the parent acid, the weaker and more stable the anion as a base. That is why nitrate does not affect the pH of a solution and carbonate makes it alkaline.</p>
+
+        <h3>How does equilibrium theory explain indicators and buffers?</h3>
+        <p>Both rely on Le Chatelier’s principle (Reactivity 2.3). An indicator’s equilibrium shifts as [H<sup>+</sup>] changes, which changes its colour. In a buffer, added H<sup>+</sup> or OH<sup>−</sup> shifts the HA ⇌ H<sup>+</sup> + A<sup>−</sup> equilibrium, and the large reservoir of both forms absorbs the change. <i>K</i><sub>a</sub> stays constant because the temperature does not change.</p>
+
+        <h3>How does a titration give the concentration and the K<sub>a</sub> of an unknown acid?</h3>
+        <p>The equivalence volume gives the amount of acid, by the stoichiometry from Reactivity 2.1, and so its concentration. The pH at half-equivalence gives p<i>K</i><sub>a</sub> directly. The initial pH and the concentration together give a second estimate of <i>K</i><sub>a</sub>. A pH probe and data logger (Tool 2) record the whole curve.</p>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. Every question here is Additional HL. Give pH to 2 decimal places. The p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub> values you need are given in each question.</p>
+        <div data-s1-quiz data-topic="r3-1h" data-tier="foundation" data-count="6" data-title="3.1 HL Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-1h" data-tier="exam" data-count="8" data-title="3.1 HL Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-1h" data-tier="challenge" data-count="5" data-title="3.1 HL Challenge"></div>
+        <p>For Brønsted–Lowry acids and bases, pH and the strong acid–strong base pH curve, go back to <a href="r3-1.html">3.1 Proton transfer reactions</a>.</p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-r3-1h.js"></script>
+<script src="../assets/js/widgets-r3-1h.js"></script>
+</body>
+</html>

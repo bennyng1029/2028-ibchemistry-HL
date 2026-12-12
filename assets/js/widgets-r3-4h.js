@@ -571,7 +571,8 @@
 
   S1.widgets.register('r3-4h.arrows', function (w) {
     var TASKS = arrowTasks(), ti = 0, k = 0, phase = 'start', chosen = null, done = false;
-    var sel = w.select({ label: t('Reaction'), options: TASKS.map(function (x, i) { return { value: String(i), label: x.name }; }), value: '0', onChange: function (v) { ti = Number(v); reset(); } });
+    TASKS.forEach(function (x, i) { if (x.id === w.options.start) ti = i; });
+    var sel = w.select({ label: t('Reaction'), options: TASKS.map(function (x, i) { return { value: String(i), label: x.name }; }), value: String(ti), onChange: function (v) { ti = Number(v); reset(); } });
     w.button(t('Try again'), function () { reset(); });
     w.button(t('Next reaction'), function () { ti = (ti + 1) % TASKS.length; sel.set(String(ti)); reset(); }, { primary: true });
     var setTask = w.readoutItem(t('Task'), { text: true }), setDo = w.readoutItem(t('Now choose'), { text: true });

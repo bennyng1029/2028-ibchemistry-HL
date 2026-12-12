@@ -33,6 +33,8 @@
   }
   function supNum(n) { return String(n).replace('-', '⁻').replace(/\d/g, function (c) { return SUPS[+c]; }); }
   function F(x, n) { return chem.fmt(x, n || 3); }
+  /** A ratio from 3 s.f. data, shown to at most 2 decimal places without trailing zeros: 2.0004 → '2', 2.25 → '2.25'. */
+  function nice(x) { return String(Math.round(x * 100) / 100); }
   function sci(x, n) { return chem.sci(x, n || 3); }
   /** Segmented button group in a parent. items: [{value, label}] → {el, value, set(v)}. */
   function seg(parent, label, items, value, onChange) {
@@ -292,7 +294,8 @@
       ctx.stroke();
       // labels
       ctx.font = '12px ' + f.body; ctx.fillStyle = ink;
-      ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'; ctx.fillText(t('reactants'), X(0) + 3, Y(lv[0]) - 4);
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText(t('reactants'), X(0) + 3, Y(lv[0]) + 4);
+      ctx.textBaseline = 'bottom';
       ctx.textAlign = 'right'; ctx.fillText(t('products'), X(XU) - 2, Y(lv[n]) - 4);
       var narrow = box.w / XU < 34;
       for (i = 0; i < n; i++) {
@@ -309,15 +312,16 @@
           ctx.font = '12px ' + f.body;
         }
       }
-      // Ea of the slow step: from the level the step starts at to its transition state
-      var sx = X(1.5 + 2 * slow) - 16, y0 = Y(lv[slow]), y1 = Y(peaks[slow]);
+      // Ea of the slow step: from the level the step starts at up to its transition state, drawn under the peak
+      var sx = X(1.5 + 2 * slow), y0 = Y(lv[slow]), y1 = Y(peaks[slow]);
       ctx.setLineDash([4, 3]); ctx.strokeStyle = ink3; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(X(0.5 + 2 * slow) - 4, y0 + 0.5); ctx.lineTo(sx + 6, y0 + 0.5); ctx.stroke(); ctx.setLineDash([]);
       ctx.strokeStyle = ink; ctx.fillStyle = ink; ctx.lineWidth = 1.5;
-      ctx.beginPath(); ctx.moveTo(sx, y0 - 2); ctx.lineTo(sx, y1 + 6); ctx.stroke(); arrowHead(ctx, sx, y1 + 1, -1, 7); arrowHead(ctx, sx, y0 - 1, 1, 7);
-      ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.font = '12px ' + f.body;
-      ctx.fillText(t('Ea'), sx - 5, (y0 + y1) / 2);
-      ctx.fillText(t('(slow step)'), sx - 5, (y0 + y1) / 2 + 14);
+      ctx.beginPath(); ctx.moveTo(sx, y0 - 2); ctx.lineTo(sx, y1 + 8); ctx.stroke(); arrowHead(ctx, sx, y1 + 3, -1, 7); arrowHead(ctx, sx, y0 - 1, 1, 7);
+      ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '12px ' + f.body;
+      var ym = y0 + (y1 - y0) * 0.35;
+      ctx.fillText(t('Ea'), sx + 5, ym);
+      if (box.w / XU > 58) ctx.fillText(t('(slow step)'), sx + 5, ym + 14);
       // ΔH at the right edge
       var hx = X(XU) + 30, r0 = Y(lv[0]), r1 = Y(lv[n]);
       ctx.setLineDash([4, 3]); ctx.strokeStyle = line; ctx.lineWidth = 1;
@@ -424,7 +428,7 @@
       var r1 = rows[p[0]], r2 = rows[p[1]];
       var cf = which === 'A' ? r2.a / r1.a : r2.b / r1.b, rf = r2.rate / r1.rate;
       return t('Experiments {i} and {j}: [{x}] × {cf}, rate × {rf}. {rf} = {cf}<sup>{o}</sup>, so the order with respect to {x} is {o}.',
-        { i: p[0] + 1, j: p[1] + 1, x: which, cf: F(cf, 3), rf: F(rf, 3), o: order });
+        { i: p[0] + 1, j: p[1] + 1, x: which, cf: nice(cf), rf: nice(rf), o: order });
     }
     function check() {
       var lines = [], good = 0;
@@ -462,7 +466,7 @@
       work.hidden = false;
       work.innerHTML = '<div class="worked__math">' + pairLine('A', rx.m) + '</div><div class="worked__math">' + pairLine('B', rx.n) + '</div>' +
         '<div class="worked__math">' + rateEqHtml([['A', rx.m], ['B', rx.n]]) + ' &nbsp; ' + t('(overall order {o})', { o: ov }) + '</div>' +
-        '<div class="worked__math"><i>k</i> = ' + (denom ? sci(r.rate, 3) + ' ÷ ' + denom : sci(r.rate, 3)) + ' = <b>' + sci(kCalc, 3) + ' ' + kUnitHtml(ov) + '</b></div>' +
+        '<div class="worked__math"><i>k</i> = ' + (denom ? sci(r.rate, 3) + ' ÷ ' + (rx.m && rx.n ? '(' + denom + ')' : denom) : sci(r.rate, 3)) + ' = <b>' + sci(kCalc, 3) + ' ' + kUnitHtml(ov) + '</b></div>' +
         '<p class="r22h-note">' + t('Any experiment gives the same k (within rounding). The units come from rate ÷ concentration<sup>{o}</sup>.', { o: ov }) + '</p>';
       msg(fb, '', '');
     }
@@ -570,7 +574,13 @@
         ctx.fillText(t('tangent: gradient = −rate'), b1.x + b1.w - 2, b1.y + 2);
       } else {
         ctx.textAlign = 'right'; ctx.textBaseline = 'top';
-        [0, 1, 2].forEach(function (o, i) { ctx.fillStyle = cols[o]; ctx.fillText(o === 0 ? t('zero order') : o === 1 ? t('first order') : t('second order'), b1.x + b1.w - 2, b1.y + 2 + i * 15); });
+        [0, 1, 2].forEach(function (o, i) {
+          var ly = b1.y + 2 + i * 15, lab = o === 0 ? t('zero order') : o === 1 ? t('first order') : t('second order');
+          var lw = ctx.measureText(lab).width, x1 = b1.x + b1.w - 2 - lw - 6;
+          ctx.fillStyle = cols[o]; ctx.fillText(lab, b1.x + b1.w - 2, ly);
+          ctx.strokeStyle = cols[o]; ctx.lineWidth = 2.5; ctx.setLineDash(dashes[o]);
+          ctx.beginPath(); ctx.moveTo(x1 - 24, ly + 7); ctx.lineTo(x1, ly + 7); ctx.stroke(); ctx.setLineDash([]);
+        });
       }
     });
     update();
@@ -617,7 +627,7 @@
     function update() {
       var d = data(), L = fit(d);
       var EaFit = -L.m * R / 1000;
-      setG(F(L.m, 3).replace('-', MINUS) + ' K');
+      setG((L.m < 0 ? MINUS : '') + F(Math.abs(L.m), 3) + ' K');
       setEa(F(EaFit, 3) + ' kJ mol<sup>−1</sup> ' + t('(used: {v})', { v: ea.value }));
       setI(chem.fixed(L.c, 2));
       setA(sci(Math.exp(L.c), 2) + ' s<sup>−1</sup>');
@@ -633,7 +643,7 @@
             { type: 'line', color: '--ink-2', width: 1.5, data: [[x0, L.m * x0 / 1000 + L.c], [x1, L.m * x1 / 1000 + L.c]] },
             { type: 'scatter', color: '--accent', data: d.map(function (p) { return [p.x * 1000, p.y]; }) }
           ],
-          annotations: [{ x: 3.3, y: L.m * 3.3 / 1000 + L.c, text: 'gradient = −Ea / R', dy: -22 }] };
+          annotations: [{ x: 3.36, y: L.m * 3.36 / 1000 + L.c, text: 'gradient = −Ea / R', dy: -30 }] };
       } else {
         var kmax = Math.max.apply(null, d.map(function (p) { return p.k; }));
         var curve = [];

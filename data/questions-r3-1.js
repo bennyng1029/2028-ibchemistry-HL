@@ -1,6 +1,6 @@
 /* ==========================================================================
    Question bank: Reactivity 3.1 — Proton transfer reactions (SL and HL core, 3.1.1–3.1.8)
-   46 original questions, all level 'sl'. Additional HL questions are in questions-r3-1h.js.
+   49 original questions (20 foundation, 21 exam, 8 challenge), all level 'sl'. Additional HL questions are in questions-r3-1h.js.
    Schema and rules: docs/AUTHORING.md. Blueprint: docs/research/exam-style-reactivity3.md.
    Data: Kw = 1.00 × 10^-14 at 298 K (data booklet, S1.chem.constants.Kw).
    pH answers are modelled to 2 d.p. with an absolute tolerance of 0.02.
@@ -773,7 +773,7 @@
         3: 'Lower concentration of H<sup>+</sup> gives a <em>higher</em> pH, not lower.'
       },
       hints: ['Starting pH: −log<sub>10</sub>(0.0100) compared with −log<sub>10</sub>(0.100).', 'The final pH is also closer to 7, because the base is more dilute. What does that do to the vertical section?'],
-      solution: P('Titration 2 starts at pH 2.00 instead of 1.00. The equivalence volume is still 25.00 ' + U('cm3') + ' (the ratio of concentrations is the same), and the equivalence point is still pH 7.00. The curve levels off at about pH 12 instead of 13, so the steep section is <strong>shorter</strong>.')
+      solution: P('Titration 2 starts at pH 2.00 instead of 1.00. The equivalence volume is still 25.00 ' + U('cm3') + ' (the ratio of concentrations is the same), and the equivalence point is still pH 7.00. After the equivalence point it levels off about 1 pH unit lower too, because the base is more dilute. So the steep section is <strong>shorter</strong> at both ends.')
     }
   ]);
 })();

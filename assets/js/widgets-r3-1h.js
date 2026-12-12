@@ -133,7 +133,7 @@
       next.disabled = shown >= steps.length;
     }
     function restart() { build(); shown = Math.min(shown, steps.length) || 1; render(); }
-    syncMode(); build(); shown = steps.length; render();
+    syncMode(); build(); shown = 1; render();
   });
 
   /* =======================================================================
@@ -219,7 +219,7 @@
             : a <= 0.10 ? t('Suitable: its range lies in the steep section.')
             : a <= 0.20 ? t('Usable, but not the best choice: its range is at the edge of the steep section.')
             : t('Unsuitable: its range is outside the steep section.');
-          setInd(t('{name}: end point (pH {k}) at {v} cm³, {e} cm³ from equivalence. {verdict}', { name: d.name, k: d.pKa.toFixed(1), v: vEnd.toFixed(2), e: (err >= 0 ? '+' : MINUS) + a.toFixed(2), verdict: verdict }));
+          setInd(t('{name}: end point (pH {k}) at {v} cm³, {e} cm³ from equivalence. {verdict}', { name: d.name, k: d.pKa.toFixed(1), v: vEnd.toFixed(2), e: (a < 0.005 ? '' : err > 0 ? '+' : MINUS) + a.toFixed(2), verdict: verdict }));
         }
       }
       info.ind = d;
@@ -300,6 +300,7 @@
     var ind = w.select({ label: t('Indicator'), value: 'mo', onChange: update, options: IND.map(function (d) { return { value: d.id, label: d.name }; }) });
     var ph = w.slider({ label: t('pH of the solution'), min: 0, max: 14, step: 0.1, value: 3.7, onInput: update });
     var svg = w.svg('0 0 360 150', { label: t('Bar showing the fractions of the indicator present as HIn (acid form) and In− (base form) at the chosen pH') });
+    svg.classList.add('r31h-ind');
     var setRatio = w.readoutItem(t('[In⁻] : [HIn]')), setFrac = w.readoutItem(t('Base form In⁻')), setCol = w.readoutItem(t('Colour seen'), { text: true });
     var NS = 'http://www.w3.org/2000/svg';
     function sv(tag, a, text) { var n = document.createElementNS(NS, tag); for (var k in a) n.setAttribute(k, a[k]); if (text != null) n.textContent = text; return n; }

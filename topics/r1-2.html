@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reactivity 1.2 Energy cycles in reactions | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 1.2: bond enthalpies and Hess’s law, and at HL standard enthalpies of formation and combustion and Born–Haber cycles, with worked calculations and interactive energy cycles.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 1.2. Tokens only. */
+.eq__formula.r12-wrap { white-space: normal; }
+.r12-eq { margin: 0.35rem 0 0.6rem; max-width: none; font-size: 1.02rem; overflow-wrap: anywhere; }
+.r12-eq--given { margin-bottom: 0.4rem; }
+.r12-label { margin: 0.6rem 0 0; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em; color: var(--ink-2); max-width: none; }
+.r12-note { margin: 0.6rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+.r12-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 1.25rem; }
+.r12-two .table-scroll { margin: 0.5rem 0 0.25rem; }
+.r12-table { font-size: 0.92rem; }
+.r12-svg { max-width: 34rem; display: block; margin: 0.5rem auto 0; }
+.r12-svg--bh { max-width: 36rem; }
+.r12-svg text { font-family: var(--font-body); fill: var(--ink); }
+.r12-svg .r12-svg__label { font-size: 11.5px; }
+.r12-svg .r12-svg__small { font-size: 10.5px; fill: var(--ink-2); }
+.r12-svg .r12-svg__val { font-family: var(--font-mono); font-size: 11px; fill: var(--ink-2); }
+.r12-svg .r12-svg__num { font-family: var(--font-mono); font-size: 10.5px; font-weight: 600; }
+.r12-svg .r12-svg__strong { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--accent-ink); }
+.r12-target { padding: 0.25rem 0 0.5rem; border-bottom: 2px solid var(--ink); }
+.r12-row { padding: 0.5rem 0 0.6rem; border-bottom: 1px solid var(--line); }
+.r12-row.is-off .r12-eq--given { color: var(--ink-3); }
+.r12-row__ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.r12-row__ctrl .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.r12-mult-label { font-size: 0.88rem; color: var(--ink-2); }
+.r12-mult { width: auto; min-width: 9rem; }
+.r12-sum { padding-top: 0.4rem; }
+.r12-status { margin: 0.6rem 0 0; padding: 0.45rem 0.7rem; border-left: 4px solid var(--line-strong); background: var(--surface-2); max-width: none; font-size: 0.95rem; }
+.r12-status:empty { display: none; }
+.r12-status.is-ok { border-left-color: var(--ok); background: var(--ok-soft); }
+.r12-status.is-warn { border-left-color: var(--amber-line); background: var(--amber-soft); }
+.r12-status.is-bad { border-left-color: var(--bad); background: var(--bad-soft); }
+.r12-work { margin-top: 0.5rem; }
+.r12-dim th, .r12-dim td { color: var(--ink-3); }
+.r12-legend td .chem { font-size: 0.9rem; }
+.r12-answer { margin: 0 0 0.5rem; }
+.r12-answer__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.25rem; }
+.r12-answer__row .input { width: 9rem; font-family: var(--font-mono); }
+.r12-fig { max-width: 30rem; margin: 1rem 0; }
+.r12-fig svg { width: 100%; height: auto; display: block; }
+.r12-fig text { font-family: var(--font-body); font-size: 12px; fill: var(--ink); }
+.r12-fig .r12-fig__mono { font-family: var(--font-mono); font-size: 11.5px; fill: var(--ink-2); }
+.r12-fig figcaption { font-size: 0.92rem; color: var(--ink-2); margin-top: 0.4rem; }
+</style>
+</head>
+<body data-page="r1-2">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r1-2"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 1.2</p>
+      <h1>Energy cycles in reactions</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How does application of the law of conservation of energy help us to predict energy changes during reactions?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>Energy cannot be created or destroyed. This whole topic uses that one law to work out enthalpy changes you cannot measure directly. Bond enthalpies and Hess’s law with given equations are SL and HL core. Formation and combustion data and Born–Haber cycles are Additional HL. Tick each item when you can do it without notes.</p>
+        <ul class="checklist" data-s1-checklist="r1-2">
+          <li data-id="break-make" data-level="sl">Explain that bond breaking absorbs energy and bond forming releases energy, and use this to say why a reaction is exothermic or endothermic.</li>
+          <li data-id="bond-calc" data-level="sl">Calculate Δ<i>H</i> of a reaction from average bond enthalpies, counting every bond broken and formed.</li>
+          <li data-id="bond-average" data-level="sl">Explain why bond enthalpy values are averages, and why a Δ<i>H</i> found from them can differ from a measured value.</li>
+          <li data-id="hess-state" data-level="sl">State Hess’s law and link it to the conservation of energy.</li>
+          <li data-id="hess-equations" data-level="sl">Reverse, multiply and add given thermochemical equations to find an unknown Δ<i>H</i>.</li>
+          <li data-id="f-c-equations" data-level="ahl">Define the standard enthalpies of formation and combustion, and write their equations with state symbols.</li>
+          <li data-id="f-data" data-level="ahl">Calculate Δ<i>H</i><sup>⦵</sup> of a reaction from enthalpies of formation.</li>
+          <li data-id="c-data" data-level="ahl">Calculate Δ<i>H</i><sup>⦵</sup> of a reaction from enthalpies of combustion.</li>
+          <li data-id="bh-interpret" data-level="ahl">Name each step of a Born–Haber cycle and read its sign and value from a diagram.</li>
+          <li data-id="bh-determine" data-level="ahl">Determine a lattice enthalpy, an enthalpy of formation or another missing value from a Born–Haber cycle for univalent and divalent ions.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ 1.2.1 -->
+      <section class="topic-section" id="bonds" data-toc="Bond enthalpies">
+        <span class="section-code">Reactivity 1.2.1</span>
+        <h2>Bond breaking absorbs energy, bond forming releases it</h2>
+        <p>Two bonded atoms attract each other. To pull them apart you have to put energy in, so <strong>breaking a bond is always endothermic</strong>. When the bond forms again, the same energy comes out, so <strong>forming a bond is always exothermic</strong>.</p>
+        <p>A chemical reaction does both. The bonds in the reactants break, and the bonds in the products form. Whether the whole reaction is exothermic depends on which is bigger.</p>
+        <ul>
+          <li>More energy released forming bonds than absorbed breaking them: <b>exothermic</b>, Δ<i>H</i> negative.</li>
+          <li>More energy absorbed breaking bonds than released forming them: <b>endothermic</b>, Δ<i>H</i> positive.</li>
+        </ul>
+
+        <aside class="callout callout--mistake">
+          <p>“Burning fuel releases energy, so breaking the bonds in the fuel releases energy.” No. Breaking bonds always takes energy in. The energy from a fuel comes from forming the strong C=O and O–H bonds in the products.</p>
+        </aside>
+
+        <h3>Average bond enthalpy</h3>
+        <p>The <dfn data-def="The energy needed to break one mole of a given bond in gaseous molecules, averaged over a range of similar compounds.">average bond enthalpy</dfn> is the energy needed to break one mole of a given bond in gaseous molecules, averaged over many compounds. A C–H bond in methane is not quite the same as a C–H bond in ethanol, so the table gives one average value for all of them.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Average bond enthalpies used on this page (kJ mol<sup>−1</sup>)</caption>
+            <thead><tr><th scope="col">Bond</th><th scope="col" class="num">kJ mol<sup>−1</sup></th><th scope="col">Bond</th><th scope="col" class="num">kJ mol<sup>−1</sup></th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-i18n="off">H–H</th><td class="num">436</td><th scope="row" data-i18n="off">C=O</th><td class="num">804</td></tr>
+              <tr><th scope="row" data-i18n="off">C–H</th><td class="num">414</td><th scope="row" data-i18n="off">O–H</th><td class="num">463</td></tr>
+              <tr><th scope="row" data-i18n="off">C–C</th><td class="num">346</td><th scope="row" data-i18n="off">O=O</th><td class="num">498</td></tr>
+              <tr><th scope="row" data-i18n="off">C=C</th><td class="num">614</td><th scope="row" data-i18n="off">O–O</th><td class="num">144</td></tr>
+              <tr><th scope="row" data-i18n="off">C–O</th><td class="num">358</td><th scope="row" data-i18n="off">N–N</th><td class="num">158</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--booklet">
+          <p>Average bond enthalpies are in the data booklet. Use the booklet values, not older tables (for example C–H 412 or O=O 496): the final answer must match the booklet. Values for bonds such as Cl–Cl or N≡N are given in this page’s questions as data.</p>
+        </aside>
+
+        <div class="eq">
+          <div class="eq__formula r12-wrap">Δ<i>H</i> = Σ(bonds broken) − Σ(bonds formed)</div>
+          <dl class="eq__legend">
+            <div><dt>Δ<i>H</i></dt><dd>enthalpy change of the reaction as written <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>Σ(bonds broken)</dt><dd>total of the bond enthalpies of all bonds in the reactants <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>Σ(bonds formed)</dt><dd>total of the bond enthalpies of all bonds in the products <span class="unit">kJ mol-1</span></dd></div>
+          </dl>
+        </div>
+        <p>This relationship is not in the data booklet, so learn it. It reads “energy in minus energy out”. Every species must be a gas for it to apply.</p>
+
+        <figure data-s1-widget="r1-2.bonds" data-title="Bond-enthalpy calculator">
+          <p class="widget__fallback">For CH₄ + 2O₂ → CO₂ + 2H₂O (all gases): bonds broken 4(414) + 2(498) = 2652 kJ mol⁻¹; bonds formed 2(804) + 4(463) = 3460 kJ mol⁻¹; ΔH = 2652 − 3460 = −808 kJ mol⁻¹.</p>
+          <figcaption>Choose a reaction to see every bond broken and formed, and the energy-level diagram: up to separated atoms, then down to the products. Switch to “Only bonds that change” to see that bonds on both sides cancel.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Combustion of propane from bond enthalpies</h3>
+          <div class="worked__problem">
+            <p>Use average bond enthalpies to calculate the enthalpy change for <span class="chem">C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(g)</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Draw every structure">
+              <p class="worked__why">You cannot count bonds you cannot see. Propane is CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>3</sub>.</p>
+              <div class="worked__math">C<sub>3</sub>H<sub>8</sub>: 2 C–C, 8 C–H &nbsp; O<sub>2</sub>: 1 O=O &nbsp; CO<sub>2</sub>: 2 C=O &nbsp; H<sub>2</sub>O: 2 O–H</div>
+            </li>
+            <li data-title="Total the bonds broken">
+              <p class="worked__why">Multiply by the coefficients: 5 molecules of O<sub>2</sub> means 5 O=O bonds.</p>
+              <div class="worked__math">broken = 2(346) + 8(414) + 5(498) = 692 + 3312 + 2490 = +6494 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Total the bonds formed">
+              <p class="worked__why">3CO<sub>2</sub> has 6 C=O bonds; 4H<sub>2</sub>O has 8 O–H bonds.</p>
+              <div class="worked__math">formed = 6(804) + 8(463) = 4824 + 3704 = 8528 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Subtract, and give the sign">
+              <p class="worked__why">Energy in minus energy out. The answer is negative, so the reaction is exothermic, as a combustion must be.</p>
+              <div class="worked__math">Δ<i>H</i> = 6494 − 8528 = <b>−2034 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i> = −2034 kJ mol<sup>−1</sup></p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-1263" data-tolerance="0.5" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Use average bond enthalpies to calculate Δ<i>H</i> for the combustion of gaseous ethanol: <span class="chem">C2H5OH(g) + 3O2(g) -> 2CO2(g) + 3H2O(g)</span>. Ethanol is CH<sub>3</sub>–CH<sub>2</sub>–O–H.</p></div>
+          <ol class="tryit__hints">
+            <li>Ethanol has 1 C–C, 5 C–H, 1 C–O and 1 O–H bond. Do not forget the three O=O.</li>
+            <li>Broken = 346 + 5(414) + 358 + 463 + 3(498). Formed = 4(804) + 6(463).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">broken = 346 + 2070 + 358 + 463 + 1494 = 4731 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">formed = 3216 + 2778 = 5994 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>H</i> = 4731 − 5994 = −1263 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <h3>Why bond-enthalpy answers are only estimates</h3>
+        <p>An accurate measured value for burning liquid ethanol to liquid water is about −1368 kJ mol<sup>−1</sup>, but bond enthalpies give −1263 kJ mol<sup>−1</sup>. There are two reasons, and you need both.</p>
+        <ol>
+          <li><b>They are averages.</b> The real strength of a bond depends a little on the rest of the molecule, so the average is never exactly right for one particular compound.</li>
+          <li><b>They apply to gases.</b> Under standard conditions ethanol and water are liquids. When water vapour condenses, extra energy is released, and a bond-enthalpy calculation leaves it out.</li>
+        </ol>
+        <aside class="callout callout--exam">
+          <p>Markschemes give one mark for each step: Σ(bonds broken), Σ(bonds formed), then Δ<i>H</i> with its sign. Show both totals, so a slip in one still lets the others score. When asked why the value differs from experiment, write “average values” and “bond enthalpies refer to the gaseous state”. “Heat loss” does not score: no experiment was done.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You do not need to learn any bond enthalpy values; they are in the data booklet. You also do not need the difference between a bond dissociation enthalpy for one particular molecule and an average bond enthalpy, beyond knowing that the booklet values are averages.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-2" data-syllabus="Reactivity 1.2.1" data-count="5" data-title="Bond enthalpies: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.2.2 -->
+      <section class="topic-section" id="hess" data-toc="Hess’s law">
+        <span class="section-code">Reactivity 1.2.2</span>
+        <h2>Hess’s law: the route does not matter</h2>
+        <p><dfn data-def="The enthalpy change for a reaction is independent of the pathway between the initial and final states.">Hess’s law</dfn>: the enthalpy change for a reaction is independent of the pathway between the initial and final states.</p>
+        <p>It has to be true. If one route from A to B gave out more energy than another, you could go from A to B by the first route and back by the second, and end up where you started with energy to spare. That would create energy, and energy is conserved.</p>
+        <aside class="callout callout--key">
+          <p>Hess’s law lets you find an enthalpy change that is hard or impossible to measure, from other enthalpy changes that you can measure. You build a cycle: two routes between the same start and finish must have the same total Δ<i>H</i>.</p>
+        </aside>
+
+        <figure class="r12-fig">
+          <svg viewBox="0 0 360 200" role="img" aria-label="Hess cycle. Carbon and oxygen at top left, carbon monoxide and half an oxygen at top right, carbon dioxide at the bottom. Direct arrow along the top: delta H wanted. Arrow from top left down to carbon dioxide: minus 394. Arrow from top right down to carbon dioxide: minus 283.">
+            <rect x="6" y="12" width="130" height="36" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="71" y="35" text-anchor="middle" data-i18n="off">C(s) + O₂(g)</text>
+            <rect x="224" y="12" width="130" height="36" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="289" y="35" text-anchor="middle" data-i18n="off">CO(g) + ½O₂(g)</text>
+            <rect x="120" y="150" width="120" height="36" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="180" y="173" text-anchor="middle" data-i18n="off">CO₂(g)</text>
+            <line x1="136" y1="30" x2="216" y2="30" stroke="var(--accent)" stroke-width="2.5"/>
+            <path d="M224 30 l-9 -5 v10 z" fill="var(--accent)"/>
+            <text x="180" y="22" text-anchor="middle" class="r12-fig__mono">ΔH = ?</text>
+            <line x1="71" y1="48" x2="136" y2="144" stroke="var(--ink)" stroke-width="2"/>
+            <path d="M140 150 l-9.5 -3.5 l7.5 -5.5 z" fill="var(--ink)"/>
+            <text x="92" y="108" text-anchor="end" class="r12-fig__mono">−394</text>
+            <line x1="289" y1="48" x2="224" y2="144" stroke="var(--ink)" stroke-width="2"/>
+            <path d="M220 150 l2 -9.5 l7.5 5.5 z" fill="var(--ink)"/>
+            <text x="268" y="108" class="r12-fig__mono">−283</text>
+          </svg>
+          <figcaption>Two routes from carbon and oxygen to carbon dioxide. Direct: −394 kJ mol<sup>−1</sup>. Indirect: through carbon monoxide. So Δ<i>H</i> + (−283) = −394.</figcaption>
+        </figure>
+
+        <h3>Three rules for combining equations</h3>
+        <p>A Δ<i>H</i> value belongs to its equation exactly as written. So when you change the equation, change Δ<i>H</i> in the same way.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>What happens to Δ<i>H</i></caption>
+            <thead><tr><th scope="col">You do this to the equation</th><th scope="col">Do this to Δ<i>H</i></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Reverse it (swap sides)</th><td>Change the sign</td></tr>
+              <tr><th scope="row">Multiply it by a number (for example 2 or ½)</th><td>Multiply by the same number</td></tr>
+              <tr><th scope="row">Add it to another equation</th><td>Add the two Δ<i>H</i> values</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The method: write the target equation; reverse any given equation that has a target substance on the wrong side; multiply so that the amounts match; add, cancel anything that appears on both sides, and check you have the target.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The enthalpy change for making carbon monoxide</h3>
+          <div class="worked__problem">
+            <p>Carbon always burns partly to CO<sub>2</sub>, so Δ<i>H</i> for <span class="chem">C(s) + ½O2(g) -> CO(g)</span> cannot be measured directly. Find it from:</p>
+            <p><span class="chem">C(s) + O2(g) -> CO2(g)</span> &nbsp; Δ<i>H</i><sub>1</sub> = −394 kJ mol<sup>−1</sup></p>
+            <p><span class="chem">CO(g) + ½O2(g) -> CO2(g)</span> &nbsp; Δ<i>H</i><sub>2</sub> = −283 kJ mol<sup>−1</sup></p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Check which side each target substance is on">
+              <p class="worked__why">C is a reactant in the target and in equation 1, so keep equation 1. CO is a product in the target but a reactant in equation 2, so reverse equation 2.</p>
+              <div class="worked__math">reverse 2: CO<sub>2</sub>(g) → CO(g) + ½O<sub>2</sub>(g) &nbsp; Δ<i>H</i> = +283 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Add and cancel">
+              <p class="worked__why">CO<sub>2</sub> appears on both sides and cancels. O<sub>2</sub> on the left minus ½O<sub>2</sub> on the right leaves ½O<sub>2</sub> on the left.</p>
+              <div class="worked__math">C(s) + O<sub>2</sub>(g) + CO<sub>2</sub>(g) → CO<sub>2</sub>(g) + CO(g) + ½O<sub>2</sub>(g)</div>
+              <div class="worked__math">C(s) + ½O<sub>2</sub>(g) → CO(g) &nbsp; (the target)</div>
+            </li>
+            <li data-title="Add the ΔH values">
+              <p class="worked__why">The same operations apply to Δ<i>H</i>.</p>
+              <div class="worked__math">Δ<i>H</i> = −394 + 283 = <b>−111 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i> = −111 kJ mol<sup>−1</sup></p></div>
+        </div>
+
+        <figure data-s1-widget="r1-2.hess" data-title="Hess’s law builder">
+          <p class="widget__fallback">Reverse an equation: change the sign of ΔH. Multiply it: multiply ΔH. Add equations: add their ΔH values. For example C(s) + O₂ → CO₂ (−394) plus the reverse of CO + ½O₂ → CO₂ (+283) gives C(s) + ½O₂ → CO, ΔH = −111 kJ mol⁻¹.</p>
+          <figcaption>Pick a problem. For each given equation, choose whether to reverse it and what to multiply it by. The widget adds your equations, cancels what appears on both sides and tells you when the result is the target.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="-396" data-tolerance="0.5" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Use <span class="chem">S(s) + O2(g) -> SO2(g)</span>, Δ<i>H</i> = −297 kJ mol<sup>−1</sup>, and <span class="chem">2SO2(g) + O2(g) -> 2SO3(g)</span>, Δ<i>H</i> = −198 kJ mol<sup>−1</sup>, to find Δ<i>H</i> for <span class="chem">S(s) + 3/2O2(g) -> SO3(g)</span>.</p></div>
+          <ol class="tryit__hints">
+            <li>The target makes one SO<sub>3</sub>, but the second equation makes two. What do you multiply it by?</li>
+            <li>Keep the first equation; halve the second. Δ<i>H</i> = −297 + ½(−198).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">½ × second: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>H</i> = −297 + (−99) = −396 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <h3>Hess’s law in the laboratory</h3>
+        <p>Some reactions cannot be done in a calorimeter. The reaction of anhydrous copper(II) sulfate with water to form the blue hydrated solid is an example: you cannot add exactly five water molecules to each formula unit. But you can dissolve each solid in water separately and measure both temperature changes (Reactivity 1.1). Both routes end in the same solution, so the difference between the two enthalpy changes is the one you want.</p>
+
+        <aside class="callout callout--mistake">
+          <p>The two slips that cost the most marks: reversing an equation but keeping the sign of Δ<i>H</i>, and multiplying an equation by 2 but not its Δ<i>H</i>. Write the new Δ<i>H</i> next to every equation you change, before you add anything.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Show each manipulated equation with its new Δ<i>H</i>. Markschemes usually give one mark for the correct manipulation (right signs and multiples) and one for the answer with its sign and unit.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>At SL the Hess’s law skill is combining given equations, as here. Calculating Δ<i>H</i> from tables of enthalpies of formation or combustion with the booklet formulas is Additional HL (below).</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-2" data-syllabus="Reactivity 1.2.2" data-count="5" data-title="Hess’s law: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.2.3 -->
+      <section class="topic-section" id="formation-combustion" data-level="ahl" data-toc="Formation and combustion">
+        <span class="section-code">Reactivity 1.2.3</span>
+        <h2>Standard enthalpies of formation and combustion</h2>
+        <p>Instead of listing an enthalpy change for every possible reaction, chemists list two kinds of enthalpy change for each substance. Any other reaction can then be built from these with Hess’s law.</p>
+        <p>“Standard” (the symbol <sup>⦵</sup>) means standard conditions, 100 kPa and 298 K, with every substance in its <dfn data-def="The pure form of a substance that is most stable at 100 kPa and 298 K, for example O2(g), C(s, graphite), H2O(l).">standard state</dfn>: its most stable form under those conditions.</p>
+
+        <h3>Formation</h3>
+        <p>The <dfn data-def="The enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.">standard enthalpy of formation</dfn>, Δ<i>H</i><sub>f</sub><sup>⦵</sup>, is the enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">2C(s) + 3H2(g) + ½O2(g) -> C2H5OH(l)</span></div>
+          <dl class="eq__legend">
+            <div><dt>C(s)</dt><dd>carbon in its standard state, graphite</dd></div>
+            <div><dt>H<sub>2</sub>(g), O<sub>2</sub>(g)</dt><dd>diatomic gases, not atoms</dd></div>
+            <div><dt>C<sub>2</sub>H<sub>5</sub>OH(l)</dt><dd>exactly one mole of product, so fractions such as ½O<sub>2</sub> are fine</dd></div>
+          </dl>
+        </div>
+        <aside class="callout callout--key">
+          <p>The enthalpy of formation of an element in its standard state is zero: forming O<sub>2</sub>(g) from O<sub>2</sub>(g) is no change at all. This is why O<sub>2</sub> drops out of formation calculations. It is not zero for an element in another form, such as O<sub>3</sub>(g) or O(g).</p>
+        </aside>
+
+        <h3>Combustion</h3>
+        <p>The <dfn data-def="The enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions.">standard enthalpy of combustion</dfn>, Δ<i>H</i><sub>c</sub><sup>⦵</sup>, is the enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions. It is always negative.</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)</span></div>
+          <dl class="eq__legend">
+            <div><dt>CH<sub>3</sub>OH(l)</dt><dd>one mole of the substance burned</dd></div>
+            <div><dt>CO<sub>2</sub>(g)</dt><dd>complete combustion: carbon ends as CO<sub>2</sub>, not CO or C</dd></div>
+            <div><dt>H<sub>2</sub>O(l)</dt><dd>water is a liquid at 298 K</dd></div>
+          </dl>
+        </div>
+        <p>Some equations do two jobs. <span class="chem">H2(g) + ½O2(g) -> H2O(l)</span> is both the combustion of hydrogen and the formation of water, so the two values are equal. The same is true for graphite and carbon dioxide.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Four ways to lose the mark for a formation or combustion equation: making 2 mol instead of 1; writing H<sub>2</sub>O(g) instead of H<sub>2</sub>O(l); starting from atoms such as O(g) instead of O<sub>2</sub>(g); and, for combustion, making CO instead of CO<sub>2</sub>.</p>
+        </aside>
+        <aside class="callout callout--booklet">
+          <p>Tables of Δ<i>H</i><sub>f</sub><sup>⦵</sup> and Δ<i>H</i><sub>c</sub><sup>⦵</sup> values are in the data booklet, so you do not learn the numbers. On this page they are given with each question; your booklet may differ by a few kJ mol<sup>−1</sup>.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-2" data-syllabus="Reactivity 1.2.3" data-count="4" data-title="Formation and combustion: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.2.4 -->
+      <section class="topic-section" id="hess-data" data-level="ahl" data-toc="Hess’s law with data">
+        <span class="section-code">Reactivity 1.2.4</span>
+        <h2>Hess’s law with formation and combustion data</h2>
+        <p>Every reaction can go “through the elements”: break the reactants down into their elements, then build the products from them. Every reaction of compounds of C, H and O can also go “through the combustion products”: burn the reactants, and compare with burning the products. These two cycles give the two formulas in the data booklet.</p>
+
+        <div class="eq">
+          <div class="eq__formula r12-wrap">Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(products) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(reactants)</div>
+          <dl class="eq__legend">
+            <div><dt>ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup></dt><dd>sum of the enthalpies of formation, each multiplied by its coefficient <span class="unit">kJ mol-1</span></dd></div>
+          </dl>
+        </div>
+        <div class="eq">
+          <div class="eq__formula r12-wrap">Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(reactants) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(products)</div>
+          <dl class="eq__legend">
+            <div><dt>ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup></dt><dd>sum of the enthalpies of combustion, each multiplied by its coefficient <span class="unit">kJ mol-1</span></dd></div>
+          </dl>
+        </div>
+        <aside class="callout callout--booklet">
+          <p>Both formulas are in the data booklet. The skill is to pick the one that matches the data you are given, and to multiply every value by its coefficient.</p>
+        </aside>
+        <p>Why are they opposite ways round? In the formation cycle the arrows point <em>up</em> from the elements to both reactants and products. In the combustion cycle the arrows point <em>down</em> from both reactants and products to CO<sub>2</sub> and H<sub>2</sub>O. Going against an arrow changes its sign, so the order flips.</p>
+
+        <figure data-s1-widget="r1-2.route" data-title="Formation or combustion: which way round?">
+          <p class="widget__fallback">Formation data: ΔH = ΣΔHf(products) − ΣΔHf(reactants), elements count as zero. Combustion data: ΔH = ΣΔHc(reactants) − ΣΔHc(products), CO₂ and H₂O count as zero. For C₂H₄ + H₂ → C₂H₆ both give −136 kJ mol⁻¹.</p>
+          <figcaption>Choose a reaction and the kind of data. The cycle shows which way the arrows point. Then try “Swapped order” to see the most common slip: the sign flips.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">From enthalpies of formation</h3>
+          <div class="worked__problem">
+            <p>Calculate Δ<i>H</i><sup>⦵</sup> for <span class="chem">C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)</span>.</p>
+            <p>Given Δ<i>H</i><sub>f</sub><sup>⦵</sup> / kJ mol<sup>−1</sup>: C<sub>2</sub>H<sub>5</sub>OH(l) −278, CO<sub>2</sub>(g) −394, H<sub>2</sub>O(l) −286.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Sum for the products">
+              <p class="worked__why">Multiply each value by its coefficient.</p>
+              <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Sum for the reactants">
+              <p class="worked__why">O<sub>2</sub>(g) is an element in its standard state, so it counts as zero.</p>
+              <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(reactants) = −278 + 3(0) = −278 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Products minus reactants">
+              <p class="worked__why">Write the bracket round the negative number so the two minus signs are not lost.</p>
+              <div class="worked__math">Δ<i>H</i><sup>⦵</sup> = −1646 − (−278) = <b>−1368 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i><sup>⦵</sup> = −1368 kJ mol<sup>−1</sup>, which is the enthalpy of combustion of ethanol.</p></div>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">From enthalpies of combustion</h3>
+          <div class="worked__problem">
+            <p>Carbon and hydrogen do not react cleanly to give methane, so its enthalpy of formation is found from combustion data. Calculate Δ<i>H</i><sub>f</sub><sup>⦵</sup> of CH<sub>4</sub>(g).</p>
+            <p>Given Δ<i>H</i><sub>c</sub><sup>⦵</sup> / kJ mol<sup>−1</sup>: C(s) −394, H<sub>2</sub>(g) −286, CH<sub>4</sub>(g) −891.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the target equation">
+              <p class="worked__why">An enthalpy of formation: one mole of methane from its elements.</p>
+              <div class="worked__math"><span class="chem">C(s) + 2H2(g) -> CH4(g)</span></div>
+            </li>
+            <li data-title="Sum for the reactants">
+              <p class="worked__why">Both elements burn, so both have a value. Multiply by the coefficients.</p>
+              <div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(reactants) = −394 + 2(−286) = −966 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Reactants minus products">
+              <p class="worked__why">With combustion data the order is reversed compared with formation data.</p>
+              <div class="worked__math">Δ<i>H</i><sub>f</sub><sup>⦵</sup> = −966 − (−891) = <b>−75 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>f</sub><sup>⦵</sup>(CH<sub>4</sub>) = −75 kJ mol<sup>−1</sup></p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-2222" data-tolerance="0.5" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Calculate the standard enthalpy of combustion of propane, <span class="chem">C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)</span>, from these given Δ<i>H</i><sub>f</sub><sup>⦵</sup> values in kJ mol<sup>−1</sup>: C<sub>3</sub>H<sub>8</sub>(g) −104, CO<sub>2</sub>(g) −394, H<sub>2</sub>O(l) −286.</p></div>
+          <ol class="tryit__hints">
+            <li>Formation data: products minus reactants. O<sub>2</sub> counts as zero.</li>
+            <li>Products: 3(−394) + 4(−286). Reactants: −104.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>H</i><sup>⦵</sup> = −2326 − (−104) = −2222 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The two commonest slips: using “products − reactants” with combustion data, which flips the sign; and giving O<sub>2</sub> a non-zero enthalpy of formation. O<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub> and C(graphite) are elements in their standard states, so their Δ<i>H</i><sub>f</sub><sup>⦵</sup> is zero. In combustion data, CO<sub>2</sub> and H<sub>2</sub>O cannot burn further, so they count as zero too.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Write the formula you are using before you substitute. Markschemes usually say “Award [2] for correct final answer”, but if the answer is wrong, a correctly written sum with coefficients can still earn the first mark.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-2" data-syllabus="Reactivity 1.2.4" data-count="5" data-title="Formation and combustion data: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.2.5 -->
+      <section class="topic-section" id="born-haber" data-level="ahl" data-toc="Born–Haber cycles">
+        <span class="section-code">Reactivity 1.2.5</span>
+        <h2>Born–Haber cycles</h2>
+        <p>The lattice enthalpy of an ionic compound cannot be measured directly: you cannot pull a crystal apart into separate gaseous ions in a calorimeter. A <dfn data-def="An energy cycle, an application of Hess’s law, that links the enthalpy of formation of an ionic compound to the steps that turn its elements into gaseous ions.">Born–Haber cycle</dfn> is a Hess’s law cycle that finds it from values that can be measured.</p>
+        <p>The idea: there are two routes from the elements to the solid ionic compound.</p>
+        <ul>
+          <li><b>Direct:</b> the enthalpy of formation, Δ<i>H</i><sub>f</sub>.</li>
+          <li><b>Indirect:</b> turn the elements into gaseous atoms, turn the atoms into gaseous ions, then let the ions come together into the lattice.</li>
+        </ul>
+
+        <h3>The steps and their names</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Steps in the Born–Haber cycle for sodium chloride</caption>
+            <thead><tr><th scope="col">Name</th><th scope="col">Equation</th><th scope="col" class="num">kJ mol<sup>−1</sup></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Enthalpy of atomization of Na (given)</th><td><span class="chem">Na(s) -> Na(g)</span></td><td class="num">+107</td></tr>
+              <tr><th scope="row">Enthalpy of atomization of Cl: ½ × Cl–Cl bond enthalpy (given 242)</th><td><span class="chem">½Cl2(g) -> Cl(g)</span></td><td class="num">+121</td></tr>
+              <tr><th scope="row">First ionization energy of Na</th><td><span class="chem">Na(g) -> Na+(g) + e-</span></td><td class="num">+496</td></tr>
+              <tr><th scope="row">First electron affinity of Cl</th><td><span class="chem">Cl(g) + e- -> Cl-(g)</span></td><td class="num">−349</td></tr>
+              <tr><th scope="row">Lattice enthalpy of NaCl</th><td><span class="chem">NaCl(s) -> Na+(g) + Cl-(g)</span></td><td class="num">+790</td></tr>
+              <tr><th scope="row">Enthalpy of formation of NaCl (given)</th><td><span class="chem">Na(s) + ½Cl2(g) -> NaCl(s)</span></td><td class="num">−415</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The <dfn data-def="The enthalpy change when one mole of gaseous atoms is formed from an element in its standard state.">enthalpy of atomization</dfn> makes one mole of gaseous atoms from an element in its standard state. For a metal it is the same as sublimation. For a diatomic gas such as Cl<sub>2</sub> or O<sub>2</sub> it is half the bond enthalpy, because one mole of bonds gives two moles of atoms.</p>
+        <p>The <dfn data-def="The enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions. Always positive in the IB data booklet.">lattice enthalpy</dfn>, Δ<i>H</i><sub>latt</sub>, is the enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions. It is always endothermic, because the ions attract each other.</p>
+
+        <aside class="callout callout--booklet">
+          <p>First ionization energies and electron affinities (including the second electron affinity of oxygen, +753 kJ mol<sup>−1</sup>) are in the data booklet, and so are lattice enthalpies, listed as positive values: NaCl 790, MgO 3791 kJ mol<sup>−1</sup>. Other values, such as atomization enthalpies of metals and second ionization energies, are given in the question.</p>
+        </aside>
+        <aside class="callout callout--mistake">
+          <p>Some textbooks define lattice enthalpy the other way round, as ions forming the lattice (−790 kJ mol<sup>−1</sup>). The IB booklet uses the separation of the lattice, so it is positive. Mixing the two conventions flips the sign in your cycle algebra.</p>
+        </aside>
+
+        <h3>Reading the cycle</h3>
+        <p>Going round the cycle and back to the start, the total enthalpy change is zero. That gives one equation to solve for whichever value is missing:</p>
+        <div class="eq">
+          <div class="eq__formula r12-wrap">Δ<i>H</i><sub>f</sub> = Δ<i>H</i><sub>at</sub>(metal) + IE + Δ<i>H</i><sub>at</sub>(non-metal) + EA − Δ<i>H</i><sub>latt</sub></div>
+          <dl class="eq__legend">
+            <div><dt>Δ<i>H</i><sub>f</sub></dt><dd>enthalpy of formation of the solid compound <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>Δ<i>H</i><sub>at</sub></dt><dd>enthalpies of atomization, multiplied by the number of atoms in the formula <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>IE</dt><dd>ionization energies of the metal (first, and second for a 2+ ion) <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>EA</dt><dd>electron affinities of the non-metal (first, and second for a 2− ion) <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>Δ<i>H</i><sub>latt</sub></dt><dd>lattice enthalpy, positive <span class="unit">kJ mol-1</span></dd></div>
+          </dl>
+        </div>
+        <p>The lattice enthalpy is subtracted because its arrow points up from the solid to the ions, against the direction of travel from elements to compound.</p>
+
+        <figure data-s1-widget="r1-2.bornhaber" data-title="Born–Haber cycle explorer">
+          <p class="widget__fallback">NaCl: +107 (atomize Na) + 121 (atomize Cl) + 496 (IE of Na) − 349 (EA of Cl) = +375 kJ mol⁻¹ to reach Na⁺(g) + Cl⁻(g). The lattice enthalpy is +790, so ΔHf = 375 − 790 = −415 kJ mol⁻¹.</p>
+          <figcaption>Build a cycle one step at a time, or switch to “Find the unknown”: one value is hidden and you work it out from the rest. Compare NaCl with MgCl<sub>2</sub> and MgO to see the extra steps for 2+ and 2− ions.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Lattice enthalpy of sodium chloride</h3>
+          <div class="worked__problem">
+            <p>Use the values in the table above, without the lattice enthalpy, to determine the lattice enthalpy of NaCl.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Add the steps from elements to gaseous ions">
+              <p class="worked__why">Up arrows are positive, down arrows negative.</p>
+              <div class="worked__math">107 + 121 + 496 + (−349) = +375 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Use the cycle equation">
+              <p class="worked__why">The two routes from the elements to NaCl(s) must have the same total.</p>
+              <div class="worked__math">−415 = 375 − Δ<i>H</i><sub>latt</sub></div>
+            </li>
+            <li data-title="Solve, and check the sign">
+              <p class="worked__why">A lattice enthalpy in the booklet convention must be positive.</p>
+              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 375 + 415 = <b>+790 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(NaCl) = +790 kJ mol<sup>−1</sup>, the booklet value.</p></div>
+        </div>
+
+        <h3>Divalent ions: count every step</h3>
+        <p>For a 2+ metal ion the cycle needs the first <em>and</em> second ionization energies. For an oxide ion it needs the first electron affinity of oxygen, which is negative, and the second, which is <b>positive</b>: the second electron is pushed onto a negative ion and repelled. For a formula such as MgCl<sub>2</sub>, everything about chlorine happens twice.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Lattice enthalpy of magnesium oxide</h3>
+          <div class="worked__problem">
+            <p>Values in kJ mol<sup>−1</sup>: atomization of Mg +148 (given); ½ × O=O bond enthalpy +249; first and second ionization energies of Mg +738 and +1451 (second given); first and second electron affinities of O −141 and +753; Δ<i>H</i><sub>f</sub>(MgO) −593 (given). Determine the lattice enthalpy of MgO.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Make the gaseous atoms">
+              <p class="worked__why">One Mg atom and one O atom: half a mole of O<sub>2</sub> bonds.</p>
+              <div class="worked__math">148 + 249 = +397 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Make the gaseous ions">
+              <p class="worked__why">Mg<sup>2+</sup> needs two ionization energies; O<sup>2−</sup> needs two electron affinities.</p>
+              <div class="worked__math">738 + 1451 + (−141) + 753 = +2801 kJ mol<sup>−1</sup></div>
+              <div class="worked__math">total to Mg<sup>2+</sup>(g) + O<sup>2−</sup>(g) = 397 + 2801 = +3198 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Close the cycle">
+              <p class="worked__why">Δ<i>H</i><sub>f</sub> = (sum of steps) − Δ<i>H</i><sub>latt</sub>.</p>
+              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 3198 − (−593) = <b>+3791 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(MgO) = +3791 kJ mol<sup>−1</sup>, almost five times that of NaCl.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2271" data-tolerance="0.5" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Determine the lattice enthalpy of calcium chloride, CaCl<sub>2</sub>. Values in kJ mol<sup>−1</sup>: atomization of Ca +178 (given); Cl–Cl bond enthalpy 242 (given); first and second ionization energies of Ca +590 and +1145 (second given); first electron affinity of Cl −349; Δ<i>H</i><sub>f</sub>(CaCl<sub>2</sub>) −814 (given).</p></div>
+          <ol class="tryit__hints">
+            <li>Two chloride ions: atomize two Cl atoms (2 × ½ × 242) and add two electron affinities (2 × −349).</li>
+            <li>Sum of steps = 178 + 242 + 590 + 1145 − 698. Then Δ<i>H</i><sub>latt</sub> = sum − Δ<i>H</i><sub>f</sub>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">sum = 178 + 2(121) + 590 + 1145 + 2(−349) = +1457 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 1457 − (−814) = +2271 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <h3>What the numbers tell you</h3>
+        <p>Lattice enthalpy measures the strength of the ionic bonding (Structure 2.1). It is larger when the ions have <b>higher charges</b> and <b>smaller ionic radii</b>, because the ions attract each other more strongly. Compare KCl 720, NaCl 790 and NaF 930 with CaO 3401 and MgO 3791 kJ mol<sup>−1</sup>. The cycle also shows why MgO exists at all: making Mg<sup>2+</sup> and O<sup>2−</sup> costs over 3000 kJ mol<sup>−1</sup>, but the huge lattice enthalpy more than repays it.</p>
+
+        <aside class="callout callout--mistake">
+          <p>The Born–Haber slips markschemes see most: one atomization and one electron affinity of chlorine for MgCl<sub>2</sub> instead of two; the first ionization energy only for Mg<sup>2+</sup>; the whole Cl–Cl bond enthalpy instead of half for one Cl atom; a negative second electron affinity for oxygen; and calling a step “ionization energy” when it is an atomization or an electron affinity.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Name steps exactly: “enthalpy of atomization”, “first ionization energy”, “first electron affinity”, “lattice enthalpy”, “enthalpy of formation”. When comparing lattice enthalpies, say <em>ionic</em> radius and ionic charge; markschemes have refused “atomic radius” and plain “size”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You will not be asked to construct a complete Born–Haber cycle from nothing: you interpret one and determine values from it. Only univalent and divalent ions are included, so no Al<sup>3+</sup> or N<sup>3−</sup>. Enthalpies of solution and hydration cycles, and calculated (theoretical) lattice enthalpies such as Born–Landé, are not in the course.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-2" data-syllabus="Reactivity 1.2.5" data-count="5" data-title="Born–Haber cycles: quick check"></div>
+      </section>
+
+      <!-- ============================================================ SCOPE -->
+      <section class="topic-section" id="not-here" data-toc="What is not in 1.2">
+        <h2>Where this topic stops</h2>
+        <p>Energy cycles attract a lot of extra material. This table shows what is in Reactivity 1.2, what is elsewhere, and what you can leave alone.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>In, elsewhere, or not needed</caption>
+            <thead><tr><th scope="col">Idea</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Δ<i>H</i> from average bond enthalpies; why they are averages</th><td>SL and HL (1.2.1)</td></tr>
+              <tr><th scope="row">Hess’s law with given equations</th><td>SL and HL (1.2.2)</td></tr>
+              <tr><th scope="row">Δ<i>H</i><sub>f</sub><sup>⦵</sup> and Δ<i>H</i><sub>c</sub><sup>⦵</sup>: definitions, equations, calculations with the booklet formulas</th><td>Additional HL (1.2.3, 1.2.4)</td></tr>
+              <tr><th scope="row">Born–Haber cycles for univalent and divalent ions</th><td>Additional HL (1.2.5)</td></tr>
+              <tr><th scope="row">Measuring Δ<i>H</i> by calorimetry, <i>Q</i> = <i>mc</i>Δ<i>T</i></th><td>Reactivity 1.1</td></tr>
+              <tr><th scope="row">Lattice enthalpy as a measure of ionic bond strength (charge and radius)</th><td>Structure 2.1</td></tr>
+              <tr><th scope="row">Entropy and Gibbs energy</th><td>Reactivity 1.4 (Additional HL)</td></tr>
+              <tr><th scope="row">Constructing a whole Born–Haber cycle unaided; ions with charge 3+ or 3−</th><td>Not assessed</td></tr>
+              <tr><th scope="row">Enthalpy of solution and hydration cycles; Born–Landé or Kapustinskii lattice energies</th><td>Not in the IB guide</td></tr>
+              <tr><th scope="row">Memorizing bond enthalpies, Δ<i>H</i><sub>f</sub>, Δ<i>H</i><sub>c</sub> or lattice enthalpy values</th><td>Not needed: they are in the data booklet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>The guide asks questions that connect this topic to others. Here are short answers.</p>
+
+        <h3>How would you expect bond enthalpy data to relate to bond length and polarity?</h3>
+        <p>Shorter bonds are usually stronger: the shared electrons are closer to both nuclei. That is why C≡C is stronger than C=C, which is stronger than C–C (Structure 2.2). A polar bond often has some extra strength from the attraction between the partial charges, so the very polar H–F bond is much stronger than the non-polar F–F bond.</p>
+
+        <h3>How does the strength of a carbon–halogen bond affect the rate of nucleophilic substitution?</h3>
+        <p>To substitute a halogenoalkane, the C–halogen bond must break. The C–I bond is the weakest and C–F the strongest, so iodoalkanes react fastest and fluoroalkanes hardly react at all. Bond enthalpy, not bond polarity, decides the order here. You will meet this in Reactivity 3.4.</p>
+
+        <h3>Why do CFCs in the atmosphere release chlorine radicals but not fluorine radicals?</h3>
+        <p>Ultraviolet light high in the atmosphere has enough energy to break the weaker C–Cl bond but not the much stronger C–F bond. So the chlorine atoms come off as radicals and destroy ozone (Reactivity 3.3).</p>
+
+        <div data-level="ahl">
+          <h3>What factors influence the strength of lattice enthalpy in an ionic compound?</h3>
+          <p>The charges on the ions and their ionic radii. Higher charges and smaller ions give a stronger electrostatic attraction, so a larger lattice enthalpy. Charge has the bigger effect: MgO (2+, 2−) has nearly five times the lattice enthalpy of NaCl (1+, 1−). This links the Born–Haber values here to melting points in Structure 2.1.</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Work through the three levels in order. Write your working on paper with every sign, then type the answer. Each set draws questions you have not yet answered correctly first. In “SL core only” mode the Additional HL questions are left out.</p>
+
+        <h3>Foundation: one idea at a time</h3>
+        <div data-s1-quiz data-topic="r1-2" data-tier="foundation" data-count="6" data-title="1.2 foundation"></div>
+
+        <h3>Exam standard</h3>
+        <div data-s1-quiz data-topic="r1-2" data-tier="exam" data-count="6" data-title="1.2 exam standard"></div>
+
+        <h3>Challenge: level 7 stretch</h3>
+        <div data-s1-quiz data-topic="r1-2" data-tier="challenge" data-count="4" data-title="1.2 challenge"></div>
+
+        <div data-level="ahl" data-no-badge>
+          <div data-s1-quiz data-topic="r1-2" data-level="ahl" data-count="6" data-title="1.2 Additional HL only: formation, combustion and Born–Haber"></div>
+        </div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/periodic-data.js"></script>
+<script src="../data/questions-r1-2.js"></script>
+<script src="../assets/js/widgets-r1-2.js"></script>
+</body>
+</html>

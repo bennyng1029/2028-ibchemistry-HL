@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2 Electron transfer reactions: Additional HL | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.2, Additional HL: standard electrode potentials and the standard hydrogen electrode, cell potentials and spontaneity, ΔG⦵ = −nFE⦵, electrolysis of aqueous solutions and electroplating.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.2 Additional HL. Existing tokens only. */
+.r32h-svg { display: block; max-width: 34rem; margin: 0 auto; }
+.r32h-svg text { font-family: var(--font-body); }
+.r32h-working { max-width: 44rem; margin: 0.75rem auto 0; }
+.r32h-working .worked__math { margin: 0.2rem 0; }
+.r32h-note { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; color: var(--ink-2); }
+.r32h-msg { margin: 0.75rem auto 0; padding: 0.6rem 0.8rem; border: 1px solid var(--line-strong); border-left-width: 4px; background: var(--surface-2); max-width: 44rem; }
+.r32h-msg[hidden] { display: none; }
+.r32h-msg p { margin: 0 0 0.5rem; }
+.r32h-msg p:last-child { margin-bottom: 0; }
+.r32h-msg[data-tone="bad"] { border-color: var(--bad); background: var(--bad-soft); }
+.r32h-msg[data-tone="ok"] { border-color: var(--ok); background: var(--ok-soft); }
+.r32h-table { margin: 0.5rem 0; }
+.r32h-table caption { font-size: 0.95rem; }
+.r32h-table tr.r32h-chosen td { background: var(--accent-soft); }
+.r32h-checks { max-width: 44rem; margin: 0.75rem auto 0; }
+.r32h-checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.r32h-checklist li { border: 1px solid var(--line-strong); border-left-width: 4px; padding: 0.5rem 0.75rem; background: var(--surface); }
+.r32h-checklist li[data-tone="ok"] { border-color: var(--ok); background: var(--ok-soft); }
+.r32h-checklist li[data-tone="bad"] { border-color: var(--bad); background: var(--bad-soft); }
+.r32h-checklist li[data-tone="warn"] { border-color: var(--amber-line); background: var(--amber-soft); }
+.r32h-mark { font-weight: 700; margin-right: 0.25rem; }
+.widget .control[hidden] { display: none; }
+</style>
+</head>
+<body data-page="r3-2h">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-2h"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.2 · Additional HL</p>
+      <h1>Electron transfer reactions: Additional HL</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when electrons are transferred?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-2h">
+          <li data-id="e-standard" data-level="ahl">State that standard electrode potentials are measured against the standard hydrogen electrode (0.00 V) under standard conditions.</li>
+          <li data-id="e-agents" data-level="ahl">Use E<sup>⦵</sup> values to rank oxidizing agents and reducing agents.</li>
+          <li data-id="ecell-calc" data-level="ahl">Calculate E<sup>⦵</sup><sub>cell</sub> from two standard electrode potentials.</li>
+          <li data-id="ecell-electrodes" data-level="ahl">Identify the positive and negative electrodes and the direction of electron flow in a voltaic cell from E<sup>⦵</sup> values.</li>
+          <li data-id="ecell-spont" data-level="ahl">Predict whether a redox reaction is spontaneous from the sign of E<sup>⦵</sup><sub>cell</sub>.</li>
+          <li data-id="dg-calc" data-level="ahl">Calculate ΔG<sup>⦵</sup> from E<sup>⦵</sup><sub>cell</sub> using ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup>, with the right n and the answer in kJ mol<sup>−1</sup>.</li>
+          <li data-id="dg-link" data-level="ahl">Link the signs of E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> to spontaneity.</li>
+          <li data-id="aq-cathode" data-level="ahl">Deduce the product at the cathode in the electrolysis of an aqueous solution: a metal or hydrogen.</li>
+          <li data-id="aq-anode" data-level="ahl">Deduce the product at the anode: a halogen, oxygen, or a dissolving metal anode, including the effect of concentration.</li>
+          <li data-id="aq-equations" data-level="ahl">Write half-equations for the oxidation and reduction of water.</li>
+          <li data-id="plate-setup" data-level="ahl">Describe the set-up for electroplating an object.</li>
+          <li data-id="plate-equations" data-level="ahl">Deduce the equations for the electrode reactions in electroplating.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ RECAP -->
+      <section class="topic-section" id="recap" data-toc="What you need first">
+        <h2>Before you start</h2>
+        <p>This page builds on the SL and HL core content of Reactivity 3.2. Check that you can do these things first. If one is not secure, go back to <a href="r3-2.html">3.2 Electron transfer reactions</a>.</p>
+        <ul>
+          <li>Say that <strong>oxidation</strong> is loss of electrons and <strong>reduction</strong> is gain of electrons. An oxidizing agent is itself reduced.</li>
+          <li>Write and combine <strong>half-equations</strong> in acidic or neutral solution, so that the electrons cancel.</li>
+          <li>Recall that oxidation happens at the <strong>anode</strong> and reduction at the <strong>cathode</strong>, in every kind of cell.</li>
+          <li>Describe a <strong>primary (voltaic) cell</strong>: two half-cells, an external wire for electrons and a salt bridge for ions. The anode is negative.</li>
+          <li>Predict the products of the <strong>electrolysis of a molten salt</strong>. In an electrolytic cell the anode is positive.</li>
+        </ul>
+        <p>The core page uses the activity series to say which metal is more reactive. This page puts a number on it. The number, the standard electrode potential, lets you calculate a cell's voltage, its Gibbs energy change, and the products of electrolysis when water is present.</p>
+      </section>
+
+      <!-- ============================================================ 3.2.12 -->
+      <section class="topic-section" id="electrode-potentials" data-toc="Standard electrode potentials">
+        <span class="section-code">Reactivity 3.2.12</span>
+        <h2>Standard electrode potentials</h2>
+
+        <p>Every half-cell has its own tendency to gain electrons. You cannot measure this tendency for one half-cell on its own. A voltmeter needs a complete circuit, so it can only measure the <em>difference</em> between two half-cells.</p>
+        <p>So chemists choose one half-cell as a fixed reference. This is the <dfn data-def="The reference half-cell, H+(aq) / H2(g) on platinum under standard conditions. Its electrode potential is 0.00 V by convention.">standard hydrogen electrode</dfn> (SHE). By convention its electrode potential is exactly <strong>0.00 V</strong>. Every other half-cell is measured against it.</p>
+        <p>The <dfn data-def="The potential of a half-cell measured against the standard hydrogen electrode, under standard conditions (298 K, 100 kPa, 1.00 mol dm−3).">standard electrode potential</dfn>, <i>E</i><sup>⦵</sup>, is the potential of a half-cell measured against the standard hydrogen electrode under standard conditions: 298 K, 100 kPa for any gas, and 1.00 <span class="unit">mol dm-3</span> for the ions in solution.</p>
+
+        <figure data-s1-widget="r3-2h.she" data-title="Measuring against the hydrogen electrode" data-start="zn">
+          <p class="widget__fallback">A zinc half-cell joined to the standard hydrogen electrode gives a reading of 0.76 V, with zinc as the negative electrode, so E⦵(Zn2+/Zn) = −0.76 V. A copper half-cell gives 0.34 V with copper positive, so E⦵(Cu2+/Cu) = +0.34 V.</p>
+          <figcaption>Choose a half-cell to measure. The reading gives the size of E<sup>⦵</sup>. The sign is the sign of the measured electrode: negative if electrons leave it, positive if they arrive.</figcaption>
+        </figure>
+
+        <h3>Reading the table of E<sup>⦵</sup> values</h3>
+        <p>Every value is written for a <strong>reduction</strong>: oxidized form + electrons ⇌ reduced form. The data booklet lists them in order of <i>E</i><sup>⦵</sup>.</p>
+        <ul>
+          <li>A <strong>more positive</strong> <i>E</i><sup>⦵</sup> means the left-hand species gains electrons more readily. It is a <strong>stronger oxidizing agent</strong>. Example: <span class="chem">F2</span>, +2.87 V.</li>
+          <li>A <strong>more negative</strong> <i>E</i><sup>⦵</sup> means the right-hand species loses electrons more readily. It is a <strong>stronger reducing agent</strong>. Example: <span class="chem">Li</span>, −3.04 V.</li>
+        </ul>
+        <p>So the strongest oxidizing agents are at the top left of the table, and the strongest reducing agents are at the bottom right. A strong oxidizing agent always has a weak reducing agent as its partner: <span class="chem">F-</span> hardly gives up electrons at all.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 1">
+          <h3 class="worked__title">E<sup>⦵</sup> from a measurement</h3>
+          <div class="worked__problem">
+            <p>A zinc half-cell is connected to a standard hydrogen electrode under standard conditions. The voltmeter reads 0.76 V, and electrons flow from the zinc electrode to the hydrogen electrode. Deduce <i>E</i><sup>⦵</sup> for <span class="chem">Zn^2+ + 2e- <=> Zn</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the anode">
+              <p class="worked__why">Electrons leave the electrode where oxidation happens.</p>
+              <div class="worked__math">zinc: <span class="chem">Zn -> Zn^2+ + 2e-</span>, the anode (negative electrode)</div>
+            </li>
+            <li data-title="Compare with the reference">
+              <p class="worked__why">Zinc gives up electrons more readily than hydrogen, so its reduction potential is lower than 0.00 V.</p>
+              <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(H<sup>+</sup>/H<sub>2</sub>) − <i>E</i><sup>⦵</sup>(Zn<sup>2+</sup>/Zn)</div>
+            </li>
+            <li data-title="Solve">
+              <p class="worked__why">The hydrogen electrode is 0.00 V by convention.</p>
+              <div class="worked__math">0.76 = 0.00 − <i>E</i><sup>⦵</sup>(Zn<sup>2+</sup>/Zn)  so  <i>E</i><sup>⦵</sup> = <b>−0.76 V</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>E<sup>⦵</sup>(Zn<sup>2+</sup>/Zn) = −0.76 V. A half-cell that is negative against the hydrogen electrode has a negative E<sup>⦵</sup>.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-0.13" data-tolerance="0.005" data-unit="V" data-label="E⦵ in V">
+          <div class="tryit__q"><p>A lead half-cell is connected to a standard hydrogen electrode. The voltmeter reads 0.13 V, and the lead electrode is negative. Deduce <i>E</i><sup>⦵</sup> for <span class="chem">Pb^2+ + 2e- <=> Pb</span>, in V.</p></div>
+          <ol class="tryit__hints">
+            <li>The reading gives the size of <i>E</i><sup>⦵</sup>. The hydrogen electrode is 0.00 V.</li>
+            <li>The lead electrode is negative. Is lead oxidized or reduced? What sign does that give?</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Lead is the anode, so its E<sup>⦵</sup> is below 0.00 V: E<sup>⦵</sup> = 0.00 − 0.13 = −0.13 V</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>The more positive E<sup>⦵</sup>, the stronger the oxidizing agent on the left. The more negative E<sup>⦵</sup>, the stronger the reducing agent on the right.</p>
+        </aside>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “<span class="chem">Mg^2+</span> has a very negative E<sup>⦵</sup>, so it is a strong reducing agent.” The ion is on the left, so it can only gain electrons, and it does so very reluctantly. The strong reducing agent is the metal, <span class="chem">Mg</span>.</p>
+        </aside>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet (section 19, standard reduction potentials) lists the half-equations and E<sup>⦵</sup> values. You do not need to learn any values. Learn how to read the table.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>Sources disagree on whether the set-up of the standard hydrogen electrode is assessed, and one revision site reports that its details are not required. Know that it is the reference half-cell at 0.00 V. As background only: it is a platinum electrode in 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with hydrogen gas at 100 kPa bubbling over it, at 298 K.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.12" data-count="4" data-title="Electrode potentials: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.13 -->
+      <section class="topic-section" id="cell-potential" data-toc="Cell potential and spontaneity">
+        <span class="section-code">Reactivity 3.2.13</span>
+        <h2>Cell potentials and spontaneity</h2>
+
+        <p>Join two half-cells and the one with the <strong>more positive</strong> E<sup>⦵</sup> takes electrons from the other. Reduction happens there, so it is the cathode, the positive electrode. The half-cell with the less positive E<sup>⦵</sup> is oxidized. It is the anode, the negative electrode.</p>
+        <p>The <dfn data-def="The potential difference between the two half-cells of a voltaic cell under standard conditions: E⦵(cathode) − E⦵(anode).">standard cell potential</dfn> is the difference between the two values:</p>
+
+        <div class="eq">
+          <div class="eq__formula"><i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(cathode) − <i>E</i><sup>⦵</sup>(anode)</div>
+          <dl class="eq__legend">
+            <div><dt>E⦵cell</dt><dd>standard cell potential <span class="unit">V</span></dd></div>
+            <div><dt>E⦵(cathode)</dt><dd>standard electrode potential of the half-cell where reduction happens <span class="unit">V</span></dd></div>
+            <div><dt>E⦵(anode)</dt><dd>standard electrode potential of the half-cell where oxidation happens, as listed (a reduction potential) <span class="unit">V</span></dd></div>
+          </dl>
+        </div>
+
+        <p>Both values are used exactly as printed in the table, with their signs. You do not change the sign of the anode value yourself: the subtraction does that for you.</p>
+
+        <figure data-s1-widget="r3-2h.cell" data-title="Cell builder" data-left="zn" data-right="cu">
+          <p class="widget__fallback">A zinc half-cell (E⦵ = −0.76 V) and a copper half-cell (E⦵ = +0.34 V): copper is the cathode (+), zinc the anode (−). Electrons flow from zinc to copper in the wire. Zn + Cu2+ → Zn2+ + Cu; E⦵cell = +0.34 − (−0.76) = +1.10 V; ΔG⦵ = −212 kJ mol−1.</p>
+          <figcaption>Choose two half-cells. The cell builder shows which electrode is positive, the direction of electron flow in the wire, the movement of anions in the salt bridge, the overall equation, E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup>.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">A magnesium–silver cell</h3>
+          <div class="worked__problem">
+            <p>A voltaic cell is made from a magnesium half-cell (E<sup>⦵</sup> = −2.37 V) and a silver half-cell (E<sup>⦵</sup> = +0.80 V). Identify the anode and cathode, write the overall equation and calculate E<sup>⦵</sup><sub>cell</sub>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the cathode">
+              <p class="worked__why">The more positive E<sup>⦵</sup> is reduced.</p>
+              <div class="worked__math">cathode (+): <span class="chem">Ag^+ + e- -> Ag</span></div>
+            </li>
+            <li data-title="Find the anode">
+              <p class="worked__why">The other half-equation runs backwards, as an oxidation.</p>
+              <div class="worked__math">anode (−): <span class="chem">Mg -> Mg^2+ + 2e-</span></div>
+            </li>
+            <li data-title="Balance the electrons">
+              <p class="worked__why">Magnesium gives two electrons, so two silver ions are needed.</p>
+              <div class="worked__math"><span class="chem">Mg + 2Ag^+ -> Mg^2+ + 2Ag</span></div>
+            </li>
+            <li data-title="Calculate the cell potential">
+              <p class="worked__why">Use the values as printed. Do not multiply the silver value by 2.</p>
+              <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.80 − (−2.37) = <b>+3.17 V</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Anode: magnesium. Cathode: silver. Mg + 2Ag<sup>+</sup> → Mg<sup>2+</sup> + 2Ag; E<sup>⦵</sup><sub>cell</sub> = +3.17 V.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2.00" data-tolerance="0.005" data-unit="V" data-label="E⦵cell in V">
+          <div class="tryit__q"><p>A voltaic cell is made from an aluminium half-cell (E<sup>⦵</sup> = −1.66 V) and a copper half-cell (E<sup>⦵</sup> = +0.34 V). The overall equation is <span class="chem">2Al + 3Cu^2+ -> 2Al^3+ + 3Cu</span>. Calculate E<sup>⦵</sup><sub>cell</sub>, in V.</p></div>
+          <ol class="tryit__hints">
+            <li>Which half-cell has the more positive E<sup>⦵</sup>? That is the cathode.</li>
+            <li>E<sup>⦵</sup><sub>cell</sub> = E<sup>⦵</sup>(cathode) − E<sup>⦵</sup>(anode). Ignore the 2 and the 3 in the equation.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">E<sup>⦵</sup><sub>cell</sub> = +0.34 − (−1.66) = +2.00 V</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “there are three copper ions, so use 3 × 0.34 V.” An electrode potential does not depend on how much substance reacts. Never multiply E<sup>⦵</sup> by the coefficients in the equation.</p>
+        </aside>
+
+        <h3>Will a reaction happen? Predicting from E<sup>⦵</sup><sub>cell</sub></h3>
+        <p>The same idea works for any redox reaction, in a cell or in a test tube. Decide which species would be reduced and which would be oxidized, then calculate E<sup>⦵</sup><sub>cell</sub>:</p>
+        <ul>
+          <li>E<sup>⦵</sup><sub>cell</sub> <strong>positive</strong>: the reaction is <strong>spontaneous</strong> under standard conditions.</li>
+          <li>E<sup>⦵</sup><sub>cell</sub> <strong>negative</strong>: the reaction is not spontaneous. The reverse reaction is.</li>
+        </ul>
+        <p>On the ladder below, this means an oxidizing agent reacts with any reducing agent that lies <strong>below</strong> it.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 3">
+          <h3 class="worked__title">Can iron(III) ions oxidize halide ions?</h3>
+          <div class="worked__problem">
+            <p>Use E<sup>⦵</sup> values to predict whether <span class="chem">Fe^3+</span> ions oxidize (a) iodide ions and (b) bromide ions under standard conditions. Data: <span class="chem">Fe^3+/Fe^2+</span> +0.77 V; <span class="chem">I2/I^-</span> +0.54 V; <span class="chem">Br2/Br^-</span> +1.07 V.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Decide what is reduced">
+              <p class="worked__why">If iron(III) is the oxidizing agent, it is reduced, so its half-cell is the "cathode".</p>
+              <div class="worked__math"><span class="chem">Fe^3+ + e- -> Fe^2+</span>   E<sup>⦵</sup> = +0.77 V</div>
+            </li>
+            <li data-title="(a) Iodide">
+              <p class="worked__why">Iodide would be oxidized, so its half-cell is the "anode".</p>
+              <div class="worked__math">E<sup>⦵</sup><sub>cell</sub> = +0.77 − (+0.54) = <b>+0.23 V</b>, positive: reacts</div>
+              <div class="worked__math"><span class="chem">2Fe^3+ + 2I^- -> 2Fe^2+ + I2</span></div>
+            </li>
+            <li data-title="(b) Bromide">
+              <p class="worked__why">Same method with bromide as the species oxidized.</p>
+              <div class="worked__math">E<sup>⦵</sup><sub>cell</sub> = +0.77 − (+1.07) = <b>−0.30 V</b>, negative: no reaction</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Iron(III) oxidizes iodide (+0.23 V) but not bromide (−0.30 V). Bromine lies above iron(III) on the ladder, so it is a stronger oxidizing agent.</p></div>
+        </div>
+
+        <figure data-s1-widget="r3-2h.ladder" data-title="The E⦵ ladder" data-ox="cl2" data-red="br2">
+          <p class="widget__fallback">All the standard electrode potentials in order, from F2/F− (+2.87 V) at the top to Li+/Li (−3.04 V) at the bottom. An oxidizing agent on the left reacts with a reducing agent on the right that lies below it. Example: Cl2 (+1.36 V) oxidizes Br− (+1.07 V), E⦵cell = +0.29 V.</p>
+          <figcaption>Pick an oxidizing agent and a reducing agent. The ladder marks them and works out E<sup>⦵</sup><sub>cell</sub> and the overall equation. Press Test me to predict first. The two grey rows are half-equations for alkaline solution, shown for completeness. Values are the data booklet values.</figcaption>
+        </figure>
+
+        <aside class="callout callout--exam">
+          <p>Give E<sup>⦵</sup><sub>cell</sub> with its sign and unit (+0.23 V). When you claim a reaction is spontaneous, the value you quote must be positive. Name the oxidizing agent as the species (<span class="chem">Fe^3+</span>), not just the element.</p>
+        </aside>
+
+        <aside class="callout callout--key">
+          <p>A positive E<sup>⦵</sup><sub>cell</sub> says that a reaction is thermodynamically favourable. It says nothing about how fast it is. A reaction with a high activation energy can be too slow to see.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>Only standard cell potentials are needed. The Nernst equation, cell potentials at other concentrations, and concentration cells are not in the IB course. You may be asked, qualitatively, why a measured voltage differs from E<sup>⦵</sup><sub>cell</sub>: for example, the conditions are not standard.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.13" data-count="5" data-title="Cell potential and spontaneity: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.14 -->
+      <section class="topic-section" id="gibbs" data-toc="ΔG⦵ from E⦵cell">
+        <span class="section-code">Reactivity 3.2.14</span>
+        <h2>Gibbs energy and cell potential</h2>
+
+        <p>In Reactivity 1.4 you met the Gibbs energy change, ΔG<sup>⦵</sup>. A reaction is spontaneous when ΔG<sup>⦵</sup> is negative. A positive E<sup>⦵</sup><sub>cell</sub> also means spontaneous. The two are linked by one equation:</p>
+
+        <div class="eq">
+          <div class="eq__formula">Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup></div>
+          <dl class="eq__legend">
+            <div><dt>ΔG⦵</dt><dd>standard change in Gibbs energy, per mole of the equation as written <span class="unit">J mol-1</span></dd></div>
+            <div><dt>n</dt><dd>amount of electrons transferred in the equation as written <span class="unit">mol</span></dd></div>
+            <div><dt>F</dt><dd>Faraday constant, 9.65 × 10<sup>4</sup> <span class="unit">C mol-1</span></dd></div>
+            <div><dt>E⦵</dt><dd>standard cell potential, E⦵cell <span class="unit">V</span></dd></div>
+          </dl>
+        </div>
+
+        <p>Because of the minus sign, a positive E<sup>⦵</sup><sub>cell</sub> always gives a negative ΔG<sup>⦵</sup>. Coulombs × volts = joules, so the answer comes out in J mol<sup>−1</sup>. Divide by 1000 to give kJ mol<sup>−1</sup>.</p>
+        <p>Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 4">
+          <h3 class="worked__title">ΔG<sup>⦵</sup> for an aluminium–copper cell</h3>
+          <div class="worked__problem">
+            <p>Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>, for <span class="chem">2Al + 3Cu^2+ -> 2Al^3+ + 3Cu</span>. E<sup>⦵</sup><sub>cell</sub> = +2.00 V.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find n">
+              <p class="worked__why">Two aluminium atoms each lose 3 electrons; three copper ions each gain 2.</p>
+              <div class="worked__math">2 × 3 = 3 × 2 = 6, so <i>n</i> = 6</div>
+            </li>
+            <li data-title="Substitute">
+              <p class="worked__why">F and E<sup>⦵</sup> in SI units give J mol<sup>−1</sup>.</p>
+              <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −6 × 96 500 × 2.00 = −1 158 000 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Convert and round">
+              <p class="worked__why">The question asks for kJ mol<sup>−1</sup>. E<sup>⦵</sup> has 3 significant figures.</p>
+              <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −1158 kJ mol<sup>−1</sup> = <b>−1.16 × 10<sup>3</sup> kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>ΔG<sup>⦵</sup> = −1.16 × 10<sup>3</sup> kJ mol<sup>−1</sup>. Negative, so spontaneous, as the positive E<sup>⦵</sup><sub>cell</sub> already said.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-301.08" data-tolerance="1%" data-sigfigs="3" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>For <span class="chem">Zn + 2Ag^+ -> Zn^2+ + 2Ag</span>, E<sup>⦵</sup><sub>cell</sub> = +1.56 V. Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>How many electrons does one zinc atom give away? That is <i>n</i>.</li>
+            <li>ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, in J mol<sup>−1</sup>. Then divide by 1000.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 1.56 = −301 080 J mol<sup>−1</sup> = −301 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>Show <i>n</i> clearly, then the substitution. Give ΔG<sup>⦵</sup> with its sign and units, to 3 significant figures: −301 kJ mol<sup>−1</sup>.</p>
+        </aside>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet gives ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> in its equations section and F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> in its constants section.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.14" data-count="4" data-title="ΔG⦵ and E⦵: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.15 -->
+      <section class="topic-section" id="aqueous" data-toc="Electrolysis of aqueous solutions">
+        <span class="section-code">Reactivity 3.2.15</span>
+        <h2>Electrolysis of aqueous solutions</h2>
+
+        <p>In a molten salt there is one cation and one anion, so the products are easy to predict. In an aqueous solution there is a competitor: water. Water can be reduced at the cathode and oxidized at the anode.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The two water half-equations</caption>
+            <thead><tr><th scope="col">Electrode</th><th scope="col">Half-equation</th><th scope="col" class="num">E<sup>⦵</sup> / V</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">cathode (−), reduction</th><td><span class="chem">2H2O + 2e- -> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr>
+              <tr><th scope="row">anode (+), oxidation</th><td><span class="chem">2H2O -> O2 + 4H^+ + 4e-</span></td><td class="num">+1.23</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The anode value is the one printed for <span class="chem">O2 + 4H^+ + 4e- <=> 2H2O</span>. At the anode this half-equation runs backwards.</p>
+
+        <h3>The rules</h3>
+        <ul>
+          <li><strong>Cathode:</strong> the species with the <strong>more positive</strong> E<sup>⦵</sup> is reduced. <span class="chem">Cu^2+</span> (+0.34 V) and <span class="chem">Ag^+</span> (+0.80 V) beat water, so the metal is deposited. <span class="chem">Na^+</span> (−2.71 V) and <span class="chem">K^+</span> (−2.93 V) lose to water, so hydrogen forms.</li>
+          <li><strong>Anode:</strong> the species with the <strong>less positive</strong> E<sup>⦵</sup> is oxidized. <span class="chem">I^-</span> (+0.54 V) and <span class="chem">Br^-</span> (+1.07 V) beat water, so the halogen forms. Sulfate and nitrate ions are very hard to oxidize, so water is oxidized and oxygen forms.</li>
+          <li><strong>Chloride is the close case.</strong> <span class="chem">Cl^-</span> (+1.36 V) and water (+1.23 V) are close. In a <strong>concentrated</strong> chloride solution chlorine is the main product. In a <strong>dilute</strong> solution, mainly oxygen forms.</li>
+          <li><strong>The electrode can take part.</strong> A copper anode (+0.34 V) is oxidized more readily than water or any anion here. It dissolves: <span class="chem">Cu -> Cu^2+ + 2e-</span>. Inert electrodes (graphite or platinum) do not react.</li>
+        </ul>
+
+        <figure data-s1-widget="r3-2h.electrolysis" data-title="Aqueous electrolysis explorer" data-start="nacl">
+          <p class="widget__fallback">Concentrated NaCl(aq), inert electrodes: hydrogen at the cathode, chlorine at the anode, and the solution becomes alkaline. Dilute NaCl(aq): hydrogen and mainly oxygen. CuSO4(aq), inert electrodes: copper and oxygen; the blue fades and the solution becomes acidic. CuSO4(aq), copper electrodes: copper deposited at the cathode, the copper anode dissolves, the colour stays the same.</p>
+          <figcaption>Choose a solution, its concentration (for chlorides) and the electrode material. The tables show which species compete at each electrode and which one wins.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 5">
+          <h3 class="worked__title">Concentrated and dilute sodium chloride</h3>
+          <div class="worked__problem">
+            <p>Deduce the products at each electrode when aqueous sodium chloride is electrolysed with inert electrodes, (a) as a concentrated solution and (b) as a dilute solution. Write the half-equations.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="List the species">
+              <p class="worked__why">Every species in the beaker could react.</p>
+              <div class="worked__math"><span class="chem">Na^+</span>, <span class="chem">Cl^-</span>, <span class="chem">H2O</span></div>
+            </li>
+            <li data-title="Cathode">
+              <p class="worked__why">Compare <span class="chem">Na^+</span> (−2.71 V) with water (−0.83 V). The more positive value is reduced.</p>
+              <div class="worked__math"><span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>: hydrogen, in both solutions</div>
+            </li>
+            <li data-title="Anode, concentrated">
+              <p class="worked__why">Water (+1.23 V) and chloride (+1.36 V) are close, and there is a lot of chloride.</p>
+              <div class="worked__math"><span class="chem">2Cl^- -> Cl2 + 2e-</span>: chlorine</div>
+            </li>
+            <li data-title="Anode, dilute">
+              <p class="worked__why">Few chloride ions, and E<sup>⦵</sup> slightly favours water.</p>
+              <div class="worked__math"><span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>: mainly oxygen</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Concentrated: hydrogen and chlorine (Na<sup>+</sup> and OH<sup>−</sup> remain, so the solution becomes alkaline). Dilute: hydrogen and mainly oxygen; in effect, water is electrolysed.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="30.0" data-tolerance="1%" data-sigfigs="2-3" data-unit="cm3">
+          <div class="tryit__q"><p>Water acidified with dilute sulfuric acid is electrolysed with inert electrodes. 15.0 cm<sup>3</sup> of oxygen is collected at the anode. What volume of hydrogen is collected at the cathode, at the same temperature and pressure, in cm<sup>3</sup>?</p></div>
+          <ol class="tryit__hints">
+            <li>Make the electrons equal: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span> and <span class="chem">4H^+ + 4e- -> 2H2</span>.</li>
+            <li>For every 1 mol of oxygen, 2 mol of hydrogen form. Equal amounts of gas have equal volumes.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">V(H<sub>2</sub>) = 2 × 15.0 = 30.0 cm<sup>3</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “sodium is deposited at the cathode from sodium chloride solution.” That only happens in molten sodium chloride. In water, water is reduced instead, because its E<sup>⦵</sup> is far more positive.</p>
+        </aside>
+
+        <aside class="callout callout--mistake">
+          <p>With copper electrodes in copper(II) sulfate, there is no oxygen. The copper anode itself is oxidized and dissolves. Copper moves from the anode to the cathode, so the solution does not change.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>To explain a product, name the competing species at that electrode and compare their E<sup>⦵</sup> values. For sodium chloride, say how the concentration affects the anode product.</p>
+        </aside>
+
+        <aside class="callout callout--scope" data-title="How far to go">
+          <p>The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term "overpotential" and any explanation of it are not required.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.15" data-count="5" data-title="Aqueous electrolysis: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.16 -->
+      <section class="topic-section" id="electroplating" data-toc="Electroplating">
+        <span class="section-code">Reactivity 3.2.16</span>
+        <h2>Electroplating</h2>
+
+        <p><dfn data-def="Using electrolysis to coat an object with a thin layer of metal. The object is the cathode.">Electroplating</dfn> uses electrolysis to coat an object with a thin layer of metal. It protects steel from corrosion, or makes a cheap object look like silver or gold.</p>
+        <p>It is the copper-electrode cell from the last section, with the object as the cathode:</p>
+        <ul>
+          <li>The <strong>object</strong> is the <strong>cathode</strong>, connected to the negative terminal. Metal ions are reduced onto it.</li>
+          <li>The <strong>anode</strong> is a bar of the <strong>plating metal</strong>. It is oxidized and dissolves.</li>
+          <li>The <strong>electrolyte</strong> is an aqueous solution of a salt of the <strong>plating metal</strong>.</li>
+        </ul>
+        <p>The anode puts metal ions into the solution as fast as the cathode removes them, so the concentration of the electrolyte stays the same.</p>
+
+        <figure data-s1-widget="r3-2h.plating" data-title="Electroplating set-up" data-term="pos" data-elyte="cuso4">
+          <p class="widget__fallback">To silver-plate a key: connect the key to the negative terminal (cathode), a silver bar to the positive terminal (anode), and use AgNO3(aq) as the electrolyte. Cathode: Ag+ + e− → Ag. Anode: Ag → Ag+ + e−.</p>
+          <figcaption>The set-up starts with two mistakes. Change the connections, the other electrode and the electrolyte until the key is plated with the metal you chose. The time slider shows the coating grow.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 6">
+          <h3 class="worked__title">Copper-plating an iron key</h3>
+          <div class="worked__problem">
+            <p>An iron key is to be plated with copper. State the electrode the key should be, choose the anode and the electrolyte, and deduce the equations at both electrodes.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Place the object">
+              <p class="worked__why">Copper must be deposited by reduction, which happens at the cathode.</p>
+              <p>The key is the cathode, connected to the negative terminal.</p>
+            </li>
+            <li data-title="Choose the electrolyte">
+              <p class="worked__why">The ions to be reduced must be copper ions.</p>
+              <p>Aqueous copper(II) sulfate. Cu<sup>2+</sup> (+0.34 V) is reduced in preference to water (−0.83 V).</p>
+            </li>
+            <li data-title="Choose the anode">
+              <p class="worked__why">A copper anode replaces the ions that are used up.</p>
+              <p>A bar of copper, connected to the positive terminal.</p>
+            </li>
+            <li data-title="Write the equations">
+              <p class="worked__why">Reduction at the cathode, oxidation at the anode.</p>
+              <div class="worked__math">cathode (key): <span class="chem">Cu^2+ + 2e- -> Cu</span></div>
+              <div class="worked__math">anode: <span class="chem">Cu -> Cu^2+ + 2e-</span></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Key = cathode (−); copper anode (+); CuSO<sub>4</sub>(aq). The copper anode gets thinner, the key gains a copper coating, and the solution stays the same colour.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “the object to be plated is the anode.” At the anode the object would be oxidized and would corrode. Plating needs reduction, so the object is always the cathode.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>A full answer names three things: the object as the cathode (negative), the anode as the plating metal, and an electrolyte containing ions of the plating metal. Then give one half-equation for each electrode.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>Calculations with Faraday’s laws (charge Q = It, mass of metal deposited, volume of gas evolved from the charge passed) are not in the current IB course. They were in the previous guide, so you may see them in older books and past papers.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.16" data-count="4" data-title="Electroplating: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <p>Questions that connect this topic to others, with short answers.</p>
+
+        <h3>How do E<sup>⦵</sup> values relate to the activity series?</h3>
+        <p>The activity series (Reactivity 3.2.3) ranks metals by how readily they are oxidized. E<sup>⦵</sup> values put numbers on the same order: the more negative E<sup>⦵</sup>(M<sup>n+</sup>/M), the more reactive the metal. A metal displaces another metal from solution when its E<sup>⦵</sup> is more negative, which is the same as saying E<sup>⦵</sup><sub>cell</sub> is positive.</p>
+
+        <h3>How does ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> fit with the other Gibbs energy equations?</h3>
+        <p>All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.</p>
+
+        <h3>Why can a reaction with a positive E<sup>⦵</sup><sub>cell</sub> still be very slow?</h3>
+        <p>E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are about energy, not rate. The rate depends on the activation energy (Reactivity 2.2). Magnesium and cold water have a large positive E<sup>⦵</sup><sub>cell</sub>, but the reaction is very slow, partly because an oxide layer protects the metal.</p>
+
+        <h3>Why are reactive metals such as sodium and aluminium extracted from molten compounds, not from solutions?</h3>
+        <p>Their ions have very negative E<sup>⦵</sup> values. In aqueous solution, water (−0.83 V) would always be reduced first, giving hydrogen instead of the metal. Without water, the metal ion is the only species that can be reduced (Reactivity 3.2.8).</p>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. Every question here is Additional HL. Questions give the E<sup>⦵</sup> values you need, as the data booklet would. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r3-2h" data-tier="foundation" data-count="6" data-title="3.2 HL Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-2h" data-tier="exam" data-count="8" data-title="3.2 HL Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-2h" data-tier="challenge" data-count="5" data-title="3.2 HL Challenge"></div>
+        <p>For oxidation states, half-equations, the activity series, voltaic cells and molten electrolysis, go back to <a href="r3-2.html">3.2 Electron transfer reactions</a>.</p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r3-2h.js"></script>
+<script src="../assets/js/widgets-r3-2h.js"></script>
+</body>
+</html>
