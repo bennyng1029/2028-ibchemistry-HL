@@ -248,9 +248,9 @@
       tl.t = t0 + 20;
       // readouts
       var rw = rec.ratio;
-      var rel2 = rw < 0.5 ? t('much paler') : rw < 0.95 ? t('paler') : rw <= 1.05 ? t('about the same') : rw <= 1.5 ? t('deeper') : t('much deeper');
+      var rel2 = rw < 0.5 ? t('much paler than before') : rw < 0.95 ? t('paler than before') : rw <= 1.05 ? t('about the same as before') : rw <= 1.5 ? t('deeper than before') : t('much deeper than before');
       setBefore(colourWords(S, prev));
-      setAfter(t('{w} ({r} than before)', { w: colourWords(S, after), r: rel2 }));
+      setAfter(t('{w} ({r})', { w: colourWords(S, after), r: rel2 }));
       var dirTxt = dir === 'right' ? t('shifts to the right: more {p}', { p: S.names.prod }) : dir === 'left' ? t('shifts to the left: less {p}', { p: S.names.prod }) : t('no shift');
       setShift(dirTxt);
       setK(Math.abs(Knew / Kold - 1) < 1e-9 ? t('K unchanged: {K} (model value)', { K: chem.fmt(Knew, 3) }) : t('K changed from {a} to {b} (model values)', { a: chem.fmt(Kold, 3), b: chem.fmt(Knew, 3) }));

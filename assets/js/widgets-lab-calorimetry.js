@@ -378,7 +378,9 @@
     function defaults() {
       var ts = times(), lo = run.tEvent + 60, i = 0;
       while (i < ts.length - 1 && ts[i] < lo - 1e-9) i++;
-      from.set(ts[Math.min(i, ts.length - 3)], true); to.set(ts[ts.length - 1], true);
+      var j = i; while (j < ts.length - 1 && ts[j + 1] <= run.tEvent + 270 + 1e-9) j++;
+      j = Math.max(j, Math.min(i + 2, ts.length - 1));
+      from.set(ts[Math.min(i, ts.length - 3)], true); to.set(ts[j], true);
     }
     function connect(r) {
       run = r && r.done ? r : null;

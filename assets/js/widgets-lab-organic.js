@@ -18,6 +18,7 @@
      equilibrium, with a time constant that depends on the catalyst and the heat source. Each work-up step has a
      realistic loss. Water, ethanol and ethanoic acid that are not removed stay in the product and add to the mass,
      so an impure, wet product gives an apparent yield above the true yield.
+   The 2 cm3 catalyst option loses 10 % of the ethanol to side reactions (darkening) so the extra rate has a cost.
    Textbook values used: Kc about 4 (ethanol + ethanoic acid, near room temperature), densities 0.789 g cm-3
    (ethanol) and 1.05 g cm-3 (ethanoic acid), boiling points ethanol 78, ethanal 20, ethanoic acid 118,
    propan-1-ol 97, propanal 49, propan-2-ol 82, propanone 56, 2-methylpropan-2-ol 82, ethyl ethanoate 77 (deg C).
@@ -415,13 +416,13 @@
      3. Esterification, work-up and percentage yield
      ========================================================================= */
   var K_EQ = 4, RHO_E = 0.789, RHO_A = 1.05, MR = { eth: 46.07, acid: 60.05, ester: 88.11, water: 18.02 };
-  var CAT = { none: { h: 0, tau: 4000, k: K_EQ }, few: { h: 0.011, tau: 14, k: K_EQ }, large: { h: 0.074, tau: 7, k: 4.8 } };
+  var CAT = { none: { h: 0, tau: 4000, k: K_EQ }, few: { h: 0.011, tau: 14, k: K_EQ }, large: { h: 0.074, tau: 7, k: 4.8, sel: 0.9 } };
 
   function esterModel(p, R) {
     var nE = p.vE * RHO_E / MR.eth, nA = p.vA * RHO_A / MR.acid, cat = CAT[p.cat], K = cat.k;
     var s = nE + nA, xEq = (K * s - Math.sqrt(K * K * s * s - 4 * (K - 1) * K * nE * nA)) / (2 * (K - 1));
     var tau = cat.tau * R.tau * (p.heat === 'bath' ? 1.3 : 1);
-    var x = xEq * (1 - Math.exp(-p.time / tau)), openLoss = p.reflux ? 0 : R.open;
+    var x = xEq * (1 - Math.exp(-p.time / tau)) * (cat.sel || 1), openLoss = p.reflux ? 0 : R.open;
     var ester = x * (1 - openLoss), eth = (nE - x) * (1 - openLoss), acid = nA - x, water = x;
     var st = [], g = function (n) { return n * MR.ester; };
     st.push({ k: 'reflux', ester: g(ester) });
@@ -463,7 +464,7 @@
     var selRef = w.select({ label: t('Apparatus'), value: 'reflux', onChange: stale, options: [
       { value: 'reflux', label: t('Reflux with a vertical condenser') }, { value: 'open', label: t('Open flask, no condenser') }] });
     var time = w.slider({ label: t('Time under reflux'), min: 5, max: 60, step: 5, value: 30, unit: 'min', onInput: stale });
-    var selW = w.select({ label: t('Washes with saturated NaHCO₃(aq), 20 cm³ each'), value: '2', onChange: stale, options: [
+    var selW = w.select({ label: t('Washes with saturated NaHCO₃(aq), 20 cm³ each'), value: '3', onChange: stale, options: [
       { value: '0', label: t('No wash') }, { value: '1', label: t('1 wash') }, { value: '2', label: t('2 washes') }, { value: '3', label: t('3 washes') }] });
     var selD = w.select({ label: t('Drying'), value: 'yes', onChange: stale, options: [
       { value: 'yes', label: t('Anhydrous sodium sulfate, then decant') }, { value: 'no', label: t('No drying') }] });
