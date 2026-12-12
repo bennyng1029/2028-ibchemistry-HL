@@ -206,7 +206,7 @@
     function seen() {
       var r = run;
       if (r.exp === 'neut') return r.mixed ? t('mixture, stirring') : t('acid in the cup, stirring');
-      if (r.out) return t('flame out, burner capped, stirring');
+      if (r.out) return t('flame out, stirring');
       if (r.lit0) return r.F.soot && !r.shield ? t('flame lit; soot on the can') : t('flame lit, stirring');
       return t('water in the can, stirring');
     }

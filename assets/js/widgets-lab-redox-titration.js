@@ -250,7 +250,7 @@
         lo = Math.floor(Math.min.apply(null, tt) - 0.3); hi = Math.ceil(Math.max.apply(null, tt) + 0.3);
       }
       var series = [{ type: 'scatter', data: data.length ? data : [[0, lo - 100]], name: t('accurate titres') }];
-      if (cr) series.push({ type: 'line', width: 1, color: '--ink-2', name: t('mean of concordant titres'), data: [[0, cr.mean], [MAX_ROWS - 1, cr.mean]] });
+      if (cr) series.push({ type: 'line', width: 1, color: '--ink-2', name: t('mean titre'), data: [[0, cr.mean], [MAX_ROWS - 1, cr.mean]] });
       var spec = {
         label: t('Graph of the titre of each accurate titration, with a line at the mean of the concordant titres'), height: 200,
         x: { label: t('Accurate titration number'), min: 0, max: MAX_ROWS - 1, step: 1 },

@@ -258,7 +258,7 @@
       why.innerHTML = explain(rec);
       var cmp = Qi < Knew * 0.999 ? '<' : Qi > Knew * 1.001 ? '>' : '=';
       ahlP.innerHTML = t('Q just after the change = {Q}. K = {K}. Q {c} K, so the net reaction goes {d} until Q = K.', {
-        Q: chem.fmt(Qi, 3), K: chem.fmt(Knew, 3), c: cmp, d: cmp === '<' ? t('in the forward direction') : cmp === '>' ? t('in the reverse direction') : t('neither way') });
+        Q: Qi > 1e6 ? t('very large (almost no free reactant left)') : chem.fmt(Qi, 3), K: chem.fmt(Knew, 3), c: cmp, d: cmp === '<' ? t('in the forward direction') : cmp === '>' ? t('in the reverse direction') : t('neither way') });
       table(); plot(); cv.draw();
     }
 

@@ -128,7 +128,7 @@
 
     var setCol = w.readoutItem(t('Colour of the mixture'), { text: true });
     var setHead = w.readoutItem(t('Thermometer at the still head'), { text: true });
-    var cv = w.canvas({ height: function (wd) { return Math.round(Math.max(wd, 328) / 420 * 250); }, label: t('Apparatus. Left or centre: a round-bottomed flask with a vertical condenser for reflux, or a flask with a still head, thermometer, downward condenser and a receiver in ice for distillation. The colour of the mixture is named in the readout below.') });
+    var cv = w.canvas({ height: function (wd) { return Math.round(Math.min(Math.max(wd, 328), 525) / 420 * 250); }, label: t('Apparatus. Left or centre: a round-bottomed flask with a vertical condenser for reflux, or a flask with a still head, thermometer, downward condenser and a receiver in ice for distillation. The colour of the mixture is named in the readout below.') });
     var chartBox = el('div', { class: 'org-chart' }); w.stage.appendChild(chartBox);
     var msg = msgBox(w.stage);
     var obs = listBox(w.stage);
@@ -295,7 +295,7 @@
         ctx.fillStyle = surf; ctx.strokeRect(hx - 3, 18, 6, 70); ctx.fillRect(hx - 2.5, 18.5, 5, 69);
         ctx.fillStyle = accent; ctx.fillRect(hx - 1.5, 88 - 70 * Math.min(1, ((th == null ? 22 : th) / 110)), 3, 70 * Math.min(1, ((th == null ? 22 : th) / 110)));
         label(t('thermometer'), hx + 10, 24); label(t('still head'), 8, 62);
-        label(t('condenser'), 150, 86); label(t('water in'), 190, 130); label(t('water out'), 120, 62);
+        label(t('condenser'), 150, 62); label(t('water in'), 190, 138);
         arrow(204, 124, 196, 108);
         // receiver in an ice bath
         ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.fillStyle = soft; ctx.fillRect(244, 170, 90, 52); ctx.strokeRect(244, 170, 90, 52);
@@ -525,7 +525,7 @@
     }
     function plot(r) {
       if (!S1.chart) return;
-      var cats = [t('Theoretical'), t('After reflux'), t('After washes'), t('After drying'), t('After distillation')];
+      var cats = [t('Theory'), t('Reflux'), t('Washed'), t('Dried'), t('Distilled')];
       var vals = [r.theor, r.stages[0].ester, r.stages[1].ester, r.stages[2].ester, r.stages[3].ester];
       var spec = { label: t('Bar chart of the mass of ethyl ethanoate: the theoretical yield and what is left after reflux, the washes, drying and distillation'), height: 240,
         categories: cats, x: { label: t('Stage') }, y: { label: t('Mass of ethyl ethanoate / g'), min: 0, max: Math.ceil(r.theor), step: Math.max(1, Math.round(r.theor / 5)) },
