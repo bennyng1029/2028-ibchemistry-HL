@@ -332,7 +332,7 @@ S1.i18n.register('ko', 'r3-4', {
         // EN (option A): The two carbons of C=C have the same electronegativity, so the bond is not polar. It is electron-rich, not electron-poor.
         "0": "C=C의 두 탄소는 전기 음성도가 같아서 결합이 극성이 아니에요. 전자가 부족한 것이 아니라 풍부한 거예요.",
         // EN (option C): Carbon in an alkene has no lone pairs. The electrons that attract electrophiles are the bonding pairs of the double bond.
-        "2": "알켄의 탄소에는 비공유 전자쌍이 없어요. 친전자체를 끌어당기는 전자는 이중 결합의 결합 전자쌍이에요.",
+        "2": "알켄의 탄소에는 비공유 전자쌍이 없어요. 친전자체를 끌어당기는 전자는 이중 결합의 공유 전자쌍이에요.",
         // EN (option D): A C=C bond is stronger than a C–C single bond (though less than twice as strong). Electron density, not weakness, attracts electrophiles.
         "3": "C=C 결합은 C–C 단일 결합보다 강해요(두 배만큼 강하지는 않지만). 친전자체를 끌어당기는 것은 결합이 약해서가 아니라 전자 밀도 때문이에요.",
       },
@@ -359,18 +359,18 @@ S1.i18n.register('ko', 'r3-4', {
     // ── r3-4-q015 · short · exam · SL · Reactivity 3.4.3 · 2 marks
     "r3-4-q015": {
       // EN: <p>Hydrogen chloride can undergo heterolytic fission. Write an equation for this and explain which atom keeps the bonding pair.</p>
-      stem: "<p>염화 수소는 불균일 결합 끊김을 할 수 있어요. 이를 반응식으로 쓰고(write), 어느 원자가 결합 전자쌍을 가져가는지 설명하시오(explain).</p>",
+      stem: "<p>염화 수소는 불균일 결합 끊김을 할 수 있어요. 이를 반응식으로 쓰고(write), 어느 원자가 공유 전자쌍을 가져가는지 설명하시오(explain).</p>",
       hints: [
         // EN: Use electronegativity values from the data booklet.
         "데이터 부클릿의 전기 음성도 값을 이용하세요.",
       ],
       // EN: <p><span class="chem">HCl -> H+ + Cl-</span>. Chlorine (3.2) is more electronegative than hydrogen (2.2), so it attracts the bonding pair more strongly and keeps both electrons, becoming Cl<sup>−</sup>.</p>
-      answer: "<p><span class=\"chem\">HCl -> H+ + Cl-</span>. 염소(3.2)는 수소(2.2)보다 전기 음성도가 커서 결합 전자쌍을 더 세게 끌어당기고 전자 두 개를 모두 가져가 Cl<sup>−</sup>이 돼요.</p>",
+      answer: "<p><span class=\"chem\">HCl -> H+ + Cl-</span>. 염소(3.2)는 수소(2.2)보다 전기 음성도가 커서 공유 전자쌍을 더 세게 끌어당기고 전자 두 개를 모두 가져가 Cl<sup>−</sup>이 돼요.</p>",
       markscheme: [
         // EN: Equation <span class="chem">HCl -> H+ + Cl-</span> with both charges.
         "두 전하를 모두 쓴 반응식 <span class=\"chem\">HCl -> H+ + Cl-</span>.",
         // EN: Cl is more electronegative (attracts the bonding pair more), so it takes both electrons.
-        "Cl이 전기 음성도가 더 크므로(결합 전자쌍을 더 세게 끌어당김) 전자 두 개를 모두 가져간다.",
+        "Cl이 전기 음성도가 더 크므로(공유 전자쌍을 더 세게 끌어당김) 전자 두 개를 모두 가져간다.",
       ],
     },
 
@@ -543,7 +543,7 @@ S1.i18n.register('ko', 'r3-4', {
         "ethene이 브로민에 양성자를 내준다.",
       ],
       // EN: <p>As Br<sub>2</sub> approaches the double bond, the high electron density repels the Br–Br bonding pair. The molecule becomes polarized, Br<sup>δ+</sup>–Br<sup>δ−</sup>, and the δ+ end accepts a pair from the C=C bond.</p>
-      solution: "<p>Br<sub>2</sub>가 이중 결합에 다가오면 높은 전자 밀도가 Br–Br 결합 전자쌍을 밀어내요. 분자가 분극되어 Br<sup>δ+</sup>–Br<sup>δ−</sup>가 되고, δ+ 쪽이 C=C 결합에서 전자쌍을 받아요.</p>",
+      solution: "<p>Br<sub>2</sub>가 이중 결합에 다가오면 높은 전자 밀도가 Br–Br 공유 전자쌍을 밀어내요. 분자가 분극되어 Br<sup>δ+</sup>–Br<sup>δ−</sup>가 되고, δ+ 쪽이 C=C 결합에서 전자쌍을 받아요.</p>",
       misconception: {
         // EN (option A): Radicals need UV light and they do not accept pairs. Addition of bromine happens in the dark.
         "0": "라디칼에는 자외선이 필요하고, 라디칼은 전자쌍을 받지 않아요. 브로민 첨가는 어두운 곳에서도 일어나요.",

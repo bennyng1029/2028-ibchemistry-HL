@@ -159,7 +159,7 @@ S1.i18n.register('ko', 'r3-4', {
     "Heterolytic (3.4)": "불균일 끊김 (3.4)",
 
     // Heterolytic fission and curly arrows > table > th
-    "Bonding pair": "결합 전자쌍",
+    "Bonding pair": "공유 전자쌍",
 
     // Heterolytic fission and curly arrows > table > td
     "one electron to each fragment": "각 조각에 전자 하나씩",
@@ -286,10 +286,10 @@ S1.i18n.register('ko', 'r3-4', {
     "In a halogenoalkane the halogen is more electronegative than carbon. So the C–X bond is polar: C<sup>δ+</sup>–X<sup>δ−</sup>. The δ+ carbon is the electrophile, and it attracts nucleophiles.": "할로젠화 알케인에서는 할로젠이 탄소보다 전기 음성도가 커요. 그래서 C–X 결합이 C<sup>δ+</sup>–X<sup>δ−</sup>로 극성을 띠어요. δ+ 탄소가 친전자체이고, 친핵체를 끌어당겨요.",
 
     // Nucleophilic substitution of halogenoalkanes > p
-    "In <dfn>nucleophilic substitution</dfn>, a nucleophile donates an electron pair to the δ+ carbon to form a new bond. As it does, the C–X bond breaks heterolytically: both its electrons leave with the halogen as a halide ion. The halide ion is the <dfn data-def=\"The atom or group that departs, taking the bonding pair with it.\">leaving group</dfn>. The halogen is substituted by the nucleophile.": "<dfn>친핵 치환 반응 <span class=\"en-term\">(nucleophilic substitution)</span></dfn>에서는 친핵체가 δ+ 탄소에 전자쌍을 주어 새 결합을 만들어요. 그와 동시에 C–X 결합은 불균일하게 끊어져요. 결합 전자 두 개가 모두 할로젠 이온(할라이드 이온)과 함께 떠나요. 이 할라이드 이온이 <dfn data-def=\"결합 전자쌍을 가지고 떠나는 원자나 원자단.\">이탈기 <span class=\"en-term\">(leaving group)</span></dfn>예요. 할로젠이 친핵체로 치환되는 거예요.",
+    "In <dfn>nucleophilic substitution</dfn>, a nucleophile donates an electron pair to the δ+ carbon to form a new bond. As it does, the C–X bond breaks heterolytically: both its electrons leave with the halogen as a halide ion. The halide ion is the <dfn data-def=\"The atom or group that departs, taking the bonding pair with it.\">leaving group</dfn>. The halogen is substituted by the nucleophile.": "<dfn>친핵 치환 반응 <span class=\"en-term\">(nucleophilic substitution)</span></dfn>에서는 친핵체가 δ+ 탄소에 전자쌍을 주어 새 결합을 만들어요. 그와 동시에 C–X 결합은 불균일하게 끊어져요. 결합 전자 두 개가 모두 할로젠 이온(할라이드 이온)과 함께 떠나요. 이 할라이드 이온이 <dfn data-def=\"공유 전자쌍을 가지고 떠나는 원자나 원자단.\">이탈기 <span class=\"en-term\">(leaving group)</span></dfn>예요. 할로젠이 친핵체로 치환되는 거예요.",
 
     // Nucleophilic substitution of halogenoalkanes > data-def attribute
-    "The atom or group that departs, taking the bonding pair with it.": "결합 전자쌍을 가지고 떠나는 원자나 원자단.",
+    "The atom or group that departs, taking the bonding pair with it.": "공유 전자쌍을 가지고 떠나는 원자나 원자단.",
 
     // Nucleophilic substitution of halogenoalkanes > p
     "With warm aqueous sodium hydroxide, a halogenoalkane gives an alcohol:": "따뜻한 수산화 나트륨 수용액과 반응하면 할로젠화 알케인은 알코올이 돼요.",
@@ -304,7 +304,7 @@ S1.i18n.register('ko', 'r3-4', {
     "Electron-pair movement when hydroxide reacts with bromoethane. Arrow 1 goes from a lone pair on the oxygen of OH minus to the delta-plus carbon. Arrow 2 goes from the C–Br bond to the Br atom.": "수산화 이온이 bromoethane과 반응할 때 전자쌍의 이동. 화살표 1은 OH 마이너스의 산소에 있는 비공유 전자쌍에서 δ+ 탄소로 향한다. 화살표 2는 C–Br 결합에서 Br 원자로 향한다.",
 
     // Nucleophilic substitution of halogenoalkanes > figcaption
-    "Two electron pairs move. Arrow 1: a lone pair on the oxygen of <span class=\"chem\">OH-</span> forms the new C–O bond. Arrow 2: the C–Br bonding pair leaves with Br, which becomes <span class=\"chem\">Br-</span>.": "전자쌍 두 개가 움직여요. 화살표 1: <span class=\"chem\">OH-</span>의 산소에 있는 비공유 전자쌍이 새 C–O 결합을 만들어요. 화살표 2: C–Br 결합 전자쌍이 Br과 함께 떠나고, Br은 <span class=\"chem\">Br-</span>이 돼요.",
+    "Two electron pairs move. Arrow 1: a lone pair on the oxygen of <span class=\"chem\">OH-</span> forms the new C–O bond. Arrow 2: the C–Br bonding pair leaves with Br, which becomes <span class=\"chem\">Br-</span>.": "전자쌍 두 개가 움직여요. 화살표 1: <span class=\"chem\">OH-</span>의 산소에 있는 비공유 전자쌍이 새 C–O 결합을 만들어요. 화살표 2: C–Br 공유 전자쌍이 Br과 함께 떠나고, Br은 <span class=\"chem\">Br-</span>이 돼요.",
 
     // Nucleophilic substitution of halogenoalkanes > exam tip (shown in English + translation) > p
     "When you draw these arrows, show the lone pair (or the negative charge) on the oxygen where arrow 1 starts, mark C<sup>δ+</sup> and Br<sup>δ−</sup>, and make arrow 2 start on the C–Br bond, not on the carbon atom.": "이 화살표를 그릴 때는 화살표 1이 출발하는 산소 위의 비공유 전자쌍(또는 음전하)을 나타내고, C<sup>δ+</sup>와 Br<sup>δ−</sup>를 표시하고, 화살표 2는 탄소 원자가 아니라 C–Br 결합에서 출발시키세요.",
@@ -350,7 +350,7 @@ S1.i18n.register('ko', 'r3-4', {
     "nucleophile on each arrow; second product shown under the organic product": "화살표마다 친핵체 표시, 두 번째 생성물은 유기 생성물 아래",
 
     // Nucleophilic substitution of halogenoalkanes > figcaption
-    "One substrate, three nucleophiles. In every case the nucleophile replaces Br and Br leaves with the bonding pair. The product depends on which nucleophile attacks.": "기질은 하나, 친핵체는 셋이에요. 어느 경우든 친핵체가 Br을 대신하고, Br은 결합 전자쌍을 가지고 떠나요. 어떤 친핵체가 공격하느냐에 따라 생성물이 달라져요.",
+    "One substrate, three nucleophiles. In every case the nucleophile replaces Br and Br leaves with the bonding pair. The product depends on which nucleophile attacks.": "기질은 하나, 친핵체는 셋이에요. 어느 경우든 친핵체가 Br을 대신하고, Br은 공유 전자쌍을 가지고 떠나요. 어떤 친핵체가 공격하느냐에 따라 생성물이 달라져요.",
 
     // Nucleophilic substitution of halogenoalkanes > widget > data-title attribute
     "Nucleophilic substitution builder": "친핵 치환 반응 만들기",
