@@ -9,7 +9,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
     "2.2 How fast? Additional HL | IB Chem Lab": "2.2 多快？HL 附加內容 | IB Chem Lab",
 
     // How fast? Additional HL > page header > p
-    "Reactivity 2.2 · Additional HL": "Reactivity 2.2 · <span class=\"badge badge--ahl\">HL 附加內容</span>",
+    "Reactivity 2.2 · Additional HL": "Reactivity 2.2 · HL 附加內容",
 
     // How fast? Additional HL > page header > h1
     "How fast? Additional HL": "多快？HL 附加內容",
@@ -57,7 +57,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
     "Distinguish an intermediate from a transition state, and find both on an energy profile.": "區分中間體和過渡態，並在能量曲線圖上找出兩者。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Sketch and interpret the energy profile of a multistep reaction, including the Ea of the rate-determining step.": "繪畫並解讀多步反應的能量曲線圖，包括速率決定步驟的 E<sub>a</sub>。",
+    "Sketch and interpret the energy profile of a multistep reaction, including the Ea of the rate-determining step.": "繪畫並解讀多步反應的能量曲線圖，包括速率決定步驟的 Ea。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Use the terms unimolecular, bimolecular and termolecular for an elementary step.": "用單分子、雙分子和三分子來描述基元步驟。",
@@ -724,7 +724,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
     "add the steps, cancel": "把步驟相加，",
 
     // Reaction mechanisms and the rate-determining step > figure label
-    "NO₃ and one NO₂:": "消去 NO₃ 和一個 NO₂：",
+    "NO₃ and one NO₂:": "消去 NO₃、NO₂：",
 
     // Reaction mechanisms and the rate-determining step > figure label
     "NO₂ + CO → NO + CO₂": "NO₂ + CO → NO + CO₂",
@@ -1802,7 +1802,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
     "Intercept = ln A": "截距 = ln A",
 
     // widget string (assets/js/widgets-r2-2h.js)
-    "A = e<sup>intercept</sup>": "A = e<sup>截距</sup>",
+    "A = e<sup>intercept</sup>": "A = e<sup>intercept</sup>",
 
     // widget string (assets/js/widgets-r2-2h.js)
     "(used: {v})": "（所用：{v}）",
