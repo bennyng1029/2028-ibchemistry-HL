@@ -47,6 +47,34 @@
 .r34h-figrow { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 1rem 0; }
 .r34h-figrow__op { font-size: 1.4rem; font-family: var(--font-mono); }
 .r34h-steps { max-width: 44rem; }
+/* Added figures: tokens only. */
+.r34hf-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r34hf-svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.5rem 0.5rem 0; }
+.r34hf-svg text { font-family: var(--font-body); font-size: 15px; fill: var(--ink); text-anchor: middle; }
+.r34hf-svg .l { text-anchor: start; }
+.r34hf-svg .r { text-anchor: end; }
+.r34hf-svg .b { font-weight: 700; }
+.r34hf-svg .s { font-size: 13px; fill: var(--ink-2); }
+.r34hf-svg .a { fill: var(--accent-ink); }
+.r34hf-svg .big { font-size: 20px; font-weight: 700; }
+.r34hf-svg .ln { fill: none; stroke: var(--ink); stroke-width: 2; }
+.r34hf-svg .th { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.r34hf-svg .fat { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.r34hf-svg .ac { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.r34hf-svg .dash { stroke-dasharray: 5 4; }
+.r34hf-svg .bx { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r34hf-svg .bxa { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.r34hf-svg .bxo { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+.r34hf-svg .bxb { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 1.5; }
+.r34hf-svg .liq { fill: var(--accent-soft); stroke: none; }
+.r34hf-svg .liqc { fill: var(--line); stroke: none; }
+.r34hf-svg .glass { fill: none; stroke: var(--ink-2); stroke-width: 2.5; }
+.r34hf-svg .dotf { fill: var(--ink); }
+.r34hf-svg .afill { fill: var(--accent); }
+.r34hf-svg .kfill { fill: var(--ink-2); }
+.r34hf-svg .okt { fill: var(--ok); font-weight: 700; }
+.r34hf-svg .badt { fill: var(--bad); font-weight: 700; }
+.r34hf-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
 </style>
 </head>
 <body data-page="r3-4h">
@@ -117,6 +145,32 @@
         <p>A <dfn data-def="An electron-pair acceptor.">Lewis acid</dfn> is an electron-pair acceptor. A <dfn data-def="An electron-pair donor.">Lewis base</dfn> is an electron-pair donor.</p>
         <p>A Lewis base needs a lone pair (or, for an alkene or benzene, π electrons it can share). A Lewis acid needs room for a pair: an empty orbital, an incomplete octet, or a positive charge.</p>
 
+        <figure class="r34hf-figure" id="fig-lb">
+          <svg class="r34hf-svg" viewBox="0 0 440 235" role="img" aria-label="A Lewis base donating an electron pair to a Lewis acid. Ammonia has a lone pair on nitrogen. Boron trifluoride has an empty orbital on boron. A curly arrow starts at the lone pair on nitrogen and ends at boron. The product, H3N–BF3, has a new N–B bond made from the lone pair, so both bonding electrons came from nitrogen.">
+            <defs><marker id="r34hf-lb-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-lb-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-lb-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="60" y="110" class="big" data-i18n="off">N</text>
+            <text x="78" y="110" class="l" data-i18n="off">H₃</text>
+            <circle cx="53" cy="80" r="3" class="dotf"/>
+            <circle cx="63" cy="80" r="3" class="dotf"/>
+            <text x="60" y="140" class="b">Lewis base</text>
+            <text x="60" y="160" class="s">lone pair to donate</text>
+            <text x="150" y="108" class="big" data-i18n="off">+</text>
+            <text x="215" y="110" class="big" data-i18n="off">B</text>
+            <text x="233" y="110" class="l" data-i18n="off">F₃</text>
+            <circle cx="215" cy="80" r="9" class="th dash"/>
+            <text x="250" y="76" class="l s">empty orbital</text>
+            <text x="220" y="140" class="b">Lewis acid</text>
+            <text x="220" y="160" class="s">room for a pair</text>
+            <path d="M62 70 C 90 28, 180 28, 212 66" class="ac" marker-end="url(#r34hf-lb-a)"/>
+            <text x="137" y="36" class="a b">pair</text>
+            <path d="M220 172 V190" class="th"/>
+            <text x="220" y="215" class="b big" data-i18n="off">H₃N–BF₃</text>
+            <text x="380" y="208" class="s">coordination</text>
+            <text x="380" y="224" class="s">bond</text>
+          </svg>
+          <figcaption>A Lewis base donates a pair; a Lewis acid accepts it. The curly arrow starts at the lone pair on the base and ends at the acid. In the product the new bond is a coordination (dative covalent) bond.</figcaption>
+        </figure>
+
         <h3>Some examples</h3>
         <div class="table-scroll">
           <table class="data">
@@ -177,6 +231,28 @@
         </div>
         <p>This is also a Brønsted–Lowry reaction. In Lewis terms, <span class="chem">H+</span> has an empty orbital and accepts a lone pair from oxygen. After the bond forms, the three O–H bonds in <span class="chem">H3O+</span> are identical. You cannot tell which one was the coordination bond.</p>
 
+        <figure class="r34hf-figure" id="fig-coordbond">
+          <svg class="r34hf-svg" viewBox="0 0 440 250" role="img" aria-label="A copper(II) ion at the centre with six water molecules around it. Each water molecule has an arrow along its bond pointing from the oxygen atom to the copper ion, showing that the lone pair on oxygen supplies both electrons of the coordination bond. The complex ion has charge 2 plus.">
+            <defs><marker id="r34hf-coordbond-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-coordbond-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-coordbond-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M220.0 71.7 L220.0 107.0" class="ac" marker-end="url(#r34hf-coordbond-a)"/>
+            <text x="220.0" y="60.7" data-i18n="off">H₂O</text>
+            <path d="M220.0 164.3 L220.0 129.0" class="ac" marker-end="url(#r34hf-coordbond-a)"/>
+            <text x="220.0" y="184.3" data-i18n="off">H₂O</text>
+            <path d="M171.4 126.8 L209.2 120.0" class="ac" marker-end="url(#r34hf-coordbond-a)"/>
+            <text x="163.5" y="140.3" class="r" data-i18n="off">H₂O</text>
+            <path d="M268.6 126.8 L230.8 120.0" class="ac" marker-end="url(#r34hf-coordbond-a)"/>
+            <text x="276.5" y="140.3" class="l" data-i18n="off">H₂O</text>
+            <path d="M214.1 124.8 L187.6 147.7 L195.2 154.3 Z" class="dotf"/>
+            <text x="186.2" y="169.0" class="r" data-i18n="off">H₂O</text>
+            <path d="M226.9 112.2 L248.4 94.0" class="ln dash"/>
+            <text x="254.5" y="85.8" class="l" data-i18n="off">H₂O</text>
+            <circle cx="220" cy="118" r="10" class="bxa"/>
+            <text x="220" y="123" class="b" data-i18n="off">Cu</text>
+            <text x="220" y="236" class="s" data-i18n="off">[Cu(H₂O)₆]²⁺: six lone pairs, six coordination bonds</text>
+          </svg>
+          <figcaption>In [Cu(H₂O)₆]²⁺ each of the six bonds is a coordination bond. The arrow points from the donor (the lone pair on oxygen) to the metal ion, the acceptor. The sketch is a perspective drawing: wedges come towards you and dashes go away.</figcaption>
+        </figure>
+
         <figure data-s1-widget="r3-4h.arrows" data-title="Draw the arrow" data-start="bf3">
           <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. For eight reactions it asks where each curly arrow starts (a lone pair or a bond) and where it ends (an atom), and explains each wrong choice.</p>
           <figcaption>Click where the arrow starts, then where it ends. Dashed rings mark the places you can choose. The first two reactions are Lewis acid–base reactions; the rest come from later sections.</figcaption>
@@ -219,6 +295,40 @@
         </div>
         <p>The charge on the metal ion equals the oxidation state of the metal (Structure 3.1). So you can also work backwards: from the charge on the complex to the oxidation state of the metal.</p>
 
+        <figure class="r34hf-figure" id="fig-charge">
+          <svg class="r34hf-svg" viewBox="0 0 440 240" role="img" aria-label="Three complex ions with the charge worked out as the metal ion charge plus the sum of the ligand charges. Copper(II) with six neutral water ligands gives 2 plus. Copper(II) with four chloride ligands gives 2 minus. Iron(III) with six cyanide ligands gives 3 minus.">
+            <defs><marker id="r34hf-charge-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-charge-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-charge-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="7" y="10" width="136" height="215" rx="4" class="bx"/>
+            <text x="75" y="38" class="b" data-i18n="off">[Cu(H₂O)₆]²⁺</text>
+            <text x="75" y="72" data-i18n="off">Cu²⁺</text>
+            <text x="75" y="92" class="b" data-i18n="off">+2</text>
+            <text x="75" y="124" data-i18n="off">6 H₂O</text>
+            <text x="75" y="144" class="s" data-i18n="off">6 × 0 = 0</text>
+            <path d="M25 160 H125" class="ln"/>
+            <text x="75" y="188" class="s">charge</text>
+            <text x="75" y="212" class="b big" data-i18n="off">+2</text>
+            <rect x="152" y="10" width="136" height="215" rx="4" class="bx"/>
+            <text x="220" y="38" class="b" data-i18n="off">[CuCl₄]²⁻</text>
+            <text x="220" y="72" data-i18n="off">Cu²⁺</text>
+            <text x="220" y="92" class="b" data-i18n="off">+2</text>
+            <text x="220" y="124" data-i18n="off">4 Cl⁻</text>
+            <text x="220" y="144" class="s" data-i18n="off">4 × (−1) = −4</text>
+            <path d="M170 160 H270" class="ln"/>
+            <text x="220" y="188" class="s">charge</text>
+            <text x="220" y="212" class="b big" data-i18n="off">−2</text>
+            <rect x="297" y="10" width="136" height="215" rx="4" class="bx"/>
+            <text x="365" y="38" class="b" data-i18n="off">[Fe(CN)₆]³⁻</text>
+            <text x="365" y="72" data-i18n="off">Fe³⁺</text>
+            <text x="365" y="92" class="b" data-i18n="off">+3</text>
+            <text x="365" y="124" data-i18n="off">6 CN⁻</text>
+            <text x="365" y="144" class="s" data-i18n="off">6 × (−1) = −6</text>
+            <path d="M315 160 H415" class="ln"/>
+            <text x="365" y="188" class="s">charge</text>
+            <text x="365" y="212" class="b big" data-i18n="off">−3</text>
+          </svg>
+          <figcaption>Charge on the complex = charge on the metal ion + sum of the ligand charges. Neutral ligands add nothing; each Cl⁻ or CN⁻ adds −1.</figcaption>
+        </figure>
+
         <div class="worked" data-s1-worked>
           <h3 class="worked__title">The charge on a complex, and the oxidation state of its metal</h3>
           <div class="worked__problem">
@@ -245,6 +355,60 @@
           </ol>
           <div class="worked__answer"><p>(a) +1, so [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) Iron is +2, so the complex contains Fe<sup>2+</sup>.</p></div>
         </div>
+
+        <aside class="callout callout--scope" id="shapes-scope" data-title="Beyond the syllabus">
+          <p>The shapes of complex ions are not required. The sketches below only help you picture how ligands sit around a metal ion. You will be assessed on the coordination bond and the charge.</p>
+        <figure class="r34hf-figure" id="fig-shapes" style="margin:0.75rem 0 0.25rem">
+          <svg class="r34hf-svg" viewBox="0 0 440 250" role="img" aria-label="Three perspective sketches of complex ions. An octahedral complex, iron(III) hexaaqua, has six ligands. A tetrahedral complex, tetrachlorocuprate(II), has four ligands. A square planar complex, tetrachloroplatinate(II), has four ligands in one plane. In each, wedges point towards the viewer and dashes point away.">
+            <defs><marker id="r34hf-shapes-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-shapes-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-shapes-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M75.0 91.0 L75.0 66.3" class="ln"/>
+            <text x="75.0" y="55.3" data-i18n="off">H₂O</text>
+            <path d="M75.0 109.0 L75.0 133.7" class="ln"/>
+            <text x="75.0" y="153.7" data-i18n="off">H₂O</text>
+            <path d="M66.1 101.6 L39.6 106.4" class="ln"/>
+            <text x="31.7" y="112.9" class="r" data-i18n="off">H₂O</text>
+            <path d="M83.9 101.6 L110.4 106.4" class="ln"/>
+            <text x="118.3" y="112.9" class="l" data-i18n="off">H₂O</text>
+            <path d="M69.1 106.8 L50.4 120.7 L58.0 127.3 Z" class="dotf"/>
+            <text x="49.0" y="142.0" class="r" data-i18n="off">H₂O</text>
+            <path d="M81.9 94.2 L95.6 82.6" class="ln dash"/>
+            <text x="101.7" y="74.4" class="l" data-i18n="off">H₂O</text>
+            <circle cx="75" cy="100" r="10" class="bxa"/>
+            <text x="75" y="105" class="b" data-i18n="off">Fe</text>
+            <path d="M213.1 105.8 L181.9 131.7" class="ln"/>
+            <text x="175.8" y="148.8" class="r" data-i18n="off">Cl</text>
+            <path d="M226.9 105.8 L258.1 131.7" class="ln"/>
+            <text x="264.2" y="148.8" class="l" data-i18n="off">Cl</text>
+            <path d="M225.5 92.9 L251.4 67.2 L243.4 61.2 Z" class="dotf"/>
+            <text x="252.2" y="54.8" class="l" data-i18n="off">Cl</text>
+            <path d="M214.5 92.9 L192.6 64.2" class="ln dash"/>
+            <text x="187.8" y="54.8" class="r" data-i18n="off">Cl</text>
+            <circle cx="220" cy="100" r="10" class="bxa"/>
+            <text x="220" y="105" class="b" data-i18n="off">Cu</text>
+            <path d="M365.0 91.0 L365.0 58.0" class="ln"/>
+            <text x="365.0" y="47.0" data-i18n="off">Cl</text>
+            <path d="M365.0 109.0 L365.0 142.0" class="ln"/>
+            <text x="365.0" y="162.0" data-i18n="off">Cl</text>
+            <path d="M356.0 100.0 L318.6 100.0" class="ln"/>
+            <text x="310.6" y="105.0" class="r" data-i18n="off">Cl</text>
+            <path d="M374.0 100.0 L411.4 100.0" class="ln"/>
+            <text x="419.4" y="105.0" class="l" data-i18n="off">Cl</text>
+            <circle cx="365" cy="100" r="10" class="bxa"/>
+            <text x="365" y="105" class="b" data-i18n="off">Pt</text>
+            <text x="75" y="185" class="b">octahedral</text>
+            <text x="75" y="205" class="s" data-i18n="off">[Fe(H₂O)₆]³⁺</text>
+            <text x="220" y="185" class="b">tetrahedral</text>
+            <text x="220" y="205" class="s" data-i18n="off">[CuCl₄]²⁻</text>
+            <text x="365" y="185" class="b">square planar</text>
+            <text x="365" y="205" class="s" data-i18n="off">[PtCl₄]²⁻</text>
+            <text x="75" y="228" class="s" data-i18n="off">3 + 0 = 3+</text>
+            <text x="220" y="228" class="s" data-i18n="off">2 + 4(−1) = 2−</text>
+            <text x="365" y="228" class="s" data-i18n="off">2 + 4(−1) = 2−</text>
+          </svg>
+          <figcaption>Extension only. Wedges come towards you, dashes go away. Octahedral: six ligands. Tetrahedral and square planar: four ligands.</figcaption>
+        </figure>
+
+        </aside>
 
         <figure data-s1-widget="r3-4h.complex" data-title="Complex-ion charge builder">
           <p class="widget__fallback">An interactive builder appears here when JavaScript is on. Choose a transition element ion and up to six ligands (H₂O, NH₃, Cl⁻, CN⁻, OH⁻). It shows the formula, the working and the charge on the complex, and gives practice questions.</p>
@@ -336,11 +500,73 @@
           </table>
         </div>
 
+        <figure class="r34hf-figure" id="fig-profiles">
+          <svg class="r34hf-svg" viewBox="0 0 440 260" role="img" aria-label="Two reaction profiles side by side. SN2, on the left: one smooth hump. The reactants, a halogenoalkane and hydroxide, rise to a single transition state with hydroxide and bromine both partly bonded to carbon, then fall to the products. SN1, on the right: two humps with a valley between them. The first, higher hump leads to a carbocation intermediate in the valley; this is the slow step. The second, lower hump is the fast attack of the nucleophile on the carbocation.">
+            <defs><marker id="r34hf-profiles-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-profiles-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-profiles-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M14 205 V30" class="th"/>
+            <path d="M14 205 H205" class="th"/>
+            <text x="110" y="18" class="b" data-i18n="off">SN2: one step</text>
+            <text x="20" y="26" class="l s">energy</text>
+            <text x="209" y="222" class="r s">progress</text>
+            <path d="M239 205 V30" class="th"/>
+            <path d="M239 205 H430" class="th"/>
+            <text x="335" y="18" class="b" data-i18n="off">SN1: two steps</text>
+            <text x="245" y="26" class="l s">energy</text>
+            <text x="434" y="222" class="r s">progress</text>
+            <path d="M20 130 C 32.5 130, 32.5 130, 45 130 C 75.0 130, 75.0 52, 105 52 C 135.0 52, 135.0 165, 165 165 C 178.5 165, 178.5 165, 192 165" class="ac"/>
+            <text x="105" y="42" class="b s" data-i18n="off">[HO···C···Br]⁻</text>
+            <text x="105" y="56" class="s"></text>
+            <text x="22" y="150" class="l s" data-i18n="off">RBr + OH⁻</text>
+            <text x="150" y="186" class="s" data-i18n="off">ROH + Br⁻</text>
+            <path d="M245 130 C 253.5 130, 253.5 130, 262 130 C 277.0 130, 277.0 48, 292 48 C 309.5 48, 309.5 100, 327 100 C 344.5 100, 344.5 76, 362 76 C 377.0 76, 377.0 170, 392 170 C 407.0 170, 407.0 170, 422 170" class="ac"/>
+            <text x="312" y="36" class="l b s">slow</text>
+            <text x="362" y="66" class="b s">fast</text>
+            <text x="247" y="150" class="l s" data-i18n="off">RBr + OH⁻</text>
+            <text x="380" y="190" class="s" data-i18n="off">ROH + Br⁻</text>
+            <text x="335" y="118" class="s" data-i18n="off">R⁺ + Br⁻</text>
+            <text x="335" y="134" class="s">intermediate</text>
+            <text x="110" y="238" class="b" data-i18n="off">rate = k[RBr][OH⁻]</text>
+            <text x="335" y="238" class="b" data-i18n="off">rate = k[RBr]</text>
+          </svg>
+          <figcaption>SN2 has one transition state and no intermediate. SN1 has two transition states with a carbocation intermediate between them. The higher first peak is the slow, rate-determining step.</figcaption>
+        </figure>
+
         <h3>Why primary goes SN2 and tertiary goes SN1</h3>
         <ol class="r34h-steps">
           <li><strong>Carbocation stability.</strong> Alkyl groups push electron density towards a positive carbon (a positive inductive effect). A tertiary carbocation has three alkyl groups, so its charge is well spread and it is relatively stable. It can form on its own. A primary carbocation has only one alkyl group and is too unstable to form, so the primary halogenoalkane must react in one step.</li>
           <li><strong>Room for attack.</strong> In a tertiary halogenoalkane, three bulky alkyl groups crowd the back of the carbon. The nucleophile cannot reach it, so SN2 is blocked (steric hindrance). A primary carbon has two small H atoms and is easy to reach from the back.</li>
         </ol>
+
+        <figure class="r34hf-figure" id="fig-decide">
+          <svg class="r34hf-svg" viewBox="0 0 440 350" role="img" aria-label="A decision flowchart. Start: a halogenoalkane reacts with a nucleophile. Ask whether it is primary or tertiary. If primary, the mechanism is SN2: one step, rate equals k times the halogenoalkane concentration times the nucleophile concentration, inversion of configuration, little crowding at carbon and no stable carbocation. If tertiary, the mechanism is SN1: two steps, rate equals k times the halogenoalkane concentration, a carbocation intermediate, a stable tertiary carbocation and crowding that blocks back attack. Secondary halogenoalkanes are not required.">
+            <defs><marker id="r34hf-decide-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-decide-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-decide-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="100" y="10" width="240" height="40" rx="4" class="bx"/>
+            <text x="220" y="35" class="b">Halogenoalkane + nucleophile</text>
+            <path d="M220 50 V72" class="ln" marker-end="url(#r34hf-decide-k)"/>
+            <rect x="120" y="74" width="200" height="40" rx="4" class="bx"/>
+            <text x="220" y="99" class="b">Primary or tertiary?</text>
+            <path d="M160 114 L110 150" class="ln" marker-end="url(#r34hf-decide-k)"/>
+            <path d="M280 114 L330 150" class="ln" marker-end="url(#r34hf-decide-k)"/>
+            <text x="120" y="136" class="r b">primary</text>
+            <text x="320" y="136" class="l b">tertiary</text>
+            <rect x="10" y="152" width="210" height="150" rx="4" class="bxa"/>
+            <text x="115" y="176" class="b big" data-i18n="off">SN2</text>
+            <text x="115" y="204">one step</text>
+            <text x="115" y="224" data-i18n="off">rate = k[RX][Nu⁻]</text>
+            <text x="115" y="244">inversion at carbon</text>
+            <text x="115" y="264" class="s">little crowding</text>
+            <text x="115" y="284" class="s">no stable cation</text>
+            <rect x="230" y="152" width="200" height="150" rx="4" class="bx"/>
+            <text x="330" y="176" class="b big" data-i18n="off">SN1</text>
+            <text x="330" y="204">two steps</text>
+            <text x="330" y="224" data-i18n="off">rate = k[RX]</text>
+            <text x="330" y="244">carbocation formed</text>
+            <text x="330" y="264" class="s">stable 3° cation</text>
+            <text x="330" y="284" class="s">crowding blocks back</text>
+            <text x="220" y="332" class="s">secondary halogenoalkanes: not required</text>
+          </svg>
+          <figcaption>Decide by the type of carbon bonded to the halogen. Only primary (SN2) and tertiary (SN1) halogenoalkanes are required.</figcaption>
+        </figure>
 
         <div class="worked" data-s1-worked>
           <h3 class="worked__title">Using the rate equations</h3>
@@ -417,6 +643,29 @@
           <p>Average bond enthalpies, including the C–X bonds, are in the data booklet. Quote them from there when you explain a rate.</p>
         </aside>
 
+        <figure class="r34hf-figure" id="fig-lg">
+          <svg class="r34hf-svg" viewBox="0 0 440 235" role="img" aria-label="A bar chart of carbon–halogen bond enthalpies in kilojoules per mole: C–F 492, C–Cl 324, C–Br 285, C–I 228. The bars are ordered from the strongest bond, which is the slowest to substitute, to the weakest bond, which is the fastest. The iodoalkane reacts fastest.">
+            <defs><marker id="r34hf-lg-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-lg-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-lg-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="74" y="39" class="r b" data-i18n="off">C–F</text>
+            <rect x="84" y="14" width="305.04" height="34" rx="3" class="bx"/>
+            <text x="397.04" y="38" class="l b" data-i18n="off">492</text>
+            <text x="94" y="37" class="l s">slowest</text>
+            <text x="74" y="83" class="r b" data-i18n="off">C–Cl</text>
+            <rect x="84" y="58" width="200.88" height="34" rx="3" class="bx"/>
+            <text x="292.88" y="82" class="l b" data-i18n="off">324</text>
+            <text x="74" y="127" class="r b" data-i18n="off">C–Br</text>
+            <rect x="84" y="102" width="176.7" height="34" rx="3" class="bx"/>
+            <text x="268.7" y="126" class="l b" data-i18n="off">285</text>
+            <text x="74" y="171" class="r b" data-i18n="off">C–I</text>
+            <rect x="84" y="146" width="141.35999999999999" height="34" rx="3" class="bxa"/>
+            <text x="233.35999999999999" y="170" class="l b" data-i18n="off">228</text>
+            <text x="94" y="169" class="l s">fastest</text>
+            <path d="M84 8 V190" class="th"/>
+            <text x="250" y="218" class="s" data-i18n="off">bond enthalpy / kJ mol⁻¹   (weaker bond: faster reaction)</text>
+          </svg>
+          <figcaption>The weaker the C–X bond, the easier it breaks and the faster the substitution. The rate order is C–I > C–Br > C–Cl > C–F, for both SN1 and SN2.</figcaption>
+        </figure>
+
         <h3>An experiment you can do</h3>
         <p>Warm equal amounts of 1-chlorobutane, 1-bromobutane and 1-iodobutane with aqueous silver nitrate in ethanol. Water acts as the nucleophile. As each halide ion is released, it forms a precipitate with <span class="chem">Ag+</span>.</p>
         <ul>
@@ -460,6 +709,25 @@
         <p>Water needs an acid catalyst, such as concentrated sulfuric or phosphoric acid. <span class="chem">H+</span> is the electrophile. Water then acts as the nucleophile, using a lone pair on O. Finally the product loses <span class="chem">H+</span>, so the catalyst is regenerated.</p>
         <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH2=CH2 + H2O -> CH3CH2OH</span></div></div>
 
+        <figure class="r34hf-figure" id="fig-addprof">
+          <svg class="r34hf-svg" viewBox="0 0 440 255" role="img" aria-label="A reaction profile for ethene plus hydrogen bromide. The energy rises to a first, higher transition state, falls to a valley holding the carbocation and bromide ion, rises to a second, lower transition state, and then falls to bromoethane, which is below the reactants. The first step is slow and rate-determining.">
+            <defs><marker id="r34hf-addprof-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-addprof-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-addprof-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M14 205 V24" class="th"/>
+            <path d="M14 205 H430" class="th"/>
+            <text x="20" y="22" class="l s">energy</text>
+            <text x="428" y="222" class="r s">progress of reaction</text>
+            <path d="M24 150 C 42.0 150, 42.0 150, 60 150 C 95.0 150, 95.0 52, 130 52 C 165.0 52, 165.0 108, 200 108 C 231.0 108, 231.0 88, 262 88 C 301.0 88, 301.0 172, 340 172 C 377.5 172, 377.5 172, 415 172" class="ac"/>
+            <text x="130" y="40" class="b s">step 1: slow</text>
+            <text x="262" y="76" class="b s">step 2: fast</text>
+            <text x="62" y="170" class="s" data-i18n="off">C₂H₄ + HBr</text>
+            <text x="200" y="134" class="s" data-i18n="off">CH₃CH₂⁺ + Br⁻</text>
+            <text x="200" y="150" class="s">carbocation intermediate</text>
+            <text x="372" y="192" class="s" data-i18n="off">CH₃CH₂Br</text>
+            <text x="220" y="244" class="s" data-i18n="off">H⁺ is transferred to C=C in step 1; Br⁻ attacks the carbocation in step 2</text>
+          </svg>
+          <figcaption>Electrophilic addition of HBr to ethene in two steps. The carbocation sits in a valley between two transition states, so it is an intermediate, not a transition state.</figcaption>
+        </figure>
+
         <figure data-s1-widget="r3-4h.mechanism" data-title="Mechanism stepper: electrophilic addition" data-set="add" data-start="hbr">
           <p class="widget__fallback">An interactive mechanism stepper appears here when JavaScript is on. Ethene + HBr: an arrow from the C=C bond to the δ+ H, an arrow from the H–Br bond to Br, a carbocation and Br⁻, then an arrow from a lone pair on Br⁻ to C⁺, giving bromoethane. The bromine and water (acid-catalysed) mechanisms follow the same pattern; with water, the protonated alcohol loses H⁺ at the end.</p>
           <figcaption>Choose a reagent and step through. Notice that every first step makes a carbocation, and every arrow starts at electrons.</figcaption>
@@ -496,6 +764,49 @@
             </tbody>
           </table>
         </div>
+        <figure class="r34hf-figure" id="fig-ladder">
+          <svg class="r34hf-svg" viewBox="0 0 440 385" role="img" aria-label="A ladder of carbocation stability. From the top: tertiary, with three alkyl groups on the positive carbon, is the most stable. Secondary has two alkyl groups. Primary has one. A methyl cation has none and is the least stable. Small arrows run from each alkyl group, R, towards the positive carbon, showing the electron-releasing inductive effect. More alkyl groups push more electron density and spread the positive charge, which stabilises the ion.">
+            <defs><marker id="r34hf-ladder-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-ladder-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-ladder-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M50 330 V34" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="50" y="20" class="a b">more stable</text>
+            <text x="50" y="352" class="a b">less stable</text>
+            <text x="72" y="79" class="l b">tertiary (3°)</text>
+            <text x="270" y="81" class="b big" data-i18n="off">C⁺</text>
+            <text x="218" y="81" class="b a" data-i18n="off">R</text>
+            <path d="M230 76 H250" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="322" y="81" class="b a" data-i18n="off">R</text>
+            <path d="M310 76 H292" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="270" y="44" class="b a" data-i18n="off">R</text>
+            <path d="M270 52 V60" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="72" y="164" class="l b">secondary (2°)</text>
+            <text x="270" y="166" class="b big" data-i18n="off">C⁺</text>
+            <text x="218" y="166" class="b a" data-i18n="off">R</text>
+            <path d="M230 161 H250" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="322" y="166" class="b a" data-i18n="off">R</text>
+            <path d="M310 161 H292" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="270" y="129" class="s" data-i18n="off">H</text>
+            <text x="72" y="249" class="l b">primary (1°)</text>
+            <text x="270" y="251" class="b big" data-i18n="off">C⁺</text>
+            <text x="218" y="251" class="b a" data-i18n="off">R</text>
+            <path d="M230 246 H250" class="ac" marker-end="url(#r34hf-ladder-a)"/>
+            <text x="322" y="251" class="s" data-i18n="off">H</text>
+            <text x="270" y="214" class="s" data-i18n="off">H</text>
+            <text x="72" y="334" class="l b">methyl</text>
+            <text x="270" y="336" class="b big" data-i18n="off">C⁺</text>
+            <text x="218" y="336" class="s" data-i18n="off">H</text>
+            <text x="322" y="336" class="s" data-i18n="off">H</text>
+            <text x="270" y="299" class="s" data-i18n="off">H</text>
+            <text x="410" y="79" class="s" data-i18n="off">3 R</text>
+            <text x="410" y="164" class="s" data-i18n="off">2 R</text>
+            <text x="410" y="249" class="s" data-i18n="off">1 R</text>
+            <text x="410" y="334" class="s" data-i18n="off">0 R</text>
+            <path d="M66 113 H430" class="th"/>
+            <path d="M66 198 H430" class="th"/>
+            <path d="M66 283 H430" class="th"/>
+          </svg>
+          <figcaption>More alkyl groups (R) on the positive carbon means more electron density pushed towards it, so the ion is more stable. The other positions are H, which does not push electrons.</figcaption>
+        </figure>
+
         <div class="eq" data-i18n="off"><div class="eq__formula">stability: primary &lt; secondary &lt; tertiary</div></div>
         <p>Why? Alkyl groups are electron-releasing. They push electron density through their σ bonds towards the positive carbon. This is the <dfn data-def="The push or pull of electron density along σ bonds; alkyl groups push electron density towards a positive carbon.">positive inductive effect</dfn>. It spreads out the positive charge, and a spread-out charge is more stable. More alkyl groups mean more push and a more stable carbocation.</p>
 
@@ -506,6 +817,36 @@
           <li>H adds to the middle carbon: the + is left on the end carbon, a <strong>primary</strong> carbocation. Br<sup>−</sup> then gives 1-bromopropane.</li>
         </ul>
         <p>The secondary carbocation is more stable, so it forms faster and much more often. 2-bromopropane is the <strong>major product</strong>. The same reasoning works for water with an acid catalyst: propene gives mainly propan-2-ol.</p>
+
+        <figure class="r34hf-figure" id="fig-paths">
+          <svg class="r34hf-svg" viewBox="0 0 440 290" role="img" aria-label="Two possible routes for propene plus hydrogen bromide. Upper route: H adds to the middle carbon, leaving a primary carbocation, which gives 1-bromopropane as the minor product. Lower route: H adds to the end carbon, leaving a secondary carbocation, which is more stable and forms faster, and gives 2-bromopropane as the major product.">
+            <defs><marker id="r34hf-paths-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-paths-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-paths-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="6" y="112" width="96" height="56" rx="4" class="bx"/>
+            <text x="54" y="136" class="b">propene</text>
+            <text x="54" y="156" class="s" data-i18n="off">CH₃CH=CH₂</text>
+            <path d="M102 128 H118 V58 H134" class="th dash" marker-end="url(#r34hf-paths-k)"/>
+            <path d="M102 152 H118 V232 H134" class="ac" marker-end="url(#r34hf-paths-a)"/>
+            <rect x="136" y="30" width="148" height="56" rx="4" class="bx"/>
+            <text x="210" y="52" class="b" data-i18n="off">CH₃CH₂CH₂⁺</text>
+            <text x="210" y="72" class="s">primary: less stable</text>
+            <rect x="136" y="204" width="148" height="56" rx="4" class="bxa"/>
+            <text x="210" y="226" class="b" data-i18n="off">CH₃CH⁺CH₃</text>
+            <text x="210" y="246" class="s">secondary: more stable</text>
+            <path d="M284 58 H312" class="th dash" marker-end="url(#r34hf-paths-k)"/>
+            <path d="M284 232 H312" class="ac" marker-end="url(#r34hf-paths-a)"/>
+            <text x="298" y="48" class="s" data-i18n="off">Br⁻</text>
+            <text x="298" y="222" class="s" data-i18n="off">Br⁻</text>
+            <rect x="314" y="30" width="124" height="56" rx="4" class="bx"/>
+            <text x="376" y="52" class="b">1-bromopropane</text>
+            <text x="376" y="72" class="s">minor product</text>
+            <rect x="314" y="204" width="124" height="56" rx="4" class="bxa"/>
+            <text x="376" y="226" class="b">2-bromopropane</text>
+            <text x="376" y="246" class="s">major product</text>
+            <text x="220" y="150" class="s">the secondary route is faster</text>
+            <text x="220" y="170" class="s">so it makes most of the product</text>
+          </svg>
+          <figcaption>Same reactants, two routes. The route through the more stable (secondary) carbocation is faster, so 2-bromopropane is the major product and 1-bromopropane the minor one.</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-4h.carbocation" data-title="Which carbocation? Which product?">
           <p class="widget__fallback">An interactive comparator appears here when JavaScript is on. For six alkenes and three reagents (HBr, HCl, water with an acid catalyst) it shows the two possible carbocations, asks which is more stable, and then gives the major and minor products. Example: propene + HBr gives a secondary carbocation (major, 2-bromopropane) or a primary carbocation (minor, 1-bromopropane).</p>
@@ -568,6 +909,42 @@
         <figure data-s1-widget="r3-4h.mechanism" data-title="Mechanism stepper: benzene" data-set="arene" data-start="bz">
           <p class="widget__fallback">An interactive mechanism stepper appears here when JavaScript is on. An arrow from the delocalized ring of benzene to E⁺; the intermediate has a horseshoe-shaped partial ring with a + charge, open towards the carbon bonded to H and E; an arrow from the C–H bond into the ring; the products are C₆H₅E and H⁺.</p>
           <figcaption>Step through the mechanism with E<sup>+</sup>, then with the nitronium ion as an example.</figcaption>
+        </figure>
+
+        <figure class="r34hf-figure" id="fig-bz">
+          <svg class="r34hf-svg" viewBox="0 0 440 350" role="img" aria-label="A reaction profile for electrophilic substitution of benzene. Benzene plus an electrophile rises to a high first transition state, the slow step, and falls to a valley holding the arenium ion intermediate, which sits above the reactants. It then rises to a smaller second transition state and falls to the substituted benzene plus a hydrogen ion, which is below the reactants. Below the graph are three sketches: the benzene ring with E plus; the arenium ion, a ring with a gap in the delocalisation, a plus charge, and H and E on one carbon; and the product ring with E.">
+            <defs><marker id="r34hf-bz-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34hf-bz-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34hf-bz-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M14 195 V22" class="th"/>
+            <path d="M14 195 H430" class="th"/>
+            <text x="20" y="20" class="l s">energy</text>
+            <text x="428" y="212" class="r s">progress of reaction</text>
+            <path d="M24 140 C 37.0 140, 37.0 140, 50 140 C 90.0 140, 90.0 44, 130 44 C 172.5 44, 172.5 100, 215 100 C 255.0 100, 255.0 76, 295 76 C 330.0 76, 330.0 165, 365 165 C 390.0 165, 390.0 165, 415 165" class="ac"/>
+            <text x="130" y="32" class="b s">step 1: slow</text>
+            <text x="295" y="64" class="b s">step 2: fast</text>
+            <text x="70" y="160" class="s" data-i18n="off">C₆H₆ + E⁺</text>
+            <text x="215" y="124" class="s">arenium ion</text>
+            <text x="380" y="185" class="s" data-i18n="off">C₆H₅E + H⁺</text>
+            <path d="M70.0 251.0 L90.8 263.0 L90.8 287.0 L70.0 299.0 L49.2 287.0 L49.2 263.0 Z" class="ln"/>
+            <circle cx="70" cy="275" r="13" class="th"/>
+            <text x="104" y="249" class="l s" data-i18n="off">E⁺</text>
+            <path d="M215.0 251.0 L235.8 263.0 L235.8 287.0 L215.0 299.0 L194.2 287.0 L194.2 263.0 Z" class="ln"/>
+            <path d="M206 266 A 13 13 0 1 0 224 266" class="ln"/>
+            <text x="215" y="281" class="b" data-i18n="off">+</text>
+            <path d="M215 251 L203 235" class="ln"/>
+            <path d="M215 251 L227 235" class="ln"/>
+            <text x="197" y="231" class="r s" data-i18n="off">H</text>
+            <text x="233" y="231" class="l s" data-i18n="off">E</text>
+            <path d="M380.0 251.0 L400.8 263.0 L400.8 287.0 L380.0 299.0 L359.2 287.0 L359.2 263.0 Z" class="ln"/>
+            <circle cx="380" cy="275" r="13" class="th"/>
+            <path d="M380 251 V235" class="ln"/>
+            <text x="380" y="229" class="s" data-i18n="off">E</text>
+            <text x="70" y="322" class="s">benzene + E⁺</text>
+            <text x="215" y="322" class="s">arenium ion</text>
+            <text x="380" y="322" class="s">product + H⁺</text>
+            <path d="M108 275 H172" class="ln" marker-end="url(#r34hf-bz-k)"/>
+            <path d="M255 275 H336" class="ln" marker-end="url(#r34hf-bz-k)"/>
+          </svg>
+          <figcaption>Benzene substitution has an arenium ion intermediate (a valley). The first step is slow because it breaks the stable delocalized ring. The second step restores it and is fast.</figcaption>
         </figure>
 
         <h3>An example: nitration</h3>
