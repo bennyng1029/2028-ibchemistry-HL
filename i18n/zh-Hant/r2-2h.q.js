@@ -9,7 +9,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
     // ── r2-2h-q001 · mcq · foundation · AHL · Reactivity 2.2.9 · 1 mark
     "r2-2h-q001": {
       // EN: <p>Why can the rate equation for a reaction <strong>not</strong> be written from its balanced equation?</p>
-      stem: "<p>為甚麼不能由配平方程式寫出反應的速率方程式？</p>",
+      stem: "<p>為甚麼<strong>不能</strong>由配平方程式寫出反應的速率方程式？</p>",
       options: [
         // EN: The balanced equation does not show the states of the reactants.
         "配平方程式沒有顯示反應物的物態。",
@@ -785,7 +785,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
         "兩個 P 粒子必須參與慢步驟或在它之前的步驟。",
       ],
       // EN: <p>The mechanism with slow P + P: Q reacts later, so rate = <i>k</i>[P]<sup>2</sup>. The three-step mechanism: the slow step uses P<sub>2</sub>, which came from 2P in a fast step before it, and Q reacts only after it: rate = <i>k</i>[P]<sup>2</sup>. Both also add up to the overall equation. The other three put Q in or before the slow step.</p>
-      solution: "<p>慢步驟為 P + P 的機理：Q 較後才反應，所以速率 = <i>k</i>[P]<sup>2</sup>。三步機理：慢步驟用到 P<sub>2</sub>，而 P<sub>2</sub> 是在它之前的快步驟中由 2P 生成的，Q 只在它之後才反應：速率 = <i>k</i>[P]<sup>2</sup>。兩者的各步驟也都加起來等於總方程式。其餘三個機理都把 Q 放在慢步驟之中或之前。</p>",
+      solution: "<p>慢步驟為 P + P 的機理：Q 較後才反應，所以速率 = <i>k</i>[P]<sup>2</sup>。三步機理：慢步驟用到的 P<sub>2</sub>，是在它之前的快步驟中由 2P 生成的，Q 只在它之後才反應：速率 = <i>k</i>[P]<sup>2</sup>。兩者的各步驟也都加起來等於總方程式。其餘三個機理都把 Q 放在慢步驟之中或之前。</p>",
       misconception: {
         // EN (option B): The slow step contains Q, so this predicts rate = k[P][Q].
         "1": "慢步驟含有 Q，所以這預測速率 = k[P][Q]。",
@@ -1206,7 +1206,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
         // EN: ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>). Use E<sub>a</sub> in J mol<sup>−1</sup>.
         "ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>)。E<sub>a</sub> 要用 J mol<sup>−1</sup>。",
         // EN: Find k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup>, then multiply by k<sub>1</sub>.
-        "求 k<sub>2</sub>/k<sub>1</sub> = e<sup>(那個數值)</sup>，然後乘以 k<sub>1</sub>。",
+        "求 k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup>（即上面算出的數值），然後乘以 k<sub>1</sub>。",
       ],
       // EN: <div class="worked__math">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class="worked__math"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class="worked__math"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>A 20 K rise makes this reaction about five times faster.</p>
       solution: "<div class=\"worked__math\">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class=\"worked__math\"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class=\"worked__math\"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>溫度上升 20 K，這個反應快了約五倍。</p>",
@@ -1264,7 +1264,7 @@ S1.i18n.register('zh-Hant', 'r2-2h', {
         // EN: The intercept is ln A.
         "截距是 ln A。",
         // EN: A = e<sup>intercept</sup>.
-        "A = e<sup>截距</sup>。",
+        "A = e<sup>intercept</sup>（即截距的指數）。",
       ],
       // EN: <div class="worked__math"><i>A</i> = e<sup>25.4</sup> = <b>1.07 × 10<sup>11</sup> s<sup>−1</sup></b></div><p>A has the same units as k.</p>
       solution: "<div class=\"worked__math\"><i>A</i> = e<sup>25.4</sup> = <b>1.07 × 10<sup>11</sup> s<sup>−1</sup></b></div><p>A 的單位與 k 相同。</p>",

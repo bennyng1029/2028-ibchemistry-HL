@@ -24,13 +24,13 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Most of the energy people use still comes from burning things. This topic is about the equations for burning, what goes wrong when there is not enough oxygen, how fuels compare, and two alternatives: biofuels and fuel cells. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.3.": "人類使用的能量，大部分仍然來自燃燒。本課題講燃燒的方程式、氧氣不足時會出現甚麼問題、各種燃料的比較，以及兩種替代方案：生物燃料和燃料電池。全部是 SL 和 HL 核心內容，Reactivity 1.3 沒有 HL 附加內容。",
 
     // What you need to be able to do > checklist > span
-    "Write balanced equations for reactive metals and non-metals burning in oxygen.": "寫出活潑金屬和非金屬在氧氣中燃燒的配平方程式。",
+    "Write balanced equations for reactive metals and non-metals burning in oxygen.": "寫出活潑金屬和非金屬在氧氣中燃燒的平衡方程式。",
 
     // What you need to be able to do > checklist > span
-    "Deduce balanced equations for the complete combustion of hydrocarbons and alcohols.": "推斷烴和醇完全燃燒的配平方程式。",
+    "Deduce balanced equations for the complete combustion of hydrocarbons and alcohols.": "推斷烴和醇完全燃燒的平衡方程式。",
 
     // What you need to be able to do > checklist > span
-    "Deduce equations for the incomplete combustion of hydrocarbons and alcohols, giving carbon monoxide or carbon.": "推斷烴和醇不完全燃燒的方程式，產物為一氧化碳或碳。",
+    "Deduce equations for the incomplete combustion of hydrocarbons and alcohols, giving carbon monoxide or carbon.": "推斷烴和醇不完全燃燒的方程式，生成物為一氧化碳或碳。",
 
     // What you need to be able to do > checklist > span
     "Explain why carbon monoxide and soot are harmful, and why incomplete combustion wastes fuel.": "解釋一氧化碳和煙炱為何有害，以及不完全燃燒為何浪費燃料。",
@@ -42,7 +42,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Calculate the energy released per gram of a fuel from its enthalpy of combustion.": "由燃燒焓計算每克燃料釋出的能量。",
 
     // What you need to be able to do > checklist > span
-    "Evaluate how much carbon dioxide different fuels add to the atmosphere for the same energy.": "評估在相同能量下，不同燃料向大氣增加的二氧化碳量。",
+    "Evaluate how much carbon dioxide different fuels add to the atmosphere for the same energy.": "評價在相同能量下，不同燃料向大氣增加的二氧化碳量。",
 
     // What you need to be able to do > checklist > span
     "Outline the link between carbon dioxide levels and the greenhouse effect.": "概述二氧化碳含量與溫室效應的關係。",
@@ -108,7 +108,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Metals and non-metals": "金屬和非金屬",
 
     // Combustion: burning in oxygen > p
-    "When an element burns, the product is its oxide. Metals form ionic oxides; non-metals form covalent (molecular) oxides. To write the equation, work out the formula of the oxide first, then balance. Remember that oxygen is diatomic, <span class=\"chem\">O2</span>.": "元素燃燒時，產物是它的氧化物。金屬生成離子氧化物，非金屬生成共價（分子）氧化物。寫方程式時，先找出氧化物的化學式，再配平。記住氧是雙原子分子，<span class=\"chem\">O2</span>。",
+    "When an element burns, the product is its oxide. Metals form ionic oxides; non-metals form covalent (molecular) oxides. To write the equation, work out the formula of the oxide first, then balance. Remember that oxygen is diatomic, <span class=\"chem\">O2</span>.": "元素燃燒時，生成物是它的氧化物。金屬生成離子氧化物，非金屬生成共價（分子）氧化物。寫方程式時，先找出氧化物的化學式，再配平。記住氧是雙原子分子，<span class=\"chem\">O2</span>。",
 
     // Combustion: burning in oxygen > table > caption
     "Elements burning in oxygen": "元素在氧氣中燃燒",
@@ -177,7 +177,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Almost invisible flame, water forms": "火焰幾乎看不見，生成水",
 
     // Combustion: burning in oxygen > key idea > p
-    "Use the charges of the ions to get a metal oxide right: <span class=\"chem\">Na+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">Na2O</span>; <span class=\"chem\">Mg^2+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.": "利用離子的電荷來寫出正確的金屬氧化物：<span class=\"chem\">Na+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">Na2O</span>；<span class=\"chem\">Mg^2+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">MgO</span>。然後才配平方程式，只可改變係數，不可改變化學式。",
+    "Use the charges of the ions to get a metal oxide right: <span class=\"chem\">Na+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">Na2O</span>; <span class=\"chem\">Mg^2+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.": "利用離子的電荷來寫出正確的金屬氧化物：<span class=\"chem\">Na+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">Na2O</span>；<span class=\"chem\">Mg^2+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">MgO</span>。然後才平衡方程式，只可改變系數，不可改變化學式。",
 
     // Combustion: burning in oxygen > p
     "Metal oxides are basic and non-metal oxides are acidic. That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "金屬氧化物是鹼性的，非金屬氧化物是酸性的。這點以及這些氧化物與水的反應，屬於 Structure 3.1。這裏你只需要懂得燃燒的方程式。",
@@ -195,7 +195,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "<span class=\"chem\">fuel + O2 -&gt; CO2 + H2O</span>": "<span class=\"chem\">fuel + O2 -&gt; CO2 + H2O</span>",
 
     // Combustion: burning in oxygen > p
-    "Balance in a fixed order: carbon first, then hydrogen, then oxygen last, because oxygen appears in two products (and, for an alcohol, in the fuel too).": "按固定次序配平：先碳，再氫，最後才是氧，因為氧出現在兩種產物中（如果燃料是醇，燃料中也有氧）。",
+    "Balance in a fixed order: carbon first, then hydrogen, then oxygen last, because oxygen appears in two products (and, for an alcohol, in the fuel too).": "按固定次序配平：先碳，再氫，最後才是氧，因為氧出現在兩種生成物中（如果燃料是醇，燃料中也有氧）。",
 
     // Combustion: burning in oxygen > li
     "<strong>Carbon:</strong> one <span class=\"chem\">CO2</span> for each C atom in the fuel.": "<strong>碳：</strong>燃料中每個 C 原子對應一個 <span class=\"chem\">CO2</span>。",
@@ -207,20 +207,20 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "<strong>Oxygen:</strong> count the O atoms on the right. For an alcohol, subtract the one O atom the fuel brings. Halve what is left to get the number of <span class=\"chem\">O2</span>.": "<strong>氧：</strong>數出右邊的 O 原子數。如果是醇，要減去燃料本身帶有的那 1 個 O 原子。餘下的數目除以 2，就是 <span class=\"chem\">O2</span> 的數目。",
 
     // Combustion: burning in oxygen > li
-    "<strong>Tidy up:</strong> a coefficient such as 6.5 is acceptable. If you want whole numbers, double everything.": "<strong>整理：</strong>係數可以是 6.5 這類數。如果想用整數，就把全部係數乘以 2。",
+    "<strong>Tidy up:</strong> a coefficient such as 6.5 is acceptable. If you want whole numbers, double everything.": "<strong>整理：</strong>系數可以是 6.5 這類數。如果想用整數，就把全部系數乘以 2。",
 
     // Combustion: burning in oxygen > worked example > h3
     "Complete combustion of ethanol": "乙醇的完全燃燒",
 
     // Combustion: burning in oxygen > worked example > p
-    "Deduce the balanced equation for the complete combustion of ethanol, <span class=\"chem\">C2H5OH</span>.": "推斷乙醇 <span class=\"chem\">C2H5OH</span> 完全燃燒的配平方程式。",
+    "Deduce the balanced equation for the complete combustion of ethanol, <span class=\"chem\">C2H5OH</span>.": "推斷乙醇 <span class=\"chem\">C2H5OH</span> 完全燃燒的平衡方程式。",
 
     // Combustion: burning in oxygen > worked example > data-title attribute
     // Incomplete combustion: carbon monoxide and soot > worked example > data-title attribute
     "Write the formulas": "寫出化學式",
 
     // Combustion: burning in oxygen > worked example > p
-    "Complete combustion means the only products are carbon dioxide and water.": "完全燃燒，產物只有二氧化碳和水。",
+    "Complete combustion means the only products are carbon dioxide and water.": "完全燃燒，生成物只有二氧化碳和水。",
 
     // Combustion: burning in oxygen > worked example > data-title attribute
     "Balance carbon": "配平碳",
@@ -266,7 +266,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "O atoms needed from <span class=\"chem\">O2</span>: 13 − 1 = 12, which is <strong>6 mol of O<sub>2</sub></strong>.": "需要由 <span class=\"chem\">O2</span> 提供的 O 原子：13 − 1 = 12，即 <strong>6 mol 的 O<sub>2</sub></strong>。",
 
     // Combustion: burning in oxygen > exam tip (shown in English + translation) > p
-    "“Deduce the equation” means formulas and balancing. Fractions such as 13/2 <span class=\"chem\">O2</span> are accepted, and so are doubled whole numbers. Add state symbols only when the question asks for them; then water is <span class=\"chem\">H2O(l)</span> under standard conditions.": "「推斷方程式」是指寫出化學式並配平。13/2 <span class=\"chem\">O2</span> 這類分數係數可以接受，乘以 2 後的整數係數也可以。只有題目要求時才加上狀態符號；在標準條件下，水寫作 <span class=\"chem\">H2O(l)</span>。",
+    "“Deduce the equation” means formulas and balancing. Fractions such as 13/2 <span class=\"chem\">O2</span> are accepted, and so are doubled whole numbers. Add state symbols only when the question asks for them; then water is <span class=\"chem\">H2O(l)</span> under standard conditions.": "「推斷方程式」是指寫出化學式並配平。13/2 <span class=\"chem\">O2</span> 這類分數系數可以接受，乘以 2 後的整數系數也可以。只有題目要求時才加上狀態符號；在標準條件下，水寫作 <span class=\"chem\">H2O(l)</span>。",
 
     // Combustion: burning in oxygen > not needed for IB > p
     "Sodium burning in excess oxygen also forms some sodium peroxide, <span class=\"chem\">Na2O2</span>; the equations here use the simple oxide. You only need equations for burning in oxygen. Combustion in other gases (for example in chlorine), flame temperatures and the detailed chemistry of flames are not in the guide.": "鈉在過量氧氣中燃燒，也會生成一些過氧化鈉 <span class=\"chem\">Na2O2</span>；這裏的方程式採用簡單的氧化物。你只需要懂得在氧氣中燃燒的方程式。在其他氣體（例如氯）中的燃燒、火焰溫度和火焰的詳細化學，都不在課程指引內。",
@@ -296,7 +296,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Organic compounds, especially hydrocarbons, burn incompletely when the air supply is poor: a gas boiler with a blocked flue, a car engine, a candle, a Bunsen burner with its air hole closed.": "空氣供應不足時，有機化合物（尤其是烴）會不完全燃燒，例如煙道堵塞的燃氣熱水爐、汽車引擎、蠟燭，以及空氣孔關閉的本生燈。",
 
     // Incomplete combustion: carbon monoxide and soot > aria-label attribute
-    "Product map for combustion. A fuel burning in plenty of oxygen gives carbon dioxide and water; in limited oxygen it gives carbon monoxide and water; in very little oxygen it gives carbon (soot) and water. Below: a metal burning gives a metal oxide, a non-metal gives a non-metal oxide.": "燃燒產物圖。燃料在充足氧氣中燃燒，生成二氧化碳和水；在有限氧氣中燃燒，生成一氧化碳和水；在極少氧氣中燃燒，生成碳（煙炱）和水。下方：金屬燃燒生成金屬氧化物，非金屬燃燒生成非金屬氧化物。",
+    "Product map for combustion. A fuel burning in plenty of oxygen gives carbon dioxide and water; in limited oxygen it gives carbon monoxide and water; in very little oxygen it gives carbon (soot) and water. Below: a metal burning gives a metal oxide, a non-metal gives a non-metal oxide.": "燃燒生成物圖。燃料在充足氧氣中燃燒，生成二氧化碳和水；在有限氧氣中燃燒，生成一氧化碳和水；在極少氧氣中燃燒，生成碳（煙炱）和水。下方：金屬燃燒生成金屬氧化物，非金屬燃燒生成非金屬氧化物。",
 
     // Incomplete combustion: carbon monoxide and soot > figure label
     "fuel + O₂": "燃料 + O₂",
@@ -344,25 +344,25 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "(acidic)": "（酸性）",
 
     // Incomplete combustion: carbon monoxide and soot > figcaption
-    "Where the carbon goes as the oxygen supply falls. Solid outline: complete combustion; dashed outlines: incomplete combustion. The lower pair of boxes shows what burning an element gives.": "氧氣供應減少時，碳的去向。實線框：完全燃燒；虛線框：不完全燃燒。下方兩個框顯示元素燃燒的產物。",
+    "Where the carbon goes as the oxygen supply falls. Solid outline: complete combustion; dashed outlines: incomplete combustion. The lower pair of boxes shows what burning an element gives.": "氧氣供應減少時，碳的去向。實線框：完全燃燒；虛線框：不完全燃燒。下方兩個框顯示元素燃燒的生成物。",
 
     // Incomplete combustion: carbon monoxide and soot > widget > data-title attribute
     "Combustion equation builder": "燃燒方程式建構器",
 
     // Incomplete combustion: carbon monoxide and soot > widget > figcaption
-    "Choose a fuel and slide the oxygen supply down from complete combustion. Watch which carbon product forms, how the equation is balanced, and how much less energy is released. Hydrogen always becomes water.": "選擇一種燃料，把氧氣供應從完全燃燒的水平向下拉。留意生成哪種含碳產物、方程式如何配平，以及釋出的能量少了多少。氫總是變成水。",
+    "Choose a fuel and slide the oxygen supply down from complete combustion. Watch which carbon product forms, how the equation is balanced, and how much less energy is released. Hydrogen always becomes water.": "選擇一種燃料，把氧氣供應從完全燃燒的水平向下拉。留意生成哪種含碳生成物、方程式如何配平，以及釋出的能量少了多少。氫總是變成水。",
 
     // Incomplete combustion: carbon monoxide and soot > p
-    "There is no single “correct” equation for incomplete combustion. Real flames make a mixture. In an exam you are told which product to show (CO, or C), and then any balanced equation with that product scores.": "不完全燃燒沒有唯一的「正確」方程式，實際的火焰會生成混合物。考試時題目會指明要寫哪種產物（CO 或 C），只要是含有該產物的配平方程式，都可得分。",
+    "There is no single “correct” equation for incomplete combustion. Real flames make a mixture. In an exam you are told which product to show (CO, or C), and then any balanced equation with that product scores.": "不完全燃燒沒有唯一的「正確」方程式，實際的火焰會生成混合物。考試時題目會指明要寫哪種生成物（CO 或 C），只要是含有該生成物的平衡方程式，都可得分。",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > h3
     "Propane burning to carbon monoxide": "丙烷燃燒生成一氧化碳",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > p
-    "Deduce an equation for the incomplete combustion of propane, <span class=\"chem\">C3H8</span>, in which the only carbon product is carbon monoxide.": "推斷丙烷 <span class=\"chem\">C3H8</span> 不完全燃燒的一個方程式，其中唯一的含碳產物是一氧化碳。",
+    "Deduce an equation for the incomplete combustion of propane, <span class=\"chem\">C3H8</span>, in which the only carbon product is carbon monoxide.": "推斷丙烷 <span class=\"chem\">C3H8</span> 不完全燃燒的一個方程式，其中唯一的含碳生成物是一氧化碳。",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > p
-    "The question fixes the carbon product as CO. Hydrogen still forms water.": "題目指定含碳產物是 CO。氫仍然變成水。",
+    "The question fixes the carbon product as CO. Hydrogen still forms water.": "題目指定含碳生成物是 CO。氫仍然變成水。",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > data-title attribute
     "Balance carbon and hydrogen": "配平碳和氫",
@@ -380,16 +380,16 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Double for whole numbers (optional)": "乘以 2 化為整數（可選）",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > p
-    "Both forms are balanced; whole numbers are easier to check.": "兩種寫法都是配平的；整數係數較易核對。",
+    "Both forms are balanced; whole numbers are easier to check.": "兩種寫法都是配平的；整數系數較易核對。",
 
     // Incomplete combustion: carbon monoxide and soot > worked example > p
     "<span class=\"chem\">2C3H8 + 7O2 -&gt; 6CO + 8H2O</span> (complete combustion would need 10 <span class=\"chem\">O2</span>)": "<span class=\"chem\">2C3H8 + 7O2 -&gt; 6CO + 8H2O</span>（完全燃燒需要 10 <span class=\"chem\">O2</span>）",
 
     // Incomplete combustion: carbon monoxide and soot > try it > p
-    "Octane, <span class=\"chem\">C8H18</span>, burns in a limited supply of air and the only carbon product is carbon monoxide. How many moles of <span class=\"chem\">O2</span> react with 1 mol of octane?": "辛烷 <span class=\"chem\">C8H18</span> 在有限的空氣供應下燃燒，唯一的含碳產物是一氧化碳。1 mol 辛烷與多少 mol 的 <span class=\"chem\">O2</span> 反應？",
+    "Octane, <span class=\"chem\">C8H18</span>, burns in a limited supply of air and the only carbon product is carbon monoxide. How many moles of <span class=\"chem\">O2</span> react with 1 mol of octane?": "辛烷 <span class=\"chem\">C8H18</span> 在有限的空氣供應下燃燒，唯一的含碳生成物是一氧化碳。1 mol 辛烷與多少 mol 的 <span class=\"chem\">O2</span> 反應？",
 
     // Incomplete combustion: carbon monoxide and soot > try it > li
-    "Products: 8 CO and 9 <span class=\"chem\">H2O</span>.": "產物：8 CO 和 9 <span class=\"chem\">H2O</span>。",
+    "Products: 8 CO and 9 <span class=\"chem\">H2O</span>.": "生成物：8 CO 和 9 <span class=\"chem\">H2O</span>。",
 
     // Incomplete combustion: carbon monoxide and soot > try it > li
     "Count the O atoms on the right: 8 + 9. Halve to get <span class=\"chem\">O2</span>.": "數出右邊的 O 原子：8 + 9。除以 2 得出 <span class=\"chem\">O2</span> 的數目。",
@@ -404,7 +404,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Harmful effects of incomplete combustion": "不完全燃燒的有害影響",
 
     // Incomplete combustion: carbon monoxide and soot > table > th
-    "Product or effect": "產物或影響",
+    "Product or effect": "生成物或影響",
 
     // Incomplete combustion: carbon monoxide and soot > table > th
     "Why it matters": "重要的原因",
@@ -452,7 +452,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Energy released when 1 mol of propane burns, from the given data: ΔH<sub>c</sub>(C<sub>3</sub>H<sub>8</sub>) = −2219, CO + ½O<sub>2</sub> → CO<sub>2</sub> = −283 and C + O<sub>2</sub> → CO<sub>2</sub> = −394 kJ mol<sup>−1</sup>. The dashed part is energy still stored in the CO or carbon, which could have been released by burning it on to CO<sub>2</sub>.": "1 mol 丙烷燃燒時釋出的能量，根據所給數據：ΔH<sub>c</sub>(C<sub>3</sub>H<sub>8</sub>) = −2219，CO + ½O<sub>2</sub> → CO<sub>2</sub> = −283，C + O<sub>2</sub> → CO<sub>2</sub> = −394 kJ mol<sup>−1</sup>。虛線部分是仍儲存在 CO 或碳中的能量，若把它們繼續燃燒成 CO<sub>2</sub>，便可釋出。",
 
     // Incomplete combustion: carbon monoxide and soot > common mistake > p
-    "Hydrogen gas is never a product of incomplete combustion. The hydrogen in the fuel always forms water. It is the carbon that runs short of oxygen.": "氫氣絕不會是不完全燃燒的產物。燃料中的氫一定變成水，缺氧的是碳。",
+    "Hydrogen gas is never a product of incomplete combustion. The hydrogen in the fuel always forms water. It is the carbon that runs short of oxygen.": "氫氣絕不會是不完全燃燒的生成物。燃料中的氫一定變成水，缺氧的是碳。",
 
     // Incomplete combustion: carbon monoxide and soot > exam tip (shown in English + translation) > p
     "For “why is carbon monoxide dangerous?”, the mark is for the mechanism, not just the word “toxic”: it combines with haemoglobin and reduces the blood’s ability to carry oxygen.": "對於「為何一氧化碳危險？」，得分點在於機制，不是只寫「有毒」：它與血紅蛋白結合，降低血液運載氧的能力。",
@@ -742,7 +742,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "methane: 1.122 × 10<sup>−3</sup> × 44.01 × 1000 = <b>49.4 g MJ<sup>−1</sup></b>": "甲烷：1.122 × 10<sup>−3</sup> × 44.01 × 1000 = <b>49.4 g MJ<sup>−1</sup></b>",
 
     // Carbon dioxide and the greenhouse effect > worked example > data-title attribute
-    "Evaluate": "評估",
+    "Evaluate": "評價",
 
     // Carbon dioxide and the greenhouse effect > worked example > p
     "A ratio makes the comparison clear.": "用比值比較，結果更清楚。",
@@ -1101,7 +1101,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "“Biofuels produce no CO<sub>2</sub>” is wrong. Burning ethanol releases just as much CO<sub>2</sub> per MJ as burning octane (about 64 g in both cases). The difference is where that carbon came from: recently from the air, not from underground.": "「生物燃料不產生 CO<sub>2</sub>」是錯的。乙醇燃燒時每 MJ 釋出的 CO<sub>2</sub> 與辛烷一樣多（兩者都約 64 g）。分別在於碳的來源：是不久前從空氣中取得的，不是來自地下。",
 
     // Biofuels and renewable energy > exam tip (shown in English + translation) > p
-    "In an “evaluate” or “discuss” question on biofuels, give both sides with specific points (food against fuel, energy used in farming and processing, short-term carbon fixation) and finish with a judgement. One-word points such as “pollution” do not score.": "在關於生物燃料的「評估」或「討論」題中，要兩面都寫，並列出具體論點（糧食與燃料之爭、耕作和加工所用的能量、短時間內固碳），最後下一個判斷。「污染」這類單詞論點不得分。",
+    "In an “evaluate” or “discuss” question on biofuels, give both sides with specific points (food against fuel, energy used in farming and processing, short-term carbon fixation) and finish with a judgement. One-word points such as “pollution” do not score.": "在關於生物燃料的「評價」或「討論」題中，要兩面都寫，並列出具體論點（糧食與燃料之爭、耕作和加工所用的能量、短時間內固碳），最後下一個判斷。「污染」這類單詞論點不得分。",
 
     // Biofuels and renewable energy > try it > data-label attribute
     "Mass of CO₂": "CO₂ 的質量",
@@ -1119,7 +1119,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Almost twice the mass of the fuel, because each carbon atom picks up two oxygen atoms.": "差不多是燃料質量的兩倍，因為每個碳原子都結合了兩個氧原子。",
 
     // Biofuels and renewable energy > not needed for IB > p
-    "You do not need the details of how biodiesel is made (transesterification), the conditions for fermentation, or other renewable sources such as solar cells, wind or nuclear power. Only the reactants and products of photosynthesis and the general idea of biofuels are needed.": "你不需要知道生物柴油的製造細節（酯交換反應）、發酵的條件，也不需要知道太陽能電池、風能或核能等其他可再生能源。只需要知道光合作用的反應物和產物，以及生物燃料的大致概念。",
+    "You do not need the details of how biodiesel is made (transesterification), the conditions for fermentation, or other renewable sources such as solar cells, wind or nuclear power. Only the reactants and products of photosynthesis and the general idea of biofuels are needed.": "你不需要知道生物柴油的製造細節（酯交換反應）、發酵的條件，也不需要知道太陽能電池、風能或核能等其他可再生能源。只需要知道光合作用的反應物和生成物，以及生物燃料的大致概念。",
 
     // Biofuels and renewable energy > data-title attribute
     "Biofuels: quick check": "生物燃料：快速小測",
@@ -1235,7 +1235,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "The hydrogen fuel cell": "氫燃料電池",
 
     // Fuel cells > p
-    "The overall reaction is the same as burning hydrogen: <span class=\"chem\">2H2 + O2 -&gt; 2H2O</span>. The only product is water. The electrode reactions depend on the electrolyte.": "總反應與燃燒氫相同：<span class=\"chem\">2H2 + O2 -&gt; 2H2O</span>。唯一的產物是水。電極反應則視乎電解質而定。",
+    "The overall reaction is the same as burning hydrogen: <span class=\"chem\">2H2 + O2 -&gt; 2H2O</span>. The only product is water. The electrode reactions depend on the electrolyte.": "總反應與燃燒氫相同：<span class=\"chem\">2H2 + O2 -&gt; 2H2O</span>。唯一的生成物是水。電極反應則視乎電解質而定。",
 
     // Fuel cells > table > caption
     "Hydrogen fuel cell half-equations": "氫燃料電池的半方程式",
@@ -1301,7 +1301,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Balance charge with electrons": "用電子配平電荷",
 
     // Fuel cells > worked example > p
-    "Left: charge 0. Right: 6+. Add 6 electrons to the right so both sides are 0. Electrons are a product, so this is an oxidation, as it must be at the anode.": "左邊：電荷為 0。右邊：6+。在右邊加 6 個電子，使兩邊都是 0。電子是產物，所以這是氧化，陽極上必然如此。",
+    "Left: charge 0. Right: 6+. Add 6 electrons to the right so both sides are 0. Electrons are a product, so this is an oxidation, as it must be at the anode.": "左邊：電荷為 0。右邊：6+。在右邊加 6 個電子，使兩邊都是 0。電子是生成物，所以這是氧化，陽極上必然如此。",
 
     // Fuel cells > worked example > p
     "<span class=\"chem\">CH3OH + H2O -&gt; CO2 + 6H+ + 6e-</span>. With the cathode reaction × 1.5 (or everything × 2): overall <span class=\"chem\">2CH3OH + 3O2 -&gt; 2CO2 + 4H2O</span>.": "<span class=\"chem\">CH3OH + H2O -&gt; CO2 + 6H+ + 6e-</span>。把陰極反應乘以 1.5（或全部乘以 2）：總反應為 <span class=\"chem\">2CH3OH + 3O2 -&gt; 2CO2 + 4H2O</span>。",
@@ -1352,7 +1352,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Methanol cells still release CO<sub>2</sub>, and methanol is toxic": "甲醇電池仍會釋出 CO<sub>2</sub>，而且甲醇有毒",
 
     // Fuel cells > exam tip (shown in English + translation) > p
-    "When you deduce a half-equation, check three things: atoms balance, charges balance, and the electrons are on the correct side (products at the anode, reactants at the cathode). Then say which is oxidation and which is reduction.": "推斷半方程式時，要檢查三點：原子配平、電荷配平，以及電子在正確的一邊（陽極在產物一邊，陰極在反應物一邊）。然後指出哪個是氧化，哪個是還原。",
+    "When you deduce a half-equation, check three things: atoms balance, charges balance, and the electrons are on the correct side (products at the anode, reactants at the cathode). Then say which is oxidation and which is reduction.": "推斷半方程式時，要檢查三點：原子配平、電荷配平，以及電子在正確的一邊（陽極在生成物一邊，陰極在反應物一邊）。然後指出哪個是氧化，哪個是還原。",
 
     // Fuel cells > not needed for IB > p
     "The guide names hydrogen and methanol as the fuels. Proton exchange membranes (how they work, how a PEM cell is built) will not be assessed. Other cells, such as solid-oxide or molten-carbonate cells, are not required. Voltaic cells in general, with salt bridges and electrode potentials, are in Reactivity 3.2.": "課程指引指定氫和甲醇為燃料。質子交換膜（它的原理、PEM 電池的構造）不會考核。固體氧化物電池或熔融碳酸鹽電池等其他電池也不需要掌握。一般的伏打電池，包括鹽橋和電極電勢，屬於 Reactivity 3.2。",
@@ -1540,7 +1540,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Oxygen supplied per mole of fuel": "每 mol 燃料供應的氧",
 
     // widget string (assets/js/widgets-r1-3.js)
-    "Show whole-number coefficients": "顯示整數係數",
+    "Show whole-number coefficients": "顯示整數系數",
 
     // widget string (assets/js/widgets-r1-3.js)
     "Show per mole of fuel": "顯示每 mol 燃料",
@@ -1555,16 +1555,16 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Oxygen supplied": "供應的氧",
 
     // widget string (assets/js/widgets-r1-3.js)
-    "Carbon products": "含碳產物",
+    "Carbon products": "含碳生成物",
 
     // widget string (assets/js/widgets-r1-3.js)
     "Energy released": "釋出的能量",
 
     // widget string (assets/js/widgets-r1-3.js)
-    "Balanced equation, whole-number coefficients": "配平方程式（整數係數）",
+    "Balanced equation, whole-number coefficients": "平衡方程式（整數系數）",
 
     // widget string (assets/js/widgets-r1-3.js)
-    "Balanced equation, per mole of fuel": "配平方程式（每 mol 燃料）",
+    "Balanced equation, per mole of fuel": "平衡方程式（每 mol 燃料）",
 
     // widget string (assets/js/widgets-r1-3.js)
     "{n} mol of O₂ per mole of fuel is left over. Excess oxygen does not appear in the equation: it does not react.": "每 mol 燃料剩下 {n} mol O₂。過量的氧不出現在方程式中，因為它沒有反應。",
@@ -1774,7 +1774,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Cathode (positive electrode): oxygen is reduced. It gains the electrons that came round the circuit.": "陰極（正極）：氧被還原，獲得經電路流來的電子。",
 
     // widget string (assets/js/widgets-r1-3.js)
-    "Overall: add the half-equations so the electrons cancel. The products are the same as for combustion, but the energy is released as electricity, not mainly as heat.": "總反應：把半方程式相加，使電子互相抵消。產物與燃燒相同，但能量主要是以電能而不是熱能的形式釋出。",
+    "Overall: add the half-equations so the electrons cancel. The products are the same as for combustion, but the energy is released as electricity, not mainly as heat.": "總反應：把半方程式相加，使電子互相抵消。生成物與燃燒相同，但能量主要是以電能而不是熱能的形式釋出。",
 
     // widget string (assets/js/widgets-r1-3.js)
     "e⁻ flow": "電子 e⁻ 流動",

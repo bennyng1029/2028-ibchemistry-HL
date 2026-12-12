@@ -223,7 +223,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "“A Lewis acid gives electrons” is backwards. The Lewis <em>base</em> gives the pair, the Lewis <em>acid</em> takes it. A ligand donates its pair to the metal ion, so a ligand is always a Lewis base.": "「ルイス酸は電子を与える」というのは逆です。電子対を与えるのはルイス<em>塩基</em>で、受け取るのはルイス<em>酸</em>です。配位子は金属イオンに電子対を与えるので、配位子は必ずルイス塩基です。",
 
     // Lewis acids and bases > data-title attribute
-    "Lewis acids and bases: quick check": "ルイス酸とルイス塩基：確認問題",
+    "Lewis acids and bases: quick check": "ルイス酸とルイス塩基：確認クイズ",
 
     // Coordination bonds in Lewis acid–base reactions > data-toc attribute
     "Coordination bonds": "配位結合",
@@ -262,13 +262,13 @@ S1.i18n.register('ja', 'r3-4h', {
     "Draw the arrow": "矢印を描こう",
 
     // Coordination bonds in Lewis acid–base reactions > widget > figcaption
-    "Click where the arrow starts, then where it ends. Dashed rings mark the places you can choose. The first two reactions are Lewis acid–base reactions; the rest come from later sections.": "矢印の始点をクリックし、次に終点をクリックしましょう。選べる場所は破線の輪で示してあります。最初の 2 つの反応はルイス酸・塩基反応で、残りはあとの節で学ぶ反応です。",
+    "Click where the arrow starts, then where it ends. Dashed rings mark the places you can choose. The first two reactions are Lewis acid–base reactions; the rest come from later sections.": "矢印の始点をクリックし、次に終点をクリックしましょう。選べる場所は破線の輪で示してあります。最初の 2 つの反応はルイス酸・塩基反応で、残りはあとのセクションで学ぶ反応です。",
 
     // Coordination bonds in Lewis acid–base reactions > exam tip (shown in English + translation) > p
     "When you draw a coordination bond, show the lone pair on the donor atom in the reactant. In the product, an arrow from donor to acceptor (or a line, with the formal charges) is accepted. Say “electron-pair donor” and “electron-pair acceptor”, not just “donor” and “acceptor”.": "配位結合を描くときは、反応物の供与体の原子に非共有電子対を示しましょう。生成物では、供与体から受容体への矢印（または、形式電荷をつけた線）が認められます。「供与体」「受容体」だけでなく、「electron-pair donor」「electron-pair acceptor」と書きましょう。",
 
     // Coordination bonds in Lewis acid–base reactions > data-title attribute
-    "Coordination bonds: quick check": "配位結合：確認問題",
+    "Coordination bonds: quick check": "配位結合：確認クイズ",
 
     // Complex ions and their charge > data-toc attribute
     // Complex ions and their charge > h2
@@ -374,19 +374,19 @@ S1.i18n.register('ja', 'r3-4h', {
     "The shapes of complex ions are not required. The sketches below only help you picture how ligands sit around a metal ion. You will be assessed on the coordination bond and the charge.": "錯イオンの形は必須ではありません。下のスケッチは、金属イオンのまわりに配位子がどう並ぶかを思い浮かべるためのものです。評価されるのは、配位結合と電荷です。",
 
     // Complex ions and their charge > not needed for IB > aria-label attribute
-    "Three perspective sketches of complex ions. An octahedral complex, iron(III) hexaaqua, has six ligands. A tetrahedral complex, tetrachlorocuprate(II), has four ligands. A square planar complex, tetrachloroplatinate(II), has four ligands in one plane. In each, wedges point towards the viewer and dashes point away.": "錯イオンの遠近法によるスケッチ 3 つ。八面体形の錯イオン（ヘキサアクア鉄(III)イオン）は配位子が 6 個。正四面体形の錯イオン（テトラクロロ銅(II)酸イオン）は配位子が 4 個。平面四角形の錯イオン（テトラクロロ白金(II)酸イオン）は、4 個の配位子が同じ平面にあります。どの図でも、くさび形は見る人のほうへ、破線は奥へ向かいます。",
+    "Three perspective sketches of complex ions. An octahedral complex, iron(III) hexaaqua, has six ligands. A tetrahedral complex, tetrachlorocuprate(II), has four ligands. A square planar complex, tetrachloroplatinate(II), has four ligands in one plane. In each, wedges point towards the viewer and dashes point away.": "錯イオンの遠近法によるスケッチ 3 つ。正八面体形の錯イオン（ヘキサアクア鉄(III)イオン）は配位子が 6 個。正四面体形の錯イオン（テトラクロロ銅(II)酸イオン）は配位子が 4 個。平面正方形の錯イオン（テトラクロロ白金(II)酸イオン）は、4 個の配位子が同じ平面にあります。どの図でも、くさび形は見る人のほうへ、破線は奥へ向かいます。",
 
     // Complex ions and their charge > not needed for IB > figure label
-    "octahedral": "八面体形",
+    "octahedral": "正八面体形",
 
     // Complex ions and their charge > not needed for IB > figure label
     "tetrahedral": "正四面体形",
 
     // Complex ions and their charge > not needed for IB > figure label
-    "square planar": "平面四角形",
+    "square planar": "平面正方形",
 
     // Complex ions and their charge > not needed for IB > figcaption
-    "Extension only. Wedges come towards you, dashes go away. Octahedral: six ligands. Tetrahedral and square planar: four ligands.": "発展内容です。くさび形は手前に、破線は奥に向かいます。八面体形は配位子 6 個。正四面体形と平面四角形は配位子 4 個です。",
+    "Extension only. Wedges come towards you, dashes go away. Octahedral: six ligands. Tetrahedral and square planar: four ligands.": "発展内容です。くさび形は手前に、破線は奥に向かいます。正八面体形は配位子 6 個。正四面体形と平面正方形は配位子 4 個です。",
 
     // Complex ions and their charge > widget > data-title attribute
     "Complex-ion charge builder": "錯イオンの電荷ビルダー",
@@ -426,7 +426,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "You do not need to name complex ions or ligands, or to use the words monodentate, bidentate, polydentate or chelate. Shapes of complexes, ligand exchange equations and the colour of complexes (Structure 3.1) are not part of this outcome. Here you only deduce charges.": "錯イオンや配位子の命名、および monodentate、bidentate、polydentate、chelate という用語は必要ありません。錯体の形、配位子交換の反応式、錯体の色（Structure 3.1）も、この学習目標には含まれません。ここでは電荷を導くだけです。",
 
     // Complex ions and their charge > data-title attribute
-    "Complex ion charges: quick check": "錯イオンの電荷：確認問題",
+    "Complex ion charges: quick check": "錯イオンの電荷：確認クイズ",
 
     // SN1 and SN2 mechanisms > data-toc attribute
     "SN1 and SN2": "SN1 と SN2",
@@ -564,7 +564,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "attack from either face": "どちらの面からも攻撃",
 
     // SN1 and SN2 mechanisms > aria-label attribute
-    "Two reaction profiles side by side. SN2, on the left: one smooth hump. The reactants, a halogenoalkane and hydroxide, rise to a single transition state with hydroxide and bromine both partly bonded to carbon, then fall to the products. SN1, on the right: two humps with a valley between them. The first, higher hump leads to a carbocation intermediate in the valley; this is the slow step. The second, lower hump is the fast attack of the nucleophile on the carbocation.": "反応の道筋（反応プロファイル）を 2 つ並べた図。左は SN2：なめらかな山が 1 つ。反応物のハロゲノアルカンとヒドロキシドは、ヒドロキシドと臭素の両方が炭素と部分的に結合した 1 つの遷移状態まで上がり、そのあと生成物まで下がります。右は SN1：山が 2 つで、その間に谷があります。高いほうの第 1 の山は、谷にあるカルボカチオン中間体につながります。これが遅い段階です。低いほうの第 2 の山は、求核剤がカルボカチオンを攻撃する速い段階です。",
+    "Two reaction profiles side by side. SN2, on the left: one smooth hump. The reactants, a halogenoalkane and hydroxide, rise to a single transition state with hydroxide and bromine both partly bonded to carbon, then fall to the products. SN1, on the right: two humps with a valley between them. The first, higher hump leads to a carbocation intermediate in the valley; this is the slow step. The second, lower hump is the fast attack of the nucleophile on the carbocation.": "反応の道筋（反応プロファイル）を 2 つ並べた図。左は SN2：なめらかな山が 1 つ。反応物のハロゲノアルカンと水酸化物イオンは、水酸化物イオンと臭素の両方が炭素と部分的に結合した 1 つの遷移状態まで上がり、そのあと生成物まで下がります。右は SN1：山が 2 つで、その間に谷があります。高いほうの第 1 の山は、谷にあるカルボカチオン中間体につながります。これが遅い段階です。低いほうの第 2 の山は、求核剤がカルボカチオンを攻撃する速い段階です。",
 
     // SN1 and SN2 mechanisms > figure label
     // Electrophilic addition mechanisms > figure label
@@ -572,7 +572,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "energy": "エネルギー",
 
     // SN1 and SN2 mechanisms > figure label
-    "progress": "反応の進行",
+    "progress": "反応の進み具合",
 
     // SN1 and SN2 mechanisms > figure label
     // The leaving group and the rate of substitution > table > td
@@ -699,7 +699,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "You only need primary (SN2) and tertiary (SN1) halogenoalkanes. Secondary halogenoalkanes, which can react by both routes, are not required. Neither are elimination reactions, solvent effects or rankings of nucleophile strength.": "必要なのは、第一級（SN2）と第三級（SN1）のハロゲノアルカンだけです。両方の経路で反応できる第二級ハロゲノアルカンは必須ではありません。脱離反応、溶媒の効果、求核剤の強さの順位も必須ではありません。",
 
     // SN1 and SN2 mechanisms > data-title attribute
-    "SN1 and SN2: quick check": "SN1 と SN2：確認問題",
+    "SN1 and SN2: quick check": "SN1 と SN2：確認クイズ",
 
     // The leaving group and the rate of substitution > data-toc attribute
     "The leaving group": "脱離基",
@@ -778,7 +778,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "A full explanation links three things: the C–I bond is the weakest (lowest bond enthalpy), so it needs the least energy to break, so the activation energy is lowest and the reaction is fastest. Name the bond, not “iodine is weaker”.": "十分な説明は、3 つのことをつなげます：C–I 結合が最も弱い（結合エンタルピーが最も小さい）ので、切るのに必要なエネルギーが最も小さく、そのため活性化エネルギーが最も低く、反応が最も速い。「ヨウ素が弱い」ではなく、結合の名前を書きましょう。",
 
     // The leaving group and the rate of substitution > data-title attribute
-    "Leaving groups: quick check": "脱離基：確認問題",
+    "Leaving groups: quick check": "脱離基：確認クイズ",
 
     // Electrophilic addition mechanisms > data-toc attribute
     "Electrophilic addition": "求電子付加反応",
@@ -821,7 +821,7 @@ S1.i18n.register('ja', 'r3-4h', {
 
     // Electrophilic addition mechanisms > figure label
     // Electrophilic substitution of benzene > figure label
-    "progress of reaction": "反応の進行",
+    "progress of reaction": "反応の進み具合",
 
     // Electrophilic addition mechanisms > figure label
     // Electrophilic substitution of benzene > figure label
@@ -853,7 +853,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "A carbocation intermediate is the mechanism expected here. Cyclic “bromonium ion” intermediates are not required. You need symmetric alkenes with halogens, water and hydrogen halides. Unsymmetrical alkenes are only needed with hydrogen halides and water (next section).": "ここで期待される機構は、カルボカチオン中間体です。環状の「ブロモニウムイオン」中間体は必須ではありません。必要なのは、対称なアルケンとハロゲン、水、ハロゲン化水素の組み合わせです。非対称なアルケンは、ハロゲン化水素と水の場合だけ必要です（次の節）。",
 
     // Electrophilic addition mechanisms > data-title attribute
-    "Electrophilic addition: quick check": "求電子付加反応：確認問題",
+    "Electrophilic addition: quick check": "求電子付加反応：確認クイズ",
 
     // Carbocation stability and the major product > data-toc attribute
     "Carbocations and major products": "カルボカチオンと主生成物",
@@ -1021,7 +1021,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Some books call this result Markovnikov's rule. The IB guide does not use the name, and you do not need it: the carbocation explanation is what is assessed. Rearrangements of carbocations are not required.": "この結果を、教科書によってはマルコフニコフ則と呼びます。IB のガイドはこの名前を使いませんし、覚える必要もありません。評価されるのは、カルボカチオンによる説明です。カルボカチオンの転位は必須ではありません。",
 
     // Carbocation stability and the major product > data-title attribute
-    "Carbocations and major products: quick check": "カルボカチオンと主生成物：確認問題",
+    "Carbocations and major products: quick check": "カルボカチオンと主生成物：確認クイズ",
 
     // Electrophilic substitution of benzene > data-toc attribute
     "Substitution of benzene": "ベンゼンの置換反応",
@@ -1093,7 +1093,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Review every mechanism on this page. Use “Next reaction” to move on.": "このページの機構をすべて復習しましょう。「次の反応」で次の反応へ進みます。",
 
     // Electrophilic substitution of benzene > data-title attribute
-    "Substitution of benzene: quick check": "ベンゼンの置換反応：確認問題",
+    "Substitution of benzene: quick check": "ベンゼンの置換反応：確認クイズ",
 
     // Linking it up > h2
     "Linking it up": "つなげて考える",
@@ -1123,7 +1123,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "How can isotopes give evidence for a mechanism?": "同位体は、反応機構の証拠として、どのように使えますか。",
 
     // Linking it up > p
-    "Label one reactant with an isotope, then find where the isotope ends up. For example, if hydroxide ions containing oxygen-18 react with a halogenoalkane and all the oxygen-18 appears in the alcohol, the oxygen of the product must come from the nucleophile. A mass spectrometer detects the heavier ions (Structure 1.2).": "反応物の 1 つを同位体で標識し、その同位体がどこに行くかを調べます。たとえば、酸素 18 を含むヒドロキシドイオンがハロゲノアルカンと反応して、酸素 18 がすべてアルコールに現れたなら、生成物の酸素は求核剤から来たはずです。質量分析計は、重いイオンを検出します（Structure 1.2）。",
+    "Label one reactant with an isotope, then find where the isotope ends up. For example, if hydroxide ions containing oxygen-18 react with a halogenoalkane and all the oxygen-18 appears in the alcohol, the oxygen of the product must come from the nucleophile. A mass spectrometer detects the heavier ions (Structure 1.2).": "反応物の 1 つを同位体で標識し、その同位体がどこに行くかを調べます。たとえば、酸素 18 を含む水酸化物イオンがハロゲノアルカンと反応して、酸素 18 がすべてアルコールに現れたなら、生成物の酸素は求核剤から来たはずです。質量分析計は、重いイオンを検出します（Structure 1.2）。",
 
     // Linking it up > h3
     "How can reactions be chained into a pathway?": "反応をつなげて経路にするには、どうすればよいですか。",
@@ -1156,7 +1156,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "induced dipole": "誘起双極子",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "SN2: bromoethane + hydroxide ion (primary)": "SN2：bromoethane + ヒドロキシドイオン（第一級）",
+    "SN2: bromoethane + hydroxide ion (primary)": "SN2：bromoethane + 水酸化物イオン（第一級）",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "rate = k[CH₃CH₂Br][OH⁻] (bimolecular, one step)": "速度 = k[CH₃CH₂Br][OH⁻]（二分子的、1 段階）",
@@ -1177,7 +1177,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Products: ethanol and Br⁻. The three groups have flipped to the other side, like an umbrella turned inside out by the wind. This inversion of configuration is why SN2 is stereospecific.": "生成物：ethanol と Br⁻。3 つの基は反対側へ反転しています。風で裏返った傘のようです。この立体配置の反転が、SN2 が立体特異的である理由です。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "SN1: 2-bromo-2-methylpropane + hydroxide ion (tertiary)": "SN1：2-bromo-2-methylpropane + ヒドロキシドイオン（第三級）",
+    "SN1: 2-bromo-2-methylpropane + hydroxide ion (tertiary)": "SN1：2-bromo-2-methylpropane + 水酸化物イオン（第三級）",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "rate = k[(CH₃)₃CBr] (unimolecular, two steps)": "速度 = k[(CH₃)₃CBr]（単分子的、2 段階）",

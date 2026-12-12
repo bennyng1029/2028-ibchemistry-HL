@@ -735,14 +735,14 @@ S1.i18n.register('ja', 'r3-4h', {
       // EN: <p>Compare SN2: back-side attack in one step gives only one, inverted, enantiomer. In SN1 the planar intermediate loses the memory of the original arrangement.</p>
       solution: "<p>SN2 と比べましょう：背面からの 1 段階の攻撃では、反転した 1 種類のエナンチオマーだけができます。SN1 では、平面の中間体が、もとの配置の記憶を失います。</p>",
       // EN: <p>The product does not rotate plane-polarized light. In SN1 the C–Br bond breaks first, giving a carbocation that is trigonal planar. OH<sup>−</sup> can attack either face of the planar carbocation with equal probability, so the two enantiomers of the alcohol form in equal amounts: a racemic mixture, which is optically inactive.</p>
-      answer: "<p>生成物は平面偏光を回転させません。SN1 では、まず C–Br 結合が切れて、平面三角形のカルボカチオンができます。OH<sup>−</sup> は、平面のカルボカチオンのどちらの面も同じ確率で攻撃できるので、アルコールの 2 つのエナンチオマーが等量できます：ラセミ混合物で、光学的に不活性です。</p>",
+      answer: "<p>生成物は平面偏光を回転させません。SN1 では、まず C–Br 結合が切れて、平面三角形のカルボカチオンができます。OH<sup>−</sup> は、平面のカルボカチオンのどちらの面も同じ確率で攻撃できるので、アルコールの 2 つのエナンチオマーが等量できます：ラセミ混合物で、光学不活性です。</p>",
       markscheme: [
         // EN: Carbocation intermediate is (trigonal) planar.
         "カルボカチオン中間体は（平面三角形の）平面である。",
         // EN: Nucleophile attacks from either side / both faces with equal probability.
         "求核剤は、どちら側からも / 両方の面から、同じ確率で攻撃する。",
         // EN: Racemic mixture forms, so no (net) rotation of plane-polarized light / optically inactive.
-        "ラセミ混合物ができるので、平面偏光は（全体として）回転しない / 光学的に不活性である。",
+        "ラセミ混合物ができるので、平面偏光は（全体として）回転しない / 光学不活性である。",
       ],
     },
 

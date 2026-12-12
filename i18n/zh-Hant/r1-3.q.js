@@ -34,17 +34,17 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN (option B): The hydrogen in a fuel is oxidized to water, never released as hydrogen gas. Burning means reacting with oxygen.
         "1": "燃料中的氫會被氧化成水，絕不會變成氫氣釋出。燃燒就是與氧氣反應。",
         // EN (option C): This equation is balanced, but the carbon product is carbon monoxide. That is incomplete combustion.
-        "2": "這條方程式是配平的，但含碳產物是一氧化碳，那是不完全燃燒。",
+        "2": "這條方程式是配平的，但含碳生成物是一氧化碳，那是不完全燃燒。",
       },
     },
 
     // ── r1-3-q002 · numeric · foundation · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q002": {
       // EN: <p>Pentane, <span class="chem">C5H12</span>, burns completely in oxygen. In the balanced equation with whole-number coefficients and 1 <span class="chem">C5H12</span>, what is the coefficient of <span class="chem">O2</span>?</p>
-      stem: "<p>戊烷 <span class=\"chem\">C5H12</span> 在氧氣中完全燃燒。在以整數係數配平、且 <span class=\"chem\">C5H12</span> 的係數為 1 的方程式中，<span class=\"chem\">O2</span> 的係數是多少？</p>",
+      stem: "<p>戊烷 <span class=\"chem\">C5H12</span> 在氧氣中完全燃燒。在以整數系數配平、且 <span class=\"chem\">C5H12</span> 的系數為 1 的方程式中，<span class=\"chem\">O2</span> 的系數是多少？</p>",
       hints: [
         // EN: Products: 5 <span class="chem">CO2</span> and 6 <span class="chem">H2O</span>.
-        "產物：5 <span class=\"chem\">CO2</span> 和 6 <span class=\"chem\">H2O</span>。",
+        "生成物：5 <span class=\"chem\">CO2</span> 和 6 <span class=\"chem\">H2O</span>。",
         // EN: Count the O atoms on the right (5 × 2 + 6) and halve.
         "數出右邊的 O 原子數 (5 × 2 + 6)，再除以 2。",
       ],
@@ -55,7 +55,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q003 · mcq · foundation · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q003": {
       // EN: <p>Which is the balanced equation for magnesium burning in oxygen?</p>
-      stem: "<p>下列哪一項是鎂在氧氣中燃燒的配平方程式？</p>",
+      stem: "<p>下列哪一項是鎂在氧氣中燃燒的平衡方程式？</p>",
       options: [
         // EN: <span class="chem">Mg + O2 -> MgO2</span>
         "<span class=\"chem\">Mg + O2 -> MgO2</span>",
@@ -76,7 +76,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       solution: "<p>氧化物是 <span class=\"chem\">MgO</span>。一個 <span class=\"chem\">O2</span> 分子提供兩個氧離子，所以需要兩個 Mg。</p><div class=\"worked__math\"><span class=\"chem\">2Mg + O2 -> 2MgO</span></div>",
       misconception: {
         // EN (option A): You balanced by changing the formula of the product. Magnesium oxide is <span class="chem">MgO</span> (<span class="chem">Mg^2+</span> and <span class="chem">O^2-</span>). Balance with coefficients instead.
-        "0": "你改變了產物的化學式來配平。氧化鎂是 <span class=\"chem\">MgO</span>（<span class=\"chem\">Mg^2+</span> 和 <span class=\"chem\">O^2-</span>）。應該用係數來配平。",
+        "0": "你改變了生成物的化學式來配平。氧化鎂是 <span class=\"chem\">MgO</span>（<span class=\"chem\">Mg^2+</span> 和 <span class=\"chem\">O^2-</span>）。應該用系數來配平。",
         // EN (option B): Oxygen exists as diatomic molecules, <span class="chem">O2</span>, not as single atoms.
         "1": "氧以雙原子分子 <span class=\"chem\">O2</span> 的形式存在，不是單個原子。",
         // EN (option C): Magnesium forms <span class="chem">Mg^2+</span> ions, so its oxide is <span class="chem">MgO</span>, not <span class="chem">Mg2O</span>. <span class="chem">Na2O</span> has this pattern because sodium forms 1+ ions.
@@ -87,7 +87,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q004 · mcq · exam · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q004": {
       // EN: <p>Sulfur is burned in a jar of oxygen. Which statement about the main product is correct?</p>
-      stem: "<p>把硫放在一瓶氧氣中燃燒。下列哪項關於主要產物的陳述正確？</p>",
+      stem: "<p>把硫放在一瓶氧氣中燃燒。下列哪項關於主要生成物的陳述正確？</p>",
       options: [
         // EN: It is <span class="chem">SO4^2-</span>, because sulfur forms sulfate when it burns.
         "是 <span class=\"chem\">SO4^2-</span>，因為硫燃燒時形成硫酸根。",
@@ -119,12 +119,12 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q005 · numeric · exam · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q005": {
       // EN: <p>Propan-1-ol, <span class="chem">C3H7OH</span>, burns completely. What is the <strong>sum of all the coefficients</strong> in the balanced equation written with the smallest whole numbers?</p>
-      stem: "<p>丙-1-醇 <span class=\"chem\">C3H7OH</span> 完全燃燒。把方程式配平並寫成最小的整數係數時，<strong>所有係數的總和</strong>是多少？</p>",
+      stem: "<p>丙-1-醇 <span class=\"chem\">C3H7OH</span> 完全燃燒。把方程式配平並寫成最小的整數系數時，<strong>所有系數的總和</strong>是多少？</p>",
       hints: [
         // EN: Per mole of propan-1-ol: 3 <span class="chem">CO2</span> and 4 <span class="chem">H2O</span>. The fuel brings one O atom.
         "每 mol 丙-1-醇生成 3 <span class=\"chem\">CO2</span> 和 4 <span class=\"chem\">H2O</span>。燃料本身帶有 1 個 O 原子。",
         // EN: O atoms from <span class="chem">O2</span> = 6 + 4 − 1 = 9, which is 4.5 <span class="chem">O2</span>. Double everything to clear the half.
-        "由 <span class=\"chem\">O2</span> 提供的 O 原子 = 6 + 4 − 1 = 9，即 4.5 <span class=\"chem\">O2</span>。把全部係數乘以 2，去掉小數。",
+        "由 <span class=\"chem\">O2</span> 提供的 O 原子 = 6 + 4 − 1 = 9，即 4.5 <span class=\"chem\">O2</span>。把全部系數乘以 2，去掉小數。",
       ],
       // EN: <div class="worked__math"><span class="chem">C3H7OH + 4.5O2 -> 3CO2 + 4H2O</span></div><div class="worked__math"><span class="chem">2C3H7OH + 9O2 -> 6CO2 + 8H2O</span></div><div class="worked__math">sum = 2 + 9 + 6 + 8 = <strong>25</strong></div><p>If you forget the O atom already in the fuel, you get 5 <span class="chem">O2</span> per mole, and the oxygen no longer balances (11 O atoms on the left, 10 on the right).</p>
       solution: "<div class=\"worked__math\"><span class=\"chem\">C3H7OH + 4.5O2 -> 3CO2 + 4H2O</span></div><div class=\"worked__math\"><span class=\"chem\">2C3H7OH + 9O2 -> 6CO2 + 8H2O</span></div><div class=\"worked__math\">總和 = 2 + 9 + 6 + 8 = <strong>25</strong></div><p>如果忘記燃料中本來已有的 O 原子，會得出每 mol 需要 5 <span class=\"chem\">O2</span>，而氧就不能配平（左邊 11 個 O 原子，右邊 10 個）。</p>",
@@ -144,7 +144,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN: Count the O atoms on the right and subtract the O atom already in the alcohol.
         "數出右邊的 O 原子數，並減去醇本身已有的 O 原子。",
         // EN: Halve the remaining number of O atoms to get the coefficient of <span class="chem">O2</span>, and double everything if it is not a whole number.
-        "把餘下的 O 原子數除以 2，得出 <span class=\"chem\">O2</span> 的係數；如果不是整數，就把全部係數乘以 2。",
+        "把餘下的 O 原子數除以 2，得出 <span class=\"chem\">O2</span> 的系數；如果不是整數，就把全部系數乘以 2。",
       ],
       hints: [
         // EN: Oxygen appears in more than one place, so it is balanced last.
@@ -153,7 +153,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         "在未知道生成多少 <span class=\"chem\">CO2</span> 和 <span class=\"chem\">H2O</span> 之前，你不能算出所需的氧。",
       ],
       // EN: <p>Formulas, then C, then H, then O (remembering the O in the fuel), then tidy the coefficients. Balancing oxygen last means you only adjust one coefficient, the one for <span class="chem">O2</span>, at the end.</p>
-      solution: "<p>先寫化學式，然後配平 C，再配平 H，再配平 O（記得燃料中的 O），最後整理係數。最後才配平氧，意味着你只需在最後調整一個係數，即 <span class=\"chem\">O2</span> 的係數。</p>",
+      solution: "<p>先寫化學式，然後配平 C，再配平 H，再配平 O（記得燃料中的 O），最後整理系數。最後才配平氧，意味着你只需在最後調整一個系數，即 <span class=\"chem\">O2</span> 的系數。</p>",
     },
 
     // ── r1-3-q007 · multi · exam · SL · Reactivity 1.3.1 · 1 mark
@@ -196,7 +196,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN: 6 C atoms and 14 H atoms: how many <span class="chem">CO2</span> and <span class="chem">H2O</span>?
         "6 個 C 原子和 14 個 H 原子：分別生成多少個 <span class=\"chem\">CO2</span> 和 <span class=\"chem\">H2O</span>？",
         // EN: O atoms on the right = 12 + 7 = 19. Half of 19 is not a whole number; that is allowed, or double everything.
-        "右邊的 O 原子 = 12 + 7 = 19。19 的一半不是整數，這是容許的，或者把全部係數乘以 2。",
+        "右邊的 O 原子 = 12 + 7 = 19。19 的一半不是整數，這是容許的，或者把全部系數乘以 2。",
       ],
       // EN: <div class="worked__math"><span class="chem">C6H14 + 9.5O2 -> 6CO2 + 7H2O</span></div><div class="worked__math"><span class="chem">2C6H14 + 19O2 -> 12CO2 + 14H2O</span></div>
       solution: "<div class=\"worked__math\"><span class=\"chem\">C6H14 + 9.5O2 -> 6CO2 + 7H2O</span></div><div class=\"worked__math\"><span class=\"chem\">2C6H14 + 19O2 -> 12CO2 + 14H2O</span></div>",
@@ -204,16 +204,16 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       answer: "<p><span class=\"chem\">C6H14 + 9.5O2 -> 6CO2 + 7H2O</span>，或 <span class=\"chem\">2C6H14 + 19O2 -> 12CO2 + 14H2O</span>。</p>",
       markscheme: [
         // EN: Correct formulas of reactants and products: <span class="chem">C6H14</span>, <span class="chem">O2</span>, <span class="chem">CO2</span>, <span class="chem">H2O</span>.
-        "反應物和產物的化學式正確：<span class=\"chem\">C6H14</span>、<span class=\"chem\">O2</span>、<span class=\"chem\">CO2</span>、<span class=\"chem\">H2O</span>。",
+        "反應物和生成物的化學式正確：<span class=\"chem\">C6H14</span>、<span class=\"chem\">O2</span>、<span class=\"chem\">CO2</span>、<span class=\"chem\">H2O</span>。",
         // EN: Correctly balanced (19/2 or 9.5 <span class="chem">O2</span> per <span class="chem">C6H14</span>, or doubled).
-        "配平正確（每 <span class=\"chem\">C6H14</span> 對應 19/2 或 9.5 <span class=\"chem\">O2</span>，或乘以 2 後的整數係數）。",
+        "配平正確（每 <span class=\"chem\">C6H14</span> 對應 19/2 或 9.5 <span class=\"chem\">O2</span>，或乘以 2 後的整數系數）。",
       ],
     },
 
     // ── r1-3-q009 · mcq · foundation · SL · Reactivity 1.3.2 · 1 mark
     "r1-3-q009": {
       // EN: <p>A hydrocarbon burns in a <strong>limited</strong> supply of oxygen. Which list contains only substances that can be products?</p>
-      stem: "<p>一種烴在<strong>有限</strong>的氧氣供應下燃燒。下列哪一列只包含可能的產物？</p>",
+      stem: "<p>一種烴在<strong>有限</strong>的氧氣供應下燃燒。下列哪一列只包含可能的生成物？</p>",
       options: [
         // EN: <span class="chem">CO2</span> and <span class="chem">H2</span> only
         "只有 <span class=\"chem\">CO2</span> 和 <span class=\"chem\">H2</span>",
@@ -234,7 +234,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       solution: "<p>視乎可用的氧，碳可以變成 <span class=\"chem\">CO2</span>、<span class=\"chem\">CO</span> 或 <span class=\"chem\">C</span>（煙炱）。氫總會生成 <span class=\"chem\">H2O</span>。</p>",
       misconception: {
         // EN (option A): Hydrogen gas is not a combustion product. With limited oxygen, some carbon forms CO or C rather than <span class="chem">CO2</span>.
-        "0": "氫氣不是燃燒產物。氧有限時，部分碳會生成 CO 或 C，而不是 <span class=\"chem\">CO2</span>。",
+        "0": "氫氣不是燃燒生成物。氧有限時，部分碳會生成 CO 或 C，而不是 <span class=\"chem\">CO2</span>。",
         // EN (option C): Hydrogen in the fuel still forms water. Hydrogen is more easily oxidized than carbon, so it is the carbon that runs short of oxygen.
         "2": "燃料中的氫仍然生成水。氫比碳更容易被氧化，所以缺氧的是碳。",
         // EN (option D): Ozone is not made by burning fuels. You may be mixing up incomplete combustion with ozone in the upper atmosphere.
@@ -277,12 +277,12 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q011 · numeric · exam · SL · Reactivity 1.3.2 · 1 mark
     "r1-3-q011": {
       // EN: <p>Butane, <span class="chem">C4H10</span>, burns in a limited supply of air, and the only carbon product is carbon monoxide. How many moles of <span class="chem">O2</span> react with 1 mol of butane?</p>
-      stem: "<p>丁烷 <span class=\"chem\">C4H10</span> 在有限的空氣供應下燃燒，唯一的含碳產物是一氧化碳。1 mol 丁烷與多少 mol 的 <span class=\"chem\">O2</span> 反應？</p>",
+      stem: "<p>丁烷 <span class=\"chem\">C4H10</span> 在有限的空氣供應下燃燒，唯一的含碳生成物是一氧化碳。1 mol 丁烷與多少 mol 的 <span class=\"chem\">O2</span> 反應？</p>",
       hints: [
         // EN: Products: 4 CO and 5 <span class="chem">H2O</span>.
-        "產物：4 CO 和 5 <span class=\"chem\">H2O</span>。",
+        "生成物：4 CO 和 5 <span class=\"chem\">H2O</span>。",
         // EN: Count the O atoms in the products and halve.
-        "數出產物中的 O 原子數，再除以 2。",
+        "數出生成物中的 O 原子數，再除以 2。",
       ],
       // EN: <div class="worked__math"><span class="chem">C4H10 + 4.5O2 -> 4CO + 5H2O</span></div><p>O atoms on the right: 4 + 5 = 9, so 4.5 mol of <span class="chem">O2</span> (or <span class="chem">2C4H10 + 9O2 -> 8CO + 10H2O</span>). Complete combustion would need 6.5 mol.</p>
       solution: "<div class=\"worked__math\"><span class=\"chem\">C4H10 + 4.5O2 -> 4CO + 5H2O</span></div><p>右邊的 O 原子：4 + 5 = 9，所以是 4.5 mol 的 <span class=\"chem\">O2</span>（或 <span class=\"chem\">2C4H10 + 9O2 -> 8CO + 10H2O</span>）。完全燃燒需要 6.5 mol。</p>",
@@ -291,7 +291,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q012 · mcq · exam · SL · Reactivity 1.3.2 · 1 mark
     "r1-3-q012": {
       // EN: <p>Which equation shows the incomplete combustion of ethanol in which the only carbon product is carbon (soot)?</p>
-      stem: "<p>下列哪一條方程式表示乙醇的不完全燃燒，而且唯一的含碳產物是碳（煙炱）？</p>",
+      stem: "<p>下列哪一條方程式表示乙醇的不完全燃燒，而且唯一的含碳生成物是碳（煙炱）？</p>",
       options: [
         // EN: <span class="chem">C2H5OH + 2O2 -> 2CO + 3H2O</span>
         "<span class=\"chem\">C2H5OH + 2O2 -> 2CO + 3H2O</span>",
@@ -312,11 +312,11 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       solution: "<div class=\"worked__math\">右邊的 O 原子數 = 3；乙醇中的 O = 1；需要由 <span class=\"chem\">O2</span> 提供 = 2</div><div class=\"worked__math\"><span class=\"chem\">C2H5OH + O2 -> 2C + 3H2O</span></div>",
       misconception: {
         // EN (option A): This is balanced, but the carbon product is carbon monoxide, not carbon.
-        "0": "這條方程式是配平的，但含碳產物是一氧化碳，不是碳。",
+        "0": "這條方程式是配平的，但含碳生成物是一氧化碳，不是碳。",
         // EN (option C): You forgot the O atom already in the ethanol. The right side has 3 O atoms; the fuel brings 1, so only 2 O atoms (one <span class="chem">O2</span>) are needed.
         "2": "你忘記了乙醇中本來已有的 O 原子。右邊有 3 個 O 原子；燃料提供 1 個，所以只需要 2 個 O 原子（一個 <span class=\"chem\">O2</span>）。",
         // EN (option D): With no oxygen this is not combustion at all, and hydrogen gas is not a product of burning.
-        "3": "沒有氧的話，這根本不是燃燒，而且氫氣也不是燃燒的產物。",
+        "3": "沒有氧的話，這根本不是燃燒，而且氫氣也不是燃燒的生成物。",
       },
     },
 
@@ -326,7 +326,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       stem: "<p>概述家居暖氣鍋爐中燃料不完全燃燒的<strong>兩種</strong>有害影響。</p>",
       hints: [
         // EN: Name the two products that form instead of <span class="chem">CO2</span>.
-        "寫出取代 <span class=\"chem\">CO2</span> 而生成的兩種產物。",
+        "寫出取代 <span class=\"chem\">CO2</span> 而生成的兩種生成物。",
         // EN: For each, say what harm it does. Be specific: “toxic because …”.
         "對每一種，說明它造成甚麼傷害。要具體：「有毒，因為……」。",
       ],
@@ -372,7 +372,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN (option C): Excess air supplies more than enough oxygen, which favours complete combustion.
         "2": "過量空氣提供的氧綽綽有餘，這有利於完全燃燒。",
         // EN (option E): Hydrogen contains no carbon, so it cannot form CO or soot. Its only combustion product is water.
-        "4": "氫不含碳，所以不會生成 CO 或煙炱。它唯一的燃燒產物是水。",
+        "4": "氫不含碳，所以不會生成 CO 或煙炱。它唯一的燃燒生成物是水。",
       },
     },
 
@@ -541,12 +541,12 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q022 · short · exam · SL · Reactivity 1.3.3 · 4 marks
     "r1-3-q022": {
       // EN: <p>A country is deciding whether to build a new power station that burns coal or one that burns natural gas.</p><p>Evaluate the two fuels for this purpose.</p>
-      stem: "<p>一個國家正在決定新建的發電廠應該燃燒煤還是燃燒天然氣。</p><p>就這個用途評估這兩種燃料。</p>",
+      stem: "<p>一個國家正在決定新建的發電廠應該燃燒煤還是燃燒天然氣。</p><p>就這個用途評價這兩種燃料。</p>",
       hints: [
         // EN: Compare CO<sub>2</sub> per unit of energy, incomplete combustion, and other pollutants.
         "比較單位能量的 CO<sub>2</sub>、不完全燃燒，以及其他污染物。",
         // EN: “Evaluate” needs strengths and limitations of each, and a conclusion.
-        "「評估」需要寫出每種燃料的長處和限制，以及一個結論。",
+        "「評價」需要寫出每種燃料的長處和限制，以及一個結論。",
       ],
       // EN: <p>Any four points from the markscheme. A top answer uses a number (CO<sub>2</sub> per MJ or energy per gram), covers both fuels on both sides, and ends with a reasoned judgement.</p>
       solution: "<p>評分標準中任何四點。優秀的答案會用到數值（每 MJ 的 CO<sub>2</sub> 或每克能量），兩種燃料的正反兩面都涵蓋，並以有理據的判斷作結。</p>",
@@ -578,7 +578,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN: Liquid fuels made from it, such as petrol, are easy to transport and store.
         "由它製成的液體燃料（例如汽油）容易運輸和儲存。",
         // EN: When its fuels burn completely, the products are carbon dioxide and water.
-        "它的燃料完全燃燒時，產物是二氧化碳和水。",
+        "它的燃料完全燃燒時，生成物是二氧化碳和水。",
         // EN: Fuels from crude oil can never contain sulfur compounds.
         "由原油製成的燃料絕不會含有硫化合物。",
       ],
@@ -691,7 +691,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q028 · mcq · foundation · SL · Reactivity 1.3.4 · 1 mark
     "r1-3-q028": {
       // EN: <p>Which is the balanced equation for photosynthesis?</p>
-      stem: "<p>下列哪一項是光合作用的配平方程式？</p>",
+      stem: "<p>下列哪一項是光合作用的平衡方程式？</p>",
       options: [
         // EN: <span class="chem">6CO2 + 6H2O -> C6H12O6 + 6O2</span>
         "<span class=\"chem\">6CO2 + 6H2O -> C6H12O6 + 6O2</span>",
@@ -732,7 +732,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN: Any fuel that was originally made by living things.
         "任何原本由生物製成的燃料。",
         // EN: A fuel whose combustion products can be collected and burned again.
-        "燃燒產物可以收集起來再次燃燒的燃料。",
+        "燃燒生成物可以收集起來再次燃燒的燃料。",
       ],
       hints: [
         // EN: Think about the timescale: can it be replaced within a human lifetime?
@@ -748,7 +748,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN (option C): Coal and crude oil came from living things, but they are non-renewable: they took millions of years to form.
         "2": "煤和原油來自生物，但它們是不可再生的：它們花了數百萬年才形成。",
         // EN (option D): Combustion products (<span class="chem">CO2</span>, <span class="chem">H2O</span>) cannot be burned again; they are fully oxidized.
-        "3": "燃燒產物 (<span class=\"chem\">CO2</span>、<span class=\"chem\">H2O</span>) 不能再次燃燒，它們已完全氧化。",
+        "3": "燃燒生成物 (<span class=\"chem\">CO2</span>、<span class=\"chem\">H2O</span>) 不能再次燃燒，它們已完全氧化。",
       },
     },
 
@@ -787,7 +787,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q031 · short · exam · SL · Reactivity 1.3.4 · 3 marks
     "r1-3-q031": {
       // EN: <p>An advertisement says: “Our bioethanol is carbon neutral.”</p><p>Evaluate this claim.</p>
-      stem: "<p>一則廣告說：「我們的生物乙醇是碳中和的。」</p><p>評估這個說法。</p>",
+      stem: "<p>一則廣告說：「我們的生物乙醇是碳中和的。」</p><p>評價這個說法。</p>",
       hints: [
         // EN: Where did the carbon in the ethanol come from?
         "乙醇中的碳來自哪裏？",
@@ -966,7 +966,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       answer: "<p>陰極：<span class=\"chem\">O2 + 2H2O + 4e- -> 4OH-</span>。總反應：<span class=\"chem\">2H2 + O2 -> 2H2O</span>。</p>",
       markscheme: [
         // EN: Cathode: O₂ + 2H₂O + 4e⁻ → 4OH⁻ (accept multiples or fractions).
-        "陰極：O₂ + 2H₂O + 4e⁻ → 4OH⁻（接受倍數或分數係數）。",
+        "陰極：O₂ + 2H₂O + 4e⁻ → 4OH⁻（接受倍數或分數系數）。",
         // EN: Overall: 2H₂ + O₂ → 2H₂O (accept H₂ + ½O₂ → H₂O).
         "總反應：2H₂ + O₂ → 2H₂O（接受 H₂ + ½O₂ → H₂O）。",
       ],
@@ -1000,7 +1000,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
         // EN: Balance charge by adding six electrons to the right.
         "在右邊加六個電子來配平電荷。",
         // EN: Check that atoms and charges balance, and that electrons are products (oxidation).
-        "檢查原子和電荷是否配平，以及電子是否為產物（氧化）。",
+        "檢查原子和電荷是否配平，以及電子是否為生成物（氧化）。",
       ],
       hints: [
         // EN: Balance atoms other than O and H first, then O with water, then H with H<sup>+</sup>.
@@ -1042,12 +1042,12 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       ],
       hints: [
         // EN: Write both half-equations for the alkaline cell. Where does H<sub>2</sub>O appear as a product?
-        "寫出鹼性電池的兩條半方程式。H<sub>2</sub>O 在哪裏作為產物出現？",
+        "寫出鹼性電池的兩條半方程式。H<sub>2</sub>O 在哪裏作為生成物出現？",
         // EN: Where are OH<sup>−</sup> ions made, and where are they used up?
         "OH<sup>−</sup> 離子在哪裏生成，又在哪裏被消耗？",
       ],
       // EN: <div class="worked__math">anode: <span class="chem">H2 + 2OH- -> 2H2O + 2e-</span></div><div class="worked__math">cathode: <span class="chem">O2 + 2H2O + 4e- -> 4OH-</span></div><p>Water is a product at the anode. OH<sup>−</sup> ions form at the cathode and are consumed at the anode, so they move towards the anode.</p>
-      solution: "<div class=\"worked__math\">陽極：<span class=\"chem\">H2 + 2OH- -> 2H2O + 2e-</span></div><div class=\"worked__math\">陰極：<span class=\"chem\">O2 + 2H2O + 4e- -> 4OH-</span></div><p>水在陽極是產物。OH<sup>−</sup> 離子在陰極生成，在陽極被消耗，所以移向陽極。</p>",
+      solution: "<div class=\"worked__math\">陽極：<span class=\"chem\">H2 + 2OH- -> 2H2O + 2e-</span></div><div class=\"worked__math\">陰極：<span class=\"chem\">O2 + 2H2O + 4e- -> 4OH-</span></div><p>水在陽極是生成物。OH<sup>−</sup> 離子在陰極生成，在陽極被消耗，所以移向陽極。</p>",
       misconception: {
         // EN (option A): OH<sup>−</sup> ions are made at the cathode (<span class="chem">O2 + 2H2O + 4e- -> 4OH-</span>) and used up at the anode, so they move towards the anode.
         "0": "OH<sup>−</sup> 離子在陰極生成 (<span class=\"chem\">O2 + 2H2O + 4e- -> 4OH-</span>)，在陽極被消耗，所以移向陽極。",
@@ -1071,12 +1071,12 @@ S1.i18n.register('zh-Hant', 'r1-3', {
       // EN: <p>Efficiency comes from skipping the heat step. The “zero emissions” claim holds only where the bus is used; the overall CO<sub>2</sub> depends on how the hydrogen was made.</p>
       solution: "<p>效率較高，是因為省去了生熱的步驟。「零排放」的說法只適用於巴士使用的地點；整體的 CO<sub>2</sub> 取決於氫是怎樣製造的。</p>",
       // EN: <p>The fuel cell converts chemical energy directly to electrical energy, so it is more efficient: fewer energy-transfer steps and less energy wasted as heat (it is also quiet). At the bus itself, the only product is water, so no CO<sub>2</sub> is released there. But most hydrogen is made from fossil fuels such as methane, which releases CO<sub>2</sub>; only hydrogen made by electrolysis with renewable electricity is close to zero-carbon.</p>
-      answer: "<p>燃料電池把化學能直接轉化為電能，所以效率較高：能量轉移的步驟較少，以熱的形式浪費的能量也較少（而且很安靜）。在巴士本身，唯一的產物是水，所以那裏不釋出 CO<sub>2</sub>。但大部分氫是由甲烷等化石燃料製成的，過程會釋出 CO<sub>2</sub>；只有用可再生電力電解製成的氫，才接近零碳。</p>",
+      answer: "<p>燃料電池把化學能直接轉化為電能，所以效率較高：能量轉移的步驟較少，以熱的形式浪費的能量也較少（而且很安靜）。在巴士本身，唯一的生成物是水，所以那裏不釋出 CO<sub>2</sub>。但大部分氫是由甲烷等化石燃料製成的，過程會釋出 CO<sub>2</sub>；只有用可再生電力電解製成的氫，才接近零碳。</p>",
       markscheme: [
         // EN: Fuel cell is more efficient / converts chemical energy directly to electrical energy / less waste heat.
         "燃料電池效率較高／把化學能直接轉化為電能／廢熱較少。",
         // EN: Only product at the bus is water / no CO₂ (or CO, soot) emitted when it is used.
-        "在巴士處唯一的產物是水／使用時不排放 CO₂（或 CO、煙炱）。",
+        "在巴士處唯一的生成物是水／使用時不排放 CO₂（或 CO、煙炱）。",
         // EN: Hydrogen production (e.g. from methane / using fossil-fuel electricity) releases CO₂, so not zero overall.
         "製氫（例如由甲烷製成／使用化石燃料發電）會釋出 CO₂，所以整體不是零排放。",
       ],
