@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Reactivity 3.4 Electron-pair sharing
+   IB Chem Lab — question bank for Reactivity 3.4 Electron-pair sharing
    reactions: Additional HL (understandings 3.4.6–3.4.13: Lewis acids and bases,
    coordination bonds, charge on complex ions, SN1 and SN2, leaving groups,
    electrophilic addition mechanisms, carbocation stability, electrophilic

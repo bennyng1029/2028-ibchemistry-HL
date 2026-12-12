@@ -1,4 +1,4 @@
-# Structure Lab
+# IB Chem Lab
 
 An interactive study guide to the **Structure** and **Reactivity** themes of **IB Chemistry** (SL and
 Additional HL, syllabus for first assessment 2025):

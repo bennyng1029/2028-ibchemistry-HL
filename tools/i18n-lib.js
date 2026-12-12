@@ -122,7 +122,7 @@ function stringsBlock(entries, values, indent) {
   return out;
 }
 function writeStringsFile(file, lang, scope, entries, values, stale) {
-  let s = '/* ' + scope + ' — ' + lang + ' translation overlay for Structure Lab (page text, attributes, widget strings).\n' +
+  let s = '/* ' + scope + ' — ' + lang + ' translation overlay for IB Chem Lab (page text, attributes, widget strings).\n' +
     '   Each entry: a comment saying where the text appears, then "English source": "translation".\n' +
     '   Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.\n' +
     '   Rules, lints and workflow: docs/TRANSLATING.md. */\n';
@@ -179,7 +179,7 @@ function missingSlots(q, prev) {
 /* only (optional): {id: [field, …]} writes just those fields of each question (a partial entry: the site and the
    tools merge it, field by field, into the entry that the file already has). */
 function writeQuestionsFile(file, lang, scope, questions, old, only) {
-  let s = '/* ' + scope + ' — ' + lang + ' question translations for Structure Lab.\n' +
+  let s = '/* ' + scope + ' — ' + lang + ' question translations for IB Chem Lab.\n' +
     '   Each field has the English above it as a comment. Fill in the "" values; "" means "not translated yet".\n' +
     '   Keep every tag, number, formula and unit. Do not translate numeric answers or option order.\n' +
     '   Markscheme points and model answers are shown in English with your translation underneath.\n' +

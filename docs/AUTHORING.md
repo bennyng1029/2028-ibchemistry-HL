@@ -1,4 +1,4 @@
-# Authoring guide — Structure Lab
+# Authoring guide — IB Chem Lab
 
 This is the contract between the shared shell (`assets/`) and the topic pages.
 If you build a topic page, you should only need this file and `topics/s1-1.html`
@@ -59,7 +59,7 @@ On an AHL-only page do **not** also mark every section `data-level="ahl"`: the w
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1.2 The nuclear atom | Structure Lab</title>
+<title>1.2 The nuclear atom | IB Chem Lab</title>
 <meta name="description" content="…one sentence…">
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>

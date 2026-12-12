@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Reactivity 3.2 Electron transfer reactions
+   IB Chem Lab — question bank for Reactivity 3.2 Electron transfer reactions
    (SL and HL core, understandings 3.2.1–3.2.11).
    Schema: docs/AUTHORING.md section 4.  All questions are original.
    The Additional HL understandings 3.2.12–3.2.16 (E°, E°cell, ΔG° = −nFE°,

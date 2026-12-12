@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Lab 10, Periodic trends in the laboratory.
+   IB Chem Lab — question bank for Lab 10, Periodic trends in the laboratory.
    Schema: docs/AUTHORING.md section 4. All questions are original, in the style of Paper 1B
    (observations, controls, data tables, uncertainty, errors and improvements, equations).
    Structure 3.1.4: group 1 metals with water; group 17 elements with halide ions.

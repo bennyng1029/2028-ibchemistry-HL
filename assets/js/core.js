@@ -11,7 +11,7 @@
 
   /* ---------- Site config and topic registry ----------------------------- */
   S1.config = {
-    siteName: 'Structure Lab',
+    siteName: 'IB Chem Lab',
     // Set to the public repository URL to show a "Source" link in the footer.
     sourceUrl: 'https://github.com/bennyng1029/2028-ibchemistry-HL'
   };
@@ -809,7 +809,7 @@
       '<a class="skip-link" href="#main" data-t="Skip to content"></a>' +
       '<header class="site-header">' +
         '<div class="site-header__bar wrap">' +
-          '<a class="wordmark" href="' + root + 'index.html"' + (page === 'home' ? ' aria-current="page"' : '') + '><span class="wordmark__cell" aria-hidden="true">St</span><span>' + esc(S1.config.siteName) + '</span></a>' +
+          '<a class="wordmark" href="' + root + 'index.html"' + (page === 'home' ? ' aria-current="page"' : '') + '><span class="wordmark__cell" aria-hidden="true">Ch</span><span>' + esc(S1.config.siteName) + '</span></a>' +
           '<button class="btn btn--small nav-toggle" type="button" aria-expanded="false" aria-controls="s1-header-panel" data-t="Menu"></button>' +
           '<div class="site-header__panel" id="s1-header-panel">' +
             '<nav class="site-nav" data-t-aria="Topics"><ul class="site-nav__list">' + links + '</ul></nav>' +
@@ -895,7 +895,7 @@
     var root = util.root(), src = S1.config.sourceUrl;
     mount.innerHTML =
       '<footer class="site-footer"><div class="site-footer__inner wrap">' +
-        '<div><p data-t="&lt;strong&gt;Structure Lab&lt;/strong&gt; is an independent study guide for the Structure and Reactivity themes of IB Chemistry."></p>' +
+        '<div><p data-t="&lt;strong&gt;IB Chem Lab&lt;/strong&gt; is an independent study guide for the Structure and Reactivity themes of IB Chemistry."></p>' +
         '<p data-t="It is not affiliated with, or endorsed by, the International Baccalaureate Organization. All questions and explanations are original. Always check details against the official subject guide and your teacher."></p></div>' +
         '<div><p><span data-t="Code and content:"></span> <a href="' + root + 'LICENSE" data-t="MIT licence"></a>.</p>' +
         '<p data-s1-source>' + (src ? '<a href="' + esc(src) + '" data-t="Source code"></a>' : '<span data-t="Source code: link coming soon."></span>') + '</p>' +

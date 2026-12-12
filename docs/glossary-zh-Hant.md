@@ -1,4 +1,4 @@
-# Structure Lab 英漢詞彙表：繁體中文（香港）
+# IB Chem Lab 英漢詞彙表：繁體中文（香港）
 
 English → Traditional Chinese (Hong Kong) glossary for every technical term used on the site.
 Translators: use the term in the **中文** column, and only that term. If a term you need is missing,

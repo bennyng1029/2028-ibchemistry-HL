@@ -1,4 +1,4 @@
-# Translating Structure Lab
+# Translating IB Chem Lab
 
 The site is written in English. Japanese (`ja`), Traditional Chinese (`zh-Hant`) and Korean (`ko`) are **overlays**:
 separate files that map each English string to its translation. Nobody edits the English pages to

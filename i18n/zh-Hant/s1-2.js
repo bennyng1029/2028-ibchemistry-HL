@@ -1,4 +1,4 @@
-/* s1-2 — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* s1-2 — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 's1-2', {
   strings: {
 
     // page title (browser tab)
-    "1.2 The nuclear atom | Structure Lab": "1.2 核式原子 | Structure Lab",
+    "1.2 The nuclear atom | IB Chem Lab": "1.2 核式原子 | IB Chem Lab",
 
     // The nuclear atom > page header > p
     "Structure 1.2": "Structure 1.2",

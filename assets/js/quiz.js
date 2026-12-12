@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — quiz.js
+   IB Chem Lab — quiz.js
    Question engine for topic-page quizzes (<div data-s1-quiz>) and the
    practice arena (<div data-s1-practice>).  Load after chem.js and core.js.
    Question schema: see docs/AUTHORING.md.

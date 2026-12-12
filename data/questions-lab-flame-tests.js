@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Lab 4, Flame tests and emission spectra.
+   IB Chem Lab — question bank for Lab 4, Flame tests and emission spectra.
    Schema: docs/AUTHORING.md section 4. All questions are original, in the style of Paper 1B
    (data from a practical, uncertainty, errors and improvements, plus links to Structure 1.3).
    SL: Structure 1.3.1, 1.3.2.  AHL: Structure 1.3.6 (E = hf, c = λf, convergence limit).

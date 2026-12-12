@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — periodic-data.js   (optional; load after chem.js)
+   IB Chem Lab — periodic-data.js   (optional; load after chem.js)
    Property data for trend plots and the periodic table widgets: S1.periodic.
 
    VALUES AND SOURCES

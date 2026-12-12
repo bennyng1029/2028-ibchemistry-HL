@@ -1,9 +1,9 @@
-/* home — ja translation overlay for Structure Lab.
+/* home — ja translation overlay for IB Chem Lab.
    Keys are the English source text. Fill in the values; leave "" for "not translated yet" (English is shown).
    Do not edit keys. See docs/TRANSLATING.md. */
 S1.i18n.register('ja', 'home', {
   "strings": {
-    "Structure Lab: IB Chemistry, the Structure theme": "Structure Lab：IB 化学「Structure（構造）」テーマ",
+    "IB Chem Lab: IB Chemistry, the Structure theme": "IB Chem Lab：IB 化学「Structure（構造）」テーマ",
     "IB Chemistry · Structure 1, 2 and 3": "IB 化学 · Structure 1・2・3",
     "What matter is made of, and how it holds together": "<span class=\"nowrap\">物質は何でできていて、</span><span class=\"nowrap\">どう結びついているのか</span>",
     "Half of IB Chemistry is the Structure theme: what particles are, how they bond, and how we sort substances into families. This site takes you through it one short topic at a time, with every calculation worked through and plenty of questions to check yourself.": "IB 化学の半分は「Structure（構造）」のテーマです。粒子とは何か、粒子はどのように結合するのか、物質をどのように仲間分けするのかを学びます。このサイトでは、短いトピックを 1 つずつ進めていきます。計算はすべて途中の手順を示し、理解を確かめる問題もたくさん用意しています。",

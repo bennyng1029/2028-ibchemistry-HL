@@ -1,4 +1,4 @@
-/* common — ko translation overlay for Structure Lab: strings repeated across topic pages.
+/* common — ko translation overlay for IB Chem Lab: strings repeated across topic pages.
    Looked up after the page's own file. Keys are the English source text. Do not edit keys. See docs/TRANSLATING.md.
    Element names: docs/glossary-ko.md section 9 (Korean Chemical Society names, as in current Korean textbooks),
    keyed by the English names in S1.chem.elements. */

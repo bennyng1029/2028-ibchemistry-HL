@@ -1,6 +1,6 @@
-# Structure Lab 日本語用語集（English → 日本語）
+# IB Chem Lab 日本語用語集（English → 日本語）
 
-Structure Lab（IB Chemistry, Structure 1・2・3、guide first assessment 2025）を日本語に訳すときの**唯一の用語基準**です。
+IB Chem Lab（IB Chemistry, Structure 1・2・3、guide first assessment 2025）を日本語に訳すときの**唯一の用語基準**です。
 ここにない用語を使うときは、先にこの表に追加してください。1 つの英語には 1 つの訳語を使います。
 
 - 読者：16 歳の生徒。試験は英語で受け、解説を日本語で読むことがあります。

@@ -1,4 +1,4 @@
-/* ui — zh-Hant translation overlay for Structure Lab.
+/* ui — zh-Hant translation overlay for IB Chem Lab.
    Keys are the English source text. Fill in the values; leave "" for "not translated yet" (English is shown).
    Do not edit keys. See docs/TRANSLATING.md. */
 S1.i18n.register('zh-Hant', 'ui', {
@@ -9,7 +9,7 @@ S1.i18n.register('zh-Hant', 'ui', {
     "{label}, exact value": "{label}，準確數值",
     "{n} questions match": "有 {n} 題符合",
     "{shown} of {total} steps": "步驟 {shown} / {total}",
-    "<strong>Structure Lab</strong> is an independent study guide for the Structure theme of IB Chemistry.": "<strong>Structure Lab</strong> 是獨立製作的學習指南，內容是 IB 化學的 Structure（結構）主題。",
+    "<strong>IB Chem Lab</strong> is an independent study guide for the Structure and Reactivity themes of IB Chemistry.": "<strong>IB Chem Lab</strong> 是獨立製作的學習指南，內容是 IB 化學的 Structure（結構）和 Reactivity（反應性）兩個主題。",
     "1 question matches": "有 1 題符合",
     "10 questions": "10 題",
     "20 questions": "20 題",

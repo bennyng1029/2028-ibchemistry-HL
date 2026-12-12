@@ -1,4 +1,4 @@
-/* dev — ja translation overlay for Structure Lab (page text, attributes, widget strings).
+/* dev — ja translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ja', 'dev', {
   strings: {
 
     // page title (browser tab)
-    "Component test page | Structure Lab": "",
+    "Component test page | IB Chem Lab": "",
 
     // Introduction to the particulate nature of matter > page header > p
     "Structure 1.1": "",

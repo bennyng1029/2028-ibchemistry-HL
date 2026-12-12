@@ -1,4 +1,4 @@
-/* lab-standard-solution — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-standard-solution — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 'lab-standard-solution', {
   strings: {
 
     // page title (browser tab)
-    "Lab 6 Standard solutions and calibration curves | Structure Lab": "實驗 6 標準溶液和校準曲線 | Structure Lab",
+    "Lab 6 Standard solutions and calibration curves | IB Chem Lab": "實驗 6 標準溶液和校準曲線 | IB Chem Lab",
 
     // Standard solutions and calibration curves > page header > p
     "Lab 6 · Structure 1.4": "實驗 6 · Structure 1.4",

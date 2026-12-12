@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Structure 3.1 The periodic table:
+   IB Chem Lab — question bank for Structure 3.1 The periodic table:
    classification of elements.
    Schema: docs/AUTHORING.md section 4.  All questions are original.
    SL+HL: 3.1.1–3.1.6 (level 'sl').  Additional HL: 3.1.7–3.1.10 (level 'ahl').

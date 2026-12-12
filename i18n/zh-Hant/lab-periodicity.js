@@ -1,4 +1,4 @@
-/* lab-periodicity — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-periodicity — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 'lab-periodicity', {
   strings: {
 
     // page title (browser tab)
-    "Lab 10 Periodic trends in the laboratory | Structure Lab": "實驗 10 實驗室中的週期趨勢 | Structure Lab",
+    "Lab 10 Periodic trends in the laboratory | IB Chem Lab": "實驗 10 實驗室中的週期趨勢 | IB Chem Lab",
 
     // Periodic trends in the laboratory > page header > p
     "Lab 10 · Structure 3.1": "實驗 10 · Structure 3.1",
