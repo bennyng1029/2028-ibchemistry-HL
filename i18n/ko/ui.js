@@ -63,6 +63,9 @@ S1.i18n.register('ko', 'ui', {
     // shell: quiz.js
     "All correct. Try a harder tier next, or move on.": "모두 정답이에요. 다음에는 더 어려운 단계에 도전하거나 다음으로 넘어가요.",
 
+    // shell: core.js
+    "All labs": "모든 실험",
+
     // shell: quiz.js
     "All that match": "조건에 맞는 문제 전부",
 
@@ -75,6 +78,21 @@ S1.i18n.register('ko', 'ui', {
     // shell: quiz.js
     "Any": "전체",
 
+    // topic 2.1 tile text
+    "Balanced equations, reacting quantities, limiting reactants, yield and atom economy.": "균형 맞춘 화학 반응식, 반응하는 양, 한계 반응물, 수득률과 원자 경제성.",
+
+    // topic 1.2 tile text
+    "Bond enthalpies and Hess’s law. At HL, formation and combustion data and Born–Haber cycles.": "결합 엔탈피와 헤스 법칙. HL에서는 생성과 연소 자료, 보른–하버 순환 과정.",
+
+    // Lab 9 short name (tile, pager)
+    "Bonding from properties": "성질로 본 결합",
+
+    // topic 3.1 tile text
+    "Brønsted–Lowry acids and bases, pH, strong and weak acids, neutralization and titration curves.": "브뢴스테드–로리 산과 염기, pH, 강산과 약산, 중화 반응과 적정 곡선.",
+
+    // Lab 5 card text
+    "Burn magnesium, heat a hydrate, and turn mass data into a formula.": "마그네슘을 태우고 수화물을 가열한 뒤, 질량 자료로 화학식을 구해요.",
+
     // shell: quiz.js
     "Calculation": "계산",
 
@@ -83,6 +101,9 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: quiz.js
     "Challenge": "도전",
+
+    // Lab 7 card text
+    "Change pressure, volume and temperature, plot the data and find absolute zero.": "압력, 부피, 온도를 바꾸고 자료를 그래프로 그려 절대 영도를 찾아요.",
 
     // shell: chart.js
     "Chart": "차트",
@@ -106,6 +127,9 @@ S1.i18n.register('ko', 'ui', {
     // shell: chart.js
     "Chemical shift / ppm": "화학적 이동 / ppm",
 
+    // Lab 1 card text
+    "Choose a separation method, purify a solid by recrystallization and test its purity.": "분리 방법을 고르고, 재결정으로 고체를 정제한 뒤 순도를 확인해요.",
+
     // shell: quiz.js
     "Choose an option first.": "먼저 보기를 하나 고르세요.",
 
@@ -114,6 +138,9 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: quiz.js
     "Choose your practice set": "연습 세트 고르기",
+
+    // Lab 2 short name (tile, pager)
+    "Chromatography": "크로마토그래피",
 
     // strand title
     "Classification of matter": "물질의 분류",
@@ -124,6 +151,9 @@ S1.i18n.register('ko', 'ui', {
     // shell: core.js
     "Code and content:": "코드와 내용:",
 
+    // Lab 8 card text
+    "Collect a gas, use pV = nRT, and find a molar mass with its uncertainty.": "기체를 모으고 pV = nRT를 써서 몰 질량과 그 불확도를 구해요.",
+
     // shell: core.js
     "coming soon": "준비 중",
 
@@ -132,6 +162,9 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: quiz.js
     "Compare with the model answer": "모범 답안과 비교하기",
+
+    // topic 1.3 tile text
+    "Complete and incomplete combustion, fossil fuels, biofuels and fuel cells.": "완전 연소와 불완전 연소, 화석 연료, 바이오 연료와 연료 전지.",
 
     // shell: chem.js
     // shell: quiz.js
@@ -158,15 +191,68 @@ S1.i18n.register('ko', 'ui', {
     // shell: mol.js
     "Drag to rotate": "끌어서 회전",
 
+    // topic 2.3 tile text
+    "Dynamic equilibrium, the equilibrium constant and Le Chatelier’s principle. At HL, Q, K calculations and ΔG.": "동적 평형, 평형 상수와 르샤틀리에 원리. HL에서는 Q, K 계산과 ΔG.",
+
     // topic 1.3 title (menus, tiles)
     // topic 1.3 short name (tile)
     "Electron configurations": "전자 배치",
+
+    // topic 3.3 short name (tile)
+    "Electron sharing": "전자 공유",
+
+    // topic 3.3 title (menus, tiles)
+    "Electron sharing reactions": "전자 공유 반응",
+
+    // topic 3.2 short name (tile)
+    "Electron transfer": "전자 이동",
+
+    // topic 3.2 title (menus, tiles)
+    "Electron transfer reactions": "전자 이동 반응",
+
+    // topic 3.2 title (menus, tiles)
+    "Electron transfer reactions: Additional HL": "전자 이동 반응: HL 추가",
+
+    // topic 3.2 short name (tile)
+    "Electron transfer: HL": "전자 이동: HL",
+
+    // topic 3.4 short name (tile)
+    "Electron-pair sharing": "전자쌍 공유",
+
+    // topic 3.4 title (menus, tiles)
+    "Electron-pair sharing reactions": "전자쌍 공유 반응",
+
+    // topic 3.4 title (menus, tiles)
+    "Electron-pair sharing reactions: Additional HL": "전자쌍 공유 반응: HL 추가",
+
+    // topic 3.4 short name (tile)
+    "Electron-pair sharing: HL": "전자쌍 공유: HL",
 
     // topic 1.1 tile text
     "Elements, compounds and mixtures. States of matter, changes of state and temperature.": "원소, 화합물, 혼합물. 물질의 상태, 상태 변화와 온도.",
 
     // topic 1.3 tile text
     "Emission spectra, energy levels, orbitals and ionization energy.": "방출 스펙트럼, 에너지 준위, 오비탈, 이온화 에너지.",
+
+    // Lab 5 short name (tile, pager)
+    "Empirical formula": "실험식",
+
+    // topic 1.2 short name (tile)
+    "Energy cycles": "에너지 순환",
+
+    // topic 1.2 title (menus, tiles)
+    "Energy cycles in reactions": "반응에서의 에너지 순환",
+
+    // topic 1.3 title (menus, tiles)
+    // topic 1.3 short name (tile)
+    "Energy from fuels": "연료에서 얻는 에너지",
+
+    // topic 1.4 title (menus, tiles)
+    // topic 1.4 short name (tile)
+    "Entropy and spontaneity": "엔트로피와 자발성",
+
+    // topic 1.4 tile text
+    "Entropy, Gibbs energy and why some reactions happen by themselves.": "엔트로피, 깁스 에너지, 그리고 어떤 반응이 저절로 일어나는 이유.",
 
     // shell: quiz.js
     "Every item is in the right position.": "모든 항목이 맞는 자리에 있어요.",
@@ -177,14 +263,26 @@ S1.i18n.register('ko', 'ui', {
     // shell: core.js
     "Exam tip": "시험 팁",
 
+    // topic 1.1 tile text
+    "Exothermic and endothermic reactions, energy profiles and calorimetry with Q = mcΔT.": "발열 반응과 흡열 반응, 에너지 도표, Q = mcΔT를 이용한 열량 측정.",
+
     // shell: core.js
     "Figure": "그림",
+
+    // Lab 5 title (labs page, related labs)
+    "Finding an empirical formula by experiment": "실험으로 실험식 구하기",
 
     // shell: quiz.js
     "Finish": "끝내기",
 
     // shell: quiz.js
     "Finished · {right} of {total} right": "완료 · {total}문제 중 {right}문제 정답",
+
+    // Lab 4 title (labs page, related labs)
+    "Flame tests and emission spectra": "불꽃 반응과 방출 스펙트럼",
+
+    // Lab 4 short name (tile, pager)
+    "Flame tests and spectra": "불꽃 반응과 스펙트럼",
 
     // shell: core.js
     // shell: quiz.js
@@ -211,6 +309,9 @@ S1.i18n.register('ko', 'ui', {
     // topic 3.2 short name (tile)
     "Functional groups: HL": "작용기: HL",
 
+    // Lab 7 short name (tile, pager)
+    "Gas laws": "기체 법칙",
+
     // shell: quiz.js
     "Good work. Retry the ones you missed while the ideas are fresh.": "잘했어요. 내용이 기억날 때 틀린 문제를 다시 풀어 봐요.",
 
@@ -220,15 +321,51 @@ S1.i18n.register('ko', 'ui', {
     // shell: core.js
     "Guiding question": "탐구 질문",
 
+    // Lab 10 card text
+    "Halogen displacement reactions and the acid–base character of period 3 oxides.": "할로젠 치환 반응과 3주기 산화물의 산·염기 성질을 알아봐요.",
+
     // shell: core.js
     "Have a go on paper first. Then reveal one step at a time and compare.": "먼저 종이에 풀어 봐요. 그다음 한 단계씩 열어 보며 비교해요.",
+
+    // Lab 3 title (labs page, related labs)
+    "Heating and cooling curves": "가열 곡선과 냉각 곡선",
+
+    // Lab 3 short name (tile, pager)
+    "Heating curves": "가열 곡선",
 
     // shell: core.js
     // shell: quiz.js
     "Hint": "힌트",
 
+    // topic 2.3 short name (tile)
+    "How far?": "얼마나 멀리?",
+
+    // topic 2.3 title (menus, tiles)
+    "How far? The extent of chemical change": "얼마나 멀리? 화학 변화가 일어나는 정도",
+
+    // topic 2.2 short name (tile)
+    "How fast?": "얼마나 빠르게?",
+
+    // topic 2.2 title (menus, tiles)
+    "How fast? Additional HL": "얼마나 빠르게? HL 추가",
+
+    // topic 2.2 short name (tile)
+    "How fast? HL": "얼마나 빠르게? HL",
+
+    // topic 2.2 title (menus, tiles)
+    "How fast? The rate of chemical change": "얼마나 빠르게? 화학 변화의 속도",
+
     // shell: quiz.js
     "How many": "문제 수",
+
+    // strand title
+    "How much, how fast and how far?": "얼마나, 얼마나 빠르게, 얼마나 멀리?",
+
+    // topic 2.1 short name (tile)
+    "How much?": "얼마나?",
+
+    // topic 2.1 title (menus, tiles)
+    "How much? The amount of chemical change": "얼마나? 화학 변화의 양",
 
     // shell: core.js
     "I need a hint": "힌트가 필요해요",
@@ -236,6 +373,12 @@ S1.i18n.register('ko', 'ui', {
     // topic 1.5 title (menus, tiles)
     // topic 1.5 short name (tile)
     "Ideal gases": "이상 기체",
+
+    // Lab 4 card text
+    "Identify metal ions by flame colour and read line spectra.": "불꽃 색으로 금속 이온을 확인하고 선 스펙트럼을 읽어요.",
+
+    // Lab 9 title (labs page, related labs)
+    "Identifying the type of bonding from properties": "성질로 결합의 종류 알아내기",
 
     // shell: core.js
     "In your data booklet": "데이터 부클릿에 있음",
@@ -249,6 +392,9 @@ S1.i18n.register('ko', 'ui', {
     // topic 1.1 title (menus, tiles)
     "Introduction to the particulate nature of matter": "물질의 입자성 입문",
 
+    // Lab 7 title (labs page, related labs)
+    "Investigating the gas laws": "기체 법칙 탐구",
+
     // topic 2.1 short name (tile)
     "Ionic model": "이온 결합 모형",
 
@@ -261,8 +407,44 @@ S1.i18n.register('ko', 'ui', {
     // shell: core.js
     "Key idea": "핵심 개념",
 
+    // lab number
+    "Lab 1": "실험 1",
+
+    // lab number
+    "Lab 10": "실험 10",
+
+    // lab number
+    "Lab 2": "실험 2",
+
+    // lab number
+    "Lab 3": "실험 3",
+
+    // lab number
+    "Lab 4": "실험 4",
+
+    // lab number
+    "Lab 5": "실험 5",
+
+    // lab number
+    "Lab 6": "실험 6",
+
+    // lab number
+    "Lab 7": "실험 7",
+
+    // lab number
+    "Lab 8": "실험 8",
+
+    // lab number
+    "Lab 9": "실험 9",
+
+    // shell: core.js
+    "Labs": "실험",
+
     // shell: quiz.js
     "Level": "수준",
+
+    // topic 3.4 tile text
+    "Lewis acids and bases, complex ions, SN1 and SN2, addition mechanisms, carbocation stability and electrophilic substitution of benzene.": "루이스 산과 염기, 착이온, SN1과 SN2, 첨가 반응 메커니즘, 탄소 양이온의 안정성, 벤젠의 친전자성 치환 반응.",
 
     // shell: mol.js
     "Lewis formula": "루이스 구조식",
@@ -270,11 +452,29 @@ S1.i18n.register('ko', 'ui', {
     // topic 2.2 tile text
     "Lewis formulas, molecular shape, polarity and intermolecular forces.": "루이스 구조식, 분자 모양, 극성과 분자 간 힘.",
 
+    // Lab 3 card text
+    "Log temperature against time and explain the flat parts with particles.": "시간에 따른 온도를 기록하고, 평평한 구간을 입자로 설명해요.",
+
+    // Lab 6 card text
+    "Make a standard solution, dilute it, and read an unknown off a calibration curve.": "표준 용액을 만들어 희석하고, 검량선에서 모르는 농도를 읽어요.",
+
     // shell: quiz.js
     "Mark your own answer. Tick each point you made.": "직접 채점해 봐요. 내 답에 있는 항목마다 체크하세요.",
 
     // shell: chart.js
     "Mass spectrum": "질량 스펙트럼",
+
+    // topic 1.1 short name (tile)
+    "Measuring enthalpy": "엔탈피 측정",
+
+    // topic 1.1 title (menus, tiles)
+    "Measuring enthalpy changes": "엔탈피 변화 측정",
+
+    // topic 2.2 tile text
+    "Measuring rates, collision theory, activation energy, the Maxwell–Boltzmann distribution and catalysts.": "반응 속도 측정, 충돌 이론, 활성화 에너지, 맥스웰–볼츠만 분포와 촉매.",
+
+    // topic 2.2 tile text
+    "Mechanisms, rate equations, orders, the rate constant and the Arrhenius equation.": "반응 메커니즘, 속도 식, 반응 차수, 속도 상수와 아레니우스 식.",
 
     // shell: core.js
     "Menu": "메뉴",
@@ -306,6 +506,12 @@ S1.i18n.register('ko', 'ui', {
 
     // topic 2.4 short name (tile)
     "Models to materials": "모형에서 물질로",
+
+    // Lab 8 short name (tile, pager)
+    "Molar mass of a gas": "기체의 몰 질량",
+
+    // Lab 8 title (labs page, related labs)
+    "Molar volume and the molar mass of a gas": "몰 부피와 기체의 몰 질량",
 
     // topic 1.4 tile text
     "Moles, molar mass, formulas, concentration and gas volumes.": "몰, 몰 질량, 화학식, 농도와 기체 부피.",
@@ -377,11 +583,20 @@ S1.i18n.register('ko', 'ui', {
     // topic 1.2 short name (tile)
     "Nuclear atom": "핵 원자",
 
+    // topic 3.4 tile text
+    "Nucleophiles and electrophiles, nucleophilic substitution and electrophilic addition.": "친핵체와 친전자체, 친핵성 치환 반응과 친전자성 첨가 반응.",
+
     // shell: core.js
     "On this page": "이 페이지 내용",
 
     // topic 3.2 tile text
     "Organic formulas, homologous series, naming and isomers.": "유기 화합물의 화학식, 동족 계열, 명명법과 이성질체.",
+
+    // topic 3.2 tile text
+    "Oxidation and reduction, half-equations, the activity series, cells, electrolysis and organic redox.": "산화와 환원, 반쪽 반응식, 금속의 반응성 계열, 전지, 전기 분해와 유기 화합물의 산화·환원.",
+
+    // Lab 2 title (labs page, related labs)
+    "Paper and thin-layer chromatography": "종이 크로마토그래피와 얇은 막 크로마토그래피",
 
     // shell: quiz.js
     "Part marks": "부분 점수",
@@ -392,11 +607,20 @@ S1.i18n.register('ko', 'ui', {
     // topic 3.1 short name (tile)
     "Periodic table": "주기율표",
 
+    // Lab 10 short name (tile, pager)
+    "Periodic trends": "주기적 경향",
+
+    // Lab 10 title (labs page, related labs)
+    "Periodic trends in the laboratory": "실험실에서 보는 주기적 경향",
+
     // shell: quiz.js
     "Pick again, or look at the solution.": "다시 고르거나 풀이를 봐요.",
 
     // shell: quiz.js
     "Pick at least one topic.": "단원을 하나 이상 고르세요.",
+
+    // topic 3.1 tile text
+    "pOH, Ka and Kb, salt solutions, pH curves, indicators and buffers.": "pOH, Ka와 Kb, 염 용액, pH 곡선, 지시약과 완충 용액.",
 
     // shell: core.js
     "Practice": "연습",
@@ -408,6 +632,9 @@ S1.i18n.register('ko', 'ui', {
     "Previous": "이전",
 
     // shell: core.js
+    "Previous and next lab": "이전 실험과 다음 실험",
+
+    // shell: core.js
     "Previous and next topic": "이전 단원과 다음 단원",
 
     // shell: core.js
@@ -415,6 +642,18 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: chart.js
     "Proton NMR spectrum": "양성자 NMR 스펙트럼",
+
+    // topic 3.1 short name (tile)
+    "Proton transfer": "양성자 이동",
+
+    // topic 3.1 title (menus, tiles)
+    "Proton transfer reactions": "양성자 이동 반응",
+
+    // topic 3.1 title (menus, tiles)
+    "Proton transfer reactions: Additional HL": "양성자 이동 반응: HL 추가",
+
+    // topic 3.1 short name (tile)
+    "Proton transfer: HL": "양성자 이동: HL",
 
     // topic 1.2 tile text
     "Protons, neutrons and electrons. Isotopes, relative atomic mass and mass spectra.": "양성자, 중성자, 전자. 동위 원소, 상대 원자 질량과 질량 스펙트럼.",
@@ -434,11 +673,26 @@ S1.i18n.register('ko', 'ui', {
     // shell: quiz.js
     "Quick check": "빠른 확인",
 
+    // topic 3.3 tile text
+    "Radicals, homolytic fission and the radical substitution of alkanes.": "라디칼, 균일 결합 끊김과 알케인의 라디칼 치환 반응.",
+
+    // strand name
+    "Reactivity 1": "Reactivity 1",
+
+    // strand name
+    "Reactivity 2": "Reactivity 2",
+
+    // strand name
+    "Reactivity 3": "Reactivity 3",
+
     // shell: quiz.js
     "Read the points you missed, then try writing the answer again from memory later.": "놓친 항목을 읽어 보고, 나중에 보지 않고 답을 다시 써 봐요.",
 
     // shell: quiz.js
     "Record my mark": "점수 기록",
+
+    // shell: core.js
+    "Related labs": "관련 실험",
 
     // shell: chart.js
     "Relative abundance / %": "상대 존재 비율 / %",
@@ -467,6 +721,12 @@ S1.i18n.register('ko', 'ui', {
     // shell: chem.js
     "Right value": "값은 맞음",
 
+    // Lab 2 card text
+    "Run a chromatogram, measure Rf values and explain them with polarity.": "크로마토그램을 전개하고 Rf 값을 측정해 극성으로 설명해요.",
+
+    // shell: core.js
+    "Safety": "안전",
+
     // shell: quiz.js
     "See my results": "결과 보기",
 
@@ -481,6 +741,12 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: mol.js
     "Selected: {name}, atom {n} of {total}": "선택: {name}, 원자 {total}개 중 {n}번째",
+
+    // Lab 1 title (labs page, related labs)
+    "Separating and purifying mixtures": "혼합물의 분리와 정제",
+
+    // Lab 1 short name (tile, pager)
+    "Separating mixtures": "혼합물 분리",
 
     // shell: core.js
     "Show all steps": "모든 단계 보기",
@@ -537,9 +803,18 @@ S1.i18n.register('ko', 'ui', {
     // shell: core.js
     "Source code: link coming soon.": "소스 코드: 링크 준비 중.",
 
+    // topic 3.2 tile text
+    "Standard electrode potentials, cell potentials, ΔG°, electrolysis of solutions and electroplating.": "표준 전극 전위, 전지 전위, ΔG°, 수용액의 전기 분해와 전기 도금.",
+
     // shell: core.js
     // shell: quiz.js
     "Standard level core": "SL 핵심 내용",
+
+    // Lab 6 short name (tile, pager)
+    "Standard solutions": "표준 용액",
+
+    // Lab 6 title (labs page, related labs)
+    "Standard solutions and calibration curves": "표준 용액과 검량선",
 
     // shell: core.js
     "Start again": "처음부터 다시",
@@ -579,6 +854,9 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: core.js
     "Table": "표",
+
+    // Lab 9 card text
+    "Test melting point, solubility and conductivity, then classify unknown solids.": "녹는점, 용해도, 전기 전도성을 시험하고 모르는 고체를 분류해요.",
 
     // shell: chem.js
     "That is not a number I can read": "읽을 수 있는 숫자가 아니에요",
@@ -632,6 +910,9 @@ S1.i18n.register('ko', 'ui', {
     // shell: quiz.js
     "Topics": "단원",
 
+    // shell: core.js
+    "Topics:": "단원:",
+
     // shell: chart.js
     "Transmittance / %": "투과율 / %",
 
@@ -652,6 +933,12 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: chart.js
     "Wavenumber / cm⁻¹": "파수 / cm⁻¹",
+
+    // strand title
+    "What are the mechanisms of chemical change?": "화학 변화는 어떤 메커니즘으로 일어날까?",
+
+    // strand title
+    "What drives chemical reactions?": "화학 반응을 일으키는 힘은 무엇일까?",
 
     // shell: core.js
     "Which content to show": "보여 줄 내용",
@@ -692,151 +979,6 @@ S1.i18n.register('ko', 'ui', {
 
     // shell: core.js
     "Your progress is saved only in this browser. Nothing is sent anywhere.": "진도는 이 브라우저에만 저장돼요. 어디에도 전송되지 않아요.",
-
-  }
-});
-
-/* Added by i18n-extract --only-missing on 2026-11-14: new or changed English. */
-S1.i18n.register('ko', 'ui', {
-  strings: {
-
-    // shell: core.js
-    "All labs": "모든 실험",
-
-    // Lab 9 short name (tile, pager)
-    "Bonding from properties": "성질로 본 결합",
-
-    // Lab 5 card text
-    "Burn magnesium, heat a hydrate, and turn mass data into a formula.": "마그네슘을 태우고 수화물을 가열한 뒤, 질량 자료로 화학식을 구해요.",
-
-    // Lab 7 card text
-    "Change pressure, volume and temperature, plot the data and find absolute zero.": "압력, 부피, 온도를 바꾸고 자료를 그래프로 그려 절대 영도를 찾아요.",
-
-    // Lab 1 card text
-    "Choose a separation method, purify a solid by recrystallization and test its purity.": "분리 방법을 고르고, 재결정으로 고체를 정제한 뒤 순도를 확인해요.",
-
-    // Lab 2 short name (tile, pager)
-    "Chromatography": "크로마토그래피",
-
-    // Lab 8 card text
-    "Collect a gas, use pV = nRT, and find a molar mass with its uncertainty.": "기체를 모으고 pV = nRT를 써서 몰 질량과 그 불확도를 구해요.",
-
-    // Lab 5 short name (tile, pager)
-    "Empirical formula": "실험식",
-
-    // Lab 5 title (labs page, related labs)
-    "Finding an empirical formula by experiment": "실험으로 실험식 구하기",
-
-    // Lab 4 title (labs page, related labs)
-    "Flame tests and emission spectra": "불꽃 반응과 방출 스펙트럼",
-
-    // Lab 4 short name (tile, pager)
-    "Flame tests and spectra": "불꽃 반응과 스펙트럼",
-
-    // Lab 7 short name (tile, pager)
-    "Gas laws": "기체 법칙",
-
-    // Lab 10 card text
-    "Halogen displacement reactions and the acid–base character of period 3 oxides.": "할로젠 치환 반응과 3주기 산화물의 산·염기 성질을 알아봐요.",
-
-    // Lab 3 title (labs page, related labs)
-    "Heating and cooling curves": "가열 곡선과 냉각 곡선",
-
-    // Lab 3 short name (tile, pager)
-    "Heating curves": "가열 곡선",
-
-    // Lab 4 card text
-    "Identify metal ions by flame colour and read line spectra.": "불꽃 색으로 금속 이온을 확인하고 선 스펙트럼을 읽어요.",
-
-    // Lab 9 title (labs page, related labs)
-    "Identifying the type of bonding from properties": "성질로 결합의 종류 알아내기",
-
-    // Lab 7 title (labs page, related labs)
-    "Investigating the gas laws": "기체 법칙 탐구",
-
-    // lab number
-    "Lab 1": "실험 1",
-
-    // lab number
-    "Lab 10": "실험 10",
-
-    // lab number
-    "Lab 2": "실험 2",
-
-    // lab number
-    "Lab 3": "실험 3",
-
-    // lab number
-    "Lab 4": "실험 4",
-
-    // lab number
-    "Lab 5": "실험 5",
-
-    // lab number
-    "Lab 6": "실험 6",
-
-    // lab number
-    "Lab 7": "실험 7",
-
-    // lab number
-    "Lab 8": "실험 8",
-
-    // lab number
-    "Lab 9": "실험 9",
-
-    // shell: core.js
-    "Labs": "실험",
-
-    // Lab 3 card text
-    "Log temperature against time and explain the flat parts with particles.": "시간에 따른 온도를 기록하고, 평평한 구간을 입자로 설명해요.",
-
-    // Lab 6 card text
-    "Make a standard solution, dilute it, and read an unknown off a calibration curve.": "표준 용액을 만들어 희석하고, 검량선에서 모르는 농도를 읽어요.",
-
-    // Lab 8 short name (tile, pager)
-    "Molar mass of a gas": "기체의 몰 질량",
-
-    // Lab 8 title (labs page, related labs)
-    "Molar volume and the molar mass of a gas": "몰 부피와 기체의 몰 질량",
-
-    // Lab 2 title (labs page, related labs)
-    "Paper and thin-layer chromatography": "종이 크로마토그래피와 얇은 막 크로마토그래피",
-
-    // Lab 10 short name (tile, pager)
-    "Periodic trends": "주기적 경향",
-
-    // Lab 10 title (labs page, related labs)
-    "Periodic trends in the laboratory": "실험실에서 보는 주기적 경향",
-
-    // shell: core.js
-    "Previous and next lab": "이전 실험과 다음 실험",
-
-    // shell: core.js
-    "Related labs": "관련 실험",
-
-    // Lab 2 card text
-    "Run a chromatogram, measure Rf values and explain them with polarity.": "크로마토그램을 전개하고 Rf 값을 측정해 극성으로 설명해요.",
-
-    // shell: core.js
-    "Safety": "안전",
-
-    // Lab 1 title (labs page, related labs)
-    "Separating and purifying mixtures": "혼합물의 분리와 정제",
-
-    // Lab 1 short name (tile, pager)
-    "Separating mixtures": "혼합물 분리",
-
-    // Lab 6 short name (tile, pager)
-    "Standard solutions": "표준 용액",
-
-    // Lab 6 title (labs page, related labs)
-    "Standard solutions and calibration curves": "표준 용액과 검량선",
-
-    // Lab 9 card text
-    "Test melting point, solubility and conductivity, then classify unknown solids.": "녹는점, 용해도, 전기 전도성을 시험하고 모르는 고체를 분류해요.",
-
-    // shell: core.js
-    "Topics:": "단원:",
 
   }
 });

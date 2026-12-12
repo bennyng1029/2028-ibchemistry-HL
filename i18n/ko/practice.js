@@ -9,7 +9,7 @@ S1.i18n.register('ko', 'practice', {
     "Practice | IB Chem Lab": "연습 | IB Chem Lab",
 
     // Practice > p
-    "Structure 1, 2 and 3 · all topics": "Structure 1, 2, 3 · 모든 단원",
+    "Structure and Reactivity · all topics": "Structure와 Reactivity · 모든 단원",
 
     // Practice > h1
     "Practice": "연습",

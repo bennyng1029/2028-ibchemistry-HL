@@ -6,121 +6,121 @@ S1.i18n.register('ja', 'r3-1h', {
   strings: {
 
     // page title (browser tab)
-    "3.1 Proton transfer reactions: Additional HL | IB Chem Lab": "",
+    "3.1 Proton transfer reactions: Additional HL | IB Chem Lab": "3.1 プロトン移動反応：HL 追加内容 | IB Chem Lab",
 
     // Proton transfer reactions: Additional HL > page header > p
-    "Reactivity 3.1 · Additional HL": "",
+    "Reactivity 3.1 · Additional HL": "Reactivity 3.1 · HL 追加内容",
 
     // Proton transfer reactions: Additional HL > page header > h1
-    "Proton transfer reactions: Additional HL": "",
+    "Proton transfer reactions: Additional HL": "プロトン移動反応：HL 追加内容",
 
     // Proton transfer reactions: Additional HL > page header > span
-    "What happens when protons are transferred?": "",
+    "What happens when protons are transferred?": "プロトンが移動すると、何が起こるでしょうか。",
 
     // What you need to be able to do > data-toc attribute
-    "What you need to do": "",
+    "What you need to do": "身につけること",
 
     // What you need to be able to do > h2
-    "What you need to be able to do": "",
+    "What you need to be able to do": "できるようになること",
 
     // What you need to be able to do > p
-    "Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.": "",
+    "Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.": "このページの内容はすべて HL 追加内容です。ノートを見ずにできるようになったら、1 つずつチェックしましょう。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Calculate pOH from [OH<sup>−</sup>] and back, and use pH + pOH = 14.00 at 298 K.": "",
+    "Calculate pOH from [OH<sup>−</sup>] and back, and use pH + pOH = 14.00 at 298 K.": "[OH<sup>−</sup>] から pOH を求め、逆に pOH から [OH<sup>−</sup>] を求める。298 K で pH + pOH = 14.00 を使う。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Write <i>K</i><sub>a</sub> and <i>K</i><sub>b</sub> expressions for weak acids and weak bases.": "",
+    "Write <i>K</i><sub>a</sub> and <i>K</i><sub>b</sub> expressions for weak acids and weak bases.": "弱酸と弱塩基の <i>K</i><sub>a</sub> と <i>K</i><sub>b</sub> の式を書く。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Compare the strengths of weak acids and bases from <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> or p<i>K</i><sub>b</sub> values.": "",
+    "Compare the strengths of weak acids and bases from <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> or p<i>K</i><sub>b</sub> values.": "<i>K</i><sub>a</sub>、<i>K</i><sub>b</sub>、p<i>K</i><sub>a</sub>、p<i>K</i><sub>b</sub> の値から、弱酸と弱塩基の強さを比較する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Calculate the pH of a weak acid or weak base, and <i>K</i><sub>a</sub> or <i>K</i><sub>b</sub> from a pH, using the approximation that ionization is small.": "",
+    "Calculate the pH of a weak acid or weak base, and <i>K</i><sub>a</sub> or <i>K</i><sub>b</sub> from a pH, using the approximation that ionization is small.": "電離の程度が小さいという近似を使って、弱酸や弱塩基の pH を求める。また、pH から <i>K</i><sub>a</sub> や <i>K</i><sub>b</sub> を求める。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Use <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> and p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.": "",
+    "Use <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> and p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.": "共役な酸と塩基の対について、<i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> と p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 を使う。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Write hydrolysis equations for NH<sub>4</sub><sup>+</sup>, RCOO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup> and HCO<sub>3</sub><sup>−</sup>, and predict whether a salt solution is acidic, neutral or basic.": "",
+    "Write hydrolysis equations for NH<sub>4</sub><sup>+</sup>, RCOO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup> and HCO<sub>3</sub><sup>−</sup>, and predict whether a salt solution is acidic, neutral or basic.": "NH<sub>4</sub><sup>+</sup>、RCOO<sup>−</sup>、CO<sub>3</sub><sup>2−</sup>、HCO<sub>3</sub><sup>−</sup> の加水分解の反応式を書き、塩の水溶液が酸性、中性、塩基性のどれになるかを予測する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Sketch and recognize the pH curves for all four combinations of strong and weak acids and bases.": "",
+    "Sketch and recognize the pH curves for all four combinations of strong and weak acids and bases.": "強酸・弱酸と強塩基・弱塩基の 4 通りの組み合わせすべてについて、pH 曲線の概形を描き、見分ける。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Read the initial pH, equivalence point, buffer region and half-equivalence point (pH = p<i>K</i><sub>a</sub> or pOH = p<i>K</i><sub>b</sub>) from a pH curve.": "",
+    "Read the initial pH, equivalence point, buffer region and half-equivalence point (pH = p<i>K</i><sub>a</sub> or pOH = p<i>K</i><sub>b</sub>) from a pH curve.": "pH 曲線から、初めの pH、当量点、緩衝領域、半当量点（pH = p<i>K</i><sub>a</sub> または pOH = p<i>K</i><sub>b</sub>）を読み取る。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Use the equilibrium HIn ⇌ H<sup>+</sup> + In<sup>−</sup> to explain why an indicator changes colour near its p<i>K</i><sub>a</sub>.": "",
+    "Use the equilibrium HIn ⇌ H<sup>+</sup> + In<sup>−</sup> to explain why an indicator changes colour near its p<i>K</i><sub>a</sub>.": "平衡 HIn ⇌ H<sup>+</sup> + In<sup>−</sup> を使って、指示薬が p<i>K</i><sub>a</sub> の近くで色を変える理由を説明する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Choose a suitable indicator for a titration, and tell the end point from the equivalence point.": "",
+    "Choose a suitable indicator for a titration, and tell the end point from the equivalence point.": "滴定に適した指示薬を選び、終点と当量点の違いを説明する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Describe the composition of acidic and basic buffers, including those made by partial neutralization.": "",
+    "Describe the composition of acidic and basic buffers, including those made by partial neutralization.": "部分中和でつくったものも含めて、酸性の緩衝液と塩基性の緩衝液の組成を記述する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Explain, with equations, how a buffer resists changes in pH.": "",
+    "Explain, with equations, how a buffer resists changes in pH.": "緩衝液が pH の変化を抑えるしくみを、反応式を使って説明する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Calculate the pH of a buffer, or the composition needed for a given pH.": "",
+    "Calculate the pH of a buffer, or the composition needed for a given pH.": "緩衝液の pH、または、ある pH にするために必要な組成を計算する。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Explain the effect of dilution on the pH of a buffer.": "",
+    "Explain the effect of dilution on the pH of a buffer.": "希釈が緩衝液の pH に与える影響を説明する。",
 
     // Before you start > data-toc attribute
     // Before you start > h2
-    "Before you start": "",
+    "Before you start": "はじめに",
 
     // Before you start > p
-    "This page builds on the SL and HL core content of Reactivity 3.1. Check that you can do these things first. If one is not secure, go back to <a href=\"r3-1.html\">3.1 Proton transfer reactions</a>.": "",
+    "This page builds on the SL and HL core content of Reactivity 3.1. Check that you can do these things first. If one is not secure, go back to <a href=\"r3-1.html\">3.1 Proton transfer reactions</a>.": "このページは、Reactivity 3.1 の SL と HL の共通内容（コア）をもとにしています。まず、次のことができるか確認しましょう。確実でないものがあれば、<a href=\"r3-1.html\">3.1 プロトン移動反応</a>に戻ってください。",
 
     // Before you start > li
-    "Identify the <strong>Brønsted–Lowry acid</strong> (proton donor) and <strong>base</strong> (proton acceptor) in an equation, and the two <strong>conjugate acid–base pairs</strong>.": "",
+    "Identify the <strong>Brønsted–Lowry acid</strong> (proton donor) and <strong>base</strong> (proton acceptor) in an equation, and the two <strong>conjugate acid–base pairs</strong>.": "式の中の<strong>ブレンステッド・ローリーの酸</strong>（プロトン供与体）と<strong>塩基</strong>（プロトン受容体）、および 2 組の<strong>共役酸塩基対</strong>を見つける。",
 
     // Before you start > li
-    "Convert between pH and [H<sup>+</sup>]: pH = −log[H<sup>+</sup>] and [H<sup>+</sup>] = 10<sup>−pH</sup>.": "",
+    "Convert between pH and [H<sup>+</sup>]: pH = −log[H<sup>+</sup>] and [H<sup>+</sup>] = 10<sup>−pH</sup>.": "pH と [H<sup>+</sup>] を相互に変換する：pH = −log[H<sup>+</sup>]、[H<sup>+</sup>] = 10<sup>−pH</sup>。",
 
     // Before you start > li
-    "Use <span class=\"mono\"><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup></span> at 298 K.": "",
+    "Use <span class=\"mono\"><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup></span> at 298 K.": "298 K で <span class=\"mono\"><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup></span> を使う。",
 
     // Before you start > li
-    "Explain that a <strong>strong</strong> acid or base is fully ionized in water and a <strong>weak</strong> one is only partly ionized.": "",
+    "Explain that a <strong>strong</strong> acid or base is fully ionized in water and a <strong>weak</strong> one is only partly ionized.": "<strong>強</strong>酸・強塩基は水中で完全に電離し、<strong>弱</strong>酸・弱塩基は一部しか電離しないことを説明する。",
 
     // Before you start > li
-    "Sketch the pH curve for a strong acid titrated with a strong base, with its equivalence point at pH 7.": "",
+    "Sketch the pH curve for a strong acid titrated with a strong base, with its equivalence point at pH 7.": "強酸を強塩基で滴定したときの pH 曲線を描く。当量点は pH 7 になる。",
 
     // Before you start > p
-    "The core page treats weak acids in words. This page puts numbers on them: how weak, what pH, and what happens to the pH during a titration. It then uses those ideas to explain indicators and buffers. You will also need equilibrium constants from Reactivity 2.3.": "",
+    "The core page treats weak acids in words. This page puts numbers on them: how weak, what pH, and what happens to the pH during a titration. It then uses those ideas to explain indicators and buffers. You will also need equilibrium constants from Reactivity 2.3.": "コアのページでは、弱酸を言葉で扱いました。このページでは、それを数値で表します。どのくらい弱いのか、pH はいくつか、滴定中に pH がどう変わるかを調べます。そのうえで、指示薬と緩衝液をこれらの考え方で説明します。Reactivity 2.3 の平衡定数も必要になります。",
 
     // The pOH scale > data-toc attribute
     // The pOH scale > equation > dt
     // The pOH scale > figure label
-    "pOH": "",
+    "pOH": "pOH",
 
     // The pOH scale > h2
-    "The pOH scale": "",
+    "The pOH scale": "pOH のスケール",
 
     // The pOH scale > p
-    "pH is a log scale for [H<sup>+</sup>]. The <dfn data-def=\"pOH = −log[OH⁻]. A log scale for the concentration of hydroxide ions.\">pOH</dfn> scale does the same job for hydroxide ions. It is handy whenever you start from a base, because you meet [OH<sup>−</sup>] first.": "",
+    "pH is a log scale for [H<sup>+</sup>]. The <dfn data-def=\"pOH = −log[OH⁻]. A log scale for the concentration of hydroxide ions.\">pOH</dfn> scale does the same job for hydroxide ions. It is handy whenever you start from a base, because you meet [OH<sup>−</sup>] first.": "pH は [H<sup>+</sup>] の対数目盛です。<dfn data-def=\"pOH = −log[OH⁻]。水酸化物イオンの濃度の対数目盛。\">pOH <span class=\"en-term\">(pOH)</span></dfn> は、水酸化物イオンについて同じはたらきをする目盛です。塩基から考えはじめるときは、最初に [OH<sup>−</sup>] が出てくるので便利です。",
 
     // The pOH scale > data-def attribute
-    "pOH = −log[OH⁻]. A log scale for the concentration of hydroxide ions.": "",
+    "pOH = −log[OH⁻]. A log scale for the concentration of hydroxide ions.": "pOH = −log[OH⁻]。水酸化物イオンの濃度の対数目盛。",
 
     // The pOH scale > equation > maths line
-    "pOH = −log<sub>10</sub>[OH<sup>−</sup>] and [OH<sup>−</sup>] = 10<sup>−pOH</sup>": "",
+    "pOH = −log<sub>10</sub>[OH<sup>−</sup>] and [OH<sup>−</sup>] = 10<sup>−pOH</sup>": "pOH = −log<sub>10</sub>[OH<sup>−</sup>]、[OH<sup>−</sup>] = 10<sup>−pOH</sup>",
 
     // The pOH scale > equation > dt
-    "[OH<sup>−</sup>]": "",
+    "[OH<sup>−</sup>]": "[OH<sup>−</sup>]",
 
     // The pOH scale > equation > dd
-    "concentration of hydroxide ions <span class=\"unit\">mol dm-3</span>": "",
+    "concentration of hydroxide ions <span class=\"unit\">mol dm-3</span>": "水酸化物イオンの濃度 <span class=\"unit\">mol dm-3</span>",
 
     // The pOH scale > p
-    "Take logs of <i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> and change the signs. You get a simple sum that holds in every aqueous solution at 298 K:": "",
+    "Take logs of <i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> and change the signs. You get a simple sum that holds in every aqueous solution at 298 K:": "<i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> の両辺の対数をとって、符号を変えます。すると、298 K のどの水溶液でも成り立つ、簡単な和の式が得られます。",
 
     // The pOH scale > equation > maths line
-    "pH + pOH = 14.00 (at 298 K)": "",
+    "pH + pOH = 14.00 (at 298 K)": "pH + pOH = 14.00（298 K）",
 
     // The pOH scale > equation > dt
     // The pOH scale > figure label
@@ -130,325 +130,325 @@ S1.i18n.register('ja', 'r3-1h', {
     // How indicators work > figure label
     // Choosing an indicator > figure label
     // The pH of a buffer > try it > data-label attribute
-    "pH": "",
+    "pH": "pH",
 
     // The pOH scale > equation > dd
-    "−log[H<sup>+</sup>], no unit": "",
+    "−log[H<sup>+</sup>], no unit": "−log[H<sup>+</sup>]、単位なし",
 
     // The pOH scale > equation > dd
-    "−log[OH<sup>−</sup>], no unit": "",
+    "−log[OH<sup>−</sup>], no unit": "−log[OH<sup>−</sup>]、単位なし",
 
     // The pOH scale > p
-    "A neutral solution has pH = pOH = 7.00. An acidic solution has pOH above 7. An alkaline solution has pOH below 7.": "",
+    "A neutral solution has pH = pOH = 7.00. An acidic solution has pOH above 7. An alkaline solution has pOH below 7.": "中性の水溶液では pH = pOH = 7.00 です。酸性の水溶液では pOH が 7 より大きく、アルカリ性の水溶液では pOH が 7 より小さくなります。",
 
     // The pOH scale > data booklet note > p
-    "The data booklet gives pH = −log[H<sup>+</sup>], pOH = −log[OH<sup>−</sup>] and <i>K</i><sub>w</sub> = 1.00 × 10<sup>−14</sup> at 298 K. The value 14.00 is p<i>K</i><sub>w</sub> at 298 K. At other temperatures <i>K</i><sub>w</sub> changes, so the sum is not 14.": "",
+    "The data booklet gives pH = −log[H<sup>+</sup>], pOH = −log[OH<sup>−</sup>] and <i>K</i><sub>w</sub> = 1.00 × 10<sup>−14</sup> at 298 K. The value 14.00 is p<i>K</i><sub>w</sub> at 298 K. At other temperatures <i>K</i><sub>w</sub> changes, so the sum is not 14.": "データブックレットには、pH = −log[H<sup>+</sup>]、pOH = −log[OH<sup>−</sup>]、298 K での <i>K</i><sub>w</sub> = 1.00 × 10<sup>−14</sup> が載っています。14.00 という値は、298 K での p<i>K</i><sub>w</sub> です。ほかの温度では <i>K</i><sub>w</sub> が変わるので、和は 14 になりません。",
 
     // The pOH scale > aria-label attribute
-    "Two aligned scales. The top scale is pH from 0 on the left to 14 on the right. The bottom scale is pOH from 14 on the left to 0 on the right. Any vertical line crosses both scales and the two numbers add up to 14. For example pH 3 lines up with pOH 11. Neutral, pH 7 and pOH 7, is in the middle.": "",
+    "Two aligned scales. The top scale is pH from 0 on the left to 14 on the right. The bottom scale is pOH from 14 on the left to 0 on the right. Any vertical line crosses both scales and the two numbers add up to 14. For example pH 3 lines up with pOH 11. Neutral, pH 7 and pOH 7, is in the middle.": "2 本の目盛をそろえて並べた図です。上の目盛は pH で、左の 0 から右の 14 まで。下の目盛は pOH で、左の 14 から右の 0 までです。どこに縦線を引いても 2 つの目盛にまたがり、2 つの数の和は 14 になります。たとえば pH 3 は pOH 11 と同じ位置です。中性、つまり pH 7 と pOH 7 は真ん中にあります。",
 
     // The pOH scale > figure label
     // The pH of salt solutions > table > td
     // The pH of salt solutions > figure label
-    "acidic": "",
+    "acidic": "酸性",
 
     // The pOH scale > figure label
-    "alkaline": "",
+    "alkaline": "アルカリ性",
 
     // The pOH scale > figure label
-    "pH 3 + pOH 11 = 14": "",
+    "pH 3 + pOH 11 = 14": "pH 3 + pOH 11 = 14",
 
     // The pOH scale > figure label
-    "pH 10 + pOH 4 = 14": "",
+    "pH 10 + pOH 4 = 14": "pH 10 + pOH 4 = 14",
 
     // The pOH scale > figure label
-    "neutral: pH = pOH = 7.00": "",
+    "neutral: pH = pOH = 7.00": "中性：pH = pOH = 7.00",
 
     // The pOH scale > figcaption
-    "The pH and pOH scales run in opposite directions. Line up any vertical, and the two numbers add up to 14.00 (at 298 K).": "",
+    "The pH and pOH scales run in opposite directions. Line up any vertical, and the two numbers add up to 14.00 (at 298 K).": "pH の目盛と pOH の目盛は、逆向きに進みます。縦線をどこに引いても、2 つの数の和は 14.00 になります（298 K）。",
 
     // The pOH scale > worked example > data-kicker attribute
-    "Worked example 1": "",
+    "Worked example 1": "例題 1",
 
     // The pOH scale > worked example > h3
-    "pOH and pH of a strong base": "",
+    "pOH and pH of a strong base": "強塩基の pOH と pH",
 
     // The pOH scale > worked example > p
-    "Calculate the pOH and the pH of 0.0250 mol dm<sup>−3</sup> sodium hydroxide at 298 K.": "",
+    "Calculate the pOH and the pH of 0.0250 mol dm<sup>−3</sup> sodium hydroxide at 298 K.": "298 K で、0.0250 mol dm<sup>−3</sup> の水酸化ナトリウム水溶液の pOH と pH を計算しなさい。",
 
     // The pOH scale > worked example > data-title attribute
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // The pH of salt solutions > worked example > data-title attribute
-    "Find [OH⁻]": "",
+    "Find [OH⁻]": "[OH⁻] を求める",
 
     // The pOH scale > worked example > p
-    "NaOH is a strong base: every formula unit gives one OH<sup>−</sup> ion.": "",
+    "NaOH is a strong base: every formula unit gives one OH<sup>−</sup> ion.": "NaOH は強塩基なので、化学式 1 つあたり OH<sup>−</sup> が 1 個できます。",
 
     // The pOH scale > worked example > data-title attribute
-    "Find pOH": "",
+    "Find pOH": "pOH を求める",
 
     // The pOH scale > worked example > p
-    "pOH is minus the log of [OH<sup>−</sup>].": "",
+    "pOH is minus the log of [OH<sup>−</sup>].": "pOH は [OH<sup>−</sup>] の対数にマイナスをつけたものです。",
 
     // The pOH scale > worked example > maths line
-    "pOH = −log(0.0250) = 1.602": "",
+    "pOH = −log(0.0250) = 1.602": "pOH = −log(0.0250) = 1.602",
 
     // The pOH scale > worked example > data-title attribute
-    "Find pH": "",
+    "Find pH": "pH を求める",
 
     // The pOH scale > worked example > p
-    "At 298 K, pH + pOH = 14.00. Give pH to 2 decimal places.": "",
+    "At 298 K, pH + pOH = 14.00. Give pH to 2 decimal places.": "298 K では pH + pOH = 14.00 です。pH は小数第 2 位まで答えます。",
 
     // The pOH scale > worked example > p
-    "pOH = 1.60, pH = 12.40": "",
+    "pOH = 1.60, pH = 12.40": "pOH = 1.60、pH = 12.40",
 
     // The pOH scale > try it > p
-    "A solution has [OH<sup>−</sup>] = 4.0 × 10<sup>−3</sup> mol dm<sup>−3</sup> at 298 K. Calculate its pH to 2 decimal places.": "",
+    "A solution has [OH<sup>−</sup>] = 4.0 × 10<sup>−3</sup> mol dm<sup>−3</sup> at 298 K. Calculate its pH to 2 decimal places.": "298 K で、ある水溶液の [OH<sup>−</sup>] = 4.0 × 10<sup>−3</sup> mol dm<sup>−3</sup> です。pH を小数第 2 位まで計算しなさい。",
 
     // The pOH scale > try it > li
-    "Start with pOH, because you are given [OH<sup>−</sup>].": "",
+    "Start with pOH, because you are given [OH<sup>−</sup>].": "[OH<sup>−</sup>] が与えられているので、まず pOH を求めます。",
 
     // The pOH scale > try it > li
-    "pOH = −log(4.0 × 10<sup>−3</sup>). Then subtract it from 14.00.": "",
+    "pOH = −log(4.0 × 10<sup>−3</sup>). Then subtract it from 14.00.": "pOH = −log(4.0 × 10<sup>−3</sup>)。次に、それを 14.00 から引きます。",
 
     // The pOH scale > try it > maths line
-    "pOH = −log(4.0 × 10<sup>−3</sup>) = 2.398": "",
+    "pOH = −log(4.0 × 10<sup>−3</sup>) = 2.398": "pOH = −log(4.0 × 10<sup>−3</sup>) = 2.398",
 
     // The pOH scale > common mistake > p
-    "Wrong idea: “pH = −log[OH<sup>−</sup>] for a base.” That number is the pOH. Students often stop there and report a pH of 1.60 for an alkali. Always ask whether your answer makes sense: an alkali has a pH above 7.": "",
+    "Wrong idea: “pH = −log[OH<sup>−</sup>] for a base.” That number is the pOH. Students often stop there and report a pH of 1.60 for an alkali. Always ask whether your answer makes sense: an alkali has a pH above 7.": "間違った考え：「塩基では pH = −log[OH<sup>−</sup>] である。」この値は pOH です。ここで止めて、アルカリ性の水溶液の pH を 1.60 と答えてしまう人がよくいます。答えが妥当かどうかをいつも確かめましょう。アルカリ性の水溶液の pH は 7 より大きくなります。",
 
     // The pOH scale > data-title attribute
-    "pOH: quick check": "",
+    "pOH: quick check": "pOH：確認クイズ",
 
     // Ka, Kb, pKa and pKb > data-toc attribute
-    "Ka, Kb and weak acid pH": "",
+    "Ka, Kb and weak acid pH": "Ka、Kb と弱酸の pH",
 
     // Ka, Kb, pKa and pKb > h2
-    "K<sub>a</sub>, K<sub>b</sub>, pK<sub>a</sub> and pK<sub>b</sub>": "",
+    "K<sub>a</sub>, K<sub>b</sub>, pK<sub>a</sub> and pK<sub>b</sub>": "K<sub>a</sub>、K<sub>b</sub>、pK<sub>a</sub>、pK<sub>b</sub>",
 
     // Ka, Kb, pKa and pKb > p
-    "“Weak” covers a wide range. Ethanoic acid and methanoic acid are both weak, but methanoic acid ionizes about ten times more. To compare them we need a number. Because a weak acid sets up an equilibrium, that number is an equilibrium constant.": "",
+    "“Weak” covers a wide range. Ethanoic acid and methanoic acid are both weak, but methanoic acid ionizes about ten times more. To compare them we need a number. Because a weak acid sets up an equilibrium, that number is an equilibrium constant.": "「弱い」といっても、強さには幅があります。エタン酸とメタン酸はどちらも弱酸ですが、メタン酸のほうが約 10 倍多く電離します。くらべるには数値が必要です。弱酸は平衡の状態になるので、その数値は平衡定数です。",
 
     // Ka, Kb, pKa and pKb > h3
-    "Weak acids: K<sub>a</sub>": "",
+    "Weak acids: K<sub>a</sub>": "弱酸：K<sub>a</sub>",
 
     // Ka, Kb, pKa and pKb > p
-    "For a weak acid HA in water:": "",
+    "For a weak acid HA in water:": "水中の弱酸 HA について：",
 
     // Ka, Kb, pKa and pKb > p
-    "<span class=\"chem\">HA(aq) &lt;=&gt; H+(aq) + A-(aq)</span>": "",
+    "<span class=\"chem\">HA(aq) &lt;=&gt; H+(aq) + A-(aq)</span>": "<span class=\"chem\">HA(aq) &lt;=&gt; H+(aq) + A-(aq)</span>",
 
     // Ka, Kb, pKa and pKb > equation > maths line
-    "<i>K</i><sub>a</sub> = <span class=\"frac\"><span>[H<sup>+</sup>][A<sup>−</sup>]</span><span>[HA]</span></span> p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>": "",
+    "<i>K</i><sub>a</sub> = <span class=\"frac\"><span>[H<sup>+</sup>][A<sup>−</sup>]</span><span>[HA]</span></span> p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>": "<i>K</i><sub>a</sub> = <span class=\"frac\"><span>[H<sup>+</sup>][A<sup>−</sup>]</span><span>[HA]</span></span> p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>",
 
     // Ka, Kb, pKa and pKb > equation > dt
     // Ka × Kb = Kw for a conjugate pair > equation > dt
-    "K<sub>a</sub>": "",
+    "K<sub>a</sub>": "K<sub>a</sub>",
 
     // Ka, Kb, pKa and pKb > equation > dd
-    "acid dissociation constant <span class=\"unit\">mol dm-3</span> (units usually left out)": "",
+    "acid dissociation constant <span class=\"unit\">mol dm-3</span> (units usually left out)": "酸解離定数 <span class=\"unit\">mol dm-3</span>（単位は通常省略します）",
 
     // Ka, Kb, pKa and pKb > equation > dt
-    "[H<sup>+</sup>], [A<sup>−</sup>], [HA]": "",
+    "[H<sup>+</sup>], [A<sup>−</sup>], [HA]": "[H<sup>+</sup>], [A<sup>−</sup>], [HA]",
 
     // Ka, Kb, pKa and pKb > equation > dd
-    "equilibrium concentrations <span class=\"unit\">mol dm-3</span>": "",
+    "equilibrium concentrations <span class=\"unit\">mol dm-3</span>": "平衡時の濃度 <span class=\"unit\">mol dm-3</span>",
 
     // Ka, Kb, pKa and pKb > p
-    "The <dfn data-def=\"The equilibrium constant for the ionization of a weak acid, HA ⇌ H⁺ + A⁻.\">acid dissociation constant</dfn>, <i>K</i><sub>a</sub>, is larger for a stronger acid, because more of it is ionized. p<i>K</i><sub>a</sub> runs the other way: the <strong>smaller</strong> the p<i>K</i><sub>a</sub>, the stronger the acid. A difference of 1 in p<i>K</i><sub>a</sub> is a factor of 10 in <i>K</i><sub>a</sub>.": "",
+    "The <dfn data-def=\"The equilibrium constant for the ionization of a weak acid, HA ⇌ H⁺ + A⁻.\">acid dissociation constant</dfn>, <i>K</i><sub>a</sub>, is larger for a stronger acid, because more of it is ionized. p<i>K</i><sub>a</sub> runs the other way: the <strong>smaller</strong> the p<i>K</i><sub>a</sub>, the stronger the acid. A difference of 1 in p<i>K</i><sub>a</sub> is a factor of 10 in <i>K</i><sub>a</sub>.": "<dfn data-def=\"弱酸の電離 HA ⇌ H⁺ + A⁻ の平衡定数。\">酸解離定数 <span class=\"en-term\">(acid dissociation constant)</span></dfn> <i>K</i><sub>a</sub> は、強い酸ほど大きくなります。電離する割合が大きいからです。p<i>K</i><sub>a</sub> は逆向きで、p<i>K</i><sub>a</sub> が<strong>小さい</strong>ほど強い酸です。p<i>K</i><sub>a</sub> が 1 違うと、<i>K</i><sub>a</sub> は 10 倍違います。",
 
     // Ka, Kb, pKa and pKb > data-def attribute
-    "The equilibrium constant for the ionization of a weak acid, HA ⇌ H⁺ + A⁻.": "",
+    "The equilibrium constant for the ionization of a weak acid, HA ⇌ H⁺ + A⁻.": "弱酸の電離 HA ⇌ H⁺ + A⁻ の平衡定数。",
 
     // Ka, Kb, pKa and pKb > h3
-    "Weak bases: K<sub>b</sub>": "",
+    "Weak bases: K<sub>b</sub>": "弱塩基：K<sub>b</sub>",
 
     // Ka, Kb, pKa and pKb > p
-    "A weak base B takes a proton from water:": "",
+    "A weak base B takes a proton from water:": "弱塩基 B は、水からプロトンを受け取ります。",
 
     // Ka, Kb, pKa and pKb > p
-    "<span class=\"chem\">B(aq) + H2O(l) &lt;=&gt; BH+(aq) + OH-(aq)</span>": "",
+    "<span class=\"chem\">B(aq) + H2O(l) &lt;=&gt; BH+(aq) + OH-(aq)</span>": "<span class=\"chem\">B(aq) + H2O(l) &lt;=&gt; BH+(aq) + OH-(aq)</span>",
 
     // Ka, Kb, pKa and pKb > equation > maths line
-    "<i>K</i><sub>b</sub> = <span class=\"frac\"><span>[BH<sup>+</sup>][OH<sup>−</sup>]</span><span>[B]</span></span> p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub>": "",
+    "<i>K</i><sub>b</sub> = <span class=\"frac\"><span>[BH<sup>+</sup>][OH<sup>−</sup>]</span><span>[B]</span></span> p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub>": "<i>K</i><sub>b</sub> = <span class=\"frac\"><span>[BH<sup>+</sup>][OH<sup>−</sup>]</span><span>[B]</span></span> p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub>",
 
     // Ka, Kb, pKa and pKb > equation > dt
     // Ka × Kb = Kw for a conjugate pair > equation > dt
-    "K<sub>b</sub>": "",
+    "K<sub>b</sub>": "K<sub>b</sub>",
 
     // Ka, Kb, pKa and pKb > equation > dd
-    "base dissociation constant <span class=\"unit\">mol dm-3</span>": "",
+    "base dissociation constant <span class=\"unit\">mol dm-3</span>": "塩基解離定数 <span class=\"unit\">mol dm-3</span>",
 
     // Ka, Kb, pKa and pKb > equation > dt
-    "[BH<sup>+</sup>], [OH<sup>−</sup>], [B]": "",
+    "[BH<sup>+</sup>], [OH<sup>−</sup>], [B]": "[BH<sup>+</sup>], [OH<sup>−</sup>], [B]",
 
     // Ka, Kb, pKa and pKb > p
-    "Water is the solvent. Its concentration hardly changes, so it does not appear in either expression. Ammonia, <span class=\"chem\">NH3</span>, and amines such as methylamine, <span class=\"chem\">CH3NH2</span>, are the usual weak bases.": "",
+    "Water is the solvent. Its concentration hardly changes, so it does not appear in either expression. Ammonia, <span class=\"chem\">NH3</span>, and amines such as methylamine, <span class=\"chem\">CH3NH2</span>, are the usual weak bases.": "水は溶媒です。水の濃度はほとんど変わらないので、どちらの式にも現れません。アンモニア <span class=\"chem\">NH3</span> と、メチルアミン <span class=\"chem\">CH3NH2</span> のようなアミンが、代表的な弱塩基です。",
 
     // Ka, Kb, pKa and pKb > key idea > p
-    "Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>. Stronger base: larger <i>K</i><sub>b</sub>, smaller p<i>K</i><sub>b</sub>. Convert every value to the same form before you compare.": "",
+    "Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>. Stronger base: larger <i>K</i><sub>b</sub>, smaller p<i>K</i><sub>b</sub>. Convert every value to the same form before you compare.": "強い酸：<i>K</i><sub>a</sub> が大きく、p<i>K</i><sub>a</sub> が小さい。強い塩基：<i>K</i><sub>b</sub> が大きく、p<i>K</i><sub>b</sub> が小さい。くらべる前に、すべての値を同じ形にそろえましょう。",
 
     // Ka, Kb, pKa and pKb > aria-label attribute
-    "A number line of pKa values from 3 to 10. Methanoic acid, pKa 3.75, benzoic acid, 4.20, ethanoic acid, 4.76, and the ammonium ion, 9.25, are marked. The smaller the pKa, the stronger the acid. The conjugate base of each has pKb equal to 14.00 minus pKa: 10.25, 9.80, 9.24 and 4.75. A stronger acid has a weaker conjugate base.": "",
+    "A number line of pKa values from 3 to 10. Methanoic acid, pKa 3.75, benzoic acid, 4.20, ethanoic acid, 4.76, and the ammonium ion, 9.25, are marked. The smaller the pKa, the stronger the acid. The conjugate base of each has pKb equal to 14.00 minus pKa: 10.25, 9.80, 9.24 and 4.75. A stronger acid has a weaker conjugate base.": "3 から 10 までの pKa の数直線です。メタン酸 pKa 3.75、安息香酸 4.20、エタン酸 4.76、アンモニウムイオン 9.25 が示されています。pKa が小さいほど、強い酸です。それぞれの共役塩基の pKb は 14.00 から pKa を引いた値で、10.25、9.80、9.24、4.75 です。強い酸の共役塩基は、弱い塩基です。",
 
     // Ka, Kb, pKa and pKb > figure label
-    "methanoic acid": "",
+    "methanoic acid": "メタン酸",
 
     // Ka, Kb, pKa and pKb > figure label
-    "conjugate base pKb 10.25": "",
+    "conjugate base pKb 10.25": "共役塩基 pKb 10.25",
 
     // Ka, Kb, pKa and pKb > figure label
-    "benzoic acid": "",
+    "benzoic acid": "安息香酸",
 
     // Ka, Kb, pKa and pKb > figure label
-    "conjugate base pKb 9.80": "",
+    "conjugate base pKb 9.80": "共役塩基 pKb 9.80",
 
     // Ka, Kb, pKa and pKb > figure label
-    "ethanoic acid": "",
+    "ethanoic acid": "エタン酸",
 
     // Ka, Kb, pKa and pKb > figure label
-    "conjugate base pKb 9.24": "",
+    "conjugate base pKb 9.24": "共役塩基 pKb 9.24",
 
     // Ka, Kb, pKa and pKb > figure label
-    "ammonium ion": "",
+    "ammonium ion": "アンモニウムイオン",
 
     // Ka, Kb, pKa and pKb > figure label
-    "conjugate base pKb 4.75": "",
+    "conjugate base pKb 4.75": "共役塩基 pKb 4.75",
 
     // Ka, Kb, pKa and pKb > figure label
     // widget string (assets/js/widgets-r3-1h.js)
-    "pKa of the acid": "",
+    "pKa of the acid": "酸の pKa",
 
     // Ka, Kb, pKa and pKb > figure label
-    "stronger acid, weaker conjugate base": "",
+    "stronger acid, weaker conjugate base": "強い酸ほど共役塩基は弱い",
 
     // Ka, Kb, pKa and pKb > figcaption
-    "Some p<i>K</i><sub>a</sub> values used on this page. Moving left, the acid is stronger and its conjugate base is weaker, because p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.": "",
+    "Some p<i>K</i><sub>a</sub> values used on this page. Moving left, the acid is stronger and its conjugate base is weaker, because p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.": "このページで使う p<i>K</i><sub>a</sub> の値です。左へ行くほど酸は強く、その共役塩基は弱くなります。p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 だからです。",
 
     // Ka, Kb, pKa and pKb > data booklet note > p
-    "The data booklet lists p<i>K</i><sub>a</sub> values for some weak acids and p<i>K</i><sub>b</sub> values for some weak bases. You do not learn them. On this page the values are always given in the question. Ethanoic acid, for example, is used with p<i>K</i><sub>a</sub> = 4.76.": "",
+    "The data booklet lists p<i>K</i><sub>a</sub> values for some weak acids and p<i>K</i><sub>b</sub> values for some weak bases. You do not learn them. On this page the values are always given in the question. Ethanoic acid, for example, is used with p<i>K</i><sub>a</sub> = 4.76.": "データブックレットには、いくつかの弱酸の p<i>K</i><sub>a</sub> と、いくつかの弱塩基の p<i>K</i><sub>b</sub> が載っています。覚える必要はありません。このページでは、必要な値はいつも問題に書いてあります。たとえば、エタン酸には p<i>K</i><sub>a</sub> = 4.76 を使います。",
 
     // Ka, Kb, pKa and pKb > h3
-    "Calculating the pH of a weak acid": "",
+    "Calculating the pH of a weak acid": "弱酸の pH を計算する",
 
     // Ka, Kb, pKa and pKb > p
-    "You cannot use pH = −log(concentration) for a weak acid, because most of it is not ionized. Use <i>K</i><sub>a</sub> and two simplifications:": "",
+    "You cannot use pH = −log(concentration) for a weak acid, because most of it is not ionized. Use <i>K</i><sub>a</sub> and two simplifications:": "弱酸の大部分は電離していないので、pH = −log（濃度）は使えません。<i>K</i><sub>a</sub> と、次の 2 つの簡略化を使います。",
 
     // Ka, Kb, pKa and pKb > li
-    "Each HA that ionizes makes one H<sup>+</sup> and one A<sup>−</sup>, so <span class=\"mono\">[H<sup>+</sup>] = [A<sup>−</sup>]</span>. (The H<sup>+</sup> from water is negligible.)": "",
+    "Each HA that ionizes makes one H<sup>+</sup> and one A<sup>−</sup>, so <span class=\"mono\">[H<sup>+</sup>] = [A<sup>−</sup>]</span>. (The H<sup>+</sup> from water is negligible.)": "電離した HA 1 個につき、H<sup>+</sup> と A<sup>−</sup> が 1 個ずつできるので、<span class=\"mono\">[H<sup>+</sup>] = [A<sup>−</sup>]</span> です。（水から生じる H<sup>+</sup> は無視できます。）",
 
     // Ka, Kb, pKa and pKb > li
-    "So little HA ionizes that <span class=\"mono\">[HA]<sub>equilibrium</sub> ≈ [HA]<sub>initial</sub></span>.": "",
+    "So little HA ionizes that <span class=\"mono\">[HA]<sub>equilibrium</sub> ≈ [HA]<sub>initial</sub></span>.": "電離する HA はごくわずかなので、<span class=\"mono\">[HA]<sub>equilibrium</sub> ≈ [HA]<sub>initial</sub></span> です。",
 
     // Ka, Kb, pKa and pKb > p
-    "Then <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA]<sub>initial</sub>, which you can solve with one square root. There is no need for a quadratic equation.": "",
+    "Then <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA]<sub>initial</sub>, which you can solve with one square root. There is no need for a quadratic equation.": "すると <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA]<sub>initial</sub> となり、平方根を 1 回とるだけで解けます。2 次方程式は必要ありません。",
 
     // Ka, Kb, pKa and pKb > worked example > data-kicker attribute
-    "Worked example 2": "",
+    "Worked example 2": "例題 2",
 
     // Ka, Kb, pKa and pKb > worked example > h3
     // widget string (assets/js/widgets-r3-1h.js)
-    "pH of a weak acid": "",
+    "pH of a weak acid": "弱酸の pH",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "Calculate the pH of 0.100 mol dm<sup>−3</sup> ethanoic acid, <span class=\"chem\">CH3COOH</span>. p<i>K</i><sub>a</sub> = 4.76.": "",
+    "Calculate the pH of 0.100 mol dm<sup>−3</sup> ethanoic acid, <span class=\"chem\">CH3COOH</span>. p<i>K</i><sub>a</sub> = 4.76.": "0.100 mol dm<sup>−3</sup> のエタン酸 <span class=\"chem\">CH3COOH</span> の pH を計算しなさい。p<i>K</i><sub>a</sub> = 4.76。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-1h.js)
-    "Convert pKa to Ka": "",
+    "Convert pKa to Ka": "pKa を Ka に変換する",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "The expression needs <i>K</i><sub>a</sub>, not p<i>K</i><sub>a</sub>.": "",
+    "The expression needs <i>K</i><sub>a</sub>, not p<i>K</i><sub>a</sub>.": "式に必要なのは p<i>K</i><sub>a</sub> ではなく <i>K</i><sub>a</sub> です。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
-    "Write Ka with the approximations": "",
+    "Write Ka with the approximations": "近似を使って Ka の式を書く",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "[H<sup>+</sup>] = [CH<sub>3</sub>COO<sup>−</sup>], and [CH<sub>3</sub>COOH] ≈ 0.100 mol dm<sup>−3</sup>.": "",
+    "[H<sup>+</sup>] = [CH<sub>3</sub>COO<sup>−</sup>], and [CH<sub>3</sub>COOH] ≈ 0.100 mol dm<sup>−3</sup>.": "[H<sup>+</sup>] = [CH<sub>3</sub>COO<sup>−</sup>]、[CH<sub>3</sub>COOH] ≈ 0.100 mol dm<sup>−3</sup>。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
-    "Solve for [H⁺]": "",
+    "Solve for [H⁺]": "[H⁺] を求める",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "Multiply both sides by 0.100, then take the square root.": "",
+    "Multiply both sides by 0.100, then take the square root.": "両辺に 0.100 をかけてから、平方根をとります。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // The pH of a buffer > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-1h.js)
-    "Find the pH": "",
+    "Find the pH": "pH を求める",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "Round pH to 2 decimal places.": "",
+    "Round pH to 2 decimal places.": "pH は小数第 2 位まで丸めます。",
 
     // Ka, Kb, pKa and pKb > worked example > maths line
-    "pH = −log(1.318 × 10<sup>−3</sup>) = <b>2.88</b>": "",
+    "pH = −log(1.318 × 10<sup>−3</sup>) = <b>2.88</b>": "pH = −log(1.318 × 10<sup>−3</sup>) = <b>2.88</b>",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-1h.js)
-    "Check the approximation": "",
+    "Check the approximation": "近似を確かめる",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "The approximation is good if only a small fraction of the acid has ionized.": "",
+    "The approximation is good if only a small fraction of the acid has ionized.": "酸のうち電離したのがわずかな割合なら、近似は妥当です。",
 
     // Ka, Kb, pKa and pKb > worked example > maths line
-    "1.318 × 10<sup>−3</sup> ÷ 0.100 × 100 = 1.3 % ionized": "",
+    "1.318 × 10<sup>−3</sup> ÷ 0.100 × 100 = 1.3 % ionized": "1.318 × 10<sup>−3</sup> ÷ 0.100 × 100 = 1.3 % 電離",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "pH = 2.88. A strong acid of the same concentration has pH 1.00.": "",
+    "pH = 2.88. A strong acid of the same concentration has pH 1.00.": "pH = 2.88。同じ濃度の強酸の pH は 1.00 です。",
 
     // Ka, Kb, pKa and pKb > worked example > data-kicker attribute
-    "Worked example 3": "",
+    "Worked example 3": "例題 3",
 
     // Ka, Kb, pKa and pKb > worked example > h3
-    "K<sub>a</sub> from a measured pH": "",
+    "K<sub>a</sub> from a measured pH": "測定した pH からの K<sub>a</sub>",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "A 0.0500 mol dm<sup>−3</sup> solution of a weak acid HA has pH 3.12. Calculate <i>K</i><sub>a</sub> and p<i>K</i><sub>a</sub>.": "",
+    "A 0.0500 mol dm<sup>−3</sup> solution of a weak acid HA has pH 3.12. Calculate <i>K</i><sub>a</sub> and p<i>K</i><sub>a</sub>.": "弱酸 HA の 0.0500 mol dm<sup>−3</sup> 水溶液の pH は 3.12 です。<i>K</i><sub>a</sub> と p<i>K</i><sub>a</sub> を計算しなさい。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
-    "Find [H⁺]": "",
+    "Find [H⁺]": "[H⁺] を求める",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "Reverse the pH definition.": "",
+    "Reverse the pH definition.": "pH の定義を逆にたどります。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-1h.js)
-    "Substitute into Ka": "",
+    "Substitute into Ka": "Ka の式に代入する",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "[HA] ≈ 0.0500 mol dm<sup>−3</sup>, because only 1.5 % has ionized.": "",
+    "[HA] ≈ 0.0500 mol dm<sup>−3</sup>, because only 1.5 % has ionized.": "電離したのは 1.5 % だけなので、[HA] ≈ 0.0500 mol dm<sup>−3</sup> です。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
-    "Find pKa": "",
+    "Find pKa": "pKa を求める",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>.": "",
+    "p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>.": "p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>。",
 
     // Ka, Kb, pKa and pKb > worked example > maths line
-    "p<i>K</i><sub>a</sub> = −log(1.15 × 10<sup>−5</sup>) = <b>4.94</b>": "",
+    "p<i>K</i><sub>a</sub> = −log(1.15 × 10<sup>−5</sup>) = <b>4.94</b>": "p<i>K</i><sub>a</sub> = −log(1.15 × 10<sup>−5</sup>) = <b>4.94</b>",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "<i>K</i><sub>a</sub> = 1.15 × 10<sup>−5</sup>, p<i>K</i><sub>a</sub> = 4.94": "",
+    "<i>K</i><sub>a</sub> = 1.15 × 10<sup>−5</sup>, p<i>K</i><sub>a</sub> = 4.94": "<i>K</i><sub>a</sub> = 1.15 × 10<sup>−5</sup>, p<i>K</i><sub>a</sub> = 4.94",
 
     // Ka, Kb, pKa and pKb > h3
-    "Calculating the pH of a weak base": "",
+    "Calculating the pH of a weak base": "弱塩基の pH を計算する",
 
     // Ka, Kb, pKa and pKb > p
-    "The method is the same, with <i>K</i><sub>b</sub> and [OH<sup>−</sup>] in place of <i>K</i><sub>a</sub> and [H<sup>+</sup>]. It takes one extra step at the end: pOH to pH.": "",
+    "The method is the same, with <i>K</i><sub>b</sub> and [OH<sup>−</sup>] in place of <i>K</i><sub>a</sub> and [H<sup>+</sup>]. It takes one extra step at the end: pOH to pH.": "方法は同じで、<i>K</i><sub>a</sub> と [H<sup>+</sup>] のかわりに <i>K</i><sub>b</sub> と [OH<sup>−</sup>] を使います。最後に、pOH から pH を求める段階が 1 つ増えます。",
 
     // Ka, Kb, pKa and pKb > worked example > data-kicker attribute
-    "Worked example 4": "",
+    "Worked example 4": "例題 4",
 
     // Ka, Kb, pKa and pKb > worked example > h3
     // widget string (assets/js/widgets-r3-1h.js)
-    "pH of a weak base": "",
+    "pH of a weak base": "弱塩基の pH",
 
     // Ka, Kb, pKa and pKb > worked example > p
-    "Calculate the pH of 0.200 mol dm<sup>−3</sup> aqueous ammonia at 298 K. p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75.": "",
+    "Calculate the pH of 0.200 mol dm<sup>−3</sup> aqueous ammonia at 298 K. p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75.": "298 K で、0.200 mol dm<sup>−3</sup> のアンモニア水の pH を計算しなさい。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75。",
 
     // Ka, Kb, pKa and pKb > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-1h.js)
-    "Convert pKb to Kb": "",
+    "Convert pKb to Kb": "pKb を Kb に変換する",
 
     // Ka, Kb, pKa and pKb > worked example > p
     "Same conversion as for an acid.": "",
