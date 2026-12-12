@@ -557,7 +557,7 @@ S1.i18n.register('ko', 'r3-1h', {
     "Look at each ion and ask which acid or base it came from:": "각 이온이 어떤 산이나 염기에서 나왔는지 따져 봐요.",
 
     // The pH of salt solutions > li
-    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, SO<sub>4</sub><sup>2−</sup>) does not react with water. It has no effect on the pH.": "<strong>강</strong>산이나 강염기에서 나온 이온(Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, SO<sub>4</sub><sup>2−</sup>)은 물과 반응하지 않아요. pH에 영향을 주지 않아요.",
+    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>) does not react with water. It has no effect on the pH.": "<strong>강</strong>산이나 강염기에서 나온 이온(Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>)은 물과 반응하지 않아요. pH에 영향을 주지 않아요.",
 
     // The pH of salt solutions > li
     "The anion of a <strong>weak acid</strong> is a weak base. It accepts a proton from water and makes OH<sup>−</sup>. The solution is basic.": "<strong>약산</strong>의 음이온은 약염기예요. 물에서 양성자를 받아 OH<sup>−</sup>를 만들어요. 용액은 염기성이에요.",

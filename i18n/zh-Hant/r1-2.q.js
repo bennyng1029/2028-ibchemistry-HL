@@ -949,8 +949,8 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       misconception: {
         // EN (option A): Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.
         "0": "電負性是指對鍵中共用電子對的吸引力。這裏是把一個電子強加到本來已帶負電的離子上。",
-        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> in the booklet.
-        "1": "逐級的電子親合勢不會單純加倍。第二個的正負號相反：手冊中是 +753 <span class=\"unit\">kJ mol-1</span>。",
+        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> (a typical textbook value).
+        "1": "逐級的電子親合勢不會單純加倍。第二個的正負號相反：+753 <span class=\"unit\">kJ mol-1</span>（課本的典型數值）。",
         // EN (option D): O<sup>−</sup> has 7 outer electrons, not 8. The O<sup>2−</sup> ion is stable in a lattice only because the lattice enthalpy repays the energy.
         "3": "O<sup>−</sup> 有 7 個最外層電子，不是 8 個。O<sup>2−</sup> 離子能在晶格中穩定存在，只是因為晶格焓補償了所需的能量。",
       },
@@ -1116,8 +1116,8 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: Write the cycle equation with the second electron affinity as <i>x</i>: −635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.
         "寫出循環方程，把第二電子親合勢設為 <i>x</i>：−635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401。",
       ],
-      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. The booklet value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
-      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>如預期是正值：電子加到 O<sup>−</sup> 上，會受到排斥。手冊值是 +753 <span class=\"unit\">kJ mol-1</span>；來自不同來源的數據，不能令循環剛好閉合。</p>",
+      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. A typical textbook value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
+      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>如預期是正值：電子加到 O<sup>−</sup> 上，會受到排斥。課本的典型數值是 +753 <span class=\"unit\">kJ mol-1</span>；來自不同來源的數據，不能令循環剛好閉合。</p>",
     },
 
     // ── r1-2-q051 · numeric · challenge · AHL · Reactivity 1.2.5 · 3 marks

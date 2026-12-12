@@ -21,7 +21,7 @@ S1.i18n.register('ja', 'r2-3', {
     "What you need to be able to do": "できるようになること",
 
     // What you need to be able to do > p
-    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first four ideas are SL and HL core. The last three, marked Additional HL, are calculations for HL students.": "多くの反応は、最後まで進みません。反応物と生成物が両方残ったまま、変化が止まって見えます。このトピックでは、その状態がどこにあるのか、そしてそれをどう動かせるのかを学びます。はじめの 4 つは SL と HL に共通の内容です。最後の 3 つは HL 追加内容 (Additional HL) で、HL の生徒向けの計算です。",
+    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first five ideas are SL and HL core. The last four, marked Additional HL, are for HL students.": "多くの反応は、最後まで進みません。反応物と生成物が両方残ったまま、変化が止まって見えます。このトピックでは、その状態がどこにあるのか、そしてそれをどう動かせるのかを学びます。はじめの 5 つは SL と HL に共通の内容です。最後の 4 つは HL 追加内容 (Additional HL) で、HL の生徒向けです。",
 
     // What you need to be able to do > checklist > span
     "Describe the characteristics of a physical and a chemical system at dynamic equilibrium.": "物理系と化学系が動的平衡にあるときの特徴を記述する。",

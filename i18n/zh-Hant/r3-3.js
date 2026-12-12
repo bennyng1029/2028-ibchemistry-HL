@@ -823,7 +823,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "One fragment has both electrons and becomes a negative ion. The other has lost its share and becomes a positive ion.": "其中一個碎片取得兩個電子，成為負離子；另一個失去了它所共用的份額，成為正離子。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "Homolytic fission of a halogen needs energy: ultraviolet (UV) light or heat. This is the initiation step of radical substitution (Reactivity 3.3).": "鹵素的均裂需要能量：紫外線 (UV) 或熱。這是自由基取代的起始步驟（Reactivity 3.3）。",
+    "Homolytic fission needs energy: ultraviolet (UV) light or heat. For a halogen molecule such as Cl₂ or Br₂, this is the initiation step of radical substitution (Reactivity 3.3).": "均裂需要能量：紫外線 (UV) 或熱。對於 Cl₂ 或 Br₂ 這類鹵素分子，這是自由基取代的起始步驟（Reactivity 3.3）。",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Heterolytic fission forms ions. It is the kind of bond breaking you meet in Reactivity 3.4, with nucleophiles and electrophiles.": "異裂形成離子。這是你在 Reactivity 3.4 會遇到的斷鍵方式，涉及親核試劑和親電試劑。",

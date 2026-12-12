@@ -557,7 +557,7 @@ S1.i18n.register('ja', 'r3-1h', {
     "Look at each ion and ask which acid or base it came from:": "それぞれのイオンが、どの酸や塩基からできたかを考えます。",
 
     // The pH of salt solutions > li
-    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, SO<sub>4</sub><sup>2−</sup>) does not react with water. It has no effect on the pH.": "<strong>強</strong>酸や強塩基からできたイオン（Na<sup>+</sup>、K<sup>+</sup>、Cl<sup>−</sup>、NO<sub>3</sub><sup>−</sup>、SO<sub>4</sub><sup>2−</sup>）は水と反応しません。pH に影響しません。",
+    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>) does not react with water. It has no effect on the pH.": "<strong>強</strong>酸や強塩基からできたイオン（Na<sup>+</sup>、K<sup>+</sup>、Cl<sup>−</sup>、NO<sub>3</sub><sup>−</sup>）は水と反応しません。pH に影響しません。",
 
     // The pH of salt solutions > li
     "The anion of a <strong>weak acid</strong> is a weak base. It accepts a proton from water and makes OH<sup>−</sup>. The solution is basic.": "<strong>弱酸</strong>の陰イオンは弱塩基です。水からプロトンを受け取って OH<sup>−</sup> をつくるので、水溶液は塩基性になります。",

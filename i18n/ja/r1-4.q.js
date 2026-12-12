@@ -144,8 +144,8 @@ S1.i18n.register('ja', 'r1-4', {
         // EN: The largest increase in moles of gas gives the largest increase in entropy.
         "気体の物質量の増加が最も大きい反応が、エントロピーの増加も最も大きくなります。",
       ],
-      // EN: <p>Moles of gas: A 0 → 1; B 0 → 2; C 2 → 2; D 1 → 1. Reaction B makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
-      solution: "<p>気体の物質量：A 0 → 1、B 0 → 2、C 2 → 2、D 1 → 1。反応 B は固体から気体 2 mol ができるので、エントロピーの増加が最も大きくなります。</p>",
+      // EN: <p>Moles of gas: A 0 → 2; B 0 → 1; C 2 → 2; D 1 → 1. Reaction A makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
+      solution: "<p>気体の物質量：A 0 → 2、B 0 → 1、C 2 → 2、D 1 → 1。反応 A は固体から気体 2 mol ができるので、エントロピーの増加が最も大きくなります。</p>",
       misconception: {
         // EN (option B): This does increase entropy, but only 1 mol of gas forms. Another reaction makes more gas from a solid.
         "1": "これもエントロピーは増えますが、できる気体は 1 mol だけです。固体からもっと多くの気体ができる反応があります。",

@@ -557,7 +557,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     "Look at each ion and ask which acid or base it came from:": "逐個離子看，問它來自哪一種酸或鹼：",
 
     // The pH of salt solutions > li
-    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, SO<sub>4</sub><sup>2−</sup>) does not react with water. It has no effect on the pH.": "來自<strong>強</strong>酸或強鹼的離子（Na<sup>+</sup>、K<sup>+</sup>、Cl<sup>−</sup>、NO<sub>3</sub><sup>−</sup>、SO<sub>4</sub><sup>2−</sup>）不會和水反應，對 pH 沒有影響。",
+    "The ion from a <strong>strong</strong> acid or base (Na<sup>+</sup>, K<sup>+</sup>, Cl<sup>−</sup>, NO<sub>3</sub><sup>−</sup>) does not react with water. It has no effect on the pH.": "來自<strong>強</strong>酸或強鹼的離子（Na<sup>+</sup>、K<sup>+</sup>、Cl<sup>−</sup>、NO<sub>3</sub><sup>−</sup>）不會和水反應，對 pH 沒有影響。",
 
     // The pH of salt solutions > li
     "The anion of a <strong>weak acid</strong> is a weak base. It accepts a proton from water and makes OH<sup>−</sup>. The solution is basic.": "<strong>弱酸</strong>的陰離子是弱鹼。它從水中接受質子，產生 OH<sup>−</sup>。溶液呈鹼性。",

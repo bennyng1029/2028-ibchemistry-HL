@@ -1135,7 +1135,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Back titration, ppm, E-factor, the twelve green-chemistry principles": "逆滴定、ppm、E ファクター、グリーンケミストリーの 12 の原則",
 
     // Where this topic stops > table > td
-    "Not in the IB guide": "IB の指導の手引きにはありません",
+    "Not named in the IB guide": "IB の指導の手引きにはありません",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2

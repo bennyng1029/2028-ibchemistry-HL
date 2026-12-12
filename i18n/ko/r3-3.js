@@ -823,7 +823,7 @@ S1.i18n.register('ko', 'r3-3', {
     "One fragment has both electrons and becomes a negative ion. The other has lost its share and becomes a positive ion.": "한 조각은 전자 두 개를 모두 가져 음이온이 돼요. 다른 조각은 자기 몫을 잃어 양이온이 돼요.",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "Homolytic fission of a halogen needs energy: ultraviolet (UV) light or heat. This is the initiation step of radical substitution (Reactivity 3.3).": "할로젠의 균일 분해에는 에너지가 필요해요. 자외선(UV)이나 열이에요. 이것이 라디칼 치환 반응의 개시 단계예요(Reactivity 3.3).",
+    "Homolytic fission needs energy: ultraviolet (UV) light or heat. For a halogen molecule such as Cl₂ or Br₂, this is the initiation step of radical substitution (Reactivity 3.3).": "균일 분해에는 에너지가 필요해요. 자외선(UV)이나 열이에요. Cl₂나 Br₂ 같은 할로젠 분자에서는 이것이 라디칼 치환 반응의 개시 단계예요(Reactivity 3.3).",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Heterolytic fission forms ions. It is the kind of bond breaking you meet in Reactivity 3.4, with nucleophiles and electrophiles.": "불균일 분해는 이온을 만들어요. Reactivity 3.4에서 친핵체와 친전자체와 함께 만나는 결합 끊어짐이에요.",
