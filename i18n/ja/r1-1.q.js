@@ -489,7 +489,7 @@ S1.i18n.register('ja', 'r1-1', {
     // ── r1-1-q018 · mcq · foundation · SL · Reactivity 1.1.4 · 1 mark
     "r1-1-q018": {
       // EN: <p>Which conditions are used for standard enthalpy changes, Δ<i>H</i><sup>⦵</sup>, in the IB data booklet?</p>
-      stem: "<p>IB のデータ集で、標準エンタルピー変化 Δ<i>H</i><sup>⦵</sup> に使われる条件はどれですか。</p>",
+      stem: "<p>IB のデータブックレットで、標準エンタルピー変化 Δ<i>H</i><sup>⦵</sup> に使われる条件はどれですか。</p>",
       options: [
         // EN: 101.3 kPa and 273 K
         "101.3 kPa と 273 K",
@@ -512,7 +512,7 @@ S1.i18n.register('ja', 'r1-1', {
         // EN (option B): 100 kPa and 273 K are the STP conditions used for molar gas volumes. Enthalpy changes are quoted at 298 K.
         "1": "100 kPa と 273 K は、モル体積に使う STP の条件です。エンタルピー変化は 298 K で示します。",
         // EN (option D): 298 K is right, but 101.3 kPa (1 atm) is the older standard pressure. The IB data booklet uses 100 kPa.
-        "3": "298 K は合っていますが、101.3 kPa (1 atm) は古い標準圧力です。IB のデータ集では 100 kPa を使います。",
+        "3": "298 K は合っていますが、101.3 kPa (1 atm) は古い標準圧力です。IB のデータブックレットでは 100 kPa を使います。",
       },
     },
 
@@ -600,7 +600,7 @@ S1.i18n.register('ja', 'r1-1', {
         // EN (option B): The fuel is not heated by the flame in the can; only the water is. Do not add the two masses.
         "1": "缶の中で炎に温められるのは燃料ではなく、水だけです。2 つの質量を足してはいけません。",
         // EN (option D): In this topic the heat absorbed by the can is ignored. <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water and c for water.
-        "3": "この単元では、缶が吸収する熱は無視します。<i>Q</i> = <i>mc</i>Δ<i>T</i> には、水と水の c を使います。",
+        "3": "このトピックでは、缶が吸収する熱は無視します。<i>Q</i> = <i>mc</i>Δ<i>T</i> には、水と水の c を使います。",
       },
     },
 

@@ -124,7 +124,7 @@ S1.i18n.register('ja', 'r3-1', {
     "Finding the acid and the base": "酸と塩基を見つける",
 
     // Brønsted–Lowry acids and bases > p
-    "Follow the proton. Compare each species on the left with the species on the right that has one H<sup>+</sup> more or one H<sup>+</sup> fewer.": "プロトンの動きを追いましょう。左辺の各化学種を、右辺にある H<sup>+</sup> が 1 つ多い、または 1 つ少ない化学種と見くらべます。",
+    "Follow the proton. Compare each species on the left with the species on the right that has one H<sup>+</sup> more or one H<sup>+</sup> fewer.": "プロトンの動きを追いましょう。左辺の各化学種を、右辺にある H<sup>+</sup> が 1 つ多い化学種、または H<sup>+</sup> が 1 つ少ない化学種と見くらべます。",
 
     // Brønsted–Lowry acids and bases > p
     "<span class=\"chem\">NH3</span> becomes <span class=\"chem\">NH4+</span>: it gained a proton, so it is the base. <span class=\"chem\">H2O</span> becomes <span class=\"chem\">OH-</span>: it lost a proton, so here water is the acid.": "<span class=\"chem\">NH3</span> は <span class=\"chem\">NH4+</span> になります。プロトンを得たので塩基です。<span class=\"chem\">H2O</span> は <span class=\"chem\">OH-</span> になります。プロトンを失ったので、この反応では水が酸です。",
@@ -348,7 +348,7 @@ S1.i18n.register('ja', 'r3-1', {
     "The <b>higher</b> the [H<sup>+</sup>], the <b>lower</b> the pH.": "[H<sup>+</sup>] が<b>高い</b>ほど、pH は<b>低く</b>なります。",
 
     // The pH scale > li
-    "A change of <b>one</b> pH unit is a <b>tenfold</b> change in [H<sup>+</sup>]. A solution of pH 3 has ten times the [H<sup>+</sup>] of one with pH 4, and 1000 times the [H<sup>+</sup>] of one with pH 6.": "pH が<b> 1 </b>変わると、[H<sup>+</sup>] は<b> 10 倍</b>変わります。pH 3 の溶液の [H<sup>+</sup>] は pH 4 の溶液の 10 倍で、pH 6 の溶液の 1000 倍です。",
+    "A change of <b>one</b> pH unit is a <b>tenfold</b> change in [H<sup>+</sup>]. A solution of pH 3 has ten times the [H<sup>+</sup>] of one with pH 4, and 1000 times the [H<sup>+</sup>] of one with pH 6.": "pH が<b> 1 </b>変わると、[H<sup>+</sup>] は<b> 10 倍</b>変わります。pH 3 の溶液の [H<sup>+</sup>] は pH 4 の溶液の 10 倍で、pH 6 の溶液の [H<sup>+</sup>] の 1000 倍です。",
 
     // The pH scale > li
     "At 298 K, acidic solutions have pH below 7, neutral solutions pH 7 and alkaline solutions pH above 7.": "298 K では、酸性の溶液は pH が 7 より小さく、中性の溶液は pH 7、アルカリ性の溶液は pH が 7 より大きくなります。",

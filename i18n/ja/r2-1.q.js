@@ -385,331 +385,331 @@ S1.i18n.register('ja', 'r2-1', {
     // ── r2-1-q019 · mcq · exam · SL · Reactivity 2.1.2 · 1 mark
     "r2-1-q019": {
       // EN: <p>What volume of 0.200 mol dm<sup>−3</sup> sodium hydroxide exactly neutralizes 20.0 cm<sup>3</sup> of 0.150 mol dm<sup>−3</sup> sulfuric acid?</p><p><span class="chem">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p>
-      stem: "",
+      stem: "<p>0.150 mol dm<sup>−3</sup> の硫酸 20.0 cm<sup>3</sup> をちょうど中和する、0.200 mol dm<sup>−3</sup> の水酸化ナトリウムの体積はどれですか。</p><p><span class=\"chem\">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p>",
       options: [
         // EN: 7.50 <span class="unit">cm3</span>
-        "",
+        "7.50 <span class=\"unit\">cm3</span>",
         // EN: 30.0 <span class="unit">cm3</span>
-        "",
+        "30.0 <span class=\"unit\">cm3</span>",
         // EN: 15.0 <span class="unit">cm3</span>
-        "",
+        "15.0 <span class=\"unit\">cm3</span>",
         // EN: 0.0300 <span class="unit">cm3</span>
-        "",
+        "0.0300 <span class=\"unit\">cm3</span>",
       ],
       hints: [
         // EN: <i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.150 × 0.0200. Then use the 1 : 2 ratio.
-        "",
+        "<i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.150 × 0.0200。そのあと 1 : 2 の比を使います。",
         // EN: <i>V</i> = <i>n</i> ÷ <i>C</i> gives dm<sup>3</sup>.
-        "",
+        "<i>V</i> = <i>n</i> ÷ <i>C</i> で dm<sup>3</sup> が出ます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.150 × 0.0200 = 3.00 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(NaOH) = 6.00 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>V</i> = 6.00 × 10<sup>−3</sup> ÷ 0.200 = 0.0300 dm<sup>3</sup> = <strong>30.0 cm<sup>3</sup></strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.150 × 0.0200 = 3.00 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>n</i>(NaOH) = 6.00 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>V</i> = 6.00 × 10<sup>−3</sup> ÷ 0.200 = 0.0300 dm<sup>3</sup> = <strong>30.0 cm<sup>3</sup></strong></div>",
       misconception: {
         // EN (option A): The ratio is inverted: you halved the amount of acid. Two NaOH are needed for every H<sub>2</sub>SO<sub>4</sub>, so double it.
-        "0": "",
+        "0": "比が逆になっています。酸の物質量を半分にしていますが、H<sub>2</sub>SO<sub>4</sub> 1 個につき NaOH が 2 個必要なので、2 倍にします。",
         // EN (option C): This assumes a 1 : 1 ratio. Sulfuric acid is diprotic and reacts with 2 NaOH.
-        "2": "",
+        "2": "1 : 1 の比だと思い込んでいます。硫酸は 2 価の酸で、NaOH 2 個と反応します。",
         // EN (option D): 0.0300 is the volume in dm<sup>3</sup>. Convert to cm<sup>3</sup> by multiplying by 1000.
-        "3": "",
+        "3": "0.0300 は dm<sup>3</sup> で表した体積です。1000 を掛けて cm<sup>3</sup> に直します。",
       },
     },
 
     // ── r2-1-q020 · numeric · challenge · SL · Reactivity 2.1.2 · 4 marks
     "r2-1-q020": {
       // EN: <p>A 25.00 cm<sup>3</sup> portion of sodium carbonate solution is titrated with 0.105 mol dm<sup>−3</sup> hydrochloric acid:</p><p><span class="chem">Na2CO3(aq) + 2HCl(aq) -> 2NaCl(aq) + H2O(l) + CO2(g)</span></p><div class="table-scroll"><table class="data"><caption>Titres</caption><thead><tr><th scope="col">Run</th><th scope="col" class="num">Rough</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th></tr></thead><tbody><tr><th scope="row">Titre / cm<sup>3</sup></th><td class="num">23.10</td><td class="num">22.45</td><td class="num">22.70</td><td class="num">22.50</td></tr></tbody></table></div><p>Using only the concordant titres, calculate the concentration of the sodium carbonate solution, in mol dm<sup>−3</sup>.</p>
-      stem: "",
+      stem: "<p>炭酸ナトリウム水溶液 25.00 cm<sup>3</sup> を、0.105 mol dm<sup>−3</sup> の塩酸で滴定します。</p><p><span class=\"chem\">Na2CO3(aq) + 2HCl(aq) -> 2NaCl(aq) + H2O(l) + CO2(g)</span></p><div class=\"table-scroll\"><table class=\"data\"><caption>滴定値</caption><thead><tr><th scope=\"col\">回</th><th scope=\"col\" class=\"num\">予備</th><th scope=\"col\" class=\"num\">1</th><th scope=\"col\" class=\"num\">2</th><th scope=\"col\" class=\"num\">3</th></tr></thead><tbody><tr><th scope=\"row\">滴定値 / cm<sup>3</sup></th><td class=\"num\">23.10</td><td class=\"num\">22.45</td><td class=\"num\">22.70</td><td class=\"num\">22.50</td></tr></tbody></table></div><p>一致した滴定値だけを使って、炭酸ナトリウム水溶液の濃度を mol dm<sup>−3</sup> で計算しなさい (calculate)。</p>",
       hints: [
         // EN: Concordant titres agree within 0.10 cm<sup>3</sup>. Which two are they? The rough titre is never used.
-        "",
+        "一致した滴定値は、0.10 cm<sup>3</sup> 以内で一致します。どの 2 つでしょうか。予備の滴定値は使いません。",
         // EN: Mean titre = (22.45 + 22.50) ÷ 2. Then n(HCl), the 1 : 2 ratio, and divide by 0.02500 dm<sup>3</sup>.
-        "",
+        "平均の滴定値 = (22.45 + 22.50) ÷ 2。次に n(HCl)、1 : 2 の比を使い、0.02500 dm<sup>3</sup> で割ります。",
       ],
       // EN: <div class="worked__math">mean titre = (22.45 + 22.50) ÷ 2 = 22.475 cm<sup>3</sup></div><div class="worked__math"><i>n</i>(HCl) = 0.105 × 0.022475 = 2.3599 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 2.3599 × 10<sup>−3</sup> ÷ 2 = 1.1799 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>C</i> = 1.1799 × 10<sup>−3</sup> ÷ 0.02500 = <strong>0.0472 mol dm<sup>−3</sup></strong></div><p>Averaging runs 1 to 3 gives 0.0474 mol dm<sup>−3</sup>; including the rough titre as well makes it worse.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">平均の滴定値 = (22.45 + 22.50) ÷ 2 = 22.475 cm<sup>3</sup></div><div class=\"worked__math\"><i>n</i>(HCl) = 0.105 × 0.022475 = 2.3599 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 2.3599 × 10<sup>−3</sup> ÷ 2 = 1.1799 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>C</i> = 1.1799 × 10<sup>−3</sup> ÷ 0.02500 = <strong>0.0472 mol dm<sup>−3</sup></strong></div><p>1 回目から 3 回目までを平均すると 0.0474 mol dm<sup>−3</sup> になります。予備の滴定値も含めると、さらに悪くなります。</p>",
     },
 
     // ── r2-1-q021 · multi · exam · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q021": {
       // EN: <p>0.0200 mol of magnesium reacts completely with excess hydrochloric acid:</p><p><span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></p><p>Which statements are correct? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>マグネシウム 0.0200 mol が、過剰な塩酸と完全に反応します。</p><p><span class=\"chem\">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></p><p>正しい記述はどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: 0.0400 mol of HCl reacts.
-        "",
+        "HCl 0.0400 mol が反応する。",
         // EN: 0.0200 mol of HCl reacts.
-        "",
+        "HCl 0.0200 mol が反応する。",
         // EN: The volume of hydrogen formed is 0.454 dm<sup>3</sup> at STP.
-        "",
+        "できる水素の体積は STP で 0.454 dm<sup>3</sup> である。",
         // EN: The mass of magnesium chloride formed is 1.90 g.
-        "",
+        "できる塩化マグネシウムの質量は 1.90 g である。",
         // EN: The volume of hydrogen formed is 0.227 dm<sup>3</sup> at STP.
-        "",
+        "できる水素の体積は STP で 0.227 dm<sup>3</sup> である。",
       ],
       hints: [
         // EN: Use the coefficients: Mg : HCl : MgCl<sub>2</sub> : H<sub>2</sub> = 1 : 2 : 1 : 1.
-        "",
+        "係数を使います。Mg : HCl : MgCl<sub>2</sub> : H<sub>2</sub> = 1 : 2 : 1 : 1。",
         // EN: <i>M</i>(MgCl<sub>2</sub>) = 24.31 + 2(35.45) = 95.21 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(MgCl<sub>2</sub>) = 24.31 + 2(35.45) = 95.21 g mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math"><i>n</i>(HCl) = 2 × 0.0200 = 0.0400 mol</div><div class="worked__math"><i>V</i>(H<sub>2</sub>) = 0.0200 × 22.7 = 0.454 dm<sup>3</sup></div><div class="worked__math"><i>m</i>(MgCl<sub>2</sub>) = 0.0200 × 95.21 = 1.90 g</div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(HCl) = 2 × 0.0200 = 0.0400 mol</div><div class=\"worked__math\"><i>V</i>(H<sub>2</sub>) = 0.0200 × 22.7 = 0.454 dm<sup>3</sup></div><div class=\"worked__math\"><i>m</i>(MgCl<sub>2</sub>) = 0.0200 × 95.21 = 1.90 g</div>",
       misconception: {
         // EN (option B): This assumes 1 : 1. The equation needs 2 HCl for each Mg.
-        "1": "",
+        "1": "1 : 1 だと思い込んでいます。化学反応式では、Mg 1 個につき HCl が 2 個必要です。",
         // EN (option E): Mg : H<sub>2</sub> is 1 : 1, so 0.0200 mol of H<sub>2</sub> forms, not 0.0100 mol.
-        "4": "",
+        "4": "Mg : H<sub>2</sub> は 1 : 1 なので、できる H<sub>2</sub> は 0.0100 mol ではなく 0.0200 mol です。",
       },
     },
 
     // ── r2-1-q022 · order · exam · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q022": {
       // EN: <p>A titration is used to find the concentration of an acid. Put the steps of the calculation in order.</p>
-      stem: "",
+      stem: "<p>滴定を使って、酸の濃度を求めます。計算の手順を正しい順に並べなさい。</p>",
       options: [
         // EN: Choose the concordant titres and calculate their mean.
-        "",
+        "一致した滴定値を選び、その平均を計算する。",
         // EN: Convert the mean titre from cm<sup>3</sup> to dm<sup>3</sup>.
-        "",
+        "平均の滴定値を cm<sup>3</sup> から dm<sup>3</sup> に直す。",
         // EN: Calculate the amount of the solution of known concentration with <i>n</i> = <i>CV</i>.
-        "",
+        "濃度のわかっている溶液の物質量を、<i>n</i> = <i>CV</i> で計算する。",
         // EN: Use the mole ratio in the balanced equation to find the amount of acid.
-        "",
+        "釣り合った化学反応式の物質量の比を使って、酸の物質量を求める。",
         // EN: Divide the amount of acid by the volume of acid used, in dm<sup>3</sup>.
-        "",
+        "酸の物質量を、使った酸の体積 (dm<sup>3</sup>) で割る。",
       ],
       hints: [
         // EN: You cannot use <i>n</i> = <i>CV</i> until you have a single volume in dm<sup>3</sup>.
-        "",
+        "dm<sup>3</sup> で表した 1 つの体積が得られるまで、<i>n</i> = <i>CV</i> は使えません。",
         // EN: The mole ratio always comes between “amount of what you know” and “amount of what you want”.
-        "",
+        "物質量の比は、いつも「わかっているものの物質量」と「求めたいものの物質量」の間に入ります。",
       ],
       // EN: <p>Mean titre → dm<sup>3</sup> → moles of the known solution → mole ratio → concentration of the unknown. It is the three-step spine with a unit conversion at the start.</p>
-      solution: "",
+      solution: "<p>平均の滴定値 → dm<sup>3</sup> → 濃度既知の溶液の物質量 → 物質量の比 → 未知の濃度、の順です。最初に単位の換算が加わった、3 段階の流れです。</p>",
     },
 
     // ── r2-1-q023 · mcq · foundation · SL · Reactivity 2.1.3 · 1 mark
     "r2-1-q023": {
       // EN: <p>Which statement describes the <strong>limiting reactant</strong>?</p>
-      stem: "",
+      stem: "<p><strong>制限反応物</strong>を説明している記述はどれですか。</p>",
       options: [
         // EN: The reactant with the smallest mass at the start.
-        "",
+        "最初の質量が最も小さい反応物。",
         // EN: The reactant with the smallest number of moles at the start.
-        "",
+        "最初の物質量が最も小さい反応物。",
         // EN: The reactant that is completely used up first, so it fixes the maximum amount of product.
-        "",
+        "最初にすべて使い切られ、生成物の最大量を決める反応物。",
         // EN: The reactant that is left over when the reaction stops.
-        "",
+        "反応が止まったときに余っている反応物。",
       ],
       hints: [
         // EN: When the limiting reactant runs out, the reaction stops.
-        "",
+        "制限反応物がなくなると、反応は止まります。",
       ],
       // EN: <p>The limiting reactant is used up first. The amount of product is calculated from it: it determines the theoretical yield.</p>
-      solution: "",
+      solution: "<p>制限反応物は最初に使い切られます。生成物の量はそれから計算します。つまり、理論収量を決めるのは制限反応物です。</p>",
       misconception: {
         // EN (option A): Mass does not decide it. 2 g of hydrogen is more than 16 g of oxygen in moles, and in some reactions it is in excess.
-        "0": "",
+        "0": "質量では決まりません。水素 2 g は、物質量では酸素 16 g より多く、反応によっては過剰になります。",
         // EN (option B): The number of moles must be compared using the coefficients. A reactant with fewer moles can still be in excess if the equation needs less of it.
-        "1": "",
+        "1": "物質量は、係数を使って比べなければなりません。物質量が少ない反応物でも、化学反応式での必要量が少なければ、過剰になることがあります。",
         // EN (option D): That is the excess reactant.
-        "3": "",
+        "3": "それは過剰な反応物です。",
       },
     },
 
     // ── r2-1-q024 · mcq · foundation · SL · Reactivity 2.1.3 · 1 mark
     "r2-1-q024": {
       // EN: <p>3.0 mol of hydrogen is mixed with 2.0 mol of oxygen and ignited: <span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span>.</p><p>Which is the limiting reactant, and why?</p>
-      stem: "",
+      stem: "<p>水素 3.0 mol と酸素 2.0 mol を混ぜて点火します。<span class=\"chem\">2H2(g) + O2(g) -> 2H2O(l)</span>。</p><p>制限反応物はどちらで、それはなぜですか。</p>",
       options: [
         // EN: <span class="chem">O2</span>, because there are fewer moles of oxygen.
-        "",
+        "<span class=\"chem\">O2</span>。酸素の物質量が少ないから。",
         // EN: <span class="chem">H2</span>, because there are more moles of hydrogen, so it reacts faster.
-        "",
+        "<span class=\"chem\">H2</span>。水素の物質量が多いので、速く反応するから。",
         // EN: <span class="chem">O2</span>, because oxygen has the larger molar mass.
-        "",
+        "<span class=\"chem\">O2</span>。酸素のモル質量が大きいから。",
         // EN: <span class="chem">H2</span>, because 3.0 ÷ 2 = 1.5 is smaller than 2.0 ÷ 1 = 2.0.
-        "",
+        "<span class=\"chem\">H2</span>。3.0 ÷ 2 = 1.5 が、2.0 ÷ 1 = 2.0 より小さいから。",
       ],
       hints: [
         // EN: Divide each amount by its coefficient.
-        "",
+        "それぞれの物質量を係数で割ります。",
       ],
       // EN: <div class="worked__math">H<sub>2</sub>: 3.0 ÷ 2 = 1.5; O<sub>2</sub>: 2.0 ÷ 1 = 2.0</div><p>1.5 is smaller, so <strong>H<sub>2</sub> is limiting</strong>. 1.5 mol of O<sub>2</sub> reacts and 0.5 mol is left over.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">H<sub>2</sub>：3.0 ÷ 2 = 1.5、O<sub>2</sub>：2.0 ÷ 1 = 2.0</div><p>1.5 のほうが小さいので、<strong>H<sub>2</sub> が制限反応物</strong>です。O<sub>2</sub> 1.5 mol が反応し、0.5 mol が余ります。</p>",
       misconception: {
         // EN (option A): Comparing moles without the coefficients is the classic error. Each O<sub>2</sub> needs two H<sub>2</sub>, so 2.0 mol of O<sub>2</sub> would need 4.0 mol of H<sub>2</sub>.
-        "0": "",
+        "0": "係数を使わずに物質量を比べるのは、典型的な間違いです。O<sub>2</sub> 1 個には H<sub>2</sub> が 2 個必要なので、O<sub>2</sub> 2.0 mol には H<sub>2</sub> 4.0 mol が必要です。",
         // EN (option B): The answer is right but the reason is wrong. The limiting reactant is about amounts and the mole ratio, not about speed.
-        "1": "",
+        "1": "答えは合っていますが、理由が間違っています。制限反応物は、量と物質量の比で決まるもので、速さで決まるものではありません。",
         // EN (option C): Molar mass does not decide which reactant runs out. Compare amounts in moles divided by the coefficients.
-        "2": "",
+        "2": "どの反応物がなくなるかは、モル質量では決まりません。物質量を係数で割った値を比べましょう。",
       },
     },
 
     // ── r2-1-q025 · numeric · foundation · SL · Reactivity 2.1.3 · 2 marks
     "r2-1-q025": {
       // EN: <p>2.00 mol of nitrogen and 4.50 mol of hydrogen react: <span class="chem">N2(g) + 3H2(g) -> 2NH3(g)</span>. Assume the reaction goes to completion.</p><p>Calculate the theoretical yield of ammonia, in mol.</p>
-      stem: "",
+      stem: "<p>窒素 2.00 mol と水素 4.50 mol が反応します。<span class=\"chem\">N2(g) + 3H2(g) -> 2NH3(g)</span>。反応は完全に進むものとします。</p><p>アンモニアの理論収量を mol で計算しなさい (calculate)。</p>",
       hints: [
         // EN: N<sub>2</sub>: 2.00 ÷ 1; H<sub>2</sub>: 4.50 ÷ 3. Which is smaller?
-        "",
+        "N<sub>2</sub>：2.00 ÷ 1、H<sub>2</sub>：4.50 ÷ 3。小さいのはどちらでしょうか。",
         // EN: Calculate the ammonia from the limiting reactant, H<sub>2</sub>.
-        "",
+        "アンモニアは、制限反応物の H<sub>2</sub> から計算します。",
       ],
       // EN: <div class="worked__math">N<sub>2</sub>: 2.00 ÷ 1 = 2.00; H<sub>2</sub>: 4.50 ÷ 3 = 1.50, so H<sub>2</sub> is limiting</div><div class="worked__math"><i>n</i>(NH<sub>3</sub>) = 4.50 × <span class="frac"><span>2</span><span>3</span></span> = <strong>3.00 mol</strong></div><p>Working from nitrogen would give 4.00 mol, which is impossible because there is not enough hydrogen.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">N<sub>2</sub>：2.00 ÷ 1 = 2.00、H<sub>2</sub>：4.50 ÷ 3 = 1.50 なので、H<sub>2</sub> が制限反応物</div><div class=\"worked__math\"><i>n</i>(NH<sub>3</sub>) = 4.50 × <span class=\"frac\"><span>2</span><span>3</span></span> = <strong>3.00 mol</strong></div><p>窒素から計算すると 4.00 mol になりますが、水素が足りないので不可能です。</p>",
     },
 
     // ── r2-1-q026 · numeric · exam · SL · Reactivity 2.1.3 · 3 marks
     "r2-1-q026": {
       // EN: <p>5.00 g of aluminium is heated with 15.0 g of chlorine: <span class="chem">2Al(s) + 3Cl2(g) -> 2AlCl3(s)</span>.</p><p>Calculate the maximum mass of aluminium chloride that can form, in g.</p>
-      stem: "",
+      stem: "<p>アルミニウム 5.00 g を塩素 15.0 g と加熱します。<span class=\"chem\">2Al(s) + 3Cl2(g) -> 2AlCl3(s)</span>。</p><p>できる塩化アルミニウムの最大の質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>n</i>(Al) = 5.00 ÷ 26.98; <i>n</i>(Cl<sub>2</sub>) = 15.0 ÷ 70.90. Divide each by its coefficient.
-        "",
+        "<i>n</i>(Al) = 5.00 ÷ 26.98、<i>n</i>(Cl<sub>2</sub>) = 15.0 ÷ 70.90。それぞれを係数で割ります。",
         // EN: Cl<sub>2</sub> is limiting. AlCl<sub>3</sub> : Cl<sub>2</sub> = 2 : 3; <i>M</i>(AlCl<sub>3</sub>) = 133.33 g mol<sup>−1</sup>.
-        "",
+        "Cl<sub>2</sub> が制限反応物です。AlCl<sub>3</sub> : Cl<sub>2</sub> = 2 : 3、<i>M</i>(AlCl<sub>3</sub>) = 133.33 g mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math"><i>n</i>(Al) = 0.18532 mol; ÷ 2 = 0.092661</div><div class="worked__math"><i>n</i>(Cl<sub>2</sub>) = 0.21157 mol; ÷ 3 = 0.070522</div><p>Cl<sub>2</sub> is limiting (the smaller value), even though its mass is larger.</p><div class="worked__math"><i>n</i>(AlCl<sub>3</sub>) = 0.21157 × <span class="frac"><span>2</span><span>3</span></span> = 0.14104 mol</div><div class="worked__math"><i>m</i> = 0.14104 × 133.33 = <strong>18.8 g</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(Al) = 0.18532 mol；÷ 2 = 0.092661</div><div class=\"worked__math\"><i>n</i>(Cl<sub>2</sub>) = 0.21157 mol；÷ 3 = 0.070522</div><p>Cl<sub>2</sub> は質量が大きくても、値が小さいほう (制限反応物) です。</p><div class=\"worked__math\"><i>n</i>(AlCl<sub>3</sub>) = 0.21157 × <span class=\"frac\"><span>2</span><span>3</span></span> = 0.14104 mol</div><div class=\"worked__math\"><i>m</i> = 0.14104 × 133.33 = <strong>18.8 g</strong></div>",
     },
 
     // ── r2-1-q027 · numeric · exam · SL · Reactivity 2.1.3 · 3 marks
     "r2-1-q027": {
       // EN: <p>4.00 g of magnesium ribbon is added to 75.0 cm<sup>3</sup> of 2.00 mol dm<sup>−3</sup> hydrochloric acid:</p><p><span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></p><p>Calculate the mass of the excess reactant left when the reaction stops, in g.</p>
-      stem: "",
+      stem: "<p>マグネシウムのリボン 4.00 g を、2.00 mol dm<sup>−3</sup> の塩酸 75.0 cm<sup>3</sup> に加えます。</p><p><span class=\"chem\">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></p><p>反応が止まったときに余る過剰な反応物の質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>n</i>(Mg) = 4.00 ÷ 24.31 and <i>n</i>(HCl) = 2.00 × 0.0750. Which is limiting?
-        "",
+        "<i>n</i>(Mg) = 4.00 ÷ 24.31、<i>n</i>(HCl) = 2.00 × 0.0750。どちらが制限反応物でしょうか。",
         // EN: HCl is limiting. Mg reacting = 0.150 ÷ 2 mol. Subtract its mass from 4.00 g.
-        "",
+        "HCl が制限反応物です。反応する Mg = 0.150 ÷ 2 mol。その質量を 4.00 g から引きます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(Mg) = 0.16454 mol (÷ 1 = 0.16454); <i>n</i>(HCl) = 0.150 mol (÷ 2 = 0.0750)</div><p>HCl is limiting; Mg is in excess.</p><div class="worked__math"><i>n</i>(Mg reacting) = 0.0750 mol; <i>m</i> = 0.0750 × 24.31 = 1.823 g</div><div class="worked__math"><i>m</i>(Mg left) = 4.00 − 1.823 = <strong>2.18 g</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(Mg) = 0.16454 mol (÷ 1 = 0.16454)；<i>n</i>(HCl) = 0.150 mol (÷ 2 = 0.0750)</div><p>HCl が制限反応物で、Mg が過剰です。</p><div class=\"worked__math\"><i>n</i>(反応する Mg) = 0.0750 mol；<i>m</i> = 0.0750 × 24.31 = 1.823 g</div><div class=\"worked__math\"><i>m</i>(余る Mg) = 4.00 − 1.823 = <strong>2.18 g</strong></div>",
     },
 
     // ── r2-1-q028 · short · exam · SL · Reactivity 2.1.3 · 3 marks
     "r2-1-q028": {
       // EN: <p>10.0 g of calcium carbonate is added to 45.0 cm<sup>3</sup> of 2.00 mol dm<sup>−3</sup> hydrochloric acid:</p><p><span class="chem">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></p><p>Determine the limiting reactant and calculate the volume of carbon dioxide produced at STP. Show your working.</p>
-      stem: "",
+      stem: "<p>炭酸カルシウム 10.0 g を、2.00 mol dm<sup>−3</sup> の塩酸 45.0 cm<sup>3</sup> に加えます。</p><p><span class=\"chem\">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></p><p>制限反応物を求め (determine)、STP でできる二酸化炭素の体積を計算しなさい (calculate)。計算過程を示しなさい。</p>",
       hints: [
         // EN: There are fewer moles of HCl, but that alone is not a justification. Use the coefficients.
-        "",
+        "HCl の物質量のほうが少ないですが、それだけでは根拠になりません。係数を使います。",
         // EN: The CO<sub>2</sub> comes from the limiting reactant: CO<sub>2</sub> : HCl = 1 : 2.
-        "",
+        "CO<sub>2</sub> は制限反応物からできます。CO<sub>2</sub> : HCl = 1 : 2。",
       ],
       // EN: <p>Working from CaCO<sub>3</sub> (the excess reactant) would give 2.27 dm<sup>3</sup>, which is impossible because the acid runs out first.</p>
-      solution: "",
+      solution: "<p>CaCO<sub>3</sub> (過剰な反応物) から計算すると 2.27 dm<sup>3</sup> になりますが、酸のほうが先になくなるので不可能です。</p>",
       // EN: <p><i>n</i>(CaCO<sub>3</sub>) = 10.0 ÷ 100.09 = 0.0999 mol; <i>n</i>(HCl) = 2.00 × 0.0450 = 0.0900 mol.</p><p>CaCO<sub>3</sub>: 0.0999 ÷ 1 = 0.0999; HCl: 0.0900 ÷ 2 = 0.0450. HCl is limiting.</p><p><i>n</i>(CO<sub>2</sub>) = 0.0450 mol; <i>V</i> = 0.0450 × 22.7 = 1.02 dm<sup>3</sup>.</p>
-      answer: "",
+      answer: "<p><i>n</i>(CaCO<sub>3</sub>) = 10.0 ÷ 100.09 = 0.0999 mol、<i>n</i>(HCl) = 2.00 × 0.0450 = 0.0900 mol。</p><p>CaCO<sub>3</sub>：0.0999 ÷ 1 = 0.0999、HCl：0.0900 ÷ 2 = 0.0450。HCl が制限反応物。</p><p><i>n</i>(CO<sub>2</sub>) = 0.0450 mol、<i>V</i> = 0.0450 × 22.7 = 1.02 dm<sup>3</sup>。</p>",
       markscheme: [
         // EN: M1: both amounts: n(CaCO3) = 0.0999 mol AND n(HCl) = 0.0900 mol.
-        "",
+        "M1：両方の物質量：n(CaCO3) = 0.0999 mol かつ n(HCl) = 0.0900 mol。",
         // EN: M2: HCl is limiting, with a comparison that uses the 1 : 2 ratio (0.0450 < 0.0999, or 0.0999 mol CaCO3 would need 0.200 mol HCl). Naming HCl without the comparison scores zero for this mark.
-        "",
+        "M2：HCl が制限反応物であることを、1 : 2 の比を使った比較で示す (0.0450 < 0.0999、または CaCO3 0.0999 mol には HCl 0.200 mol が必要)。比較なしで HCl と答えるだけでは、この点は 0 点。",
         // EN: M3: V(CO2) = 0.0450 × 22.7 = 1.02 dm3 (accept 1.0 dm3; ECF from M2).
-        "",
+        "M3：V(CO2) = 0.0450 × 22.7 = 1.02 dm3 (1.0 dm3 も可。M2 からの誤り伝播 (ECF) を認める)。",
       ],
     },
 
     // ── r2-1-q029 · multi · exam · SL · Reactivity 2.1.3 · 2 marks
     "r2-1-q029": {
       // EN: <p>1.0 mol of nitrogen and 6.0 mol of hydrogen react completely: <span class="chem">N2(g) + 3H2(g) -> 2NH3(g)</span>.</p><p>Which statements are correct? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>窒素 1.0 mol と水素 6.0 mol が完全に反応します。<span class=\"chem\">N2(g) + 3H2(g) -> 2NH3(g)</span>。</p><p>正しい記述はどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: Nitrogen is the limiting reactant.
-        "",
+        "窒素が制限反応物である。",
         // EN: 3.0 mol of hydrogen is left over.
-        "",
+        "水素 3.0 mol が余る。",
         // EN: 2.0 mol of ammonia forms.
-        "",
+        "アンモニア 2.0 mol ができる。",
         // EN: Hydrogen is limiting, because 6.0 ÷ 3 is larger than 1.0 ÷ 1.
-        "",
+        "6.0 ÷ 3 が 1.0 ÷ 1 より大きいので、水素が制限反応物である。",
         // EN: Nitrogen is limiting because the limiting reactant always has the fewer moles.
-        "",
+        "制限反応物は必ず物質量が少ないほうなので、窒素が制限反応物である。",
       ],
       hints: [
         // EN: N<sub>2</sub>: 1.0 ÷ 1 = 1.0; H<sub>2</sub>: 6.0 ÷ 3 = 2.0.
-        "",
+        "N<sub>2</sub>：1.0 ÷ 1 = 1.0、H<sub>2</sub>：6.0 ÷ 3 = 2.0。",
       ],
       // EN: <div class="worked__math">N<sub>2</sub> is limiting; H<sub>2</sub> reacting = 3 × 1.0 = 3.0 mol, so 3.0 mol is left</div><div class="worked__math"><i>n</i>(NH<sub>3</sub>) = 2 × 1.0 = 2.0 mol</div>
-      solution: "",
+      solution: "<div class=\"worked__math\">N<sub>2</sub> が制限反応物。反応する H<sub>2</sub> = 3 × 1.0 = 3.0 mol なので、3.0 mol が余る</div><div class=\"worked__math\"><i>n</i>(NH<sub>3</sub>) = 2 × 1.0 = 2.0 mol</div>",
       misconception: {
         // EN (option D): The <em>smaller</em> value of amount ÷ coefficient marks the limiting reactant. 1.0 is smaller than 2.0, so nitrogen is limiting.
-        "3": "",
+        "3": "制限反応物になるのは、物質量 ÷ 係数の<em>小さいほう</em>です。1.0 は 2.0 より小さいので、窒素が制限反応物です。",
         // EN (option E): Nitrogen is limiting here, but the general rule is false. You must compare amount ÷ coefficient.
-        "4": "",
+        "4": "ここでは窒素が制限反応物ですが、一般的な規則としては誤りです。物質量 ÷ 係数を比べなければなりません。",
       },
     },
 
     // ── r2-1-q030 · mcq · foundation · SL · Reactivity 2.1.3 · 1 mark
     "r2-1-q030": {
       // EN: <p>Which statement about the <strong>theoretical yield</strong> of a reaction is correct?</p>
-      stem: "",
+      stem: "<p>反応の<strong>理論収量</strong>について、正しい記述はどれですか。</p>",
       options: [
         // EN: It is the mass of product weighed at the end of the experiment.
-        "",
+        "実験の最後に量った生成物の質量である。",
         // EN: It is calculated from the amount of the reactant that is in excess.
-        "",
+        "過剰な反応物の物質量から計算する。",
         // EN: It is the total mass of all the reactants.
-        "",
+        "すべての反応物の質量の合計である。",
         // EN: It is calculated from the amount of the limiting reactant using the balanced equation.
-        "",
+        "釣り合った化学反応式を使って、制限反応物の物質量から計算する。",
       ],
       hints: [
         // EN: Theoretical means calculated, not measured.
-        "",
+        "理論とは、測定ではなく計算で求めるという意味です。",
       ],
       // EN: <p>The theoretical yield is the maximum amount of product, calculated from the limiting reactant with the mole ratio, assuming complete reaction and no losses. The experimental yield is what is actually obtained.</p>
-      solution: "",
+      solution: "<p>理論収量は、反応が完全に進み、損失がないとして、制限反応物から物質量の比を使って計算した、生成物の最大量です。実験収量は、実際に得られた量です。</p>",
       misconception: {
         // EN (option A): That is the experimental (actual) yield.
-        "0": "",
+        "0": "それは実験収量 (実際の収量) です。",
         // EN (option B): The excess reactant is not all used, so it cannot set the maximum amount of product.
-        "1": "",
+        "1": "過剰な反応物はすべて使われるわけではないので、生成物の最大量を決めることはできません。",
         // EN (option C): The total mass of reactants equals the total mass of <em>all</em> products, not the yield of one product.
-        "2": "",
+        "2": "反応物の質量の合計は、1 つの生成物の収量ではなく、<em>すべての</em>生成物の質量の合計に等しくなります。",
       },
     },
 
     // ── r2-1-q031 · numeric · challenge · SL · Reactivity 2.1.3 · 3 marks
     "r2-1-q031": {
       // EN: <p>25.0 cm<sup>3</sup> of methane is mixed with 40.0 cm<sup>3</sup> of oxygen and ignited:</p><p><span class="chem">CH4(g) + 2O2(g) -> CO2(g) + 2H2O(l)</span></p><p>The mixture is cooled back to the original temperature and pressure, where water is a liquid. Calculate the total volume of gas remaining, in cm<sup>3</sup>.</p>
-      stem: "",
+      stem: "<p>メタン 25.0 cm<sup>3</sup> を酸素 40.0 cm<sup>3</sup> と混ぜて点火します。</p><p><span class=\"chem\">CH4(g) + 2O2(g) -> CO2(g) + 2H2O(l)</span></p><p>混合気体を、水が液体になる元の温度・圧力まで冷やします。残った気体の全体積を cm<sup>3</sup> で計算しなさい (calculate)。</p>",
       hints: [
         // EN: Volume ratio = mole ratio. CH<sub>4</sub>: 25.0 ÷ 1; O<sub>2</sub>: 40.0 ÷ 2. Which is limiting?
-        "",
+        "体積比 = 物質量の比。CH<sub>4</sub>：25.0 ÷ 1、O<sub>2</sub>：40.0 ÷ 2。どちらが制限反応物でしょうか。",
         // EN: O<sub>2</sub> is limiting. Find the methane left over and the CO<sub>2</sub> formed. The water is liquid.
-        "",
+        "O<sub>2</sub> が制限反応物です。余るメタンと、できる CO<sub>2</sub> を求めます。水は液体です。",
       ],
       // EN: <div class="worked__math">CH<sub>4</sub>: 25.0 ÷ 1 = 25.0; O<sub>2</sub>: 40.0 ÷ 2 = 20.0 → O<sub>2</sub> is limiting</div><div class="worked__math">CH<sub>4</sub> reacting = 20.0 cm<sup>3</sup>; CH<sub>4</sub> left = 5.0 cm<sup>3</sup></div><div class="worked__math">CO<sub>2</sub> formed = 20.0 cm<sup>3</sup></div><div class="worked__math">total gas = 5.0 + 20.0 = <strong>25.0 cm<sup>3</sup></strong></div><p>A common wrong answer assumes oxygen is in excess because there is more of it.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">CH<sub>4</sub>：25.0 ÷ 1 = 25.0、O<sub>2</sub>：40.0 ÷ 2 = 20.0 → O<sub>2</sub> が制限反応物</div><div class=\"worked__math\">反応する CH<sub>4</sub> = 20.0 cm<sup>3</sup>、余る CH<sub>4</sub> = 5.0 cm<sup>3</sup></div><div class=\"worked__math\">できる CO<sub>2</sub> = 20.0 cm<sup>3</sup></div><div class=\"worked__math\">気体の合計 = 5.0 + 20.0 = <strong>25.0 cm<sup>3</sup></strong></div><p>よくある間違いは、酸素のほうが多いからといって、酸素が過剰だと決めつけることです。</p>",
     },
 
     // ── r2-1-q032 · numeric · challenge · SL · Reactivity 2.1.3 · 3 marks
     "r2-1-q032": {
       // EN: <p>50.0 cm<sup>3</sup> of 0.200 mol dm<sup>−3</sup> barium chloride is mixed with 40.0 cm<sup>3</sup> of 0.300 mol dm<sup>−3</sup> sodium sulfate. Barium sulfate precipitates:</p><p><span class="chem">BaCl2(aq) + Na2SO4(aq) -> BaSO4(s) + 2NaCl(aq)</span></p><p>Calculate the maximum mass of barium sulfate, in g.</p>
-      stem: "",
+      stem: "<p>0.200 mol dm<sup>−3</sup> の塩化バリウム 50.0 cm<sup>3</sup> を、0.300 mol dm<sup>−3</sup> の硫酸ナトリウム 40.0 cm<sup>3</sup> と混ぜます。硫酸バリウムが沈殿します。</p><p><span class=\"chem\">BaCl2(aq) + Na2SO4(aq) -> BaSO4(s) + 2NaCl(aq)</span></p><p>硫酸バリウムの最大の質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>n</i>(BaCl<sub>2</sub>) = 0.200 × 0.0500; <i>n</i>(Na<sub>2</sub>SO<sub>4</sub>) = 0.300 × 0.0400.
-        "",
+        "<i>n</i>(BaCl<sub>2</sub>) = 0.200 × 0.0500、<i>n</i>(Na<sub>2</sub>SO<sub>4</sub>) = 0.300 × 0.0400。",
         // EN: The ratio is 1 : 1, so the smaller amount is limiting. <i>M</i>(BaSO<sub>4</sub>) = 233.40 g mol<sup>−1</sup>.
-        "",
+        "比は 1 : 1 なので、物質量が小さいほうが制限反応物です。<i>M</i>(BaSO<sub>4</sub>) = 233.40 g mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math"><i>n</i>(BaCl<sub>2</sub>) = 0.0100 mol; <i>n</i>(Na<sub>2</sub>SO<sub>4</sub>) = 0.0120 mol → BaCl<sub>2</sub> is limiting</div><div class="worked__math"><i>m</i>(BaSO<sub>4</sub>) = 0.0100 × 233.40 = 2.334 g = <strong>2.33 g</strong></div><p>The larger volume and concentration of one solution do not decide it: only the amounts in moles do.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(BaCl<sub>2</sub>) = 0.0100 mol、<i>n</i>(Na<sub>2</sub>SO<sub>4</sub>) = 0.0120 mol → BaCl<sub>2</sub> が制限反応物</div><div class=\"worked__math\"><i>m</i>(BaSO<sub>4</sub>) = 0.0100 × 233.40 = 2.334 g = <strong>2.33 g</strong></div><p>一方の溶液の体積や濃度が大きくても、それでは決まりません。決めるのは物質量だけです。</p>",
     },
 
     // ── r2-1-q033 · numeric · foundation · SL · Reactivity 2.1.4 · 1 mark
     "r2-1-q033": {
       // EN: <p>The theoretical yield of a preparation is 12.4 g. The student obtains 9.85 g of dry product. Calculate the percentage yield.</p>
-      stem: "",
+      stem: "<p>ある合成の理論収量は 12.4 g です。生徒は乾いた生成物 9.85 g を得ました。収率 (%) を計算しなさい (calculate)。</p>",
       hints: [
         // EN: Percentage yield = experimental ÷ theoretical × 100.
-        "",
+        "収率 (%) = 実験収量 ÷ 理論収量 × 100。",
       ],
       // EN: <div class="worked__math">percentage yield = 9.85 ÷ 12.4 × 100 = 79.4 %</div><p><strong>79.4 %</strong>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">収率 (%) = 9.85 ÷ 12.4 × 100 = 79.4 %</div><p><strong>79.4 %</strong> です。</p>",
     },
 
     // ── r2-1-q034 · mcq · foundation · SL · Reactivity 2.1.4 · 1 mark

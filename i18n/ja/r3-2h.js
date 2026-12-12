@@ -482,7 +482,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "at equilibrium": "平衡",
 
     // Gibbs energy and cell potential > figcaption
-    "One sign decides all three. Because ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, the signs of <i>E</i><sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are always opposite. The zinc–copper cell gives ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>.": "1 つの符号で 3 つとも決まります。ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> なので、E<sup>⦵</sup><sub>cell</sub> と ΔG<sup>⦵</sup> の符号は、いつも反対です。亜鉛と銅の電池では ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup> になります。",
+    "One sign decides all three. Because ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, the signs of <i>E</i><sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are always opposite. The zinc–copper cell gives ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>.": "1 つの符号で 3 つとも決まります。ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> なので、<i>E</i><sup>⦵</sup><sub>cell</sub> と ΔG<sup>⦵</sup> の符号は、いつも反対です。亜鉛と銅の電池では ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup> になります。",
 
     // Gibbs energy and cell potential > aria-label attribute
     "A unit trace for delta G equals minus n F E using the zinc–copper cell. Two moles of electrons times 96500 coulombs per mole times 1.10 volts. One volt is one joule per coulomb, so the coulombs cancel and the answer is in joules per mole: minus 212300 joules per mole, which is minus 212 kilojoules per mole after dividing by 1000.": "亜鉛と銅の電池を使った、ΔG = −nFE の単位の確認。電子二 mol × 1 mol あたり 96500 クーロン × 1.10 ボルト。1 ボルトは 1 クーロンあたり 1 ジュールなので、クーロンが消えて、答えは 1 mol あたりのジュールで出ます。マイナス 212300 ジュール毎モルで、1000 で割ると、マイナス 212 キロジュール毎モルです。",
@@ -533,7 +533,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, in J mol<sup>−1</sup>. Then divide by 1000.": "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56、単位は J mol<sup>−1</sup> です。そのあと 1000 で割ります。",
 
     // Gibbs energy and cell potential > common mistake > p
-    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "ここで最も点を失いやすいのは、次の 2 つのミスです。1 つは間違った <i>n</i> を使うこと (<i>n</i> は反応式全体で移動する電子の数で、イオン 1 個の電荷ではありません)。もう 1 つは、kJ mol<sup>−1</sup> を求められているのに、J のまま答えることです。",
+    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "ここで最も点を失いやすいのは、次の 2 つのミスです。1 つは間違った <i>n</i> を使うこと (n は反応式全体で移動する電子の数で、イオン 1 個の電荷ではありません)。もう 1 つは、kJ mol<sup>−1</sup> を求められているのに、J のまま答えることです。",
 
     // Gibbs energy and cell potential > exam tip (shown in English + translation) > p
     "Show <i>n</i> clearly, then the substitution. Give ΔG<sup>⦵</sup> with its sign and units, to 3 significant figures: −301 kJ mol<sup>−1</sup>.": "<i>n</i> をはっきり示し、そのあと代入を示します。ΔG<sup>⦵</sup> は符号と単位をつけて、有効数字 3 桁で答えます：−301 kJ mol<sup>−1</sup>。",
@@ -828,7 +828,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "How does ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> fit with the other Gibbs energy equations?": "ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> は、ほかのギブズエネルギーの式とどうつながるでしょうか。",
 
     // Linking it up > p
-    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "3 つの式は、どれも同じ量 (Reactivity 1.4) を表します。ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> は、エンタルピーとエントロピーから ΔG<sup>⦵</sup> を求めます。ΔG<sup>⦵</sup> = −RT ln K は、平衡定数と結びつけます。ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> は、電圧から求めます。ですから、E<sup>⦵</sup><sub>cell</sub> が正なら ΔG<sup>⦵</sup> は負で、K は 1 より大きくなります。平衡では、生成物のほうが有利です。",
+    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "3 つの式は、どれも同じ量 (Reactivity 1.4) を表します。ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> は、エンタルピーとエントロピーから求める式です。ΔG<sup>⦵</sup> = −RT ln K は、平衡定数と結びつける式です。ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> は、電圧から求める式です。ですから、E<sup>⦵</sup><sub>cell</sub> が正なら ΔG<sup>⦵</sup> は負で、K は 1 より大きくなります。平衡では、生成物のほうが有利です。",
 
     // Linking it up > h3
     "Why can a reaction with a positive E<sup>⦵</sup><sub>cell</sub> still be very slow?": "E<sup>⦵</sup><sub>cell</sub> が正でも、反応がとても遅いことがあるのはなぜでしょうか。",

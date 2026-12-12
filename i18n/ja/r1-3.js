@@ -99,7 +99,7 @@ S1.i18n.register('ja', 'r1-3', {
     "oxygen": "酸素",
 
     // Combustion: burning in oxygen > figure label
-    "air or pure O₂": "空気または純粋な O₂",
+    "air or pure O₂": "空気か O₂",
 
     // Combustion: burning in oxygen > figcaption
     "The combustion triangle. A spark or flame starts the reaction, and the energy it releases keeps it going, as long as fuel and oxygen are both supplied. Remove any one side and burning stops.": "燃焼の三角形。火花や炎で反応が始まり、放出されたエネルギーで反応が続きます。ただし、燃料と酸素の両方が供給され続けることが条件です。どれか 1 辺を取り除くと、燃焼は止まります。",
@@ -247,7 +247,7 @@ S1.i18n.register('ja', 'r1-3', {
     "<span class=\"chem\">C2H5OH + 3O2 -&gt; 2CO2 + 3H2O</span>": "<span class=\"chem\">C2H5OH + 3O2 -&gt; 2CO2 + 3H2O</span>",
 
     // Combustion: burning in oxygen > common mistake > p
-    "A common slip with alcohols is to forget the oxygen atom already in the fuel. That gives 3.5 <span class=\"chem\">O2</span> for ethanol instead of 3. Check by counting every O atom on both sides at the end.": "アルコールでよくある間違いは、燃料にもともとある酸素原子を忘れることです。そうすると、エタノールの O<sub>2</sub> が 3 ではなく 3.5 になってしまいます。最後に、両辺のすべての O 原子を数えて確かめましょう。",
+    "A common slip with alcohols is to forget the oxygen atom already in the fuel. That gives 3.5 <span class=\"chem\">O2</span> for ethanol instead of 3. Check by counting every O atom on both sides at the end.": "アルコールでよくある間違いは、燃料にもともとある酸素原子を忘れることです。そうすると、エタノールの <span class=\"chem\">O2</span> が 3 ではなく 3.5 になってしまいます。最後に、両辺のすべての O 原子を数えて確かめましょう。",
 
     // Combustion: burning in oxygen > try it > data-label attribute
     // Incomplete combustion: carbon monoxide and soot > try it > data-label attribute
@@ -547,7 +547,7 @@ S1.i18n.register('ja', 'r1-3', {
     "Energy released per unit mass of fuel, for example in kJ g^-1.": "燃料の単位質量あたりに放出されるエネルギー。たとえば kJ g^-1 で表します。",
 
     // Fossil fuels: coal, crude oil and natural gas > equation > maths line
-    "energy per gram = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>": "1 g あたりのエネルギー = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>",
+    "energy per gram = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>": "g あたりのエネルギー = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>",
 
     // Fossil fuels: coal, crude oil and natural gas > equation > dt
     "ΔH<sub>c</sub>": "ΔH<sub>c</sub>",
@@ -682,7 +682,7 @@ S1.i18n.register('ja', 'r1-3', {
     "<i>M</i> = 44.11 g mol<sup>−1</sup>. Divide 2219 by 44.11.": "<i>M</i> = 44.11 g mol<sup>−1</sup>。2219 を 44.11 で割ります。",
 
     // Fossil fuels: coal, crude oil and natural gas > try it > maths line
-    "energy per gram = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>": "1 g あたりのエネルギー = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>",
+    "energy per gram = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>": "g あたりのエネルギー = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>",
 
     // Fossil fuels: coal, crude oil and natural gas > common mistake > p
     "The biggest Δ<i>H</i><sub>c</sub> per mole is not the “best” fuel. Big molecules release a lot per mole simply because each mole is heavy. Compare per gram (or per unit of CO<sub>2</sub>) before you judge.": "1 mol あたりの Δ<i>H</i><sub>c</sub> が最大の燃料が「最良」の燃料とは限りません。大きな分子は、1 mol が重いというだけで、1 mol あたりに多くのエネルギーを放出します。判断する前に、1 g あたり（または CO<sub>2</sub> の単位量あたり）で比べましょう。",
@@ -763,7 +763,7 @@ S1.i18n.register('ja', 'r1-3', {
     "8 mol of CO<sub>2</sub> (8 × 44.01 g) come with 5470 kJ. Scale to 1000 kJ.": "CO<sub>2</sub> 8 mol（8 × 44.01 g）が 5470 kJ に対応します。1000 kJ あたりに換算します。",
 
     // Carbon dioxide and the greenhouse effect > try it > maths line
-    "mass of CO<sub>2</sub> per mol of octane = 8 × 44.01 = 352.08 g": "オクタン 1 mol あたりの CO<sub>2</sub> の質量 = 8 × 44.01 = 352.08 g",
+    "mass of CO<sub>2</sub> per mol of octane = 8 × 44.01 = 352.08 g": "オクタンのモルあたりの CO<sub>2</sub> の質量 = 8 × 44.01 = 352.08 g",
 
     // Carbon dioxide and the greenhouse effect > try it > maths line
     "per MJ = 352.08 g × 1000 kJ ÷ 5470 kJ = <b>64.4 g MJ<sup>−1</sup></b>": "MJ あたり = 352.08 g × 1000 kJ ÷ 5470 kJ = <b>64.4 g MJ<sup>−1</sup></b>",

@@ -21,7 +21,7 @@ S1.i18n.register('ja', 'r1-1', {
     "What you need to be able to do": "できるようになること",
 
     // What you need to be able to do > p
-    "This topic is about reading energy changes from temperature changes. Half of it is ideas, half is one calculation that you will use for the rest of the course. Tick each item when you can do it without your notes. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.1.": "この単元は、温度変化からエネルギーの変化を読み取る学習です。半分は考え方、残りの半分はこのあとのコースでずっと使う 1 つの計算です。ノートを見ずにできるようになったら、項目ごとにチェックを付けましょう。すべて SL・HL 共通の内容で、Reactivity 1.1 に HL 追加内容 (Additional HL) はありません。",
+    "This topic is about reading energy changes from temperature changes. Half of it is ideas, half is one calculation that you will use for the rest of the course. Tick each item when you can do it without your notes. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.1.": "このトピックは、温度変化からエネルギーの変化を読み取る学習です。半分は考え方、残りの半分はこのあとのコースでずっと使う 1 つの計算です。ノートを見ずにできるようになったら、項目ごとにチェックを付けましょう。すべて SL・HL 共通の内容で、Reactivity 1.1 に HL 追加内容 (Additional HL) はありません。",
 
     // What you need to be able to do > checklist > span
     "Say what the system and the surroundings are in a reaction, and explain that energy moves between them while the total energy stays the same.": "反応における系と外界とは何かを述べ、エネルギーは両者の間で移動するが、全体のエネルギーは変わらないことを説明する。",
@@ -334,7 +334,7 @@ S1.i18n.register('ja', 'r1-1', {
     "The progress of the reaction from reactants to products. It is not time.": "反応物から生成物へ反応が進む度合いです。時間ではありません。",
 
     // Energy profiles and relative stability > widget > data-title attribute
-    "Energy profile explorer": "エネルギー図のエクスプローラー",
+    "Energy profile explorer": "エネルギー図を調べよう",
 
     // Energy profiles and relative stability > widget > figcaption
     "Choose a reaction or drag the slider. Watch which way the Δ<i>H</i> arrow points and which level is labelled as more stable. The energy barrier is optional: it belongs to Reactivity 2.2.": "反応を選ぶか、スライダーを動かしましょう。Δ<i>H</i> の矢印がどちらを向くか、どちらの水準が「より安定」と示されるかを見てください。エネルギー障壁の表示は任意です。これは Reactivity 2.2 の内容です。",
@@ -395,13 +395,13 @@ S1.i18n.register('ja', 'r1-1', {
     "Comes later": "あとで学びます",
 
     // Energy profiles and relative stability > not needed for IB > p
-    "You will often see a hump between the two levels. Its height, the activation energy, the transition state and the effect of a catalyst are Reactivity 2.2. In this topic you only need the relative positions of the reactants and products and the Δ<i>H</i> arrow. A hump is not wrong on your sketch, but it is not what is being tested here.": "2 つの水準の間に山が描かれているのをよく見かけます。その高さ（活性化エネルギー）、遷移状態、触媒の効果は Reactivity 2.2 の内容です。この単元では、反応物と生成物の相対的な位置と Δ<i>H</i> の矢印だけが必要です。山を描いても間違いではありませんが、ここで問われるのはそこではありません。",
+    "You will often see a hump between the two levels. Its height, the activation energy, the transition state and the effect of a catalyst are Reactivity 2.2. In this topic you only need the relative positions of the reactants and products and the Δ<i>H</i> arrow. A hump is not wrong on your sketch, but it is not what is being tested here.": "2 つの水準の間に山が描かれているのをよく見かけます。その高さ（活性化エネルギー）、遷移状態、触媒の効果は Reactivity 2.2 の内容です。このトピックでは、反応物と生成物の相対的な位置と Δ<i>H</i> の矢印だけが必要です。山を描いても間違いではありませんが、ここで問われるのはそこではありません。",
 
     // Energy profiles and relative stability > h3
     "Stability is not the same as speed": "安定していることと、速いことは別です",
 
     // Energy profiles and relative stability > p
-    "Graphite and diamond are both pure carbon. Changing graphite into diamond is endothermic (about +1.9 kJ mol<sup>−1</sup>), so graphite is the more stable form. Diamonds still do not turn into graphite on a shelf, because that change is far too slow. “More stable” in this topic means lower in energy. How fast a reaction goes is a separate question, answered in Reactivity 2.2.": "黒鉛とダイヤモンドは、どちらも純粋な炭素です。黒鉛からダイヤモンドへの変化は吸熱（約 +1.9 kJ mol<sup>−1</sup>）なので、黒鉛のほうが安定な形です。それでも、ダイヤモンドが棚の上で黒鉛に変わることはありません。その変化が非常に遅いからです。この単元で「より安定」とは、エネルギーが低いことを意味します。反応がどれだけ速く進むかは別の問題で、Reactivity 2.2 で学びます。",
+    "Graphite and diamond are both pure carbon. Changing graphite into diamond is endothermic (about +1.9 kJ mol<sup>−1</sup>), so graphite is the more stable form. Diamonds still do not turn into graphite on a shelf, because that change is far too slow. “More stable” in this topic means lower in energy. How fast a reaction goes is a separate question, answered in Reactivity 2.2.": "黒鉛とダイヤモンドは、どちらも純粋な炭素です。黒鉛からダイヤモンドへの変化は吸熱（約 +1.9 kJ mol<sup>−1</sup>）なので、黒鉛のほうが安定な形です。それでも、ダイヤモンドが棚の上で黒鉛に変わることはありません。その変化が非常に遅いからです。このトピックで「より安定」とは、エネルギーが低いことを意味します。反応がどれだけ速く進むかは別の問題で、Reactivity 2.2 で学びます。",
 
     // Energy profiles and relative stability > data-title attribute
     "Energy profiles: quick check": "エネルギー図：確認クイズ",
@@ -455,7 +455,7 @@ S1.i18n.register('ja', 'r1-1', {
     "In their standard states: the physical state they are in at 100 kPa and 298 K": "標準状態にある：100 kPa、298 K でその物質がとる物理的な状態",
 
     // The standard enthalpy change, ΔH⦵ > common mistake > p
-    "Older books use 101.3 kPa (1 atm) as standard pressure. The IB data booklet uses <b>100 kPa</b>. Also do not mix up standard conditions (298 K) with STP for gas volumes (273 K).": "古い本では、標準圧力として 101.3 kPa（1 atm）を使っています。IB のデータ集では<b>100 kPa</b> です。また、標準条件（298 K）と、気体の体積に使う STP（273 K）を混同しないようにしましょう。",
+    "Older books use 101.3 kPa (1 atm) as standard pressure. The IB data booklet uses <b>100 kPa</b>. Also do not mix up standard conditions (298 K) with STP for gas volumes (273 K).": "古い本では、標準圧力として 101.3 kPa（1 atm）を使っています。IB のデータブックレットでは<b>100 kPa</b> です。また、標準条件（298 K）と、気体の体積に使う STP（273 K）を混同しないようにしましょう。",
 
     // The standard enthalpy change, ΔH⦵ > h3
     "Units and thermochemical equations": "単位と熱化学方程式",
@@ -512,7 +512,7 @@ S1.i18n.register('ja', 'r1-1', {
     "Calorimetry: Δ<i>H</i> from a temperature change": "熱量測定：温度変化から Δ<i>H</i> を求める",
 
     // Calorimetry: ΔH from a temperature change > p
-    "The guide says that Δ<i>H</i><sup>⦵</sup> can be determined from the change in temperature of a pure substance. In practice that substance is water, or a dilute solution that behaves like water. You carry out the reaction so that its energy goes into a known mass of water, measure the temperature change, and work back to the reaction. This is <dfn data-def=\"Measuring the heat transferred in a reaction from the temperature change of a known mass of water or solution.\">calorimetry</dfn>.": "指導の手引きには、Δ<i>H</i><sup>⦵</sup> は純物質の温度変化から求められると書かれています。実際には、その物質は水か、水と同じようにふるまう希薄な溶液です。反応のエネルギーが質量のわかっている水に入るように反応させ、温度変化を測り、そこから反応を逆算します。これが<dfn data-def=\"質量のわかっている水や溶液の温度変化から、反応で移動した熱を測ることです。\">熱量測定 <span class=\"en-term\">(calorimetry)</span></dfn>です。",
+    "The guide says that Δ<i>H</i><sup>⦵</sup> can be determined from the change in temperature of a pure substance. In practice that substance is water, or a dilute solution that behaves like water. You carry out the reaction so that its energy goes into a known mass of water, measure the temperature change, and work back to the reaction. This is <dfn data-def=\"Measuring the heat transferred in a reaction from the temperature change of a known mass of water or solution.\">calorimetry</dfn>.": "指導の手引きには、Δ<i>H</i><sup>⦵</sup> は純物質の温度変化から求められると書かれています。実際には、その物質は水か、水と同じようにふるまううすい溶液です。反応のエネルギーが質量のわかっている水に入るように反応させ、温度変化を測り、そこから反応を逆算します。これが<dfn data-def=\"質量のわかっている水や溶液の温度変化から、反応で移動した熱を測ることです。\">熱量測定 <span class=\"en-term\">(calorimetry)</span></dfn>です。",
 
     // Calorimetry: ΔH from a temperature change > data-def attribute
     "Measuring the heat transferred in a reaction from the temperature change of a known mass of water or solution.": "質量のわかっている水や溶液の温度変化から、反応で移動した熱を測ることです。",
@@ -601,7 +601,7 @@ S1.i18n.register('ja', 'r1-1', {
     "The minus sign is there because <i>Q</i> is the heat gained by the <em>surroundings</em>, and Δ<i>H</i> is about the <em>system</em>. If the water warms up, Δ<i>T</i> and <i>Q</i> are positive, so Δ<i>H</i> comes out negative: exothermic. If the water cools, Δ<i>T</i> and <i>Q</i> are negative, so Δ<i>H</i> is positive: endothermic.": "マイナス符号が付くのは、<i>Q</i> が<em>外界</em>の得た熱であり、Δ<i>H</i> は<em>系</em>についての値だからです。水が温まれば Δ<i>T</i> と <i>Q</i> は正なので、Δ<i>H</i> は負（発熱）になります。水が冷えれば Δ<i>T</i> と <i>Q</i> は負なので、Δ<i>H</i> は正（吸熱）になります。",
 
     // Calorimetry: ΔH from a temperature change > data booklet note > p
-    "The equation <i>Q</i> = <i>mc</i>Δ<i>T</i> and the specific heat capacity of water, <span class=\"mono\">4.18 J g<sup>−1</sup> K<sup>−1</sup></span>, are in the data booklet. Use 4.18, not 4.184. Δ<i>H</i> = −<i>Q</i>/<i>n</i> is named in the guide’s learning outcome, and it is not confirmed as printed in the booklet, so learn it.": "式 <i>Q</i> = <i>mc</i>Δ<i>T</i> と、水の比熱容量 <span class=\"mono\">4.18 J g<sup>−1</sup> K<sup>−1</sup></span> は、データ集に載っています。4.184 ではなく 4.18 を使います。Δ<i>H</i> = −<i>Q</i>/<i>n</i> は指導の手引きの学習成果に挙げられていますが、データ集に載っているかどうかは確認できていないので、覚えておきましょう。",
+    "The equation <i>Q</i> = <i>mc</i>Δ<i>T</i> and the specific heat capacity of water, <span class=\"mono\">4.18 J g<sup>−1</sup> K<sup>−1</sup></span>, are in the data booklet. Use 4.18, not 4.184. Δ<i>H</i> = −<i>Q</i>/<i>n</i> is named in the guide’s learning outcome, and it is not confirmed as printed in the booklet, so learn it.": "式 <i>Q</i> = <i>mc</i>Δ<i>T</i> と、水の比熱容量 <span class=\"mono\">4.18 J g<sup>−1</sup> K<sup>−1</sup></span> は、データブックレットに載っています。4.184 ではなく 4.18 を使います。Δ<i>H</i> = −<i>Q</i>/<i>n</i> は指導の手引きの学習成果に挙げられていますが、データブックレットに載っているかどうかは確認できていないので、覚えておきましょう。",
 
     // Calorimetry: ΔH from a temperature change > key idea > p
     "A temperature <em>change</em> is the same number in K and in °C. A rise from 20.0 °C to 30.0 °C is a rise of 10.0 K. Never add 273 to Δ<i>T</i>.": "温度の<em>変化</em>は、K でも °C でも同じ数値です。20.0 °C から 30.0 °C への上昇は 10.0 K の上昇です。Δ<i>T</i> に 273 を足してはいけません。",
@@ -919,7 +919,7 @@ S1.i18n.register('ja', 'r1-1', {
     "Small error, either way": "小さな誤差で、どちらの向きにもなりうる",
 
     // Heat loss, the cooling-curve correction and evaluation > table > td
-    "Accepted simplification; use dilute solutions": "受け入れられている簡略化。希薄な溶液を使う",
+    "Accepted simplification; use dilute solutions": "受け入れられている簡略化。うすい溶液を使う",
 
     // Heat loss, the cooling-curve correction and evaluation > p
     "Heat loss is a <b>systematic</b> error: it always pushes the result the same way, so repeating the experiment does not remove it. The scatter of the thermometer readings is a <b>random</b> error: averaging repeats reduces it.": "熱の損失は<b>系統</b>誤差です。いつも結果を同じ向きにずらすので、実験をくり返しても取り除けません。温度計の読み取りのばらつきは<b>偶然</b>誤差で、くり返した値を平均すると小さくなります。",
@@ -987,7 +987,7 @@ S1.i18n.register('ja', 'r1-1', {
     "<strong>7.6 K</strong>, compared with 7.3 K from the highest reading alone.": "<strong>7.6 K</strong>。最高の読み取り値だけから求めた 7.3 K と比べてください。",
 
     // Heat loss, the cooling-curve correction and evaluation > not needed for IB > p
-    "The heat absorbed by the calorimeter itself (a “calorimeter constant”), bomb calorimetry and the difference between Δ<i>H</i> and Δ<i>U</i> are not in the guide. In this topic <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water only. Named experiments (neutralization, displacement, dissolving, combustion) are contexts for practice, not a list to memorize.": "熱量計そのものが吸収する熱（「熱量計定数」）、ボンベ熱量計、Δ<i>H</i> と Δ<i>U</i> の違いは、指導の手引きに含まれていません。この単元では、<i>Q</i> = <i>mc</i>Δ<i>T</i> は水だけについて使います。実験の名前（中和、置換、溶解、燃焼）は練習の場面であり、暗記する一覧ではありません。",
+    "The heat absorbed by the calorimeter itself (a “calorimeter constant”), bomb calorimetry and the difference between Δ<i>H</i> and Δ<i>U</i> are not in the guide. In this topic <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water only. Named experiments (neutralization, displacement, dissolving, combustion) are contexts for practice, not a list to memorize.": "熱量計そのものが吸収する熱（「熱量計定数」）、ボンベ熱量計、Δ<i>H</i> と Δ<i>U</i> の違いは、指導の手引きに含まれていません。このトピックでは、<i>Q</i> = <i>mc</i>Δ<i>T</i> は水だけについて使います。実験の名前（中和、置換、溶解、燃焼）は練習の場面であり、暗記する一覧ではありません。",
 
     // Heat loss, the cooling-curve correction and evaluation > data-title attribute
     "Heat loss and evaluation: quick check": "熱の損失と評価：確認クイズ",
@@ -996,13 +996,13 @@ S1.i18n.register('ja', 'r1-1', {
     "What is not in 1.1": "1.1 に含まれないもの",
 
     // Where this topic stops > h2
-    "Where this topic stops": "この単元の範囲",
+    "Where this topic stops": "このトピックの範囲",
 
     // Where this topic stops > p
-    "Energetics is a big area, and books often run several topics together. This table shows what is in Reactivity 1.1 and where the rest lives.": "エネルギーの学習は大きな分野で、本では複数の単元がまとめて扱われることがよくあります。この表は、Reactivity 1.1 に含まれる内容と、残りの内容がどこで扱われるかを示しています。",
+    "Energetics is a big area, and books often run several topics together. This table shows what is in Reactivity 1.1 and where the rest lives.": "エネルギーの学習は大きな分野で、本では複数のトピックがまとめて扱われることがよくあります。この表は、Reactivity 1.1 に含まれる内容と、残りの内容がどこで扱われるかを示しています。",
 
     // Where this topic stops > table > caption
-    "In, later, or not needed": "この単元で扱う、あとで扱う、不要",
+    "In, later, or not needed": "このトピックで扱う、あとで扱う、不要",
 
     // Where this topic stops > table > th
     "Idea": "内容",
@@ -1011,19 +1011,19 @@ S1.i18n.register('ja', 'r1-1', {
     "Status": "扱い",
 
     // Where this topic stops > table > td
-    "In this topic (1.1.1)": "この単元（1.1.1）",
+    "In this topic (1.1.1)": "このトピック（1.1.1）",
 
     // Where this topic stops > table > th
     "Exothermic, endothermic, sign of Δ<i>H</i>, energy profiles": "発熱、吸熱、Δ<i>H</i> の符号、エネルギー図",
 
     // Where this topic stops > table > td
-    "In this topic (1.1.2, 1.1.3)": "この単元（1.1.2、1.1.3）",
+    "In this topic (1.1.2, 1.1.3)": "このトピック（1.1.2、1.1.3）",
 
     // Where this topic stops > table > th
     "<i>Q</i> = <i>mc</i>Δ<i>T</i>, Δ<i>H</i> = −<i>Q</i>/<i>n</i>, heat-loss correction": "<i>Q</i> = <i>mc</i>Δ<i>T</i>、Δ<i>H</i> = −<i>Q</i>/<i>n</i>、熱の損失の補正",
 
     // Where this topic stops > table > td
-    "In this topic (1.1.4)": "この単元（1.1.4）",
+    "In this topic (1.1.4)": "このトピック（1.1.4）",
 
     // Where this topic stops > table > th
     "Bond enthalpies, Hess’s law with given equations": "結合エンタルピー、与えられた反応式を使うヘスの法則",
@@ -1065,14 +1065,14 @@ S1.i18n.register('ja', 'r1-1', {
     "Memorizing <i>c</i> for water or <i>Q</i> = <i>mc</i>Δ<i>T</i>": "水の <i>c</i> や <i>Q</i> = <i>mc</i>Δ<i>T</i> を暗記すること",
 
     // Where this topic stops > table > td
-    "Not needed: both are in the data booklet": "不要：どちらもデータ集に載っています",
+    "Not needed: both are in the data booklet": "不要：どちらもデータブックレットに載っています",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2
     "Linking it up": "つなげて考える",
 
     // Linking it up > p
-    "The guide lists linking questions that connect this topic to others. Here are short answers to two of them (in our own words), and two further connections you will use soon.": "指導の手引きには、この単元を他の単元とつなげる問いが挙げられています。そのうち 2 つについて、短い答えを（このサイトの言葉で）示します。さらに、このあとすぐに使う 2 つのつながりも示します。",
+    "The guide lists linking questions that connect this topic to others. Here are short answers to two of them (in our own words), and two further connections you will use soon.": "指導の手引きには、このトピックを他のトピックとつなげる問いが挙げられています。そのうち 2 つについて、短い答えを（このサイトの言葉で）示します。さらに、このあとすぐに使う 2 つのつながりも示します。",
 
     // Linking it up > h3
     "How is temperature related to the kinetic energy of particles? (Structure 1.1)": "温度は粒子の運動エネルギーとどう関係していますか。(Structure 1.1)",
