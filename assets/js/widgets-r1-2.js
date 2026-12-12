@@ -574,7 +574,7 @@
       var lOn = shown > cyc.steps.length, fOn = shown > cyc.steps.length + 1;
       var latLabel = U === 'latt' && hidden ? '?' : sg(cyc.latt);
       var hfLabel = U === 'hf' && hidden ? '?' : sg(cyc.hf);
-      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td class="num nowrap">' + (lOn ? latLabel : '') + '</td><td>' + t('Lattice enthalpy from this cycle (booklet value: {v})', { v: sg(c.booklet) }) + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td></tr>';
+      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td class="num nowrap">' + (lOn ? latLabel : '') + '</td><td>' + (U === 'latt' && hidden ? t('Lattice enthalpy from this cycle') : t('Lattice enthalpy from this cycle (booklet value: {v})', { v: sg(c.booklet) })) + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td></tr>';
       rows += '<tr class="' + (fOn ? '' : 'r12-dim') + '"><th scope="row">f</th><td class="num nowrap">' + (fOn ? hfLabel : '') + '</td><td>' + t('Enthalpy of formation') + ' <span class="muted">(' + t('given') + ')</span><br><span class="chem">' + chem.formula(cyc.labels[0] + ' -> ' + c.f + '(s)') + '</span></td></tr>';
       legend.innerHTML = '<table class="data r12-table r12-legend"><caption>' + t('Steps in the cycle for {f}', { f: chem.formula(c.f) }) + '</caption><thead><tr><th scope="col">#</th><th scope="col" class="num">' + KJ + '</th><th scope="col">' + t('Step') + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
       // readouts
@@ -591,7 +591,7 @@
         setLat(U === 'latt' && hidden ? '?' : sg(cyc.latt) + ' ' + KJ); setF(U === 'hf' && hidden ? '?' : sg(cyc.hf) + ' ' + KJ);
         work.innerHTML = reveal || answered ? sumHtml(U) : '';
       }
-      dataNote.innerHTML = t('Booklet values: first ionization energies, electron affinities and the O=O bond enthalpy. Atomization enthalpies of the metals, second ionization energies and ΔH<sub>f</sub> are given data. The lattice enthalpy shown is the one this cycle gives; the booklet value ({v} kJ mol<sup>−1</sup>) differs slightly because the data come from different sources.', { v: sg(cyc.c.booklet) });
+      dataNote.innerHTML = U === 'latt' && hidden ? t('Booklet values: first ionization energies, electron affinities and the O=O bond enthalpy. Atomization enthalpies of the metals, second ionization energies and ΔH<sub>f</sub> are given data.') : t('Booklet values: first ionization energies, electron affinities and the O=O bond enthalpy. Atomization enthalpies of the metals, second ionization energies and ΔH<sub>f</sub> are given data. The lattice enthalpy shown is the one this cycle gives; the booklet value ({v} kJ mol<sup>−1</sup>) differs slightly because the data come from different sources.', { v: sg(cyc.c.booklet) });
     }
     function nameOf(key) {
       if (key === 'latt') return t('Lattice enthalpy');

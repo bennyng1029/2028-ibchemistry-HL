@@ -32,9 +32,18 @@ If you build a topic page, you should only need this file and `topics/s1-1.html`
 | `s3-1` | 3.1 | The periodic table: classification of elements | Pe |
 | `s3-2` | 3.2 | Functional groups: classification of organic compounds | Fg |
 | `s3-2h` | 3.2 | Functional groups: Additional HL (a separate, AHL-only page) | Fg + HL tag |
+| `r1-1` … `r1-3` | R1.1 – R1.3 | Reactivity 1. Measuring enthalpy changes, energy cycles (with inline AHL), energy from fuels | Eh, Hs, Fu |
+| `r1-4` | R1.4 | Entropy and spontaneity (AHL-only page) | Gi + HL tag |
+| `r2-1` | R2.1 | How much? The amount of chemical change | Am |
+| `r2-2`, `r2-2h` | R2.2 | How fast? SL and HL core, and Additional HL | Rt |
+| `r2-3` | R2.3 | How far? (with inline AHL) | Eq |
+| `r3-1`, `r3-1h` | R3.1 | Proton transfer reactions, and Additional HL | Ab |
+| `r3-2`, `r3-2h` | R3.2 | Electron transfer reactions, and Additional HL | Rx |
+| `r3-3` | R3.3 | Electron sharing reactions | Rd |
+| `r3-4`, `r3-4h` | R3.4 | Electron-pair sharing reactions, and Additional HL | Ep |
 
 The registry is `S1.topics` in `core.js` (`id, group, ready, level, num, sym, short, title, blurb, href`),
-grouped by `S1.groups` (`s1`, `s2`, `s3`). A topic with `ready: false` shows as "coming soon" in the header
+grouped by `S1.groups` (`s1`, `s2`, `s3`, `r1`, `r2`, `r3`); the header has one menu per theme in `S1.themes`. A topic with `ready: false` shows as "coming soon" in the header
 menus and on the home page and is not a link; the manager sets `ready: true` when the page is published.
 A topic with `level: 'ahl'` gets the violet HL tag and is hidden in "SL core only" mode. The pager runs
 across all published topics in registry order. Question ids follow the page id: `s2-2h-q001`.

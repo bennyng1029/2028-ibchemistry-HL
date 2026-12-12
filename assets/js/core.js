@@ -53,7 +53,7 @@
     { id: 's3-2', group: 's3', ready: true, num: '3.2', sym: 'Fg', short: 'Functional groups', title: 'Functional groups: classification of organic compounds', blurb: 'Organic formulas, homologous series, naming and isomers.', href: 'topics/s3-2.html' },
     { id: 's3-2h', group: 's3', ready: true, level: 'ahl', num: '3.2', sym: 'Fg', short: 'Functional groups: HL', title: 'Functional groups: Additional HL', blurb: 'Stereoisomers, and finding structures from mass, IR and NMR spectra.', href: 'topics/s3-2h.html' },
     { id: 'r1-1', group: 'r1', ready: true, num: '1.1', sym: 'Eh', short: 'Measuring enthalpy', title: 'Measuring enthalpy changes', blurb: 'Exothermic and endothermic reactions, energy profiles and calorimetry with Q = mcΔT.', href: 'topics/r1-1.html' },
-    { id: 'r1-2', group: 'r1', ready: false, num: '1.2', sym: 'Hs', short: 'Energy cycles', title: 'Energy cycles in reactions', blurb: 'Bond enthalpies and Hess’s law. At HL, formation and combustion data and Born–Haber cycles.', href: 'topics/r1-2.html' },
+    { id: 'r1-2', group: 'r1', ready: true, num: '1.2', sym: 'Hs', short: 'Energy cycles', title: 'Energy cycles in reactions', blurb: 'Bond enthalpies and Hess’s law. At HL, formation and combustion data and Born–Haber cycles.', href: 'topics/r1-2.html' },
     { id: 'r1-3', group: 'r1', ready: true, num: '1.3', sym: 'Fu', short: 'Energy from fuels', title: 'Energy from fuels', blurb: 'Complete and incomplete combustion, fossil fuels, biofuels and fuel cells.', href: 'topics/r1-3.html' },
     { id: 'r1-4', group: 'r1', ready: true, level: 'ahl', num: '1.4', sym: 'Gi', short: 'Entropy and spontaneity', title: 'Entropy and spontaneity', blurb: 'Entropy, Gibbs energy and why some reactions happen by themselves.', href: 'topics/r1-4.html' },
     { id: 'r2-1', group: 'r2', ready: true, num: '2.1', sym: 'Am', short: 'How much?', title: 'How much? The amount of chemical change', blurb: 'Balanced equations, reacting quantities, limiting reactants, yield and atom economy.', href: 'topics/r2-1.html' },
@@ -895,7 +895,7 @@
     var root = util.root(), src = S1.config.sourceUrl;
     mount.innerHTML =
       '<footer class="site-footer"><div class="site-footer__inner wrap">' +
-        '<div><p data-t="&lt;strong&gt;Structure Lab&lt;/strong&gt; is an independent study guide for the Structure theme of IB Chemistry."></p>' +
+        '<div><p data-t="&lt;strong&gt;Structure Lab&lt;/strong&gt; is an independent study guide for the Structure and Reactivity themes of IB Chemistry."></p>' +
         '<p data-t="It is not affiliated with, or endorsed by, the International Baccalaureate Organization. All questions and explanations are original. Always check details against the official subject guide and your teacher."></p></div>' +
         '<div><p><span data-t="Code and content:"></span> <a href="' + root + 'LICENSE" data-t="MIT licence"></a>.</p>' +
         '<p data-s1-source>' + (src ? '<a href="' + esc(src) + '" data-t="Source code"></a>' : '<span data-t="Source code: link coming soon."></span>') + '</p>' +
