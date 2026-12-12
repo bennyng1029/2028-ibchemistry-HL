@@ -194,7 +194,7 @@
     function tangent() {
       var r = run, t0 = Number(tanSlider.value) || 0, f = localFit(r.rows, t0);
       if (!f) return null;
-      var a = Math.max(r.interval * 2, r.dur / 5), x1 = t0 < a ? t0 : t0 - a, x2 = x1 + 2 * a;
+      var a = Math.max(r.interval, Math.min(r.dur / 5, 0.4 * yMax() / Math.max(1e-9, Math.abs(f.m)))), x1 = t0 < a ? t0 : t0 - a, x2 = x1 + 2 * a;
       if (x2 > r.dur) { x2 = r.dur; x1 = Math.max(0, x2 - 2 * a); }
       var y1 = f.y + f.m * (x1 - t0), y2 = f.y + f.m * (x2 - t0);
       return { t0: t0, y0: f.y, m: f.m, x1: x1, x2: x2, y1: y1, y2: y2 };
@@ -506,7 +506,7 @@
       var series = [{ type: 'scatter', data: pts, name: t('readings'), color: '--accent' }];
       if (showLine && fit) series.push({ type: 'line', data: [[x0, fit.m * x0 + fit.c], [x1, fit.m * x1 + fit.c]], color: '--ink-2', width: 1.5, name: t('line of best fit') });
       var spec = { label: t('Graph of ln(1/t) against 1000/T for the temperature series. The points fall close to a straight line with a negative gradient.'), height: 260,
-        x: { label: t('1/T / 10⁻³ K⁻¹'), min: x0, max: x1, step: 0.02, format: function (v) { return v.toFixed(2); } },
+        x: { label: t('1/T / 10⁻³ K⁻¹'), min: x0, max: x1, step: x1 - x0 > 0.25 ? 0.1 : x1 - x0 > 0.12 ? 0.05 : 0.02, format: function (v) { return v.toFixed(2); } },
         y: { label: t('ln(1/t)'), min: y0, max: y1, step: 1 }, series: series };
       if (chart) chart.update(spec); else chart = S1.chart.plot(chartBox, spec);
     }
