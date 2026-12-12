@@ -36,7 +36,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Find <i>K</i> for the reverse of a reaction at the same temperature.": "求同一溫度下逆反應的 <i>K</i>。",
 
     // What you need to be able to do > checklist > span
-    "Apply Le Châtelier’s principle to predict and explain the effect of changing concentration, pressure or temperature, or adding a catalyst, on the position of equilibrium and on <i>K</i>.": "應用勒沙特列原理，預測並解釋濃度、壓力、溫度的改變或加入催化劑，對平衡位置和 <i>K</i> 的影響。",
+    "Apply Le Châtelier’s principle to predict and explain the effect of changing concentration, pressure or temperature, or adding a catalyst, on the position of equilibrium and on <i>K</i>.": "應用勒沙特列原理，預測並解釋濃度、壓強、溫度的改變或加入催化劑，對平衡位置和 <i>K</i> 的影響。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Calculate the reaction quotient, <i>Q</i>, and compare it with <i>K</i> to predict the direction of net reaction.": "計算反應商 <i>Q</i>，並與 <i>K</i> 比較，以預測淨反應的方向。",
@@ -148,7 +148,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "The concentrations of reactants and products are constant.": "反應物和生成物的濃度保持不變。",
 
     // Dynamic equilibrium > li
-    "Macroscopic properties, the ones you can see or measure such as colour, pressure and density, are constant.": "宏觀性質，即你可以看見或量度的性質，例如顏色、壓力和密度，保持不變。",
+    "Macroscopic properties, the ones you can see or measure such as colour, pressure and density, are constant.": "宏觀性質，即你可以看見或量度的性質，例如顏色、壓強和密度，保持不變。",
 
     // Dynamic equilibrium > li
     "The same equilibrium can be reached from either direction: from reactants, from products, or from any mixture.": "無論從哪個方向，都可以達到相同的平衡：從反應物出發、從生成物出發，或從任何混合物出發。",
@@ -169,7 +169,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "You may read that radioactive or heavy isotopes prove that equilibrium is dynamic: a labelled atom added to one side soon turns up on the other. That is good evidence to understand, but you do not need to describe particular experiments.": "你可能讀到，放射性同位素或較重的同位素可以證明平衡是動態的：加到一邊的標記原子很快就會在另一邊出現。這是值得理解的好證據，但你不需要描述特定的實驗。",
 
     // Dynamic equilibrium > data-title attribute
-    "Dynamic equilibrium: quick check": "動態平衡：快速檢查",
+    "Dynamic equilibrium: quick check": "動態平衡：快速小測",
 
     // The equilibrium law and the expression for K > data-toc attribute
     "The equilibrium constant": "平衡常數",
@@ -178,10 +178,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "The equilibrium law and the expression for <i>K</i>": "平衡定律和 <i>K</i> 的表達式",
 
     // The equilibrium law and the expression for K > p
-    "Start many different mixtures of hydrogen, iodine and hydrogen iodide at the same temperature and let each reach equilibrium. The concentrations at the end are all different. But one combination of them always comes out the same. That combination is set by the equation, and its value is the <dfn data-def=\"The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.\">equilibrium constant</dfn>, <i>K</i>.": "在同一溫度下，把氫、碘和碘化氫配成許多不同的混合物，讓每一個都達到平衡。最後的濃度各不相同，但它們的某一種組合總是得出相同的值。這個組合由方程式決定，它的值就是<dfn data-def=\"平衡表達式的值，即生成物除以反應物，每個濃度都取其係數為指數，用平衡濃度計算。在指定溫度下是常數。\">平衡常數 <span class=\"en-term\">(equilibrium constant)</span></dfn> <i>K</i>。",
+    "Start many different mixtures of hydrogen, iodine and hydrogen iodide at the same temperature and let each reach equilibrium. The concentrations at the end are all different. But one combination of them always comes out the same. That combination is set by the equation, and its value is the <dfn data-def=\"The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.\">equilibrium constant</dfn>, <i>K</i>.": "在同一溫度下，把氫、碘和碘化氫配成許多不同的混合物，讓每一個都達到平衡。最後的濃度各不相同，但它們的某一種組合總是得出相同的值。這個組合由方程式決定，它的值就是<dfn data-def=\"平衡表達式的值，即生成物除以反應物，每個濃度都取其系數為指數，用平衡濃度計算。在指定溫度下是常數。\">平衡常數 <span class=\"en-term\">(equilibrium constant)</span></dfn> <i>K</i>。",
 
     // The equilibrium law and the expression for K > data-def attribute
-    "The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.": "平衡表達式的值，即生成物除以反應物，每個濃度都取其係數為指數，用平衡濃度計算。在指定溫度下是常數。",
+    "The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.": "平衡表達式的值，即生成物除以反應物，每個濃度都取其系數為指數，用平衡濃度計算。在指定溫度下是常數。",
 
     // The equilibrium law and the expression for K > p
     "The <dfn data-def=\"For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b), using equilibrium concentrations at a given temperature.\">equilibrium law</dfn> says how to build it from the balanced equation:": "<dfn data-def=\"對於 aA + bB ⇌ cC + dD，K = [C]^c[D]^d / ([A]^a[B]^b)，用指定溫度下的平衡濃度。\">平衡定律 <span class=\"en-term\">(equilibrium law)</span></dfn>說明怎樣由配平的方程式寫出它：",
@@ -193,7 +193,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "concentration of X at equilibrium <span class=\"unit\">mol dm-3</span>": "X 在平衡時的濃度 <span class=\"unit\">mol dm-3</span>",
 
     // The equilibrium law and the expression for K > equation > dd
-    "coefficients in the balanced equation, used as powers": "配平方程式中的係數，用作指數",
+    "coefficients in the balanced equation, used as powers": "配平方程式中的系數，用作指數",
 
     // The equilibrium law and the expression for K > equation > dd
     "equilibrium constant at that temperature (no unit needed)": "該溫度下的平衡常數（不需要單位）",
@@ -205,13 +205,13 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Square brackets mean concentration at equilibrium.": "方括號代表平衡時的濃度。",
 
     // The equilibrium law and the expression for K > li
-    "Each coefficient becomes the power of its concentration.": "每個係數成為其濃度的指數。",
+    "Each coefficient becomes the power of its concentration.": "每個系數成為其濃度的指數。",
 
     // The equilibrium law and the expression for K > li
     "Terms are multiplied, never added.": "各項相乘，絕不相加。",
 
     // The equilibrium law and the expression for K > aria-label attribute
-    "Anatomy of an equilibrium constant expression: for aA + bB ⇌ cC + dD, K equals [C] to the power c times [D] to the power d, divided by [A] to the power a times [B] to the power b; products on top, reactants underneath, coefficients become powers; only for homogeneous equilibria.": "平衡常數表達式的結構：對於 aA + bB ⇌ cC + dD，K 等於 [C] 的 c 次方乘 [D] 的 d 次方，除以 [A] 的 a 次方乘 [B] 的 b 次方；生成物在上，反應物在下，係數成為指數；只適用於同相平衡。",
+    "Anatomy of an equilibrium constant expression: for aA + bB ⇌ cC + dD, K equals [C] to the power c times [D] to the power d, divided by [A] to the power a times [B] to the power b; products on top, reactants underneath, coefficients become powers; only for homogeneous equilibria.": "平衡常數表達式的結構：對於 aA + bB ⇌ cC + dD，K 等於 [C] 的 c 次方乘 [D] 的 d 次方，除以 [A] 的 a 次方乘 [B] 的 b 次方；生成物在上，反應物在下，系數成為指數；只適用於同相平衡。",
 
     // The equilibrium law and the expression for K > figure label
     "aA + bB ⇌ cC + dD": "aA + bB ⇌ cC + dD",
@@ -233,7 +233,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "underneath": "在下",
 
     // The equilibrium law and the expression for K > figure label
-    "each coefficient becomes a power": "每個係數成為指數",
+    "each coefficient becomes a power": "每個系數成為指數",
 
     // The equilibrium law and the expression for K > figure label
     "Only for a homogeneous equilibrium: everything in": "只適用於同相平衡：所有物質都在",
@@ -269,7 +269,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Products on top": "生成物在上",
 
     // The equilibrium law and the expression for K > worked example > p
-    "CO has coefficient 1, H<sub>2</sub> has coefficient 3.": "CO 的係數是 1，H<sub>2</sub> 的係數是 3。",
+    "CO has coefficient 1, H<sub>2</sub> has coefficient 3.": "CO 的系數是 1，H<sub>2</sub> 的系數是 3。",
 
     // The equilibrium law and the expression for K > worked example > maths line
     "top: [CO][H<sub>2</sub>]<sup>3</sup>": "分子：[CO][H<sub>2</sub>]<sup>3</sup>",
@@ -278,7 +278,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Reactants underneath": "反應物在下",
 
     // The equilibrium law and the expression for K > worked example > p
-    "Both coefficients are 1, so no powers are written.": "兩個係數都是 1，所以不用寫指數。",
+    "Both coefficients are 1, so no powers are written.": "兩個系數都是 1，所以不用寫指數。",
 
     // The equilibrium law and the expression for K > worked example > maths line
     "bottom: [CH<sub>4</sub>][H<sub>2</sub>O]": "分母：[CH<sub>4</sub>][H<sub>2</sub>O]",
@@ -287,7 +287,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Put it together": "合併起來",
 
     // The equilibrium law and the expression for K > worked example > p
-    "Check every species appears once, with its coefficient as the power.": "檢查每種物質都出現一次，並以其係數作指數。",
+    "Check every species appears once, with its coefficient as the power.": "檢查每種物質都出現一次，並以其系數作指數。",
 
     // The equilibrium law and the expression for K > worked example > p
     "<i>K</i> = [CO][H<sub>2</sub>]<sup>3</sup> / ([CH<sub>4</sub>][H<sub>2</sub>O])": "<i>K</i> = [CO][H<sub>2</sub>]<sup>3</sup> / ([CH<sub>4</sub>][H<sub>2</sub>O])",
@@ -305,13 +305,13 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Choose a reaction to see its expression built step by step. Then reverse it or scale it and watch how K changes. The readout uses the size of K to describe the extent of the reaction (the boundaries are a rough guide).": "選擇一個反應，看它的表達式怎樣一步步寫出。然後把它反轉或放大，看 K 怎樣改變。讀數會用 K 的大小描述反應的程度（界線只是粗略的參考）。",
 
     // The equilibrium law and the expression for K > common mistake > p
-    "Coefficients are powers, not multipliers: for <span class=\"chem\">2SO2 + O2 &lt;=&gt; 2SO3</span> the top is [SO<sub>3</sub>]<sup>2</sup>, not 2[SO<sub>3</sub>]. And the expression is always products over reactants for the equation exactly as it is written.": "係數是指數，不是乘數：對於 <span class=\"chem\">2SO2 + O2 &lt;=&gt; 2SO3</span>，分子是 [SO<sub>3</sub>]<sup>2</sup>，不是 2[SO<sub>3</sub>]。而且表達式永遠是按方程式的原樣，生成物除以反應物。",
+    "Coefficients are powers, not multipliers: for <span class=\"chem\">2SO2 + O2 &lt;=&gt; 2SO3</span> the top is [SO<sub>3</sub>]<sup>2</sup>, not 2[SO<sub>3</sub>]. And the expression is always products over reactants for the equation exactly as it is written.": "系數是指數，不是乘數：對於 <span class=\"chem\">2SO2 + O2 &lt;=&gt; 2SO3</span>，分子是 [SO<sub>3</sub>]<sup>2</sup>，不是 2[SO<sub>3</sub>]。而且表達式永遠是按方程式的原樣，生成物除以反應物。",
 
     // The equilibrium law and the expression for K > not needed for IB > p
     "You only need K for homogeneous reactions. Expressions for heterogeneous equilibria (with solids), K<sub>p</sub> in partial pressures, and K<sub>sp</sub> for solubility are not required. Some books write K<sub>c</sub>; the IB uses <i>K</i>. Units of K are not expected.": "你只需要處理同相反應的 K。涉及固體的異相平衡的表達式、以分壓表示的 K<sub>p</sub>，以及溶解度的 K<sub>sp</sub>，都不要求。有些書寫作 K<sub>c</sub>，IB 則用 <i>K</i>。不要求寫出 K 的單位。",
 
     // The equilibrium law and the expression for K > data-title attribute
-    "Equilibrium constant expressions: quick check": "平衡常數表達式：快速檢查",
+    "Equilibrium constant expressions: quick check": "平衡常數表達式：快速小測",
 
     // What the size of K tells you > data-toc attribute
     "Size of K and extent": "K 的大小與程度",
@@ -407,7 +407,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "At a certain temperature, <i>K</i> = 800 for <span class=\"chem\">2NO(g) + O2(g) &lt;=&gt; 2NO2(g)</span>. Calculate <i>K</i> for <span class=\"chem\">2NO2(g) &lt;=&gt; 2NO(g) + O2(g)</span> at the same temperature.": "在某溫度下，<span class=\"chem\">2NO(g) + O2(g) &lt;=&gt; 2NO2(g)</span> 的 <i>K</i> = 800。計算在同一溫度下 <span class=\"chem\">2NO2(g) &lt;=&gt; 2NO(g) + O2(g)</span> 的 <i>K</i>。",
 
     // What the size of K tells you > try it > li
-    "Is the second equation the first one reversed, with the same coefficients?": "第二個方程式是不是第一個的逆反應，而且係數相同？",
+    "Is the second equation the first one reversed, with the same coefficients?": "第二個方程式是不是第一個的逆反應，而且系數相同？",
 
     // What the size of K tells you > try it > li
     "Yes, so <i>K</i>′ = 1 / 800.": "是，所以 <i>K</i>′ = 1 / 800。",
@@ -416,13 +416,13 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "A large K one way means a small K the other way.": "一個方向的 K 大，另一個方向的 K 就小。",
 
     // What the size of K tells you > p
-    "If you multiply all the coefficients by 2, every power doubles and K is squared. If you halve them, K becomes √K. The guide names only the reverse relationship, but scaling follows from the same rule: the coefficients are the powers.": "如果把所有係數乘以 2，每個指數都加倍，K 就變成平方。如果把係數減半，K 就變成 √K。課程指引只提到逆反應的關係，但放大或縮小遵循同一條規則：係數就是指數。",
+    "If you multiply all the coefficients by 2, every power doubles and K is squared. If you halve them, K becomes √K. The guide names only the reverse relationship, but scaling follows from the same rule: the coefficients are the powers.": "如果把所有系數乘以 2，每個指數都加倍，K 就變成平方。如果把系數減半，K 就變成 √K。課程指引只提到逆反應的關係，但放大或縮小遵循同一條規則：系數就是指數。",
 
     // What the size of K tells you > try it > p
     "At a certain temperature, <i>K</i> = 20 for <span class=\"chem\">SO2(g) + ½O2(g) &lt;=&gt; SO3(g)</span>. Calculate <i>K</i> for <span class=\"chem\">2SO2(g) + O2(g) &lt;=&gt; 2SO3(g)</span>.": "在某溫度下，<span class=\"chem\">SO2(g) + ½O2(g) &lt;=&gt; SO3(g)</span> 的 <i>K</i> = 20。計算 <span class=\"chem\">2SO2(g) + O2(g) &lt;=&gt; 2SO3(g)</span> 的 <i>K</i>。",
 
     // What the size of K tells you > try it > li
-    "The second equation is the first with every coefficient doubled. What happens to each power?": "第二個方程式是把第一個的每個係數加倍。每個指數會有甚麼變化？",
+    "The second equation is the first with every coefficient doubled. What happens to each power?": "第二個方程式是把第一個的每個系數加倍。每個指數會有甚麼變化？",
 
     // What the size of K tells you > try it > li
     "Each power doubles, so the whole expression is squared: 20<sup>2</sup>.": "每個指數加倍，所以整個表達式變成平方：20<sup>2</sup>。",
@@ -437,7 +437,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "At HL you will connect the size of K to the Gibbs energy change: a negative Δ<i>G</i>° means K &gt; 1. See <a href=\"#gibbs\">K and ΔG°</a> below.": "在 HL 中，你會把 K 的大小與吉布斯自由能變聯繫起來：Δ<i>G</i>° 為負，表示 K &gt; 1。見下面的 <a href=\"#gibbs\">K 和 ΔG°</a>。",
 
     // What the size of K tells you > data-title attribute
-    "Size of K and the reverse reaction: quick check": "K 的大小與逆反應：快速檢查",
+    "Size of K and the reverse reaction: quick check": "K 的大小與逆反應：快速小測",
 
     // Le Châtelier’s principle > data-toc attribute
     // Le Châtelier’s principle > h2
@@ -480,16 +480,16 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Adding concentrated hydrochloric acid (more Cl<sup>−</sup>) turns the solution bluer. Adding silver nitrate removes Cl<sup>−</sup> as a white precipitate of silver chloride and turns it pinker.": "加入濃氫氯酸（更多 Cl<sup>−</sup>），溶液會變得更藍。加入硝酸銀會把 Cl<sup>−</sup> 以氯化銀白色沉澱除去，溶液會變得更粉紅。",
 
     // Le Châtelier’s principle > h3
-    "Changing the pressure": "改變壓力",
+    "Changing the pressure": "改變壓強",
 
     // Le Châtelier’s principle > p
-    "For a reaction of gases, pressure depends on the number of gas molecules. Increasing the pressure (usually by squeezing the mixture into a smaller volume) shifts the position towards the side with fewer gas molecules, because that lowers the pressure again. Decreasing the pressure shifts it towards more gas molecules.": "對於氣體反應，壓力取決於氣體分子的數目。增加壓力（通常是把混合物壓進較小的體積），平衡位置會移向氣體分子較少的一邊，因為這樣會再次降低壓力。減少壓力則移向氣體分子較多的一邊。",
+    "For a reaction of gases, pressure depends on the number of gas molecules. Increasing the pressure (usually by squeezing the mixture into a smaller volume) shifts the position towards the side with fewer gas molecules, because that lowers the pressure again. Decreasing the pressure shifts it towards more gas molecules.": "對於氣體反應，壓強取決於氣體分子的數目。增加壓強（通常是把混合物壓進較小的體積），平衡位置會移向氣體分子較少的一邊，因為這樣會再次降低壓強。減少壓強則移向氣體分子較多的一邊。",
 
     // Le Châtelier’s principle > li
     "<span class=\"chem\">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span>: 4 mol of gas → 2 mol. Higher pressure shifts it right, giving more ammonia.": "<span class=\"chem\">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span>：4 mol 氣體 → 2 mol。加壓使平衡向右移，生成更多氨。",
 
     // Le Châtelier’s principle > li
-    "<span class=\"chem\">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>: 2 mol → 2 mol. Pressure has no effect on the position.": "<span class=\"chem\">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>：2 mol → 2 mol。壓力對平衡位置沒有影響。",
+    "<span class=\"chem\">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>: 2 mol → 2 mol. Pressure has no effect on the position.": "<span class=\"chem\">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>：2 mol → 2 mol。壓強對平衡位置沒有影響。",
 
     // Le Châtelier’s principle > p
     "K does not change. Squeezing the mixture raises every concentration at once; the shift then brings the ratio back to the same K.": "K 不變。壓縮混合物會使所有濃度同時上升；之後的移動會使比值回到同一個 K。",
@@ -560,7 +560,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
 
     // Le Châtelier’s principle > table > th
     // widget string (assets/js/widgets-r2-3.js)
-    "Increase pressure": "增加壓力",
+    "Increase pressure": "增加壓強",
 
     // Le Châtelier’s principle > table > td
     "shifts towards fewer gas molecules (no shift if equal)": "移向氣體分子較少的一邊（兩邊相等則不移動）",
@@ -586,7 +586,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Le Châtelier explorer": "勒沙特列探究器",
 
     // Le Châtelier’s principle > widget > figcaption
-    "Pick a system and make changes one at a time. Each change is numbered on the graph. Watch for a sudden jump (a concentration or pressure change) or a smooth drift (a temperature change), and check the readout to see whether K changed. The numbers come from a simple model and show the direction and rough size of each change, not data to learn.": "選擇一個系統，每次作一項改變。每項改變都會在圖上標上編號。留意突然的躍升（濃度或壓力改變）或平緩的漂移（溫度改變），並看讀數，確認 K 有沒有改變。數字來自簡單的模型，顯示每項改變的方向和大概幅度，不是要記的數據。",
+    "Pick a system and make changes one at a time. Each change is numbered on the graph. Watch for a sudden jump (a concentration or pressure change) or a smooth drift (a temperature change), and check the readout to see whether K changed. The numbers come from a simple model and show the direction and rough size of each change, not data to learn.": "選擇一個系統，每次作一項改變。每項改變都會在圖上標上編號。留意突然的躍升（濃度或壓強改變）或平緩的漂移（溫度改變），並看讀數，確認 K 有沒有改變。數字來自簡單的模型，顯示每項改變的方向和大概幅度，不是要記的數據。",
 
     // Le Châtelier’s principle > aria-label attribute
     "Adding a reactant: bars for reactant and product at equilibrium, just after the reactant is added when the reactant bar is taller, and at the new equilibrium where the reactant is partly used and the product is higher. K is unchanged.": "加入反應物：直條顯示平衡時的反應物和生成物，剛加入反應物後反應物直條較高，以及新平衡時反應物部分被用掉而生成物較高。K 不變。",
@@ -611,10 +611,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "K unchanged": "K 不變",
 
     // Le Châtelier’s principle > aria-label attribute
-    "Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃: four moles of gas on the left against two on the right, so the position shifts right; with equal numbers of moles there is no shift; K is unchanged.": "增加 N₂ + 3H₂ ⇌ 2NH₃ 的壓力：左邊有四摩爾氣體，右邊有兩摩爾，所以平衡位置向右移；兩邊摩爾數相等則不移動；K 不變。",
+    "Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃: four moles of gas on the left against two on the right, so the position shifts right; with equal numbers of moles there is no shift; K is unchanged.": "增加 N₂ + 3H₂ ⇌ 2NH₃ 的壓強：左邊有四摩爾氣體，右邊有兩摩爾，所以平衡位置向右移；兩邊摩爾數相等則不移動；K 不變。",
 
     // Le Châtelier’s principle > figure label
-    "Raise the pressure": "增加壓力",
+    "Raise the pressure": "增加壓強",
 
     // Le Châtelier’s principle > figure label
     "N₂ + 3H₂ ⇌ 2NH₃": "N₂ + 3H₂ ⇌ 2NH₃",
@@ -683,7 +683,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "One line jumps suddenly, then the others adjust: that substance was added or removed.": "一條線突然躍升，然後其他線調整：該物質被加入或移走。",
 
     // Le Châtelier’s principle > li
-    "All gas concentrations jump by the same factor at once: the volume (pressure) was changed.": "所有氣體的濃度同時以相同倍數躍升：體積（壓力）被改變。",
+    "All gas concentrations jump by the same factor at once: the volume (pressure) was changed.": "所有氣體的濃度同時以相同倍數躍升：體積（壓強）被改變。",
 
     // Le Châtelier’s principle > li
     "No jump, but the lines drift smoothly to new levels: the temperature was changed, and K has a new value.": "沒有躍升，但各線平緩地漂移至新的水平：溫度被改變，K 有了新的值。",
@@ -791,16 +791,16 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Exothermic reaction such as the Haber process: a low temperature favours yield, a high temperature favours rate. Plants use a compromise temperature and add a catalyst, which raises the rate curve without changing the yield curve. Schematic.": "放熱反應，例如哈伯法：低溫有利於產率，高溫有利於速率。工廠採用折衷的溫度並加入催化劑，催化劑提高速率曲線，但不改變產率曲線。示意圖。",
 
     // Le Châtelier’s principle > common mistake > p
-    "Saying “a catalyst increases the yield” or “increasing pressure increases K” loses marks. A catalyst changes only how fast equilibrium is reached. Only temperature changes K. And for temperature, check both parts: the direction of the shift and the direction of K’s change go together.": "寫「催化劑增加產率」或「增加壓力會增加 K」會失分。催化劑只改變達到平衡的快慢。只有溫度會改變 K。而對溫度，要同時檢查兩部分：平衡移動的方向和 K 改變的方向是配合的。",
+    "Saying “a catalyst increases the yield” or “increasing pressure increases K” loses marks. A catalyst changes only how fast equilibrium is reached. Only temperature changes K. And for temperature, check both parts: the direction of the shift and the direction of K’s change go together.": "寫「催化劑增加產率」或「增加壓強會增加 K」會失分。催化劑只改變達到平衡的快慢。只有溫度會改變 K。而對溫度，要同時檢查兩部分：平衡移動的方向和 K 改變的方向是配合的。",
 
     // Le Châtelier’s principle > exam tip (shown in English + translation) > p
     "Le Châtelier answers usually score one mark for the direction of shift and one for the reason. Give a specific reason: “fewer moles of gas on the right (2 compared with 4)” or “the forward reaction is exothermic”. “It shifts to oppose the change” on its own does not earn the reason mark.": "勒沙特列的題目通常一分給移動的方向，一分給原因。要給出具體的原因：「右邊的氣體摩爾數較少（2 對 4）」或「正反應放熱」。單寫「它向抵消改變的方向移動」得不到原因的分數。",
 
     // Le Châtelier’s principle > not needed for IB > p
-    "Adding an unreactive gas to a container at constant volume, and explanations using partial pressures, are not in the guide. Stick to changes of concentration, pressure (by changing volume), temperature and catalysts.": "在體積不變的容器中加入不反應的氣體，以及用分壓作解釋，都不在課程指引內。只需要處理濃度、壓力（透過改變體積）、溫度和催化劑的改變。",
+    "Adding an unreactive gas to a container at constant volume, and explanations using partial pressures, are not in the guide. Stick to changes of concentration, pressure (by changing volume), temperature and catalysts.": "在體積不變的容器中加入不反應的氣體，以及用分壓作解釋，都不在課程指引內。只需要處理濃度、壓強（透過改變體積）、溫度和催化劑的改變。",
 
     // Le Châtelier’s principle > data-title attribute
-    "Le Châtelier’s principle: quick check": "勒沙特列原理：快速檢查",
+    "Le Châtelier’s principle: quick check": "勒沙特列原理：快速小測",
 
     // The reaction quotient, Q > Additional HL > data-toc attribute
     "Reaction quotient Q": "反應商 Q",
@@ -934,7 +934,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Do not reverse the comparison. Q &lt; K means the mixture is short of products, so it moves forward. A quick check: the reaction always moves so that Q gets closer to K.": "不要把比較顛倒。Q &lt; K 表示混合物的生成物不足，所以向正方向進行。快速檢查：反應總是向使 Q 趨近 K 的方向進行。",
 
     // The reaction quotient, Q > Additional HL > data-title attribute
-    "Reaction quotient: quick check": "反應商：快速檢查",
+    "Reaction quotient: quick check": "反應商：快速小測",
 
     // Equilibrium calculations > Additional HL > data-toc attribute
     // Equilibrium calculations > Additional HL > h2
@@ -956,7 +956,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Fill in the initial amounts (or concentrations).": "填入初始量（或濃度）。",
 
     // Equilibrium calculations > Additional HL > li
-    "Use the coefficients as a mole ratio to write every change in terms of one value: known from the data, or <i>x</i>.": "用係數作摩爾比，把每個變化量都用一個值表示：由數據得知的值，或 <i>x</i>。",
+    "Use the coefficients as a mole ratio to write every change in terms of one value: known from the data, or <i>x</i>.": "用系數作摩爾比，把每個變化量都用一個值表示：由數據得知的值，或 <i>x</i>。",
 
     // Equilibrium calculations > Additional HL > li
     "Equilibrium = initial + change, for every species.": "每種物質：平衡量 = 初始量 + 變化量。",
@@ -1046,7 +1046,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Round once, at the end, to 3 significant figures.": "只在最後取整一次，取 3 位有效數字。",
 
     // Equilibrium calculations > common mistake > Additional HL > p
-    "Two common slips: forgetting to use the mole ratio in the Change row (2<i>x</i>, not <i>x</i>, for a coefficient of 2), and putting amounts in mol straight into K. Divide by the volume unless the total moles of gas are the same on both sides, and even then it is safer to divide.": "兩個常見的失誤：變化量一行忘了用摩爾比（係數是 2 時要用 2<i>x</i>，不是 <i>x</i>），以及把以 mol 為單位的量直接代入 K。除非兩邊氣體的總摩爾數相同，否則要除以體積；即使相同，除以體積也較穩妥。",
+    "Two common slips: forgetting to use the mole ratio in the Change row (2<i>x</i>, not <i>x</i>, for a coefficient of 2), and putting amounts in mol straight into K. Divide by the volume unless the total moles of gas are the same on both sides, and even then it is safer to divide.": "兩個常見的失誤：變化量一行忘了用摩爾比（系數是 2 時要用 2<i>x</i>，不是 <i>x</i>），以及把以 mol 為單位的量直接代入 K。除非兩邊氣體的總摩爾數相同，否則要除以體積；即使相同，除以體積也較穩妥。",
 
     // Equilibrium calculations > Additional HL > h3
     "When K is very small": "K 非常小時",
@@ -1124,7 +1124,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Quadratic equations will not be assessed. If an equilibrium problem seems to need the quadratic formula, look for a perfect square or for the small-K approximation.": "不會考一元二次方程式。如果平衡問題似乎需要用二次方程式公式，就找找有沒有完全平方，或使用 K 很小的近似。",
 
     // Equilibrium calculations > Additional HL > data-title attribute
-    "Equilibrium calculations: quick check": "平衡計算：快速檢查",
+    "Equilibrium calculations: quick check": "平衡計算：快速小測",
 
     // The equilibrium constant and Gibbs energy > Additional HL > data-toc attribute
     "K and ΔG°": "K 和 ΔG°",
@@ -1264,7 +1264,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "The equation Δ<i>G</i> = Δ<i>G</i>° + <i>RT</i> ln <i>Q</i>, for mixtures that are not at equilibrium, belongs to Reactivity 1.4, not here. In this topic you only need Δ<i>G</i>° = −<i>RT</i> ln <i>K</i>.": "對於不處於平衡的混合物，方程式 Δ<i>G</i> = Δ<i>G</i>° + <i>RT</i> ln <i>Q</i> 屬於 Reactivity 1.4，不在這裏。在本課題中，你只需要 Δ<i>G</i>° = −<i>RT</i> ln <i>K</i>。",
 
     // The equilibrium constant and Gibbs energy > Additional HL > data-title attribute
-    "K and ΔG°: quick check": "K 和 ΔG°：快速檢查",
+    "K and ΔG°: quick check": "K 和 ΔG°：快速小測",
 
     // Where this topic stops > data-toc attribute
     "What is not in 2.3": "2.3 不包括的內容",
@@ -1518,7 +1518,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Reactants go underneath: {list}.": "反應物在下：{list}。",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Each coefficient in the equation becomes a power. A coefficient of 1 is not written.": "方程式中的每個係數成為指數。係數是 1 時不寫出來。",
+    "Each coefficient in the equation becomes a power. A coefficient of 1 is not written.": "方程式中的每個系數成為指數。系數是 1 時不寫出來。",
 
     // widget string (assets/js/widgets-r2-3.js)
     "Square brackets mean the concentration at equilibrium, in mol dm<sup>−3</sup>.": "方括號代表平衡時的濃度，單位是 mol dm<sup>−3</sup>。",
@@ -1620,7 +1620,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Add {ag} (removes {cl})": "加入 {ag}（除去 {cl}）",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Decrease pressure": "減少壓力",
+    "Decrease pressure": "減少壓強",
 
     // widget string (assets/js/widgets-r2-3.js)
     "Heat": "加熱",
@@ -1641,10 +1641,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "{ag} added: it removes {cl} as a white precipitate of AgCl": "已加入 {ag}：它把 {cl} 以 AgCl 白色沉澱除去",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Pressure doubled by halving the volume": "體積減半，壓力加倍",
+    "Pressure doubled by halving the volume": "體積減半，壓強加倍",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Pressure halved by doubling the volume": "體積加倍，壓力減半",
+    "Pressure halved by doubling the volume": "體積加倍，壓強減半",
 
     // widget string (assets/js/widgets-r2-3.js)
     "Temperature raised to {T} K": "溫度升至 {T} K",
@@ -1665,13 +1665,13 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "Removing a reactant: the system makes more of it by turning products back into reactants, so the position shifts to the left. K does not change.": "移走反應物：系統把生成物變回反應物，生成更多反應物，所以平衡位置向左移。K 不變。",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "There are {n} mol of gas on each side, so neither direction changes the pressure. The position does not move and K does not change. (All concentrations still change because the volume changed.)": "兩邊都有 {n} mol 氣體，所以兩個方向都不會改變壓力。平衡位置不移動，K 不變。（所有濃度仍然改變，因為體積改變了。）",
+    "There are {n} mol of gas on each side, so neither direction changes the pressure. The position does not move and K does not change. (All concentrations still change because the volume changed.)": "兩邊都有 {n} mol 氣體，所以兩個方向都不會改變壓強。平衡位置不移動，K 不變。（所有濃度仍然改變，因為體積改變了。）",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Higher pressure favours the side with fewer gas molecules ({a} mol on the left, {b} mol on the right), because moving that way lowers the pressure. K does not change.": "高壓有利於氣體分子較少的一邊（左邊 {a} mol，右邊 {b} mol），因為向那個方向移動會降低壓力。K 不變。",
+    "Higher pressure favours the side with fewer gas molecules ({a} mol on the left, {b} mol on the right), because moving that way lowers the pressure. K does not change.": "高壓有利於氣體分子較少的一邊（左邊 {a} mol，右邊 {b} mol），因為向那個方向移動會降低壓強。K 不變。",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Lower pressure favours the side with more gas molecules ({a} mol on the left, {b} mol on the right), because moving that way raises the pressure. K does not change.": "低壓有利於氣體分子較多的一邊（左邊 {a} mol，右邊 {b} mol），因為向那個方向移動會提高壓力。K 不變。",
+    "Lower pressure favours the side with more gas molecules ({a} mol on the left, {b} mol on the right), because moving that way raises the pressure. K does not change.": "低壓有利於氣體分子較多的一邊（左邊 {a} mol，右邊 {b} mol），因為向那個方向移動會提高壓強。K 不變。",
 
     // widget string (assets/js/widgets-r2-3.js)
     "Raising the temperature favours the endothermic direction, which absorbs heat. Here that is the backward reaction, so the position shifts left and K decreases.": "升高溫度有利於吸熱方向，因為它吸收熱。這裏吸熱的是逆反應，所以平衡位置向左移，K 減小。",
@@ -1800,7 +1800,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "change in {f} = {a} − {b} = {c} mol": "{f} 的變化 = {a} − {b} = {c} mol",
 
     // widget string (assets/js/widgets-r2-3.js)
-    "Use the coefficients to get every other change from this one. Then divide each equilibrium amount by the volume, {V} dm<sup>3</sup>.": "用係數由這一個變化量求出其他每個變化量。然後把每個平衡量除以體積 {V} dm<sup>3</sup>。",
+    "Use the coefficients to get every other change from this one. Then divide each equilibrium amount by the volume, {V} dm<sup>3</sup>.": "用系數由這一個變化量求出其他每個變化量。然後把每個平衡量除以體積 {V} dm<sup>3</sup>。",
 
     // widget string (assets/js/widgets-r2-3.js)
     "Here the total number of moles is the same on both sides, so the volume cancels: you would get the same K from the amounts in mol. Do not rely on this for other reactions.": "這裏兩邊的總摩爾數相同，所以體積會約去：用 mol 為單位的量也會得出相同的 K。其他反應不要依賴這一點。",

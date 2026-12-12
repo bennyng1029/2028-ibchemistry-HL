@@ -46,7 +46,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: It is a closed system: no matter enters or leaves.
         "它是封閉系統：物質不能進出。",
         // EN: Macroscopic properties such as colour and pressure are constant.
-        "顏色和壓力等宏觀性質保持不變。",
+        "顏色和壓強等宏觀性質保持不變。",
         // EN: The amount of product is equal to the amount of reactant.
         "生成物的量等於反應物的量。",
         // EN: Reactant particles are still turning into product particles.
@@ -58,10 +58,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: There are three correct statements.
         "有三項陳述是正確的。",
         // EN: Think about what you can measure (colour, pressure) and what is happening to the particles.
-        "想想你可以量度甚麼（顏色、壓力），以及粒子正在發生甚麼事。",
+        "想想你可以量度甚麼（顏色、壓強），以及粒子正在發生甚麼事。",
       ],
       // EN: <p>Correct: closed system; constant macroscopic properties (colour, pressure, concentration); both reactions continue at equal rates. The amounts of reactants and products are constant but not equal, and collisions never stop.</p>
-      solution: "<p>正確的是：封閉系統；宏觀性質（顏色、壓力、濃度）保持不變；兩個反應以相同速率繼續進行。反應物和生成物的量保持不變但並不相等，而碰撞從不停止。</p>",
+      solution: "<p>正確的是：封閉系統；宏觀性質（顏色、壓強、濃度）保持不變；兩個反應以相同速率繼續進行。反應物和生成物的量保持不變但並不相等，而碰撞從不停止。</p>",
       misconception: {
         // EN (option C): The amounts are constant, but almost never equal. Their ratio depends on the value of K.
         "2": "這些量保持不變，但幾乎從不相等。它們的比值取決於 K 的值。",
@@ -73,7 +73,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     // ── r2-3-q003 · mcq · foundation · SL · Reactivity 2.3.1 · 1 mark
     "r2-3-q003": {
       // EN: <p>Some water is sealed in a flask and kept at 30 °C. After a while the pressure of water vapour in the flask stops changing. Which statement explains this?</p>
-      stem: "<p>把一些水密封在燒瓶中，保持在 30 °C。過了一段時間，燒瓶中水蒸氣的壓力不再改變。以下哪項陳述可以解釋這現象？</p>",
+      stem: "<p>把一些水密封在燒瓶中，保持在 30 °C。過了一段時間，燒瓶中水蒸氣的壓強不再改變。以下哪項陳述可以解釋這現象？</p>",
       options: [
         // EN: Evaporation has stopped because the air in the flask is saturated.
         "蒸發已停止，因為燒瓶中的空氣已飽和。",
@@ -91,14 +91,14 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "在液體表面正在發生哪兩個過程？",
       ],
       // EN: <p>In the sealed flask, <span class="chem">H2O(l) <=> H2O(g)</span> reaches dynamic equilibrium. Molecules still evaporate and condense, but at equal rates, so the amount of vapour, and so its pressure, stays constant.</p>
-      solution: "<p>在密封的燒瓶中，<span class=\"chem\">H2O(l) <=> H2O(g)</span> 達到動態平衡。分子仍在蒸發和凝結，但速率相等，所以蒸氣的量以至它的壓力保持不變。</p>",
+      solution: "<p>在密封的燒瓶中，<span class=\"chem\">H2O(l) <=> H2O(g)</span> 達到動態平衡。分子仍在蒸發和凝結，但速率相等，所以蒸氣的量以至它的壓強保持不變。</p>",
       misconception: {
         // EN (option A): Molecules at the surface keep escaping. Evaporation never stops while there is liquid present.
         "0": "表面的分子不斷逸出。只要仍有液體，蒸發就不會停止。",
         // EN (option B): Liquid is still present: the vapour pressure is constant because a balance has been reached, not because the liquid has gone.
         "1": "液體仍然存在：蒸氣壓不變是因為達到了平衡，而不是因為液體沒有了。",
         // EN (option D): If condensation were faster, the amount of vapour would fall and the pressure would keep dropping.
-        "3": "如果凝結較快，蒸氣的量會減少，壓力會不斷下降。",
+        "3": "如果凝結較快，蒸氣的量會減少，壓強會不斷下降。",
       },
     },
 
@@ -115,7 +115,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       // EN: <p>M1: evaporation and condensation happen at equal rates.</p><p>M2: the amount of bromine vapour, and so the colour, stays constant even though both processes continue.</p><p data-i18n="both">Exam tip: write “rates are equal”, never “concentrations are equal”.</p>
       solution: "<p>M1：蒸發和凝結以相同速率進行。</p><p>M2：溴蒸氣的量以至顏色保持不變，即使兩個過程仍在繼續。</p><p data-i18n=\"both\">考試提示：要寫「速率相等」，絕不要寫「濃度相等」。</p>",
       // EN: <p>The system has reached dynamic equilibrium, <span class="chem">Br2(l) <=> Br2(g)</span>. The rate of evaporation equals the rate of condensation. The concentration of bromine vapour (the colour, the pressure) stays constant, although molecules are still moving between liquid and vapour.</p>
-      answer: "<p>系統已達到動態平衡，<span class=\"chem\">Br2(l) <=> Br2(g)</span>。蒸發的速率等於凝結的速率。溴蒸氣的濃度（顏色、壓力）保持不變，雖然分子仍在液體和蒸氣之間移動。</p>",
+      answer: "<p>系統已達到動態平衡，<span class=\"chem\">Br2(l) <=> Br2(g)</span>。蒸發的速率等於凝結的速率。溴蒸氣的濃度（顏色、壓強）保持不變，雖然分子仍在液體和蒸氣之間移動。</p>",
       markscheme: [
         // EN: Rate of evaporation = rate of condensation (rates of the forward and backward processes are equal).
         "蒸發速率 = 凝結速率（正向和逆向過程的速率相等）。",
@@ -220,15 +220,15 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Products over reactants.
         "生成物在上，反應物在下。",
         // EN: Each coefficient in the equation becomes a power.
-        "方程式中的每個係數成為指數。",
+        "方程式中的每個系數成為指數。",
       ],
       // EN: <div class="worked__math"><i>K</i> = <span class="frac"><span>[NH<sub>3</sub>]<sup>2</sup></span><span>[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span></span></div><p>Products on top, reactants underneath, terms multiplied, and each coefficient becomes the power of its concentration.</p>
-      solution: "<div class=\"worked__math\"><i>K</i> = <span class=\"frac\"><span>[NH<sub>3</sub>]<sup>2</sup></span><span>[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span></span></div><p>生成物在上，反應物在下，各項相乘，每個係數成為其濃度的指數。</p>",
+      solution: "<div class=\"worked__math\"><i>K</i> = <span class=\"frac\"><span>[NH<sub>3</sub>]<sup>2</sup></span><span>[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span></span></div><p>生成物在上，反應物在下，各項相乘，每個系數成為其濃度的指數。</p>",
       misconception: {
         // EN (option A): This is upside down. Products go on top and reactants underneath.
         "0": "這是上下顛倒了。生成物在上，反應物在下。",
         // EN (option B): The coefficients become <em>powers</em>, not multipliers.
-        "1": "係數成為<em>指數</em>，不是乘數。",
+        "1": "系數成為<em>指數</em>，不是乘數。",
         // EN (option D): The concentration terms are multiplied together, not added.
         "3": "濃度項是相乘，不是相加。",
       },
@@ -258,11 +258,11 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       solution: "<div class=\"worked__math\"><i>K</i> = <span class=\"frac\"><span>[SO<sub>3</sub>]<sup>2</sup></span><span>[SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]</span></span></div>",
       misconception: {
         // EN (option A): The coefficients are missing. The 2s in the equation must appear as powers.
-        "0": "缺少了係數。方程式中的 2 必須以指數出現。",
+        "0": "缺少了系數。方程式中的 2 必須以指數出現。",
         // EN (option C): This is the expression for the reverse reaction. For the equation as written, SO<sub>3</sub> is the product and goes on top.
         "2": "這是逆反應的表達式。按方程式的原樣，SO<sub>3</sub> 是生成物，要放在上面。",
         // EN (option D): A coefficient is not written inside the bracket. It becomes a power outside it.
-        "3": "係數不寫在括號內，而是成為括號外的指數。",
+        "3": "系數不寫在括號內，而是成為括號外的指數。",
       },
     },
 
@@ -287,14 +287,14 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "氣相平衡中的每種氣態物質都要寫進 K。",
       ],
       // EN: <div class="worked__math"><i>K</i> = <span class="frac"><span>[NO]<sup>4</sup>[H<sub>2</sub>O]<sup>6</sup></span><span>[NH<sub>3</sub>]<sup>4</sup>[O<sub>2</sub>]<sup>5</sup></span></span></div><p>All four species are gases, so this is a homogeneous equilibrium and every one of them appears, each raised to the power of its coefficient.</p>
-      solution: "<div class=\"worked__math\"><i>K</i> = <span class=\"frac\"><span>[NO]<sup>4</sup>[H<sub>2</sub>O]<sup>6</sup></span><span>[NH<sub>3</sub>]<sup>4</sup>[O<sub>2</sub>]<sup>5</sup></span></span></div><p>四種物質都是氣體，所以這是同相平衡，每一種都要寫出，各取其係數為指數。</p>",
+      solution: "<div class=\"worked__math\"><i>K</i> = <span class=\"frac\"><span>[NO]<sup>4</sup>[H<sub>2</sub>O]<sup>6</sup></span><span>[NH<sub>3</sub>]<sup>4</sup>[O<sub>2</sub>]<sup>5</sup></span></span></div><p>四種物質都是氣體，所以這是同相平衡，每一種都要寫出，各取其系數為指數。</p>",
       misconception: {
         // EN (option A): Water is a gas here, at the same temperature as everything else, so it is part of this homogeneous mixture and must appear in K.
         "0": "這裏的水是氣體，與其他物質的溫度相同，所以它是這個同相混合物的一部分，必須寫進 K。",
         // EN (option C): The coefficients have been left out. They must become powers.
-        "2": "漏掉了係數。它們必須成為指數。",
+        "2": "漏掉了系數。它們必須成為指數。",
         // EN (option D): Concentrations are multiplied and coefficients are powers. Nothing is added in a K expression.
-        "3": "濃度相乘，係數是指數。K 表達式中沒有任何相加。",
+        "3": "濃度相乘，系數是指數。K 表達式中沒有任何相加。",
       },
     },
 
@@ -316,17 +316,17 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Species on top are products, species underneath are reactants.
         "在上面的物質是生成物，在下面的物質是反應物。",
         // EN: Each power is a coefficient.
-        "每個指數就是一個係數。",
+        "每個指數就是一個系數。",
       ],
       // EN: <p>NO<sub>2</sub> is on top, so it is the product, with coefficient 2. NO (power 2) and O<sub>2</sub> (power 1) are underneath, so they are the reactants: <span class="chem">2NO(g) + O2(g) <=> 2NO2(g)</span>. The equation is balanced, as it must be.</p>
-      solution: "<p>NO<sub>2</sub> 在上面，所以它是生成物，係數是 2。NO（指數 2）和 O<sub>2</sub>（指數 1）在下面，所以它們是反應物：<span class=\"chem\">2NO(g) + O2(g) <=> 2NO2(g)</span>。這條方程式是配平的，也必須如此。</p>",
+      solution: "<p>NO<sub>2</sub> 在上面，所以它是生成物，系數是 2。NO（指數 2）和 O<sub>2</sub>（指數 1）在下面，所以它們是反應物：<span class=\"chem\">2NO(g) + O2(g) <=> 2NO2(g)</span>。這條方程式是配平的，也必須如此。</p>",
       misconception: {
         // EN (option A): This is the reverse reaction. Its K would have NO<sub>2</sub> on the bottom.
         "0": "這是逆反應。它的 K 會把 NO<sub>2</sub> 放在下面。",
         // EN (option B): The powers tell you the coefficients: NO and NO<sub>2</sub> both have a power of 2. This equation is not balanced either.
-        "1": "指數告訴你係數：NO 和 NO<sub>2</sub> 的指數都是 2。這條方程式也沒有配平。",
+        "1": "指數告訴你系數：NO 和 NO<sub>2</sub> 的指數都是 2。這條方程式也沒有配平。",
         // EN (option D): NO<sub>2</sub> has a power of 2 in the expression, so its coefficient is 2. This equation is not balanced.
-        "3": "NO<sub>2</sub> 在表達式中的指數是 2，所以它的係數是 2。這條方程式沒有配平。",
+        "3": "NO<sub>2</sub> 在表達式中的指數是 2，所以它的系數是 2。這條方程式沒有配平。",
       },
     },
 
@@ -336,7 +336,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       stem: "<p>把乙酸和乙醇混合，它們反應生成乙酸乙酯和水。四種物質都在同一個液相中。</p><div class=\"worked__math\"><span class=\"chem\">CH3COOH(l) + C2H5OH(l) <=> CH3COOC2H5(l) + H2O(l)</span></div><p>推斷平衡常數表達式。[1]</p>",
       hints: [
         // EN: All coefficients are 1, so there are no powers to write.
-        "所有係數都是 1，所以不用寫指數。",
+        "所有系數都是 1，所以不用寫指數。",
         // EN: Water is a product here, made in the reaction. It is not the solvent.
         "這裏水是生成物，由反應生成。它不是溶劑。",
       ],
@@ -360,7 +360,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Its value changes if the initial concentrations of the reactants are changed.
         "如果改變反應物的初始濃度，它的值會改變。",
         // EN: The coefficients in the balanced equation appear as powers.
-        "配平方程式中的係數以指數形式出現。",
+        "配平方程式中的系數以指數形式出現。",
         // EN: Its value depends on the temperature.
         "它的值取決於溫度。",
         // EN: Its value increases when a catalyst is added.
@@ -373,7 +373,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "K 由方程式和平衡濃度構成。",
       ],
       // EN: <p>K uses equilibrium concentrations, with coefficients as powers, and depends only on temperature. Starting concentrations and catalysts do not change it.</p>
-      solution: "<p>K 用平衡濃度，以係數作指數，並且只取決於溫度。起始濃度和催化劑都不會改變它。</p>",
+      solution: "<p>K 用平衡濃度，以系數作指數，並且只取決於溫度。起始濃度和催化劑都不會改變它。</p>",
       misconception: {
         // EN (option B): Different starting mixtures reach different equilibrium concentrations, but they always give the same value of K at that temperature.
         "1": "不同的起始混合物會達到不同的平衡濃度，但在該溫度下，它們總是得出相同的 K 值。",
@@ -432,12 +432,12 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       stem: "<p>在 500 K 時，<span class=\"chem\">2NOBr(g) <=> 2NO(g) + Br2(g)</span> 的平衡常數是 4.0 × 10<sup>−3</sup>。計算在 500 K 時 <span class=\"chem\">2NO(g) + Br2(g) <=> 2NOBr(g)</span> 的平衡常數。</p>",
       hints: [
         // EN: Is the second equation the reverse of the first, with the same coefficients?
-        "第二條方程式是不是第一條的逆反應，而且係數相同？",
+        "第二條方程式是不是第一條的逆反應，而且系數相同？",
         // EN: <i>K</i>′ = 1 / <i>K</i>.
         "<i>K</i>′ = 1 / <i>K</i>。",
       ],
       // EN: <div class="worked__math"><i>K</i>′ = <span class="frac"><span>1</span><span>4.0 × 10<sup>−3</sup></span></span> = <strong>250</strong></div><p>The coefficients are the same, so only the inversion applies. A small K for one direction means a large K for the other.</p>
-      solution: "<div class=\"worked__math\"><i>K</i>′ = <span class=\"frac\"><span>1</span><span>4.0 × 10<sup>−3</sup></span></span> = <strong>250</strong></div><p>係數相同，所以只需要倒轉。一個方向的 K 小，另一個方向的 K 就大。</p>",
+      solution: "<div class=\"worked__math\"><i>K</i>′ = <span class=\"frac\"><span>1</span><span>4.0 × 10<sup>−3</sup></span></span> = <strong>250</strong></div><p>系數相同，所以只需要倒轉。一個方向的 K 小，另一個方向的 K 就大。</p>",
     },
 
     // ── r2-3-q017 · mcq · exam · SL · Reactivity 2.3.3 · 1 mark
@@ -480,7 +480,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Two changes have been made to the equation: it has been reversed and halved.
         "方程式作了兩項改變：反轉和減半。",
         // EN: Reversing gives 1/<i>K</i>. Halving the coefficients halves every power, which is a square root.
-        "反轉得出 1/<i>K</i>。係數減半，每個指數也減半，即開平方。",
+        "反轉得出 1/<i>K</i>。系數減半，每個指數也減半，即開平方。",
       ],
       // EN: <p>Write the new expression and compare it with the original:</p><div class="worked__math"><i>K</i>′ = <span class="frac"><span>[N<sub>2</sub>]<sup>1/2</sup>[H<sub>2</sub>]<sup>3/2</sup></span><span>[NH<sub>3</sub>]</span></span> = <span class="frac"><span>1</span><span><i>K</i><sup>1/2</sup></span></span></div><div class="worked__math"><i>K</i>′ = <span class="frac"><span>1</span><span>√0.50</span></span> = <strong>1.4</strong></div><p>The guide asks you to handle reversed equations. Scaling an equation is the same idea applied to the powers, and is a good check that you understand where the powers come from.</p>
       solution: "<p>寫出新的表達式，並與原來的比較：</p><div class=\"worked__math\"><i>K</i>′ = <span class=\"frac\"><span>[N<sub>2</sub>]<sup>1/2</sup>[H<sub>2</sub>]<sup>3/2</sup></span><span>[NH<sub>3</sub>]</span></span> = <span class=\"frac\"><span>1</span><span><i>K</i><sup>1/2</sup></span></span></div><div class=\"worked__math\"><i>K</i>′ = <span class=\"frac\"><span>1</span><span>√0.50</span></span> = <strong>1.4</strong></div><p>課程指引要求你處理反轉的方程式。放大或縮小方程式是同一個概念應用在指數上，也可以檢驗你是否明白指數從何而來。</p>",
@@ -524,7 +524,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Adding more of one of the reactants
         "加入更多其中一種反應物",
         // EN: Increasing the pressure by reducing the volume
-        "縮小體積以增加壓力",
+        "縮小體積以增加壓強",
         // EN: Changing the temperature
         "改變溫度",
         // EN: Adding a catalyst
@@ -535,12 +535,12 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "K 只在固定的……下才是常數？",
       ],
       // EN: <p>K depends only on temperature. Changes in concentration or pressure move the position of equilibrium until the mixture fits the same K again. A catalyst changes neither.</p>
-      solution: "<p>K 只取決於溫度。濃度或壓力的改變會使平衡位置移動，直至混合物再次符合同一個 K。催化劑兩者都不改變。</p>",
+      solution: "<p>K 只取決於溫度。濃度或壓強的改變會使平衡位置移動，直至混合物再次符合同一個 K。催化劑兩者都不改變。</p>",
       misconception: {
         // EN (option A): Adding a reactant shifts the position of equilibrium, but the new mixture has the same value of K.
         "0": "加入反應物會使平衡位置移動，但新混合物的 K 值相同。",
         // EN (option B): Pressure can change the equilibrium composition, but not K.
-        "1": "壓力可以改變平衡的組成，但不會改變 K。",
+        "1": "壓強可以改變平衡的組成，但不會改變 K。",
         // EN (option D): A catalyst changes neither the position of equilibrium nor K. It only makes equilibrium arrive sooner.
         "3": "催化劑既不改變平衡位置，也不改變 K。它只使平衡較早到達。",
       },
@@ -581,7 +581,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     // ── r2-3-q021 · mcq · foundation · SL · Reactivity 2.3.4 · 1 mark
     "r2-3-q021": {
       // EN: <p><span class="chem">N2(g) + 3H2(g) <=> 2NH3(g)</span></p><p>What happens to the position of equilibrium when the pressure is increased at constant temperature?</p>
-      stem: "<p><span class=\"chem\">N2(g) + 3H2(g) <=> 2NH3(g)</span></p><p>在溫度不變下增加壓力，平衡位置會有甚麼變化？</p>",
+      stem: "<p><span class=\"chem\">N2(g) + 3H2(g) <=> 2NH3(g)</span></p><p>在溫度不變下增加壓強，平衡位置會有甚麼變化？</p>",
       options: [
         // EN: It shifts to the left, because the forward reaction is exothermic.
         "向左移，因為正反應是放熱的。",
@@ -596,17 +596,17 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Count the moles of gas on each side.
         "數一數兩邊的氣體摩爾數。",
         // EN: The system responds by reducing the pressure. Which direction makes fewer gas molecules?
-        "系統的反應是降低壓力。哪個方向會使氣體分子變少？",
+        "系統的反應是降低壓強。哪個方向會使氣體分子變少？",
       ],
       // EN: <p>4 mol of gas on the left, 2 mol on the right. Increasing the pressure favours the side with fewer gas molecules, so the position shifts to the right and more ammonia forms. K does not change.</p>
-      solution: "<p>左邊有 4 mol 氣體，右邊有 2 mol。增加壓力有利於氣體分子較少的一邊，所以平衡位置向右移，生成更多氨。K 不變。</p>",
+      solution: "<p>左邊有 4 mol 氣體，右邊有 2 mol。增加壓強有利於氣體分子較少的一邊，所以平衡位置向右移，生成更多氨。K 不變。</p>",
       misconception: {
         // EN (option A): The sign of ΔH tells you about a temperature change, not a pressure change.
-        "0": "ΔH 的正負說明的是溫度的改變，不是壓力的改變。",
+        "0": "ΔH 的正負說明的是溫度的改變，不是壓強的改變。",
         // EN (option B): Only temperature changes <em>K</em>. Pressure can still change the position of equilibrium when the numbers of gas molecules differ.
-        "1": "只有溫度會改變 <em>K</em>。當兩邊的氣體分子數目不同時，壓力仍然可以改變平衡位置。",
+        "1": "只有溫度會改變 <em>K</em>。當兩邊的氣體分子數目不同時，壓強仍然可以改變平衡位置。",
         // EN (option C): Higher pressure favours the side with <em>fewer</em> gas molecules, because moving that way reduces the pressure.
-        "2": "高壓有利於氣體分子<em>較少</em>的一邊，因為向那個方向移動會降低壓力。",
+        "2": "高壓有利於氣體分子<em>較少</em>的一邊，因為向那個方向移動會降低壓強。",
       },
     },
 
@@ -661,10 +661,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "體積改變會改變 K 嗎？",
       ],
       // EN: <p>2 mol of gas on the left, 2 mol on the right. Changing the pressure cannot be opposed by shifting either way, so the position does not change. Every concentration doubles, but their ratio, K, stays the same.</p>
-      solution: "<p>左邊有 2 mol 氣體，右邊也有 2 mol。壓力的改變不能靠向任何一邊移動來對抗，所以平衡位置不變。每個濃度都加倍，但它們的比值 K 保持不變。</p>",
+      solution: "<p>左邊有 2 mol 氣體，右邊也有 2 mol。壓強的改變不能靠向任何一邊移動來對抗，所以平衡位置不變。每個濃度都加倍，但它們的比值 K 保持不變。</p>",
       misconception: {
         // EN (option A): There are 2 mol of gas on each side, so neither direction lowers the pressure. There is nothing for the system to oppose.
-        "0": "兩邊都有 2 mol 氣體，所以任何一個方向都不會降低壓力。系統沒有東西可以對抗。",
+        "0": "兩邊都有 2 mol 氣體，所以任何一個方向都不會降低壓強。系統沒有東西可以對抗。",
         // EN (option B): Only a change of temperature changes K. Halving the volume does not.
         "1": "只有溫度改變才會改變 K。體積減半不會。",
         // EN (option D): The negative ΔH matters only for a temperature change. Here the temperature is constant.
@@ -739,7 +739,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     // ── r2-3-q026 · short · exam · SL · Reactivity 2.3.4 · 2 marks
     "r2-3-q026": {
       // EN: <p>Methanol is made from carbon monoxide and hydrogen:</p><div class="worked__math"><span class="chem">CO(g) + 2H2(g) <=> CH3OH(g)</span></div><p>Predict and explain the effect of increasing the pressure on the equilibrium yield of methanol. [2]</p>
-      stem: "<p>甲醇由一氧化碳和氫氣製成：</p><div class=\"worked__math\"><span class=\"chem\">CO(g) + 2H2(g) <=> CH3OH(g)</span></div><p>預測並解釋增加壓力對甲醇平衡產率的影響。[2]</p>",
+      stem: "<p>甲醇由一氧化碳和氫氣製成：</p><div class=\"worked__math\"><span class=\"chem\">CO(g) + 2H2(g) <=> CH3OH(g)</span></div><p>預測並解釋增加壓強對甲醇平衡產率的影響。[2]</p>",
       hints: [
         // EN: Count the moles of gas on each side.
         "數一數兩邊的氣體摩爾數。",
@@ -747,14 +747,14 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "方向佔一分，原因佔一分。單寫「為了對抗改變」不算原因。",
       ],
       // EN: <p>M1: the position shifts right, so the yield of methanol increases.</p><p>M2: the right-hand side has fewer gas molecules (1 mol against 3 mol), so shifting right lowers the pressure, partly opposing the increase.</p><p data-i18n="both">Exam tip: give the gas-mole count. “The equilibrium shifts to oppose the change” does not earn the reason mark on its own.</p>
-      solution: "<p>M1：平衡位置向右移，所以甲醇的產率增加。</p><p>M2：右邊的氣體分子較少（1 mol 對 3 mol），所以向右移會降低壓力，部分對抗壓力的增加。</p><p data-i18n=\"both\">考試提示：要寫出氣體摩爾數。單寫「平衡向對抗改變的方向移動」得不到原因的分數。</p>",
+      solution: "<p>M1：平衡位置向右移，所以甲醇的產率增加。</p><p>M2：右邊的氣體分子較少（1 mol 對 3 mol），所以向右移會降低壓強，部分對抗壓強的增加。</p><p data-i18n=\"both\">考試提示：要寫出氣體摩爾數。單寫「平衡向對抗改變的方向移動」得不到原因的分數。</p>",
       // EN: <p>The yield of methanol increases (the position shifts to the right). There are 3 mol of gas on the left and only 1 mol on the right, so the forward reaction reduces the number of gas molecules and so opposes the increase in pressure.</p>
-      answer: "<p>甲醇的產率增加（平衡位置向右移）。左邊有 3 mol 氣體，右邊只有 1 mol，所以正反應使氣體分子數目減少，從而對抗壓力的增加。</p>",
+      answer: "<p>甲醇的產率增加（平衡位置向右移）。左邊有 3 mol 氣體，右邊只有 1 mol，所以正反應使氣體分子數目減少，從而對抗壓強的增加。</p>",
       markscheme: [
         // EN: Yield increases / position of equilibrium shifts to the right (towards methanol).
         "產率增加／平衡位置向右移（移向甲醇）。",
         // EN: Fewer moles (molecules) of gas on the right (1 compared with 3), so the shift reduces the pressure / opposes the change.
-        "右邊的氣體摩爾數（分子數）較少（1 對 3），所以移動會降低壓力／對抗改變。",
+        "右邊的氣體摩爾數（分子數）較少（1 對 3），所以移動會降低壓強／對抗改變。",
       ],
     },
 
@@ -766,7 +766,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN: Lowering the temperature
         "降低溫度",
         // EN: Increasing the pressure
-        "增加壓力",
+        "增加壓強",
         // EN: Adding a catalyst
         "加入催化劑",
         // EN: Adding more oxygen
@@ -776,7 +776,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       ],
       hints: [
         // EN: Check each change separately: temperature (ΔH), pressure (gas moles), concentration, catalyst.
-        "逐一檢查每項改變：溫度（ΔH）、壓力（氣體摩爾數）、濃度、催化劑。",
+        "逐一檢查每項改變：溫度（ΔH）、壓強（氣體摩爾數）、濃度、催化劑。",
       ],
       // EN: <p>Lower temperature favours the exothermic forward reaction. Higher pressure favours the side with fewer gas molecules (2 mol against 3 mol). Adding O<sub>2</sub> shifts the position right to use some of it up. A catalyst does not change the equilibrium amount, and heating shifts it left.</p>
       solution: "<p>降溫有利於放熱的正反應。加壓有利於氣體分子較少的一邊（2 mol 對 3 mol）。加入 O<sub>2</sub> 使平衡位置向右移，用掉其中一部分。催化劑不會改變平衡時的量，而加熱會使平衡向左移。</p>",
@@ -837,7 +837,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "哪一項改變會使每種氣體的濃度在同一刻以相同倍數躍升？",
       ],
       // EN: <p>Halving the volume doubles every concentration instantly (the pressure doubles). The system then shifts right, towards fewer gas molecules: [NH<sub>3</sub>] rises while [N<sub>2</sub>] and [H<sub>2</sub>] fall, until the mixture fits K again.</p>
-      solution: "<p>體積減半會使每個濃度即時加倍（壓力加倍）。系統然後向右移，移向氣體分子較少的一邊：[NH<sub>3</sub>] 上升，[N<sub>2</sub>] 和 [H<sub>2</sub>] 下降，直至混合物再次符合 K。</p>",
+      solution: "<p>體積減半會使每個濃度即時加倍（壓強加倍）。系統然後向右移，移向氣體分子較少的一邊：[NH<sub>3</sub>] 上升，[N<sub>2</sub>] 和 [H<sub>2</sub>] 下降，直至混合物再次符合 K。</p>",
       misconception: {
         // EN (option A): Adding nitrogen makes only [N<sub>2</sub>] jump. The other two concentrations would not change at that moment.
         "0": "加入氮只會使 [N<sub>2</sub>] 躍升。另外兩種濃度在那一刻不會改變。",
@@ -910,7 +910,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       stem: "<p><span class=\"chem\">CO2(g) + H2(g) <=> CO(g) + H2O(g)</span> &nbsp; Δ<i>H</i> = +41 <span class=\"unit\">kJ mol-1</span></p><p>哪一項改變會增加平衡混合物中 CO 的量？</p>",
       options: [
         // EN: Increasing the pressure
-        "增加壓力",
+        "增加壓強",
         // EN: Raising the temperature
         "升高溫度",
         // EN: Adding a catalyst
@@ -923,10 +923,10 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         "先檢查氣體摩爾數，再看 ΔH 的正負。",
       ],
       // EN: <p>The forward reaction is endothermic, so raising the temperature shifts the position right and makes more CO (K increases). Pressure has no effect here because the gas moles are equal (2 = 2).</p>
-      solution: "<p>正反應是吸熱的，所以升高溫度使平衡位置向右移，生成更多 CO（K 增大）。這裏壓力沒有影響，因為氣體摩爾數相等（2 = 2）。</p>",
+      solution: "<p>正反應是吸熱的，所以升高溫度使平衡位置向右移，生成更多 CO（K 增大）。這裏壓強沒有影響，因為氣體摩爾數相等（2 = 2）。</p>",
       misconception: {
         // EN (option A): There are 2 mol of gas on each side, so pressure does not move this equilibrium.
-        "0": "兩邊都有 2 mol 氣體，所以壓力不會使這個平衡移動。",
+        "0": "兩邊都有 2 mol 氣體，所以壓強不會使這個平衡移動。",
         // EN (option C): A catalyst does not change the equilibrium amounts.
         "2": "催化劑不會改變平衡時的量。",
         // EN (option D): Removing a reactant shifts the position to the left, which <em>reduces</em> the amount of CO.
@@ -1040,7 +1040,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
       ],
       hints: [
         // EN: Use the coefficients in the equation as the mole ratio.
-        "用方程式中的係數作摩爾比。",
+        "用方程式中的系數作摩爾比。",
       ],
       // EN: <p>1 mol of H<sub>2</sub> makes 2 mol of HI. So if <i>x</i> mol of H<sub>2</sub> reacts, the amount of HI increases by 2<i>x</i> mol.</p>
       solution: "<p>1 mol 的 H<sub>2</sub> 生成 2 mol 的 HI。所以如果有 <i>x</i> mol 的 H<sub>2</sub> 反應，HI 的量就增加 2<i>x</i> mol。</p>",
@@ -1050,7 +1050,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
         // EN (option C): HI is a product, so its amount increases.
         "2": "HI 是生成物，所以它的量增加。",
         // EN (option D): The change follows the coefficient, as a multiplier. Powers belong only in the K expression.
-        "3": "變化量按係數成為乘數。指數只屬於 K 表達式。",
+        "3": "變化量按系數成為乘數。指數只屬於 K 表達式。",
       },
     },
 

@@ -503,7 +503,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     // ── r3-2-q018 · numeric · exam · SL · Reactivity 3.2.2 · 1 mark
     "r3-2-q018": {
       // EN: <p>Dichromate(VI) ions are reduced to chromium(III) ions in acidic solution. Deduce the balanced half-equation. How many H<sup>+</sup> ions appear in it?</p>
-      stem: "<p>在酸性溶液中，重鉻(VI)酸根離子被還原為鉻(III)離子。推導配平後的半方程式。其中出現多少個 H<sup>+</sup> 離子？</p>",
+      stem: "<p>在酸性溶液中，重鉻(VI)酸根離子被還原為鉻(III)離子。推斷配平後的半方程式。其中出現多少個 H<sup>+</sup> 離子？</p>",
       hints: [
         // EN: Two Cr atoms on the left means 2Cr<sup>3+</sup> on the right. Then balance 7 O atoms with water.
         "左邊有兩個 Cr 原子，所以右邊是 2Cr<sup>3+</sup>。然後用水配平 7 個 O 原子。",
@@ -517,7 +517,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     // ── r3-2-q019 · short · exam · SL · Reactivity 3.2.2 · 3 marks
     "r3-2-q019": {
       // EN: <p>Acidified manganate(VII) ions, <span class="chem">MnO4-</span>, oxidize ethanedioate ions, <span class="chem">C2O4^2-</span>, to carbon dioxide. The manganese is reduced to <span class="chem">Mn^2+</span>.</p><p>Deduce the two half-equations and the overall ionic equation.</p>
-      stem: "<p>酸化的錳(VII)酸根離子 <span class=\"chem\">MnO4-</span> 把乙二酸根離子 <span class=\"chem\">C2O4^2-</span> 氧化為二氧化碳。錳被還原為 <span class=\"chem\">Mn^2+</span>。</p><p>推導兩條半方程式和總離子方程式。</p>",
+      stem: "<p>酸化的錳(VII)酸根離子 <span class=\"chem\">MnO4-</span> 把乙二酸根離子 <span class=\"chem\">C2O4^2-</span> 氧化為二氧化碳。錳被還原為 <span class=\"chem\">Mn^2+</span>。</p><p>推斷兩條半方程式和總離子方程式。</p>",
       hints: [
         // EN: Balance each half-equation separately: atoms, O with H<sub>2</sub>O, H with H<sup>+</sup>, charge with e<sup>−</sup>.
         "分別配平每條半方程式：先配平原子，再用 H<sub>2</sub>O 配平 O，用 H<sup>+</sup> 配平 H，用 e<sup>−</sup> 配平電荷。",
@@ -791,7 +791,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     // ── r3-2-q029 · short · exam · SL · Reactivity 3.2.7 · 2 marks
     "r3-2-q029": {
       // EN: <p>In a lead–acid battery, one electrode reaction during discharge is:</p><p><span class="chem">Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-</span></p><p>Deduce the equation for the reaction at this electrode when the battery is being charged, and state whether it is now the anode or the cathode.</p>
-      stem: "<p>在鉛酸電池中，放電時其中一個電極反應是：</p><p><span class=\"chem\">Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-</span></p><p>推導電池充電時這個電極上的反應方程式，並說明它此時是陽極還是陰極。</p>",
+      stem: "<p>在鉛酸電池中，放電時其中一個電極反應是：</p><p><span class=\"chem\">Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-</span></p><p>推斷電池充電時這個電極上的反應方程式，並說明它此時是陽極還是陰極。</p>",
       hints: [
         // EN: Charging reverses each electrode reaction.
         "充電使每個電極反應逆轉。",
@@ -1029,7 +1029,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     // ── r3-2-q039 · short · challenge · SL · Reactivity 3.2.2 · 3 marks
     "r3-2-q039": {
       // EN: <p>In acidic solution, bromate(V) ions, <span class="chem">BrO3-</span>, oxidize iodide ions to iodine and are themselves reduced to bromide ions.</p><p>Deduce the two half-equations and the overall ionic equation.</p>
-      stem: "<p>在酸性溶液中，溴(V)酸根離子 <span class=\"chem\">BrO3-</span> 把碘離子氧化為碘，本身被還原為溴離子。</p><p>推導兩條半方程式和總離子方程式。</p>",
+      stem: "<p>在酸性溶液中，溴(V)酸根離子 <span class=\"chem\">BrO3-</span> 把碘離子氧化為碘，本身被還原為溴離子。</p><p>推斷兩條半方程式和總離子方程式。</p>",
       hints: [
         // EN: Br goes from +5 to −1: that is 6 electrons.
         "Br 由 +5 變為 −1：即 6 個電子。",

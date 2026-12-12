@@ -301,7 +301,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     // ── r3-1h-q007 · multi · foundation · AHL · Reactivity 3.1.12 · 2 marks
     "r3-1h-q007": {
       // EN: <p>Which of these salts give an aqueous solution with a pH <strong>greater than 7</strong> at 298 K? Select all that apply.</p>
-      stem: "<p>以下哪些鹽在 298 K 的水溶液 pH <strong>大於 7</strong>？選出所有適用的答案。</p>",
+      stem: "<p>以下哪些鹽在 298 K 的水溶液 pH <strong>大於 7</strong>？選出所有正確選項。</p>",
       options: [
         // EN: sodium ethanoate, <span class="chem">CH3COONa</span>
         "乙酸鈉 <span class=\"chem\">CH3COONa</span>",
@@ -519,7 +519,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     // ── r3-1h-q023 · multi · exam · AHL · Reactivity 3.1.13 · 2 marks
     "r3-1h-q023": {
       // EN: <p>Which statements describe the pH curve when 0.10 <span class="unit">mol dm-3</span> sodium hydroxide is added to 25 <span class="unit">cm3</span> of 0.10 <span class="unit">mol dm-3</span> ethanoic acid? Select all that apply.</p>
-      stem: "<p>把 0.10 <span class=\"unit\">mol dm-3</span> 氫氧化鈉加入 25 <span class=\"unit\">cm3</span> 的 0.10 <span class=\"unit\">mol dm-3</span> 乙酸中，以下哪些陳述描述 (describe) 這條 pH 曲線？選出所有適用的答案。</p>",
+      stem: "<p>把 0.10 <span class=\"unit\">mol dm-3</span> 氫氧化鈉加入 25 <span class=\"unit\">cm3</span> 的 0.10 <span class=\"unit\">mol dm-3</span> 乙酸中，以下哪些陳述描述 (describe) 這條 pH 曲線？選出所有正確選項。</p>",
       options: [
         // EN: The initial pH is higher than for 0.10 <span class="unit">mol dm-3</span> hydrochloric acid.
         "起始 pH 比 0.10 <span class=\"unit\">mol dm-3</span> 氫氯酸的高。",
@@ -819,7 +819,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     // ── r3-1h-q039 · multi · challenge · AHL · Reactivity 3.1.16 · 2 marks
     "r3-1h-q039": {
       // EN: <p>All solutions are 0.100 <span class="unit">mol dm-3</span>. Which mixtures form a buffer solution? Select all that apply.</p>
-      stem: "<p>所有溶液的濃度都是 0.100 <span class=\"unit\">mol dm-3</span>。哪些混合物形成緩衝溶液？選出所有適用的答案。</p>",
+      stem: "<p>所有溶液的濃度都是 0.100 <span class=\"unit\">mol dm-3</span>。哪些混合物形成緩衝溶液？選出所有正確選項。</p>",
       options: [
         // EN: 50 <span class="unit">cm3</span> ethanoic acid + 25 <span class="unit">cm3</span> sodium hydroxide
         "50 <span class=\"unit\">cm3</span> 乙酸 + 25 <span class=\"unit\">cm3</span> 氫氧化鈉",
@@ -1049,7 +1049,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     // ── r3-1h-q045 · multi · exam · AHL · Reactivity 3.1.14 · 1 mark
     "r3-1h-q045": {
       // EN: <p>Which statements about an indicator HIn with p<i>K</i><sub>a</sub> = 6.0 are correct? Select all that apply.</p>
-      stem: "<p>關於 p<i>K</i><sub>a</sub> = 6.0 的指示劑 HIn，以下哪些陳述是正確的？選出所有適用的答案。</p>",
+      stem: "<p>關於 p<i>K</i><sub>a</sub> = 6.0 的指示劑 HIn，以下哪些陳述是正確的？選出所有正確選項。</p>",
       options: [
         // EN: At pH 6.0, [HIn] = [In<sup>−</sup>].
         "在 pH 6.0，[HIn] = [In<sup>−</sup>]。",

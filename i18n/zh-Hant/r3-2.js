@@ -24,7 +24,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "What you need to be able to do": "你要做得到的事",
 
     // What you need to be able to do > p
-    "This page covers the part of Reactivity 3.2 that SL and HL students share. Tick each one when you can do it without looking at your notes.": "本頁涵蓋 Reactivity 3.2 中 SL 和 HL 學生共同要學的部分。每一項只要能不看筆記做到，就可以打剔。",
+    "This page covers the part of Reactivity 3.2 that SL and HL students share. Tick each one when you can do it without looking at your notes.": "本頁涵蓋 Reactivity 3.2 中 SL 和 HL 學生共同要學的部分。每一項只要能不看筆記做到，就可以剔選。",
 
     // What you need to be able to do > checklist > span
     "Describe oxidation and reduction in terms of electrons, oxidation states, oxygen and hydrogen.": "用電子、氧化態、氧和氫描述氧化和還原。",
@@ -33,10 +33,10 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Deduce the oxidation state of an atom in an ion or a compound, and use Roman numerals in names.": "推斷離子或化合物中原子的氧化態，並在名稱中使用羅馬數字。",
 
     // What you need to be able to do > checklist > span
-    "Explain the terms oxidizing agent and reducing agent, and identify them in an equation.": "解釋氧化劑和還原劑這兩個詞，並在方程式中把它們找出來。",
+    "Explain the terms oxidizing agent and reducing agent, and identify them in an equation.": "解釋氧化劑和還原劑這兩個詞，並在方程式中辨認它們。",
 
     // What you need to be able to do > checklist > span
-    "Deduce redox half-equations and overall equations in acidic or neutral solution.": "推導在酸性或中性溶液中的氧化還原半方程式和總方程式。",
+    "Deduce redox half-equations and overall equations in acidic or neutral solution.": "推斷在酸性或中性溶液中的氧化還原半方程式和總方程式。",
 
     // What you need to be able to do > checklist > span
     "Predict the relative ease of oxidation of group 1 metals and of reduction of group 17 elements.": "預測第 1 族金屬被氧化、第 17 族元素被還原的相對難易程度。",
@@ -45,10 +45,10 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Use an activity series, and deduce one from the results of displacement reactions.": "使用金屬活潑性序列，並根據置換反應的結果推斷出活潑性序列。",
 
     // What you need to be able to do > checklist > span
-    "Deduce equations for the reactions of reactive metals with dilute hydrochloric and sulfuric acid.": "推導活潑金屬與稀氫氯酸和稀硫酸反應的方程式。",
+    "Deduce equations for the reactions of reactive metals with dilute hydrochloric and sulfuric acid.": "推斷活潑金屬與稀氫氯酸和稀硫酸反應的方程式。",
 
     // What you need to be able to do > checklist > span
-    "Label the anode and cathode, and give their signs, in voltaic and electrolytic cells.": "在伏打電池和電解池中標明陽極和陰極，並寫出它們的正負極性。",
+    "Label the anode and cathode, and give their signs, in voltaic and electrolytic cells.": "在伏打電池和電解池中標示陽極和陰極，並寫出它們的正負極性。",
 
     // What you need to be able to do > checklist > span
     "Describe a primary (voltaic) cell and explain the flow of electrons in the wire and of ions in the salt bridge.": "描述原電池（伏打電池），並解釋電子在導線中的流動和離子在鹽橋中的流動。",
@@ -60,10 +60,10 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Explain how current is conducted in an electrolytic cell and deduce the products of electrolysis of a molten salt.": "解釋電流在電解池中如何傳導，並推斷熔融鹽電解的產物。",
 
     // What you need to be able to do > checklist > span
-    "Deduce equations for the oxidation of primary and secondary alcohols, and choose distillation or reflux.": "推導一級醇和二級醇氧化的方程式，並選擇蒸餾或回流。",
+    "Deduce equations for the oxidation of primary and secondary alcohols, and choose distillation or reflux.": "推斷一級醇和二級醇氧化的方程式，並選擇蒸餾或回流。",
 
     // What you need to be able to do > checklist > span
-    "Deduce equations for the reduction of carboxylic acids, aldehydes and ketones, and state the role of the hydride ion.": "推導羧酸、醛和酮還原的方程式，並說明氫負離子的作用。",
+    "Deduce equations for the reduction of carboxylic acids, aldehydes and ketones, and state the role of the hydride ion.": "推斷羧酸、醛和酮還原的方程式，並說明氫負離子的作用。",
 
     // What you need to be able to do > checklist > span
     "Deduce the products of the reactions of hydrogen with alkenes and alkynes.": "推斷氫與烯烴和炔烴反應的產物。",
@@ -363,7 +363,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "The manganate(VII) half-equation": "錳(VII)酸根的半方程式",
 
     // Half-equations > worked example > p
-    "In acidic solution, manganate(VII) ions, <span class=\"chem\">MnO4-</span>, are reduced to <span class=\"chem\">Mn^2+</span>. Deduce the half-equation.": "在酸性溶液中，錳(VII)酸根離子 <span class=\"chem\">MnO4-</span> 被還原為 <span class=\"chem\">Mn^2+</span>。推導其半方程式。",
+    "In acidic solution, manganate(VII) ions, <span class=\"chem\">MnO4-</span>, are reduced to <span class=\"chem\">Mn^2+</span>. Deduce the half-equation.": "在酸性溶液中，錳(VII)酸根離子 <span class=\"chem\">MnO4-</span> 被還原為 <span class=\"chem\">Mn^2+</span>。推斷其半方程式。",
 
     // Half-equations > worked example > data-title attribute
     "Balance Mn": "配平 Mn",
@@ -399,7 +399,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Combining two half-equations": "合併兩條半方程式",
 
     // Half-equations > worked example > p
-    "Acidified manganate(VII) oxidizes iron(II) ions to iron(III) ions. Deduce the overall ionic equation.": "酸化的錳(VII)酸根把鐵(II)離子氧化為鐵(III)離子。推導總離子方程式。",
+    "Acidified manganate(VII) oxidizes iron(II) ions to iron(III) ions. Deduce the overall ionic equation.": "酸化的錳(VII)酸根把鐵(II)離子氧化為鐵(III)離子。推斷總離子方程式。",
 
     // Half-equations > worked example > data-title attribute
     "Write both half-equations": "寫出兩條半方程式",
@@ -447,7 +447,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Number of electrons": "電子數目",
 
     // Half-equations > try it > p
-    "In acidic solution, nitrate ions are reduced to nitrogen monoxide: <span class=\"chem\">NO3- -&gt; NO</span>. Deduce the balanced half-equation. How many electrons does it contain?": "在酸性溶液中，硝酸根離子被還原為一氧化氮：<span class=\"chem\">NO3- -&gt; NO</span>。推導配平後的半方程式。它含有多少個電子？",
+    "In acidic solution, nitrate ions are reduced to nitrogen monoxide: <span class=\"chem\">NO3- -&gt; NO</span>. Deduce the balanced half-equation. How many electrons does it contain?": "在酸性溶液中，硝酸根離子被還原為一氧化氮：<span class=\"chem\">NO3- -&gt; NO</span>。推斷配平後的半方程式。它含有多少個電子？",
 
     // Half-equations > try it > li
     "Two O atoms are missing on the right: add 2H<sub>2</sub>O there. Then add H<sup>+</sup> on the left.": "右邊缺少兩個 O 原子：在那裏加 2H<sub>2</sub>O。然後在左邊加 H<sup>+</sup>。",
@@ -462,7 +462,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Three slips cost marks. Balancing the atoms but not the charge. Putting the electrons on the wrong side (they are on the left for a reduction). Using <span class=\"chem\">OH-</span>: in acidic solution only <span class=\"chem\">H2O</span> and <span class=\"chem\">H+</span> are used.": "有三種失誤會失分：只配平原子而沒有配平電荷；把電子寫在錯誤的一邊（還原時電子在左邊）；使用 <span class=\"chem\">OH-</span>：在酸性溶液中只用 <span class=\"chem\">H2O</span> 和 <span class=\"chem\">H+</span>。",
 
     // Half-equations > exam tip (shown in English + translation) > p
-    "A typical three-mark question gives one mark for each balanced half-equation and one for the overall equation with the electrons cancelled. State symbols are not needed unless asked. Either a single arrow or an equilibrium sign is accepted in a half-equation.": "一道典型的 3 分題，每條配平了的半方程式得 1 分，電子抵銷後的總方程式得 1 分。除非題目要求，否則不需要寫狀態符號。半方程式中用單箭頭或平衡號都可以接受。",
+    "A typical three-mark question gives one mark for each balanced half-equation and one for the overall equation with the electrons cancelled. State symbols are not needed unless asked. Either a single arrow or an equilibrium sign is accepted in a half-equation.": "一道典型的 3 分題，每條配平了的半方程式得 1 分，電子抵銷後的總方程式得 1 分。除非題目要求，否則不需要寫物態符號。半方程式中用單箭嘴或平衡號都可以接受。",
 
     // Half-equations > not needed for IB > p
     "You only need to balance equations in acidic or neutral solution. Balancing in alkaline (basic) solution, with <span class=\"chem\">OH-</span>, is not required.": "你只需要配平酸性或中性溶液中的方程式。不要求配平鹼性溶液中（涉及 <span class=\"chem\">OH-</span>）的方程式。",
@@ -558,7 +558,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Part of the series, most reactive first: <span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).": "序列的一部分，最活潑的在前：<span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>。序列中加入氫，是為了讓你預測金屬與酸的反應（3.2.4 節）。",
 
     // Trends in groups and the activity series > aria-label attribute
-    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "活潑性序列，最活潑的在最上：鎂、鋁、鋅、鐵、鎳、錫、鉛，然後是氫，再然後是銅、銀、金。向上的箭頭表示越容易被氧化，還原性越強。位於氫上面的金屬能與稀氫氯酸和稀硫酸反應，產生氫氣；位於氫下面的金屬則不能。金屬能置換出排在它下面的任何金屬的離子。",
+    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "活潑性序列，最活潑的在最上：鎂、鋁、鋅、鐵、鎳、錫、鉛，然後是氫，再然後是銅、銀、金。向上的箭嘴表示越容易被氧化，還原性越強。位於氫上面的金屬能與稀氫氯酸和稀硫酸反應，產生氫氣；位於氫下面的金屬則不能。金屬能置換出排在它下面的任何金屬的離子。",
 
     // Trends in groups and the activity series > figure label
     "H (hydrogen)": "H（氫）",
@@ -947,7 +947,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Electrons never flow through the salt bridge or the solutions. Electrons move in the wire; ions move in the solutions and the salt bridge. Also, the cathode is not “always negative”: in a voltaic cell it is positive.": "電子從不流經鹽橋或溶液。電子在導線中移動；離子則在溶液和鹽橋中移動。此外，陰極也不是「永遠是負極」：在伏打電池中，陰極是正極。",
 
     // Anode, cathode and primary (voltaic) cells > exam tip (shown in English + translation) > p
-    "On a cell diagram, draw the electron arrow along the wire from the anode to the cathode, and label the salt bridge. If asked about ion movement, say which ions move towards which half-cell: anions towards the anode, cations towards the cathode.": "在電池圖上，電子的箭頭沿導線由陽極畫向陰極，並標出鹽橋。如果題目問離子的移動，要說明哪些離子移向哪個半電池：陰離子移向陽極，陽離子移向陰極。",
+    "On a cell diagram, draw the electron arrow along the wire from the anode to the cathode, and label the salt bridge. If asked about ion movement, say which ions move towards which half-cell: anions towards the anode, cations towards the cathode.": "在電池圖上，電子的箭嘴沿導線由陽極畫向陰極，並標出鹽橋。如果題目問離子的移動，要說明哪些離子移向哪個半電池：陰離子移向陽極，陽離子移向陰極。",
 
     // Anode, cathode and primary (voltaic) cells > not needed for IB > p
     "At SL, cells are qualitative. Cell voltages, standard electrode potentials and the standard hydrogen electrode are Additional HL, on the <a href=\"r3-2h.html\">3.2 Additional HL page</a>.": "在 SL，電池只作定性討論。電池電壓、標準電極電勢和標準氫電極屬於 HL 附加內容，見<a href=\"r3-2h.html\">3.2 HL 附加內容頁</a>。",
@@ -1037,7 +1037,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "From discharge to charge": "由放電推到充電",
 
     // Secondary (rechargeable) cells > worked example > p
-    "Using the lead–acid equations above, deduce the reaction at the lead(IV) oxide plate during charging, and state whether that plate is then the anode or the cathode.": "利用上面的鉛酸電池方程式，推導充電時氧化鉛(IV)板上的反應，並說明該極板此時是陽極還是陰極。",
+    "Using the lead–acid equations above, deduce the reaction at the lead(IV) oxide plate during charging, and state whether that plate is then the anode or the cathode.": "利用上面的鉛酸電池方程式，推斷充電時氧化鉛(IV)板上的反應，並說明該極板此時是陽極還是陰極。",
 
     // Secondary (rechargeable) cells > worked example > data-title attribute
     "Reverse the discharge equation": "把放電方程式逆轉",
@@ -1106,7 +1106,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "hydrogen is hard to store and transport; most hydrogen is made from fossil fuels; expensive catalysts": "氫難以儲存和運輸；大部分氫由化石燃料製造；催化劑昂貴",
 
     // Secondary (rechargeable) cells > exam tip (shown in English + translation) > p
-    "“Deduce the charging reaction” means reverse the given discharge equation exactly, including state symbols. For “discuss”, give advantages <em>and</em> disadvantages, and compare the cells directly.": "「推導充電反應」的意思，是把所給的放電方程式原樣逆轉，包括狀態符號。若題目是「討論」，就要列出優點<em>和</em>缺點，並直接比較各種電池。",
+    "“Deduce the charging reaction” means reverse the given discharge equation exactly, including state symbols. For “discuss”, give advantages <em>and</em> disadvantages, and compare the cells directly.": "「推斷充電反應」的意思，是把所給的放電方程式原樣逆轉，包括物態符號。若題目是「討論」，就要列出優點<em>和</em>缺點，並直接比較各種電池。",
 
     // Secondary (rechargeable) cells > not needed for IB > p
     "You do not need to memorize the equations of any named battery; they are given. Fuel cell electrode equations belong to Reactivity 1.3. Here fuel cells appear only in the comparison.": "你不需要記住任何特定電池的方程式；題目會提供。燃料電池的電極方程式屬於 Reactivity 1.3。這裏燃料電池只在比較中出現。",
@@ -1262,7 +1262,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "A <b>tertiary alcohol</b> is not oxidized under these conditions. The dichromate stays orange.": "<b>三級醇</b>在這些條件下不會被氧化。重鉻酸鹽仍然是橙色。",
 
     // Oxidation of alcohols > aria-label attribute
-    "A map of alcohol oxidation. A primary alcohol is oxidized to an aldehyde by acidified dichromate with distillation, and the aldehyde is oxidized on to a carboxylic acid by heating under reflux. A secondary alcohol is oxidized to a ketone, which is not oxidized further. A tertiary alcohol does not react, because there is no hydrogen on the carbon bearing the OH, and the dichromate stays orange. Dashed arrows going backwards show reduction with H back to the alcohol or aldehyde.": "醇的氧化圖。一級醇被酸化的重鉻酸鹽氧化為醛（以蒸餾進行），醛再經加熱回流氧化為羧酸。二級醇氧化為酮，酮不會再被氧化。三級醇不反應，因為連着 OH 的碳上沒有氫，重鉻酸鹽仍然是橙色。向後的虛線箭頭表示用 H 還原，變回醇或醛。",
+    "A map of alcohol oxidation. A primary alcohol is oxidized to an aldehyde by acidified dichromate with distillation, and the aldehyde is oxidized on to a carboxylic acid by heating under reflux. A secondary alcohol is oxidized to a ketone, which is not oxidized further. A tertiary alcohol does not react, because there is no hydrogen on the carbon bearing the OH, and the dichromate stays orange. Dashed arrows going backwards show reduction with H back to the alcohol or aldehyde.": "醇的氧化圖。一級醇被酸化的重鉻酸鹽氧化為醛（以蒸餾進行），醛再經加熱回流氧化為羧酸。二級醇氧化為酮，酮不會再被氧化。三級醇不反應，因為連着 OH 的碳上沒有氫，重鉻酸鹽仍然是橙色。向後的虛線箭嘴表示用 H 還原，變回醇或醛。",
 
     // Oxidation of alcohols > figure label
     // widget string (assets/js/widgets-r3-2.js)
@@ -1309,7 +1309,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "acidified dichromate(VI): orange Cr₂O₇²⁻ turns green (Cr³⁺) when oxidation happens": "酸化的重鉻(VI)酸鹽：氧化時橙色 Cr₂O₇²⁻ 變為綠色 (Cr³⁺)",
 
     // Oxidation of alcohols > figure label
-    "solid arrow: oxidation with [O]. dashed arrow: reduction with [H]": "實線箭頭：以 [O] 氧化。虛線箭頭：以 [H] 還原",
+    "solid arrow: oxidation with [O]. dashed arrow: reduction with [H]": "實線箭嘴：以 [O] 氧化。虛線箭嘴：以 [H] 還原",
 
     // Oxidation of alcohols > figcaption
     "<b>Figure.</b> Oxidation of alcohols with acidified dichromate(VI), and the reverse reduction with [H]. Only primary and secondary alcohols react.": "<b>圖。</b>醇被酸化的重鉻(VI)酸鹽氧化，以及相反地被 [H] 還原。只有一級醇和二級醇會反應。",
@@ -2430,7 +2430,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Type": "類型",
 
     // widget string (assets/js/widgets-r3-2.js)
-    "Skeletal formula of {n}": "{n} 的鍵線式",
+    "Skeletal formula of {n}": "{n} 的骨架式",
 
     // widget string (assets/js/widgets-r3-2.js)
     "Structural formula of {n}": "{n} 的結構式",
