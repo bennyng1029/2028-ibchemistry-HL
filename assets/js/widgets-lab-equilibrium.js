@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Widgets for Lab 15 — Le Chatelier's principle and the equilibrium constant (Reactivity 2.3).
+   Widgets for Lab 14 — Le Chatelier's principle and the equilibrium constant (Reactivity 2.3).
    lab-equilibrium.rig     Disturb an equilibrium mixture (Fe3+/SCN- or Co(H2O)6 2+/Cl-): add a reactant,
                            remove one by precipitation, dilute, heat or cool. Shows three tubes (before, just
                            after the change, new equilibrium), the colour in words, the direction of the shift,

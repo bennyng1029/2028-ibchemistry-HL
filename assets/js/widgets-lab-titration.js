@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Widgets for Lab 13 — Acid–base titration (Reactivity 3.1; pH curve at AHL).
+   Widgets for Lab 15 — Acid–base titration (Reactivity 3.1; pH curve at AHL).
    lab-titration.rig       Virtual titration. Choose the experiment (unknown HCl or
                            ethanoic acid titrated with standard NaOH, or an unknown NaOH
                            titrated with standard HCl) and an indicator. Add titrant with a

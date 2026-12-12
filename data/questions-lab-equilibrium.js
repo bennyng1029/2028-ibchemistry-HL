@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Question bank: Lab 15 — Le Chatelier's principle and the equilibrium constant (Reactivity 2.3)
+   Question bank: Lab 14 — Le Chatelier's principle and the equilibrium constant (Reactivity 2.3)
    14 original Paper 1B style questions. 8 SL (Reactivity 2.3.3, 2.3.4), 6 AHL (Reactivity 2.3.5, 2.3.6). Schema: docs/AUTHORING.md §4.
    Numbers checked by script: 1 / 0.050 = 20; Q = 1.2e-4 / (3.0e-3 x 2.0e-4) = 200;
    x = 0.395 / 4.53e3 = 8.72e-5, Kc = 8.72e-5 / ((6.00e-3 - 8.72e-5)(2.00e-4 - 8.72e-5)) = 130.7;

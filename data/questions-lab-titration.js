@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Question bank: Lab 13 — Acid–base titration (Reactivity 3.1; HL: pH curves and indicators)
+   Question bank: Lab 15 — Acid–base titration (Reactivity 3.1; HL: pH curves and indicators)
    14 original Paper 1B style questions. q001–q011 are SL core; q012–q014 are AHL.
    Schema: docs/AUTHORING.md §4. Syllabus tags follow the numbering used on the topic pages
    (3.1.8 titration; 3.1.13 pH curves; 3.1.15 choosing an indicator).
