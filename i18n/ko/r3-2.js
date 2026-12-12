@@ -1549,7 +1549,7 @@ S1.i18n.register('ko', 'r3-2', {
     "The role of the hydride ion": "수소화물 이온의 역할",
 
     // Reduction of carboxylic acids, aldehydes and ketones > p
-    "The reducing agents used are sources of the <dfn data-def=\"The ion H−: a hydrogen atom with an extra electron.\">hydride ion</dfn>, <span class=\"chem\">H-</span>. The carbon atom of a C=O group carries a partial positive charge. The hydride ion, with its pair of electrons, bonds to that carbon. The oxygen then picks up a hydrogen ion, and an alcohol forms. Lithium aluminium hydride, <span class=\"chem\">LiAlH4</span>, is a common example. It reduces a carboxylic acid all the way to the alcohol: the aldehyde formed on the way reacts further at once and is not usually isolated.": "쓰이는 환원제는 <dfn data-def=\"H− 이온. 전자를 하나 더 가진 수소 원자.\">수소화물 이온 <span class=\"en-term\">(hydride ion)</span></dfn> <span class=\"chem\">H-</span>의 공급원이에요. C=O 기의 탄소 원자는 부분적으로 양(+)전하를 띠어요. 전자쌍을 가진 수소화물 이온이 그 탄소와 결합해요. 그다음 산소가 수소 이온을 받아 알코올이 만들어져요. 수소화물 알루미늄 리튬 <span class=\"chem\">LiAlH4</span>이 흔한 예예요. 이것은 카복실산을 알코올까지 완전히 환원시켜요. 중간에 생긴 알데하이드는 곧바로 더 반응하므로 보통 분리되지 않아요.",
+    "The reducing agents used are sources of the <dfn data-def=\"The ion H−: a hydrogen atom with an extra electron.\">hydride ion</dfn>, <span class=\"chem\">H-</span>. The carbon atom of a C=O group carries a partial positive charge. The hydride ion, with its pair of electrons, bonds to that carbon. The oxygen then picks up a hydrogen ion, and an alcohol forms. Lithium aluminium hydride, <span class=\"chem\">LiAlH4</span>, is a common example. It reduces a carboxylic acid all the way to the alcohol: the aldehyde formed on the way reacts further at once and is not usually isolated.": "쓰이는 환원제는 <dfn data-def=\"H− 이온. 전자를 하나 더 가진 수소 원자.\">수소화물 이온 <span class=\"en-term\">(hydride ion)</span></dfn> <span class=\"chem\">H-</span>의 공급원이에요. C=O 기의 탄소 원자는 부분적으로 양(+)전하를 띠어요. 전자쌍을 가진 수소화물 이온이 그 탄소와 결합해요. 그다음 산소가 수소 이온을 받아 알코올이 만들어져요. 수소화 알루미늄 리튬 <span class=\"chem\">LiAlH4</span>이 흔한 예예요. 이것은 카복실산을 알코올까지 완전히 환원시켜요. 중간에 생긴 알데하이드는 곧바로 더 반응하므로 보통 분리되지 않아요.",
 
     // Reduction of carboxylic acids, aldehydes and ketones > data-def attribute
     "The ion H−: a hydrogen atom with an extra electron.": "H− 이온. 전자를 하나 더 가진 수소 원자.",
@@ -2505,7 +2505,7 @@ S1.i18n.register('ko', 'r3-2', {
     "Usually nothing striking: the product is colourless, like the starting compound.": "보통은 눈에 띄는 변화가 없어요. 생성물은 출발 물질처럼 무색이에요.",
 
     // widget string (assets/js/widgets-r3-2.js)
-    "The reducing agent supplies hydride ions, H⁻. A hydride ion bonds to the carbon atom of the C=O group. A common example is lithium aluminium hydride, LiAlH₄, in dry ether; sodium borohydride, NaBH₄, reduces aldehydes and ketones only.": "환원제는 수소화물 이온 H⁻를 공급해요. 수소화물 이온이 C=O 기의 탄소 원자와 결합해요. 흔한 예는 건조한 에테르 속의 수소화물 알루미늄 리튬 LiAlH₄이에요. 수소화 붕소 나트륨 NaBH₄는 알데하이드와 케톤만 환원시켜요.",
+    "The reducing agent supplies hydride ions, H⁻. A hydride ion bonds to the carbon atom of the C=O group. A common example is lithium aluminium hydride, LiAlH₄, in dry ether; sodium borohydride, NaBH₄, reduces aldehydes and ketones only.": "환원제는 수소화물 이온 H⁻를 공급해요. 수소화물 이온이 C=O 기의 탄소 원자와 결합해요. 흔한 예는 건조한 에테르 속의 수소화 알루미늄 리튬 LiAlH₄이에요. 수소화 붕소 나트륨 NaBH₄는 알데하이드와 케톤만 환원시켜요.",
 
     // widget string (assets/js/widgets-r3-2.js)
     "alkyne (two π bonds)": "알카인(π 결합 2개)",
