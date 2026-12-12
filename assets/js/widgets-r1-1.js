@@ -44,8 +44,8 @@
   S1.widgets.register('r1-1.heattemp', function (w) {
     var T0 = 20.0;
     var mode = w.select({ label: t('Compare'), value: 'heat', onChange: update, options: [
-      { value: 'heat', label: t('Give both samples the same heat') },
-      { value: 'temp', label: t('Warm both samples by the same temperature rise') }
+      { value: 'heat', label: t('Same heat for both') },
+      { value: 'temp', label: t('Same temperature rise for both') }
     ] });
     var mA = w.slider({ label: t('Mass of water in A'), min: 100, max: 500, step: 10, value: 100, unit: 'g', onInput: update });
     var mB = w.slider({ label: t('Mass of water in B'), min: 100, max: 500, step: 10, value: 400, unit: 'g', onInput: update });
@@ -153,11 +153,13 @@
       if (v !== 0) {
         h += '<line x1="' + rx2 + '" y1="' + yr + '" x2="' + (ax + 6) + '" y2="' + yr + '" stroke="var(--line-strong)" stroke-width="1.2" stroke-dasharray="4 3"/>';
         h += '<line x1="' + ax + '" y1="' + yr + '" x2="' + ax + '" y2="' + yp + '" stroke="var(--accent)" stroke-width="2.6" marker-end="url(#eh-arr2)"/>';
-        h += '<text x="' + (ax + 8) + '" y="' + ((yr + yp) / 2 - 2) + '" class="eh-svg__label eh-svg__strong">ΔH = ' + signed(v, 0) + '</text>';
-        h += '<text x="' + (ax + 8) + '" y="' + ((yr + yp) / 2 + 13) + '" class="eh-svg__small">kJ mol⁻¹</text>';
+        // small gap: write the label under the lower level, clear of the levels and any hump
+        var ly = Math.abs(yr - yp) < 34 ? Math.max(yr, yp) + 16 : (yr + yp) / 2 - 2;
+        h += '<text x="' + (ax + 8) + '" y="' + ly + '" class="eh-svg__label eh-svg__strong">ΔH = ' + signed(v, 0) + '</text>';
+        h += '<text x="' + (ax + 8) + '" y="' + (ly + 15) + '" class="eh-svg__small">kJ mol⁻¹</text>';
         // stability tag under the lower level
-        var lowX = exo ? (px1 + px2) / 2 : (rx1 + rx2) / 2, lowY = exo ? yp : yr;
-        h += '<text x="' + lowX + '" y="' + (lowY + (p.r ? 32 : 18)) + '" text-anchor="middle" class="eh-svg__small eh-svg__strong">' + t('lower energy: more stable') + '</text>';
+        var lowY = exo ? yp : yr;
+        h += '<text x="' + (exo ? px2 : rx1) + '" y="' + (lowY + (p.r ? 32 : 18) + (Math.abs(yr - yp) < 34 ? 22 : 0)) + '" text-anchor="' + (exo ? 'end' : 'start') + '" class="eh-svg__small eh-svg__strong">' + t('lower energy: more stable') + '</text>';
       } else {
         h += '<text x="' + ax + '" y="' + (yr - 12) + '" text-anchor="middle" class="eh-svg__small">' + t('ΔH = 0: same energy') + '</text>';
       }
@@ -295,7 +297,7 @@
       var out = [];
       out.push(s.mLine);
       out.push('Δ<i>T</i> = ' + d.Text.toFixed(1) + ' °C − ' + d.Ti.toFixed(1) + ' °C = ' + signed(dTe, 1) + ' K');
-      out.push('<i>Q</i> = <i>mc</i>Δ<i>T</i> = ' + s.m + ' g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × ' + sgn(dTe.toFixed(1)) + ' K = ' + sgn(chem.toSig(Q, 3)) + ' J');
+      out.push('<i>Q</i> = <i>mc</i>Δ<i>T</i> = ' + s.m + ' g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × ' + (dTe < 0 ? '(' + sgn(dTe.toFixed(1)) + ' K)' : dTe.toFixed(1) + ' K') + ' = ' + sgn(chem.toSig(Q, 3)) + ' J');
       out.push(s.nLine);
       out.push('Δ<i>H</i> = −<span class="frac"><span><i>Q</i></span><span><i>n</i></span></span> = −<span class="frac"><span>' + sgn(chem.toSig(Q / 1000, 3)) + ' kJ</span><span>' + chem.toSig(s.n, 3) + ' mol</span></span> = <b>' + signedSig(dH, 3) + ' ' + KJMOL + '</b>');
       out.push({ note: t('Using the highest or lowest reading instead gives ΔT = {dT} K and ΔH = {dH} kJ mol⁻¹.', { dT: signed(d.dTraw, 1), dH: signedSig(dHr, 3) }) });
@@ -351,8 +353,13 @@
         ctx.beginPath(); ctx.moveTo(bx, Y(d.Ti)); ctx.lineTo(bx, Y(d.Text)); ctx.stroke();
         ctx.beginPath(); ctx.moveTo(bx - 4, Y(d.Ti)); ctx.lineTo(bx + 4, Y(d.Ti)); ctx.moveTo(bx - 4, Y(d.Text)); ctx.lineTo(bx + 4, Y(d.Text)); ctx.stroke();
         ctx.beginPath(); ctx.arc(X(TMIX), Y(d.Text), 4, 0, 2 * Math.PI); ctx.fillStyle = w.color('--accent'); ctx.fill();
-        ctx.fillStyle = w.color('--accent-ink'); ctx.font = font(w, 12, true); ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-        ctx.fillText(t('ΔT = {v} K', { v: signed(d.dText, 1) }), bx - 6, (Y(d.Ti) + Y(d.Text)) / 2);
+        ctx.fillStyle = w.color('--accent-ink'); ctx.font = font(w, 12, true); ctx.textBaseline = 'middle';
+        var lab = t('ΔT = {v} K', { v: signed(d.dText, 1) }), lw = ctx.measureText(lab).width, my = (Y(d.Ti) + Y(d.Text)) / 2;
+        if (bx - 6 - lw > L + 4) { ctx.textAlign = 'right'; ctx.fillText(lab, bx - 6, my); }
+        else {   // narrow screen: no room left of the bracket, so write it on a backing box to the right of the mixing line
+          ctx.fillStyle = w.color('--surface'); ctx.fillRect(X(TMIX) + 4, my - 9, lw + 6, 18);
+          ctx.fillStyle = w.color('--accent-ink'); ctx.textAlign = 'left'; ctx.fillText(lab, X(TMIX) + 7, my);
+        }
       }
       // readings as crosses; the extreme reading is ringed
       ctx.strokeStyle = w.color('--ink'); ctx.lineWidth = 1.6;

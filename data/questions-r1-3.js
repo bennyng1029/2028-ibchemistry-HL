@@ -29,15 +29,15 @@
       syllabus: 'Reactivity 1.3.1',
       stem: '<p>Which equation shows the <strong>complete</strong> combustion of propane?</p>',
       options: [
-        C('C3H8 + 5O2 -> 3CO2 + 4H2O'),
-        C('C3H8 + 3O2 -> 3CO2 + 4H2'),
         C('C3H8 + 10O2 -> 3CO2 + 4H2O'),
+        C('C3H8 + 3O2 -> 3CO2 + 4H2'),
+        C('C3H8 + 5O2 -> 3CO2 + 4H2O'),
         C('2C3H8 + 7O2 -> 6CO + 8H2O')
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
         1: 'The hydrogen in a fuel is oxidized to water, never released as hydrogen gas. Burning means reacting with oxygen.',
-        2: 'You counted oxygen <em>atoms</em> (10) and wrote that as the number of ' + C('O2') + ' molecules. Each ' + C('O2') + ' supplies two O atoms, so halve it.',
+        0: 'You counted oxygen <em>atoms</em> (10) and wrote that as the number of ' + C('O2') + ' molecules. Each ' + C('O2') + ' supplies two O atoms, so halve it.',
         3: 'This equation is balanced, but the carbon product is carbon monoxide. That is incomplete combustion.'
       },
       hints: [
@@ -88,16 +88,16 @@
       syllabus: 'Reactivity 1.3.1',
       stem: '<p>Sulfur is burned in a jar of oxygen. Which statement about the main product is correct?</p>',
       options: [
-        'It is ' + C('SO2') + ', an acidic oxide.',
+        'It is ' + C('SO4^2-') + ', because sulfur forms sulfate when it burns.',
         'It is ' + C('SO2') + ', a basic oxide.',
         'It is ' + C('H2S') + ', because sulfur reacts with water vapour in the air.',
-        'It is ' + C('SO4^2-') + ', because sulfur forms sulfate when it burns.'
+        'It is ' + C('SO2') + ', an acidic oxide.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
         1: 'Non-metal oxides are acidic; it is metal oxides that are basic. ' + C('SO2') + ' dissolves in water to give an acidic solution.',
         2: 'Combustion is reaction with oxygen. ' + C('H2S') + ' contains no oxygen and is not formed by burning.',
-        3: C('SO4^2-') + ' is an ion found in solutions and salts. Burning sulfur gives a covalent gas, not an ion.'
+        0: C('SO4^2-') + ' is an ion found in solutions and salts. Burning sulfur gives a covalent gas, not an ion.'
       },
       hints: [
         'Burning an element gives its oxide.',
@@ -184,15 +184,15 @@
       syllabus: 'Reactivity 1.3.2',
       stem: '<p>A hydrocarbon burns in a <strong>limited</strong> supply of oxygen. Which list contains only substances that can be products?</p>',
       options: [
-        C('CO') + ', ' + C('C') + ' and ' + C('H2O'),
-        C('CO') + ', ' + C('C') + ' and ' + C('H2'),
         C('CO2') + ' and ' + C('H2') + ' only',
+        C('CO') + ', ' + C('C') + ' and ' + C('H2'),
+        C('CO') + ', ' + C('C') + ' and ' + C('H2O'),
         C('CO') + ', ' + C('H2O') + ' and ' + C('O3')
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
         1: 'Hydrogen in the fuel still forms water. Hydrogen is more easily oxidized than carbon, so it is the carbon that runs short of oxygen.',
-        2: 'Hydrogen gas is not a combustion product. With limited oxygen, some carbon forms CO or C rather than ' + C('CO2') + '.',
+        0: 'Hydrogen gas is not a combustion product. With limited oxygen, some carbon forms CO or C rather than ' + C('CO2') + '.',
         3: 'Ozone is not made by burning fuels. You may be mixing up incomplete combustion with ozone in the upper atmosphere.'
       },
       hints: [
@@ -535,16 +535,16 @@
       syllabus: 'Reactivity 1.3.4',
       stem: '<p>Which is the balanced equation for photosynthesis?</p>',
       options: [
-        C('6CO2 + 6H2O -> C6H12O6 + 6O2'),
+        C('6CO + 6H2O -> C6H12O6 + 3O2'),
         C('C6H12O6 + 6O2 -> 6CO2 + 6H2O'),
         C('6CO2 + 6H2O -> C6H12O6 + 3O2'),
-        C('6CO + 6H2O -> C6H12O6 + 3O2')
+        C('6CO2 + 6H2O -> C6H12O6 + 6O2')
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
         1: 'This is the reverse: respiration (or the combustion of glucose). Photosynthesis uses carbon dioxide and water.',
         2: 'Count the O atoms: 12 + 6 = 18 on the left, but 6 + 6 = 12 on the right. Six ' + C('O2') + ' are released.',
-        3: 'Plants fix carbon dioxide, not carbon monoxide. The reactants of photosynthesis are ' + C('CO2') + ' and ' + C('H2O') + '.'
+        0: 'Plants fix carbon dioxide, not carbon monoxide. The reactants of photosynthesis are ' + C('CO2') + ' and ' + C('H2O') + '.'
       },
       hints: [
         'Plants take in carbon dioxide and water and release oxygen.',
@@ -656,12 +656,12 @@
         'Land used to grow fuel crops cannot be used to grow food.',
         'Fertilizers, farm machinery and distillation use energy, often from fossil fuels.',
         'Ethanol releases less energy per gram than octane, so more fuel must be burned for the same distance.',
-        'Burning ethanol releases more CO<sub>2</sub> per MJ than burning octane.',
+        'Burning ethanol releases about twice as much CO<sub>2</sub> per MJ as burning octane.',
         'Ethanol cannot be blended with petrol.'
       ],
       answer: [0, 1, 2],
       misconception: {
-        3: 'Using given data, the two are almost identical: about 64.4 g of CO<sub>2</sub> per MJ for each. The real difference is that ethanol’s carbon was recently in the air.',
+        3: 'Using the given data, the two are almost identical: about 64.4 g of CO<sub>2</sub> per MJ for each. The real difference is that ethanol’s carbon was recently in the air.',
         4: 'Ethanol is commonly blended with petrol (for example 10% ethanol) and used in existing engines.'
       },
       hints: [
@@ -680,14 +680,14 @@
       syllabus: 'Reactivity 1.3.5',
       stem: '<p>A hydrogen fuel cell has an <strong>acidic</strong> electrolyte. Which half-equation shows the reaction at the anode?</p>',
       options: [
-        C('H2 -> 2H+ + 2e-'),
         C('H2 + 2e- -> 2H-'),
+        C('H2 -> 2H+ + 2e-'),
         C('O2 + 4H+ + 4e- -> 2H2O'),
         C('H2 + 2OH- -> 2H2O + 2e-')
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'Electrons on the left mean a reduction. Oxidation happens at the anode, so the fuel must lose electrons.',
+        0: 'Electrons on the left mean a reduction. Oxidation happens at the anode, so the fuel must lose electrons.',
         2: 'This is the reduction of oxygen. It happens at the cathode.',
         3: 'This is the anode reaction in an <em>alkaline</em> cell. An acidic electrolyte contains H<sup>+</sup> ions, not OH<sup>−</sup>.'
       },
@@ -786,15 +786,15 @@
       syllabus: 'Reactivity 1.3.5',
       stem: '<p>Which statement about a hydrogen fuel cell with an <strong>alkaline</strong> electrolyte is correct?</p>',
       options: [
-        'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the anode.',
-        'Water forms at the cathode, and H<sup>+</sup> ions move through the electrolyte towards the cathode.',
         'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the cathode.',
+        'Water forms at the cathode, and H<sup>+</sup> ions move through the electrolyte towards the cathode.',
+        'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the anode.',
         'Water forms at the cathode, and electrons move through the electrolyte towards the cathode.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
         1: 'That describes the acidic cell. An alkaline electrolyte carries charge with OH<sup>−</sup> ions.',
-        2: 'OH<sup>−</sup> ions are made at the cathode (' + C('O2 + 2H2O + 4e- -> 4OH-') + ') and used up at the anode, so they move towards the anode.',
+        0: 'OH<sup>−</sup> ions are made at the cathode (' + C('O2 + 2H2O + 4e- -> 4OH-') + ') and used up at the anode, so they move towards the anode.',
         3: 'Electrons travel through the external wire, not through the electrolyte. Ions carry the charge in the electrolyte.'
       },
       hints: [
