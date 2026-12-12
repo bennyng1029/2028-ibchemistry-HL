@@ -39,10 +39,10 @@ S1.i18n.register('ko', 'r2-2h', {
     "Sketch and identify concentration–time and rate–concentration graphs for zero, first and second order.": "0차, 1차, 2차 반응의 농도–시간 그래프와 속도–농도 그래프를 그리고 알아보기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Calculate k, or a missing rate or concentration, from the rate equation.": "속도 식에서 <i>k</i>, 또는 빠진 속도나 농도 계산하기.",
+    "Calculate k, or a missing rate or concentration, from the rate equation.": "속도 식에서 k, 또는 빠진 속도나 농도 계산하기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Deduce the units of k from the overall order.": "전체 차수로부터 <i>k</i>의 단위 추론하기.",
+    "Deduce the units of k from the overall order.": "전체 차수로부터 k의 단위 추론하기.",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Explain that many reactions happen in elementary steps, and that the slowest step sets the rate.": "많은 반응이 기본 단계로 일어나며 가장 느린 단계가 속도를 정한다는 것 설명하기.",
@@ -57,7 +57,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "Distinguish an intermediate from a transition state, and find both on an energy profile.": "중간체와 전이 상태를 구별하고, 에너지 프로파일에서 둘을 각각 찾기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Sketch and interpret the energy profile of a multistep reaction, including the Ea of the rate-determining step.": "다단계 반응의 에너지 프로파일을 그리고 해석하기(속도 결정 단계의 E<sub>a</sub> 포함).",
+    "Sketch and interpret the energy profile of a multistep reaction, including the Ea of the rate-determining step.": "다단계 반응의 에너지 프로파일을 그리고 해석하기(속도 결정 단계의 Ea 포함).",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Use the terms unimolecular, bimolecular and termolecular for an elementary step.": "기본 단계에 단분자, 이분자, 삼분자라는 용어 쓰기.",
@@ -66,13 +66,13 @@ S1.i18n.register('ko', 'r2-2h', {
     "Describe how the rate constant changes with temperature.": "온도에 따라 속도 상수가 어떻게 달라지는지 서술하기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Use a graph of ln k against 1/T to find the activation energy.": "ln <i>k</i>–1/<i>T</i> 그래프로 활성화 에너지 구하기.",
+    "Use a graph of ln k against 1/T to find the activation energy.": "ln k–1/T 그래프로 활성화 에너지 구하기.",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Find the activation energy from rate constants at two temperatures.": "두 온도에서의 속도 상수로 활성화 에너지 구하기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Explain what the Arrhenius factor A stands for, and find it from data.": "아레니우스 인자 <i>A</i>가 무엇을 나타내는지 설명하고, 자료에서 구하기.",
+    "Explain what the Arrhenius factor A stands for, and find it from data.": "아레니우스 인자 A가 무엇을 나타내는지 설명하고, 자료에서 구하기.",
 
     // Before you start > data-toc attribute
     // Before you start > h2
@@ -161,10 +161,10 @@ S1.i18n.register('ko', 'r2-2h', {
     "Virtual experiment": "가상 실험",
 
     // Rate equations come from experiments > widget > figcaption
-    "Each mystery reaction has a hidden rate equation. Choose [A] and [B] and run an experiment. Change one concentration at a time, deduce both orders, then calculate k from any one experiment and choose its units. The rates are simulated and given to 3 significant figures.": "수수께끼 반응마다 숨겨진 속도 식이 있어요. [A]와 [B]를 고르고 실험을 해 보세요. 한 번에 농도 하나만 바꾸면서 두 차수를 추론한 다음, 실험 하나로 <i>k</i>를 계산하고 단위를 고르세요. 속도는 시뮬레이션한 값이고 유효 숫자 3자리로 주어져요.",
+    "Each mystery reaction has a hidden rate equation. Choose [A] and [B] and run an experiment. Change one concentration at a time, deduce both orders, then calculate k from any one experiment and choose its units. The rates are simulated and given to 3 significant figures.": "수수께끼 반응마다 숨겨진 속도 식이 있어요. [A]와 [B]를 고르고 실험을 해 보세요. 한 번에 농도 하나만 바꾸면서 두 차수를 추론한 다음, 실험 하나로 k를 계산하고 단위를 고르세요. 속도는 시뮬레이션한 값이고 유효 숫자 3자리로 주어져요.",
 
     // Rate equations come from experiments > aria-label attribute
-    "Flow chart from initial-rate data to the rate equation and the rate constant: measure initial rates, compare two experiments that differ in one concentration, find each order from the factors, write the rate equation, then calculate k and its units.": "초기 속도 자료에서 속도 식과 속도 상수를 구하는 순서도: 초기 속도를 측정하고, 농도 하나만 다른 두 실험을 비교하고, 배수로부터 각 차수를 구하고, 속도 식을 쓴 다음, <i>k</i>와 그 단위를 계산해요.",
+    "Flow chart from initial-rate data to the rate equation and the rate constant: measure initial rates, compare two experiments that differ in one concentration, find each order from the factors, write the rate equation, then calculate k and its units.": "초기 속도 자료에서 속도 식과 속도 상수를 구하는 순서도: 초기 속도를 측정하고, 농도 하나만 다른 두 실험을 비교하고, 배수로부터 각 차수를 구하고, 속도 식을 쓴 다음, k와 그 단위를 계산해요.",
 
     // Rate equations come from experiments > figure label
     "Initial rates measured,": "초기 속도 측정,",
@@ -248,7 +248,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "[propanone] × 2; rate × (1.68 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 2": "[프로판온] × 2, 속도 × (1.68 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 2",
 
     // Rate equations come from experiments > worked example > maths line
-    "2 = 2<sup>1</sup>, so <b>first order</b> in propanone": "2 = 2<sup>1</sup>이므로 프로판온에 대해 <b>1차</b>",
+    "2 = 2<sup>1</sup>, so <b>first order</b> in propanone": "2 = 2<sup>1</sup>이므로 프로판온에 대해 <b>일차</b>",
 
     // Rate equations come from experiments > worked example > data-title attribute
     "Iodine: experiments 2 and 3": "아이오딘: 실험 2와 3",
@@ -260,7 +260,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "[I<sub>2</sub>] × 2; rate × 1 (no change)": "[I<sub>2</sub>] × 2, 속도 × 1 (변화 없음)",
 
     // Rate equations come from experiments > worked example > maths line
-    "1 = 2<sup>0</sup>, so <b>zero order</b> in iodine": "1 = 2<sup>0</sup>이므로 아이오딘에 대해 <b>0차</b>",
+    "1 = 2<sup>0</sup>, so <b>zero order</b> in iodine": "1 = 2<sup>0</sup>이므로 아이오딘에 대해 <b>영차</b>",
 
     // Rate equations come from experiments > worked example > data-title attribute
     "Acid: experiments 1 and 4": "산: 실험 1과 4",
@@ -272,7 +272,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "[H<sup>+</sup>] × 3; rate × (2.52 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 3": "[H<sup>+</sup>] × 3, 속도 × (2.52 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 3",
 
     // Rate equations come from experiments > worked example > maths line
-    "3 = 3<sup>1</sup>, so <b>first order</b> in H<sup>+</sup>": "3 = 3<sup>1</sup>이므로 H<sup>+</sup>에 대해 <b>1차</b>",
+    "3 = 3<sup>1</sup>, so <b>first order</b> in H<sup>+</sup>": "3 = 3<sup>1</sup>이므로 H<sup>+</sup>에 대해 <b>일차</b>",
 
     // Rate equations come from experiments > worked example > data-title attribute
     "Write the rate equation": "속도 식 쓰기",
@@ -314,7 +314,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "The rate equation is rate = <i>k</i>[P]. Find <i>k</i> from experiment 1, or scale experiment 1: [P] goes from 0.10 to 0.25.": "속도 식은 속도 = <i>k</i>[P]예요. 실험 1에서 <i>k</i>를 구하거나, 실험 1을 비례해서 계산하세요. [P]는 0.10에서 0.25로 바뀌어요.",
 
     // Rate equations come from experiments > try it > maths line
-    "[P] × 3, rate × 3: first order. [Q] × 2, rate × 1: zero order.": "[P] × 3, 속도 × 3: 1차. [Q] × 2, 속도 × 1: 0차.",
+    "[P] × 3, rate × 3: first order. [Q] × 2, rate × 1: zero order.": "[P] × 3, 속도 × 3: 일차. [Q] × 2, 속도 × 1: 영차.",
 
     // Rate equations come from experiments > try it > maths line
     "rate = 2.0 × 10<sup>−3</sup> × 0.25 = <b>5.0 × 10<sup>−4</sup> mol dm<sup>−3</sup> s<sup>−1</sup></b>": "속도 = 2.0 × 10<sup>−3</sup> × 0.25 = <b>5.0 × 10<sup>−4</sup> mol dm<sup>−3</sup> s<sup>−1</sup></b>",
@@ -465,7 +465,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "Model": "모형",
 
     // Orders of reaction and their graphs > widget > figcaption
-    "Choose an order and move the time slider. The dashed tangent on the [A]–time graph has a gradient equal to minus the rate. The same moment is marked on the rate–[A] graph. In this model k = 0.0200 in the units for each order, so all three rates are equal when [A] = 1.00 mol dm<sup>−3</sup>.": "차수를 고르고 시간 슬라이더를 움직여 보세요. [A]–시간 그래프의 점선 접선의 기울기는 속도에 마이너스를 붙인 값과 같아요. 같은 순간이 속도–[A] 그래프에도 표시돼요. 이 모형에서는 각 차수의 단위로 <i>k</i> = 0.0200이므로, [A] = 1.00 mol dm<sup>−3</sup>일 때 세 속도가 모두 같아요.",
+    "Choose an order and move the time slider. The dashed tangent on the [A]–time graph has a gradient equal to minus the rate. The same moment is marked on the rate–[A] graph. In this model k = 0.0200 in the units for each order, so all three rates are equal when [A] = 1.00 mol dm<sup>−3</sup>.": "차수를 고르고 시간 슬라이더를 움직여 보세요. [A]–시간 그래프의 점선 접선의 기울기는 속도에 마이너스를 붙인 값과 같아요. 같은 순간이 속도–[A] 그래프에도 표시돼요. 이 모형에서는 각 차수의 단위로 k = 0.0200이므로, [A] = 1.00 mol dm<sup>−3</sup>일 때 세 속도가 모두 같아요.",
 
     // Orders of reaction and their graphs > p
     "The two kinds of graph are linked. Each point on a rate–[A] graph is the gradient of a tangent to the [A]–time graph. A zero-order reaction has the same gradient all the way down, so it is a straight line until A runs out. In a first- or second-order reaction the gradient gets smaller as [A] falls, so the line curves.": "두 종류의 그래프는 서로 이어져 있어요. 속도–[A] 그래프의 각 점은 [A]–시간 그래프의 접선 기울기예요. 0차 반응은 처음부터 끝까지 기울기가 같으므로 A가 다 없어질 때까지 직선이에요. 1차나 2차 반응에서는 [A]가 줄면 기울기가 작아지므로 선이 휘어요.",
@@ -579,7 +579,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "dm⁶ mol⁻² s⁻¹": "dm⁶ mol⁻² s⁻¹",
 
     // The rate constant, k, and its units > figcaption
-    "Each extra order divides the units of k by another <span class=\"unit\">mol dm-3</span>. Check any answer by putting your units back into the rate equation: you must get <span class=\"unit\">mol dm-3 s-1</span>.": "차수가 하나 늘 때마다 <i>k</i>의 단위를 <span class=\"unit\">mol dm-3</span>으로 한 번 더 나눠요. 구한 단위를 속도 식에 다시 넣어 확인하세요. <span class=\"unit\">mol dm-3 s-1</span>이 나와야 해요.",
+    "Each extra order divides the units of k by another <span class=\"unit\">mol dm-3</span>. Check any answer by putting your units back into the rate equation: you must get <span class=\"unit\">mol dm-3 s-1</span>.": "차수가 하나 늘 때마다 k의 단위를 <span class=\"unit\">mol dm-3</span>으로 한 번 더 나눠요. 구한 단위를 속도 식에 다시 넣어 확인하세요. <span class=\"unit\">mol dm-3 s-1</span>이 나와야 해요.",
 
     // The rate constant, k, and its units > p
     "Each extra order adds one more <span class=\"unit\">dm3 mol-1</span>. If the time is in minutes, write <span class=\"unit\">min-1</span> in place of <span class=\"unit\">s-1</span>.": "차수가 하나 늘 때마다 <span class=\"unit\">dm3 mol-1</span>이 하나씩 더 붙어요. 시간이 분이면 <span class=\"unit\">s-1</span> 대신 <span class=\"unit\">min-1</span>을 쓰세요.",
@@ -865,7 +865,7 @@ S1.i18n.register('ko', 'r2-2h', {
     "The <strong>rate-determining step</strong> has the largest activation energy, measured from the level where that step starts up to its own peak. In the profiles you will meet, its transition state is also the highest point.": "<strong>속도 결정 단계</strong>는 활성화 에너지가 가장 커요. 활성화 에너지는 그 단계가 시작하는 에너지 수준에서 그 단계의 봉우리까지 재요. 앞으로 만날 프로파일에서는 속도 결정 단계의 전이 상태가 가장 높은 지점이기도 해요.",
 
     // Energy profiles of multistep reactions > li
-    "Δ<i>H</i> is still measured from the reactants to the products. The intermediates do not change it.": "Δ<i>H</i>는 여전히 반응물에서 생성물까지 재요. 중간체는 Δ<i>H</i>를 바꾸지 않아요.",
+    "Δ<i>H</i> is still measured from the reactants to the products. The intermediates do not change it.": "Δ<i>H</i>는 여전히 반응물에서 생성물까지 재요. 중간체는 ΔH를 바꾸지 않아요.",
 
     // Energy profiles of multistep reactions > key idea > p
     "Peaks are transition states. Troughs are intermediates. The number of peaks equals the number of steps, and there is one trough fewer than there are peaks.": "봉우리는 전이 상태이고 골짜기는 중간체예요. 봉우리의 수는 단계의 수와 같고, 골짜기는 봉우리보다 하나 적어요.",

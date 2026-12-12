@@ -427,7 +427,7 @@ S1.i18n.register('ko', 'r2-2h', {
         "k를 상수라고 부르는 것은 농도가 바뀌어도 그대로이기 때문이에요.",
       ],
       // EN: <p><i>k</i> depends on temperature (and on the activation energy, so a catalyst changes it too). It does not depend on concentration. A higher temperature gives a larger <i>k</i>.</p>
-      solution: "<p><i>k</i>는 온도에 따라 달라져요(활성화 에너지에도 따라 달라지므로 촉매도 <i>k</i>를 바꿔요). 농도에는 따라 달라지지 않아요. 온도가 높을수록 <i>k</i>가 커요.</p>",
+      solution: "<p><i>k</i>는 온도에 따라 달라져요(활성화 에너지에도 따라 달라지므로 촉매도 k를 바꿔요). 농도에는 따라 달라지지 않아요. 온도가 높을수록 <i>k</i>가 커요.</p>",
       misconception: {
         // EN (option A): Concentration changes the rate, but k is the constant that links rate to concentration. It does not depend on concentration.
         "0": "농도는 속도를 바꾸지만, k는 속도와 농도를 연결하는 상수예요. 농도에 따라 달라지지 않아요.",
@@ -1206,7 +1206,7 @@ S1.i18n.register('ko', 'r2-2h', {
         // EN: ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>). Use E<sub>a</sub> in J mol<sup>−1</sup>.
         "ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>). E<sub>a</sub>는 J mol<sup>−1</sup> 단위로 쓰세요.",
         // EN: Find k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup>, then multiply by k<sub>1</sub>.
-        "k<sub>2</sub>/k<sub>1</sub> = e<sup>(그 값)</sup>을 구한 다음 k<sub>1</sub>을 곱하세요.",
+        "k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup>을 구한 다음 k<sub>1</sub>을 곱하세요.",
       ],
       // EN: <div class="worked__math">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class="worked__math"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class="worked__math"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>A 20 K rise makes this reaction about five times faster.</p>
       solution: "<div class=\"worked__math\">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class=\"worked__math\"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class=\"worked__math\"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>20 K 올리면 이 반응은 약 5배 빨라져요.</p>",
