@@ -321,7 +321,6 @@
       ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '12px ' + f.body;
       var ym = y0 + (y1 - y0) * 0.35;
       ctx.fillText(t('Ea'), sx + 5, ym);
-      if (box.w / XU > 58) ctx.fillText(t('(slow step)'), sx + 5, ym + 14);
       // ΔH at the right edge
       var hx = X(XU) + 30, r0 = Y(lv[0]), r1 = Y(lv[n]);
       ctx.setLineDash([4, 3]); ctx.strokeStyle = line; ctx.lineWidth = 1;
@@ -410,7 +409,7 @@
       setN(String(rows.length));
       if (solved) {
         setEq(rateEqHtml([['A', rx.m], ['B', rx.n]]));
-        setK(sci(rx.k, 3) + ' ' + kUnitHtml(rx.m + rx.n));
+        setK(F(rx.k, 3) + ' ' + kUnitHtml(rx.m + rx.n));
       } else { setEq(t('not yet deduced')); setK('?'); }
     }
     function pairFor(which) {
@@ -466,7 +465,7 @@
       work.hidden = false;
       work.innerHTML = '<div class="worked__math">' + pairLine('A', rx.m) + '</div><div class="worked__math">' + pairLine('B', rx.n) + '</div>' +
         '<div class="worked__math">' + rateEqHtml([['A', rx.m], ['B', rx.n]]) + ' &nbsp; ' + t('(overall order {o})', { o: ov }) + '</div>' +
-        '<div class="worked__math"><i>k</i> = ' + (denom ? sci(r.rate, 3) + ' ÷ ' + (rx.m && rx.n ? '(' + denom + ')' : denom) : sci(r.rate, 3)) + ' = <b>' + sci(kCalc, 3) + ' ' + kUnitHtml(ov) + '</b></div>' +
+        '<div class="worked__math"><i>k</i> = ' + (denom ? sci(r.rate, 3) + ' ÷ ' + (rx.m && rx.n ? '(' + denom + ')' : denom) : sci(r.rate, 3)) + ' = <b>' + F(kCalc, 3) + ' ' + kUnitHtml(ov) + '</b></div>' +
         '<p class="r22h-note">' + t('Any experiment gives the same k (within rounding). The units come from rate ÷ concentration<sup>{o}</sup>.', { o: ov }) + '</p>';
       msg(fb, '', '');
     }

@@ -92,7 +92,7 @@
     var sub = '₀₁₂₃₄₅₆₇₈₉';
     return String(f).replace(/\^([0-9]*[+-])/g, function (_, c) { return c.split('').map(function (ch) { return sup[ch]; }).join(''); })
       .replace(/([A-Za-z)\]])(\d+)/g, function (_, a, d) { return a + d.split('').map(function (c) { return sub[c]; }).join(''); })
-      .replace(/([A-Za-z)\]])-$/, '$1⁻').replace(/-/g, '⁻');
+      .replace(/([A-Za-z)\]])-$/, '$1⁻').replace(/([A-Za-z)\]])\+$/, '$1⁺').replace(/-/g, '⁻');
   }
   function conc(f) { return '[' + CH(f) + ']'; }
   function pow(base, n) {
@@ -303,11 +303,11 @@
   var SYSTEMS;
   function systemTable() {
     SYSTEMS = {
-      haber: { name: t('N2 + 3H2 ⇌ 2NH3 (Haber process)'), eq: 'N2(g) + 3H2(g) <=> 2NH3(g)', dH: -92, gas: true, T0: 700, dT: 50, kHot: 0.35,
+      haber: { name: t('N₂ + 3H₂ ⇌ 2NH₃ (Haber process)'), eq: 'N2(g) + 3H2(g) <=> 2NH3(g)', dH: -92, gas: true, T0: 700, dT: 50, kHot: 0.35,
         sp: [{ f: 'N2', nu: -1 }, { f: 'H2', nu: -3 }, { f: 'NH3', nu: 2, removable: true }], c0: [1.00, 1.50, 0.80] },
-      no2: { name: t('2NO2 ⇌ N2O4 (brown and colourless gases)'), eq: '2NO2(g) <=> N2O4(g)', dH: -57, gas: true, T0: 298, dT: 25, kHot: 0.30,
+      no2: { name: t('2NO₂ ⇌ N₂O₄ (brown and colourless gases)'), eq: '2NO2(g) <=> N2O4(g)', dH: -57, gas: true, T0: 298, dT: 25, kHot: 0.30,
         sp: [{ f: 'NO2', nu: -2 }, { f: 'N2O4', nu: 1 }], c0: [0.30, 0.50], colour: 'no2' },
-      hi: { name: t('H2 + I2 ⇌ 2HI (equal gas moles)'), eq: 'H2(g) + I2(g) <=> 2HI(g)', dH: -9, gas: true, T0: 700, dT: 50, kHot: 0.90,
+      hi: { name: t('H₂ + I₂ ⇌ 2HI (equal gas moles)'), eq: 'H2(g) + I2(g) <=> 2HI(g)', dH: -9, gas: true, T0: 700, dT: 50, kHot: 0.90,
         sp: [{ f: 'H2', nu: -1 }, { f: 'I2', nu: -1 }, { f: 'HI', nu: 2 }], c0: [0.20, 0.20, 1.40] },
       cobalt: { name: t('Cobalt(II) chloride complexes (pink and blue, in solution)'), eq: '[Co(H2O)6]^2+(aq) + 4Cl-(aq) <=> [CoCl4]^2-(aq) + 6H2O(l)', dH: null, endo: true, gas: false, T0: 298, dT: 20, kHot: 2.0,
         sp: [{ f: '[Co(H2O)6]^2+', nu: -1 }, { f: 'Cl-', nu: -4, noPlot: true }, { f: '[CoCl4]^2-', nu: 1 }, { f: 'H2O', nu: 6, solvent: true }], c0: [0.060, 2.00, 0.040, 55.5], colour: 'cobalt' }
@@ -381,13 +381,13 @@
       bar.innerHTML = '';
       S.sp.forEach(function (s, i) {
         if (s.solvent) return;
-        if (s.nu < 0) btn(t('Add {f}', { f: CH(s.f) }), function () { act('add', i); });
+        if (s.nu < 0) btn(t('Add {f}', { f: plain(s.f) }), function () { act('add', i); });
       });
       S.sp.forEach(function (s, i) {
         if (s.solvent || s.nu < 0 || !s.removable) return;
-        btn(t('Remove some {f}', { f: CH(s.f) }), function () { act('remove', i); });
+        btn(t('Remove some {f}', { f: plain(s.f) }), function () { act('remove', i); });
       });
-      if (sysSel.value === 'cobalt') btn(t('Add {ag} (removes {cl})', { ag: CH('Ag+'), cl: CH('Cl-') }), function () { act('silver', 1); });
+      if (sysSel.value === 'cobalt') btn(t('Add {ag} (removes {cl})', { ag: 'Ag⁺', cl: 'Cl⁻' }), function () { act('silver', 1); });
       if (S.gas) {
         btn(t('Increase pressure'), function () { act('pUp'); });
         btn(t('Decrease pressure'), function () { act('pDown'); });
@@ -496,9 +496,9 @@
   var QSETS;
   function qTable() {
     QSETS = {
-      hi: { name: t('H2 + I2 ⇌ 2HI, K = 50.0'), K: 50.0, sp: [{ f: 'H2', nu: -1, v: 0.20 }, { f: 'I2', nu: -1, v: 0.10 }, { f: 'HI', nu: 2, v: 0.50 }] },
-      so3: { name: t('2SO2 + O2 ⇌ 2SO3, K = 85'), K: 85, sp: [{ f: 'SO2', nu: -2, v: 0.40 }, { f: 'O2', nu: -1, v: 0.10 }, { f: 'SO3', nu: 2, v: 1.20 }] },
-      n2o4: { name: t('N2O4 ⇌ 2NO2, K = 4.6 × 10⁻³'), K: 4.6e-3, sp: [{ f: 'N2O4', nu: -1, v: 0.050 }, { f: 'NO2', nu: 2, v: 0.020 }] }
+      hi: { name: t('H₂ + I₂ ⇌ 2HI, K = 50.0'), K: 50.0, sp: [{ f: 'H2', nu: -1, v: 0.20 }, { f: 'I2', nu: -1, v: 0.10 }, { f: 'HI', nu: 2, v: 0.50 }] },
+      so3: { name: t('2SO₂ + O₂ ⇌ 2SO₃, K = 85'), K: 85, sp: [{ f: 'SO2', nu: -2, v: 0.40 }, { f: 'O2', nu: -1, v: 0.10 }, { f: 'SO3', nu: 2, v: 1.20 }] },
+      n2o4: { name: t('N₂O₄ ⇌ 2NO₂, K = 4.6 × 10⁻³'), K: 4.6e-3, sp: [{ f: 'N2O4', nu: -1, v: 0.050 }, { f: 'NO2', nu: 2, v: 0.020 }] }
     };
   }
   qTable();
@@ -539,7 +539,7 @@
     }
     cv.draw(function (ctx, W, H) {
       if (!state.K) return;
-      var lk = Math.log(state.K) / Math.LN10, lo = Math.floor(lk) - 4, hi = Math.floor(lk) + 5;
+      var lk = Math.log(state.K) / Math.LN10, span = W < 480 ? 3 : 4, lo = Math.floor(lk) - span, hi = Math.floor(lk) + span + 1;
       var l = 24, r = W - 24, y = 72;
       function X(v) { return l + (v - lo) / (hi - lo) * (r - l); }
       var ink = w.color('--ink'), ink2 = w.color('--ink-2'), acc = w.color('--accent');
@@ -561,7 +561,7 @@
       ctx.fillStyle = w.color('--accent-ink'); ctx.textBaseline = 'top'; ctx.font = font(w, 'body', 13);
       ctx.fillText(off ? (off < 0 ? '◀ Q' : 'Q ▶') : 'Q', xq, y + 22 + 30);
       // arrow from Q towards K
-      if (Math.abs(xq - xk) > 18) {
+      if (Math.abs(xq - xk) > 12) {
         var yA = y - 34, dirn = xk > xq ? 1 : -1;
         ctx.strokeStyle = acc; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(xq, yA); ctx.lineTo(xk - dirn * 10, yA); ctx.stroke();
         ctx.fillStyle = acc; ctx.beginPath(); ctx.moveTo(xk - dirn * 2, yA); ctx.lineTo(xk - dirn * 12, yA - 6); ctx.lineTo(xk - dirn * 12, yA + 6); ctx.closePath(); ctx.fill();
@@ -579,14 +579,14 @@
   var ICE;
   function iceTable() {
     ICE = {
-      hi: { name: t('H2 + I2 ⇌ 2HI'), V: '2.00', sp: [{ f: 'H2', nu: -1, n0: '1.00' }, { f: 'I2', nu: -1, n0: '1.00' }, { f: 'HI', nu: 2, n0: '0' }], known: 2, nk: '1.56' },
-      n2o4: { name: t('N2O4 ⇌ 2NO2'), V: '2.00', sp: [{ f: 'N2O4', nu: -1, n0: '0.400' }, { f: 'NO2', nu: 2, n0: '0' }], known: 1, nk: '0.120' },
-      so3: { name: t('2SO2 + O2 ⇌ 2SO3'), V: '4.00', sp: [{ f: 'SO2', nu: -2, n0: '0.400' }, { f: 'O2', nu: -1, n0: '0.300' }, { f: 'SO3', nu: 2, n0: '0' }], known: 2, nk: '0.320' },
-      ester: { name: t('CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O'), V: '0.100', sp: [{ f: 'CH3COOH', nu: -1, n0: '1.00' }, { f: 'C2H5OH', nu: -1, n0: '1.00' }, { f: 'CH3COOC2H5', nu: 1, n0: '0' }, { f: 'H2O', nu: 1, n0: '0' }], known: 2, nk: '0.667' }
+      hi: { name: 'H₂ + I₂ ⇌ 2HI', V: '2.00', sp: [{ f: 'H2', nu: -1, n0: '1.00' }, { f: 'I2', nu: -1, n0: '1.00' }, { f: 'HI', nu: 2, n0: '0' }], known: 2, nk: '1.56' },
+      n2o4: { name: 'N₂O₄ ⇌ 2NO₂', V: '2.00', sp: [{ f: 'N2O4', nu: -1, n0: '0.400' }, { f: 'NO2', nu: 2, n0: '0' }], known: 1, nk: '0.120' },
+      so3: { name: '2SO₂ + O₂ ⇌ 2SO₃', V: '4.00', sp: [{ f: 'SO2', nu: -2, n0: '0.400' }, { f: 'O2', nu: -1, n0: '0.300' }, { f: 'SO3', nu: 2, n0: '0' }], known: 2, nk: '0.320' },
+      ester: { name: 'CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O', V: '0.100', sp: [{ f: 'CH3COOH', nu: -1, n0: '1.00' }, { f: 'C2H5OH', nu: -1, n0: '1.00' }, { f: 'CH3COOC2H5', nu: 1, n0: '0' }, { f: 'H2O', nu: 1, n0: '0' }], known: 2, nk: '0.667' }
     };
     SMALL = {
-      no: { name: t('N2 + O2 ⇌ 2NO'), K: '4.0e-6', sp: [{ f: 'N2', nu: -1, c0: '0.80' }, { f: 'O2', nu: -1, c0: '0.20' }, { f: 'NO', nu: 2 }] },
-      cocl2: { name: t('COCl2 ⇌ CO + Cl2'), K: '2.2e-10', sp: [{ f: 'COCl2', nu: -1, c0: '0.500' }, { f: 'CO', nu: 1 }, { f: 'Cl2', nu: 1 }] }
+      no: { name: 'N₂ + O₂ ⇌ 2NO', K: '4.0e-6', sp: [{ f: 'N2', nu: -1, c0: '0.80' }, { f: 'O2', nu: -1, c0: '0.20' }, { f: 'NO', nu: 2 }] },
+      cocl2: { name: 'COCl₂ ⇌ CO + Cl₂', K: '2.2e-10', sp: [{ f: 'COCl2', nu: -1, c0: '0.500' }, { f: 'CO', nu: 1 }, { f: 'Cl2', nu: 1 }] }
     };
   }
   var SMALL;

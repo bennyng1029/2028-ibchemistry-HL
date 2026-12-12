@@ -150,50 +150,52 @@
     o = o || {};
     var same = A.id === B.id, cath = null, an = null;
     if (!same && A.E !== B.E) { cath = A.E > B.E ? A : B; an = cath === A ? B : A; }
-    var X = [85, 295];                       // electrode centres
+    var X = [70, 270];                       // electrode centres
     var g = sv('g', {}, svg);
     // wires and voltmeter
-    sv('path', { d: 'M' + X[0] + ' 74 V30 H172 M208 30 H' + X[1] + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
-    sv('circle', { cx: 190, cy: 30, r: 18, fill: 'var(--surface)', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
-    txt(g, 190, 35, 'V', { bold: true, off: true });
+    sv('path', { d: 'M' + X[0] + ' 74 V30 H151 M189 30 H' + X[1] + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
+    sv('circle', { cx: 170, cy: 30, r: 19, fill: 'var(--surface)', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
+    txt(g, 170, 36, 'V', { bold: true, size: 17, off: true });
     var volts = same ? 0 : Math.abs(A.E - B.E);
-    txt(g, 190, 68, (volts / 100).toFixed(2) + ' V', { bold: true, size: 15, off: true });
+    txt(g, 170, 72, (volts / 100).toFixed(2) + ' V', { bold: true, size: 18, off: true });
     // electron flow
     if (an) {
       var dir = an === A ? 1 : -1;            // +1: electrons move to the right along the top wire
-      [130, 250].forEach(function (x) { head(g, x + dir * 6, 30, dir > 0 ? 0 : Math.PI, 'var(--accent)'); });
-      txt(g, 130, 20, dir > 0 ? t('e⁻ →') : t('← e⁻'), { size: 13, fill: 'var(--accent-ink)', bold: true });
-      txt(g, 250, 20, dir > 0 ? t('e⁻ →') : t('← e⁻'), { size: 13, fill: 'var(--accent-ink)', bold: true });
+      [112, 228].forEach(function (x) {
+        head(g, x + dir * 8, 30, dir > 0 ? 0 : Math.PI, 'var(--accent)');
+        txt(g, x, 20, dir > 0 ? t('e⁻ →') : t('← e⁻'), { size: 15, fill: 'var(--accent-ink)', bold: true });
+      });
     }
     // salt bridge
-    sv('path', { d: 'M135 178 V100 H245 V178', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 16, 'stroke-linejoin': 'round' }, g);
-    sv('path', { d: 'M135 178 V100 H245 V178', fill: 'none', stroke: 'var(--surface-2)', 'stroke-width': 11, 'stroke-linejoin': 'round' }, g);
-    txt(g, 190, 94, t('salt bridge'), { size: 12, fill: 'var(--ink-2)' });
-    if (an) txt(g, 190, 125, an === A ? t('← anions') : t('anions →'), { size: 12, fill: 'var(--ink-2)' });
+    sv('path', { d: 'M118 180 V104 H222 V180', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 16, 'stroke-linejoin': 'round' }, g);
+    sv('path', { d: 'M118 180 V104 H222 V180', fill: 'none', stroke: 'var(--surface-2)', 'stroke-width': 11, 'stroke-linejoin': 'round' }, g);
+    txt(g, 170, 97, t('salt bridge'), { size: 14, fill: 'var(--ink-2)' });
+    if (an) txt(g, 170, 130, an === A ? t('← anions') : t('anions →'), { size: 14, fill: 'var(--ink-2)' });
     // beakers
     [A, B].forEach(function (c, i) {
-      var x0 = X[i] - 70, x1 = X[i] + 70;
-      sv('rect', { x: x0, y: 150, width: 140, height: 98, fill: 'var(--surface-2)' }, g);
+      var x0 = X[i] - 62, x1 = X[i] + 62;
+      sv('rect', { x: x0, y: 150, width: 124, height: 98, fill: 'var(--surface-2)' }, g);
       sv('path', { d: 'M' + x0 + ' 118 V248 H' + x1 + ' V118', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 2 }, g);
       sv('line', { x1: x0, y1: 150, x2: x1, y2: 150, stroke: 'var(--line-strong)', 'stroke-width': 1, 'stroke-dasharray': '4 3' }, g);
-      var metal = !!c.metal;
+      var metal = !!c.metal, side = i ? -1 : 1;
       sv('rect', { x: X[i] - (metal ? 9 : 5), y: 74, width: metal ? 18 : 10, height: 150, fill: metal ? 'var(--ink-2)' : 'var(--line-strong)', stroke: 'var(--ink-2)', 'stroke-width': 1 }, g);
-      txt(g, X[i] + (i ? -14 : 14), 92, electrodeName(c), { anchor: i ? 'end' : 'start', bold: true, size: 13, off: true });
+      txt(g, X[i] - side * 14, 92, electrodeName(c), { anchor: i ? 'start' : 'end', bold: true, size: 15, off: true });
       if (c.id === 'h') {
         [[-14, 210], [12, 196], [-10, 180], [15, 168]].forEach(function (b) { sv('circle', { cx: X[i] + b[0], cy: b[1], r: 3.5, fill: 'none', stroke: 'var(--ink-2)' }, g); });
-        txt(g, X[i] + (i ? -14 : 14), 110, uni('H2') + '(g)', { anchor: i ? 'end' : 'start', size: 12, off: true });
+        txt(g, X[i] - side * 14, 112, uni('H2') + '(g)', { anchor: i ? 'start' : 'end', size: 13, off: true });
       }
-      txt(g, X[i], 240, halfCellLabel(c), { size: c.metal || c.id === 'h' ? 13 : 11, off: true });
-      if (o.she && c.id === 'h') txt(g, X[i], 170, t('1.00 mol dm⁻³'), { size: 11, fill: 'var(--ink-2)' });
+      var lab = halfCellLabel(c);
+      txt(g, X[i], 240, lab, { size: lab.length > 12 ? 12 : 15, off: true });
+      if (o.she && c.id === 'h') txt(g, X[i] + 20, 170, t('1.00 mol dm⁻³'), { size: 12, fill: 'var(--ink-2)', anchor: 'start' });
       // role labels
       var role = c === cath ? t('cathode (+)') : c === an ? t('anode (−)') : '';
       var proc = c === cath ? t('reduction') : c === an ? t('oxidation') : '';
-      if (same) { role = t('identical half-cells'); proc = t('no reaction'); }
+      if (same) { role = t('identical'); proc = t('no reaction'); }
       if (!same && !an) { role = t('equal E⦵'); proc = t('no reaction'); }
-      txt(g, X[i], 272, role, { bold: true, size: 14 });
-      txt(g, X[i], 291, proc, { size: 13, fill: 'var(--ink-2)' });
+      txt(g, X[i], 272, role, { bold: true, size: 16 });
+      txt(g, X[i], 292, proc, { size: 15, fill: 'var(--ink-2)' });
     });
-    if (o.she) txt(g, X[0], 140, t('SHE'), { bold: true, size: 13 });
+    if (o.she) txt(g, X[0] + 14, 140, t('SHE'), { bold: true, size: 14, anchor: 'start' });
     return { cath: cath, an: an };
   }
   function cellOption(c) { return { value: c.id, label: (c.metal ? uni(c.ox[0][1]) + ' / ' + c.metal : coupleUni(c)) + '  (' + eV(c.E) + ' V)' }; }
@@ -202,7 +204,7 @@
   S1.widgets.register('r3-2h.she', function (w) {
     var ids = CELL_IDS.filter(function (id) { return id !== 'h'; });
     var pick = w.select({ label: t('Half-cell to measure'), options: ids.map(function (id) { return cellOption(BY[id]); }), value: w.options.start || 'zn', onChange: update });
-    var svg = w.svg('0 0 380 300', { label: t('A standard hydrogen electrode joined by a salt bridge and a voltmeter to a second half-cell') });
+    var svg = w.svg('0 0 340 300', { label: t('A standard hydrogen electrode joined by a salt bridge and a voltmeter to a second half-cell') });
     svg.setAttribute('class', 'r32h-svg');
     var setV = w.readoutItem(t('Voltmeter reading'));
     var setSign = w.readoutItem(t('Sign of the measured electrode'));
@@ -232,7 +234,7 @@
     var a = w.select({ label: t('Left half-cell'), options: opts, value: w.options.left || 'zn', onChange: update });
     var b = w.select({ label: t('Right half-cell'), options: opts, value: w.options.right || 'cu', onChange: update });
     w.button(t('Swap sides'), function () { var v = a.value; a.set(b.value); b.set(v); update(); });
-    var svg = w.svg('0 0 380 300', { label: t('Voltaic cell: two half-cells, a salt bridge, a voltmeter and the direction of electron flow') });
+    var svg = w.svg('0 0 340 300', { label: t('Voltaic cell: two half-cells, a salt bridge, a voltmeter and the direction of electron flow') });
     svg.setAttribute('class', 'r32h-svg');
     var setPos = w.readoutItem(t('Positive electrode (cathode)'));
     var setNeg = w.readoutItem(t('Negative electrode (anode)'));

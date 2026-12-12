@@ -158,19 +158,19 @@
       arrow(g, 4, 222, 4, 14, { color: 'var(--ink-2)', width: 1.2, head: 6 });
       g.appendChild(sv('text', { x: 10, y: 14, class: 'r12-svg__small' }, t('enthalpy')));
       // levels
-      var lev = [[14, 100, yR], [120, 240, yA], [262, 350, yP]];
+      var lev = [[14, 100, yR], [120, 230, yA], [250, 326, yP]];
       lev.forEach(function (l) { g.appendChild(sv('line', { x1: l[0], y1: l[2], x2: l[1], y2: l[2], stroke: 'var(--ink)', 'stroke-width': 3 })); });
       var tr = sv('text', { x: 57, y: yR - 7, 'text-anchor': 'middle', class: 'r12-svg__label', 'data-i18n': 'off' }, uni(r.r)); g.appendChild(tr);
-      g.appendChild(sv('text', { x: 180, y: yA - 7, 'text-anchor': 'middle', class: 'r12-svg__label' }, mode.value === 'all' ? t('gaseous atoms') : t('after breaking only these bonds')));
-      g.appendChild(sv('text', { x: 306, y: yP - 7, 'text-anchor': 'middle', class: 'r12-svg__label', 'data-i18n': 'off' }, uni(r.p)));
+      g.appendChild(sv('text', { x: 175, y: yA - 7, 'text-anchor': 'middle', class: 'r12-svg__label' }, mode.value === 'all' ? t('gaseous atoms') : t('after breaking only these bonds')));
+      g.appendChild(sv('text', { x: 288, y: yP - 7, 'text-anchor': 'middle', class: 'r12-svg__label', 'data-i18n': 'off' }, uni(r.p)));
       // bonds broken (up) and formed (down)
       arrow(g, 110, yR, 110, yA + 2, { color: 'var(--accent)', width: 2.5 });
       g.appendChild(sv('text', { x: 116, y: (yR + yA) / 2 + 4, class: 'r12-svg__val' }, sg(B)));
-      arrow(g, 251, yA, 251, yP - 2, { color: 'var(--ink-2)', width: 2.5 });
-      g.appendChild(sv('text', { x: 246, y: (yA + yP) / 2 + 4, 'text-anchor': 'end', class: 'r12-svg__val' }, sg(-F)));
+      arrow(g, 240, yA, 240, yP - 2, { color: 'var(--ink-2)', width: 2.5 });
+      g.appendChild(sv('text', { x: 235, y: (yA + yP) / 2 + 4, 'text-anchor': 'end', class: 'r12-svg__val' }, sg(-F)));
       // ΔH
-      g.appendChild(sv('line', { x1: 100, y1: yR, x2: 350, y2: yR, stroke: 'var(--line-strong)', 'stroke-width': 1.2, 'stroke-dasharray': '4 3' }));
-      if (Math.abs(yP - yR) > 9) arrow(g, 336, yR, 336, yP + (H < 0 ? -2 : 2), { color: 'var(--ink)', width: 2, head: 6 });
+      g.appendChild(sv('line', { x1: 100, y1: yR, x2: 352, y2: yR, stroke: 'var(--line-strong)', 'stroke-width': 1.2, 'stroke-dasharray': '4 3' }));
+      if (Math.abs(yP - yR) > 9) arrow(g, 344, yR, 344, yP + (H < 0 ? -2 : 2), { color: 'var(--ink)', width: 2, head: 6 });
       g.appendChild(sv('text', { x: 180, y: 240, 'text-anchor': 'middle', class: 'r12-svg__strong' }, 'ΔH = ' + sg(B) + ' + (' + sg(-F) + ') = ' + sg(H) + ' ' + KJT));
     }
     function update() {
@@ -564,16 +564,15 @@
       cyc.steps.forEach(function (st, i) {
         var on = i < shown, isU = U === st.key;
         var val = isU && hidden ? '?' : (st.n > 1 ? st.n + ' × (' + sg(st.per) + ') = ' + sg(st.val) : sg(st.val));
-        rows += '<tr class="' + (on ? '' : 'r12-dim') + '"><th scope="row">' + (i + 1) + '</th><td>' + st.name + (st.given ? ' <span class="muted">(' + t('given') + ')</span>' : '') +
-          '<br>' + (st.n > 1 ? '<span class="mono">' + st.n + ' ×</span> ' : '') + '<span class="chem">' + chem.formula(st.eq) + '</span>' + (st.note ? '<br><span class="muted small">' + st.note + '</span>' : '') + '</td><td class="num">' + (on ? val : '') + '</td></tr>';
+        rows += '<tr class="' + (on ? '' : 'r12-dim') + '"><th scope="row">' + (i + 1) + '</th><td class="num nowrap">' + (on ? val : '') + '</td><td>' + st.name + (st.given ? ' <span class="muted">(' + t('given') + ')</span>' : '') +
+          '<br>' + (st.n > 1 ? '<span class="mono">' + st.n + ' ×</span> ' : '') + '<span class="chem">' + chem.formula(st.eq) + '</span>' + (st.note ? '<br><span class="muted small">' + st.note + '</span>' : '') + '</td></tr>';
       });
       var lOn = shown > cyc.steps.length, fOn = shown > cyc.steps.length + 1;
       var latLabel = U === 'latt' && hidden ? '?' : sg(c.latt);
       var hfLabel = U === 'hf' && hidden ? '?' : sg(cyc.hf);
-      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td>' + t('Lattice enthalpy (booklet value, positive)') + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td><td class="num">' + (lOn ? latLabel : '') + '</td></tr>';
-      rows += '<tr class="' + (fOn ? '' : 'r12-dim') + '"><th scope="row">f</th><td>' + t('Enthalpy of formation') + ' <span class="muted">(' + t('given') + ')</span><br><span class="chem">' + chem.formula(cyc.labels[0] + ' -> ' + c.f + '(s)') + '</span></td><td class="num">' + (fOn ? hfLabel : '') + '</td></tr>';
-      legend.innerHTML = '<table class="data r12-table r12-legend"><caption>' + t('Steps in the cycle for {f}', { f: chem.formula(c.f) }) + '</caption><thead><tr><th scope="col">#</th><th scope="col">' + t('Step') +
-        '</th><th scope="col" class="num">' + KJ + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td class="num nowrap">' + (lOn ? latLabel : '') + '</td><td>' + t('Lattice enthalpy (booklet value, positive)') + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td></tr>';
+      rows += '<tr class="' + (fOn ? '' : 'r12-dim') + '"><th scope="row">f</th><td class="num nowrap">' + (fOn ? hfLabel : '') + '</td><td>' + t('Enthalpy of formation') + ' <span class="muted">(' + t('given') + ')</span><br><span class="chem">' + chem.formula(cyc.labels[0] + ' -> ' + c.f + '(s)') + '</span></td></tr>';
+      legend.innerHTML = '<table class="data r12-table r12-legend"><caption>' + t('Steps in the cycle for {f}', { f: chem.formula(c.f) }) + '</caption><thead><tr><th scope="col">#</th><th scope="col" class="num">' + KJ + '</th><th scope="col">' + t('Step') + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
       // readouts
       if (!find) {
         if (shown === 0) { setStep(t('Elements in their standard states: the zero of the cycle.')); setVal('0'); }
@@ -657,7 +656,7 @@
       var visible = function (i) { return i <= n ? i <= Math.min(shown, n) : shown > n; };
       // y positions: proportional, then pushed apart to a minimum gap in energy order
       var idx = energies.map(function (e, i) { return i; }).sort(function (a, b) { return energies[b] - energies[a] || a - b; });
-      var eMax = energies[idx[0]], eMin = energies[idx[idx.length - 1]], H0 = 300, gap = 32, top = 22;
+      var eMax = energies[idx[0]], eMin = energies[idx[idx.length - 1]], H0 = 300, gap = 34, top = 24;
       var y = [];
       var prev = null;
       idx.forEach(function (i) {
@@ -696,6 +695,7 @@
         var isUL = U === 'latt' && hidden;
         arrow(g, xL, y[n + 1], xL, y[n] + 1, { color: isUL ? 'var(--accent)' : 'var(--ink)', width: isUL ? 3 : 2.5 });
         var ml = (y[n + 1] + y[n]) / 2;
+        g.appendChild(sv('rect', { x: xL - 74, y: ml - 16, width: 70, height: 30, fill: 'var(--surface)' }));
         g.appendChild(sv('text', { x: xL - 6, y: ml - 4, 'text-anchor': 'end', class: 'r12-svg__val' }, 'ΔH(latt)'));
         g.appendChild(sv('text', { x: xL - 6, y: ml + 10, 'text-anchor': 'end', class: 'r12-svg__val' }, isUL ? '= ?' : '= ' + sg(c.latt)));
       }
@@ -704,6 +704,7 @@
         var isUF = U === 'hf' && hidden;
         arrow(g, xF, y[0], xF, y[n + 1] - 1, { color: isUF ? 'var(--accent)' : 'var(--ink)', width: isUF ? 3 : 2.5 });
         var mf = (y[0] + y[n + 1]) / 2;
+        g.appendChild(sv('rect', { x: xF - 62, y: mf - 16, width: 58, height: 30, fill: 'var(--surface)' }));
         g.appendChild(sv('text', { x: xF - 6, y: mf - 4, 'text-anchor': 'end', class: 'r12-svg__val' }, 'ΔHf'));
         g.appendChild(sv('text', { x: xF - 6, y: mf + 10, 'text-anchor': 'end', class: 'r12-svg__val' }, isUF ? '= ?' : '= ' + sg(cyc.hf)));
       }

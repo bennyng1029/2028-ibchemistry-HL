@@ -232,7 +232,7 @@
   function makeSim(rand) {
     rand = rand || Math.random;
     var BW = 400, BH = 240, R = 10, S0 = 100;
-    var sim = { BW: BW, BH: BH, R: R, parts: [], T: 300, EaFactor: 3, cone: 50, time: 0, flashes: [],
+    var sim = { BW: BW, BH: BH, R: R, parts: [], T: 300, EaFactor: 2, cone: 50, time: 0, flashes: [],
       n: { coll: 0, energy: 0, orient: 0, success: 0 } };
     function gauss() { var u = 1 - rand(), v = rand(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
     sim.Ea = function () { return sim.EaFactor * S0 * S0; };
@@ -283,7 +283,7 @@
     var sim = makeSim();
     var temp = w.slider({ label: t('Temperature'), min: 200, max: 600, step: 10, value: Number(w.options.temp) || 300, unit: 'K', onInput: function (v) { sim.setT(v); show(); } });
     var conc = w.slider({ label: t('Particles of each reactant (concentration)'), min: 4, max: 20, step: 1, value: Number(w.options.count) || 14, onInput: restart });
-    var ea = w.select({ label: t('Activation energy'), value: 'high', onChange: function (v) { sim.EaFactor = v === 'low' ? 1.5 : 3; show(); },
+    var ea = w.select({ label: t('Activation energy'), value: 'high', onChange: function (v) { sim.EaFactor = v === 'low' ? 1.0 : 2.0; show(); },
       options: [{ value: 'high', label: t('Higher Ea') }, { value: 'low', label: t('Lower Ea (as with a catalyst)') }] });
     var loop = w.loop(function (dt) {
       var n = Math.max(1, Math.ceil(dt / (1 / 120)));
@@ -357,7 +357,7 @@
       setRate(tt > 1 ? t('{f} per second', { f: chem.fixed(n.coll / tt, 1) }) : t('counting…'));
       cv.draw();
     }
-    function restart() { sim.T = temp.value; sim.EaFactor = ea.value === 'low' ? 1.5 : 3; sim.reset(conc.value); show(); }
+    function restart() { sim.T = temp.value; sim.EaFactor = ea.value === 'low' ? 1.0 : 2.0; sim.reset(conc.value); show(); }
     restart();
     if (wanted) loop.start();
   });
