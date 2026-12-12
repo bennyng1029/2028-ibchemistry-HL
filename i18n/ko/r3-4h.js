@@ -275,7 +275,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Complex ions and their charge": "착이온과 그 전하",
 
     // Complex ions and their charge > p
-    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "전이 원소의 이온은 좋은 루이스 산이에요. 양전하를 띠고, 전자쌍을 받을 수 있는 빈 오비탈이 있어요. 비공유 전자쌍을 가진 분자나 이온이 그 둘레에 모여 배위 결합을 만들어요. 이런 주개를 <dfn data-def=\"전이 원소의 양이온에 전자쌍을 주어 배위 결합을 만드는 화학종.\">리간드 <span class=\"en-term\">(ligand)</span></dfn>라고 해요. 생성물은 <dfn>착이온 <span class=\"en-term\">(complex ion)</span></dfn>이에요.",
+    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "전이 원소의 이온은 좋은 루이스 산이에요. 양전하를 띠고, 전자쌍을 받을 수 있는 빈 오비탈이 있어요. 비공유 전자쌍을 가진 분자나 이온이 그 둘레에 모여 배위 결합을 만들어요. 이런 주개를 <dfn data-def=\"전이 원소의 양이온에 전자쌍을 주어 배위 결합을 만드는 화학종.\">리간드 <span class=\"en-term\">(ligands)</span></dfn>라고 해요. 생성물은 <dfn>착이온 <span class=\"en-term\">(complex ion)</span></dfn>이에요.",
 
     // Complex ions and their charge > data-def attribute
     "A species that donates an electron pair to a transition element cation, forming a coordination bond.": "전이 원소의 양이온에 전자쌍을 주어 배위 결합을 만드는 화학종.",
@@ -365,7 +365,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Write the oxidation state with the sign first.": "산화수는 부호를 앞에 써요.",
 
     // Complex ions and their charge > worked example > p
-    "(a) +1, so [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) Iron is +2, so the complex contains Fe<sup>2+</sup>.": "(a) +1, 따라서 [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) 철은 +2이므로 이 착이온에는 Fe<sup>2+</sup>가 들어 있어요.",
+    "(a) +1, so [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) Iron is +2, so the complex contains Fe<sup>2+</sup>.": "(a) +1, 따라서 [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) 철은 +2이므로 이 착이온에는 Fe<sup>2+</sup> 이온이 들어 있어요.",
 
     // Complex ions and their charge > not needed for IB > data-title attribute
     "Beyond the syllabus": "교수요목 밖의 내용",
@@ -684,7 +684,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "SN1: rate = k[RCl]. Only one concentration counts.": "SN1: 속도 = k[RCl]. 농도 하나만 영향을 줘요.",
 
     // SN1 and SN2 mechanisms > try it > maths line
-    "tertiary → SN1 → rate = k[RCl] → factor = 2": "3차 → SN1 → 속도 = k[RCl] → 배율 = 2",
+    "tertiary → SN1 → rate = k[RCl] → factor = 2": "삼차 → SN1 → 속도 = k[RCl] → 배율 = 2",
 
     // SN1 and SN2 mechanisms > try it > p
     "Doubling [OH<sup>−</sup>] has no effect, because OH<sup>−</sup> is not in the slow step.": "[OH<sup>−</sup>]를 두 배로 해도 영향이 없어요. OH<sup>−</sup>는 느린 단계에 들어 있지 않기 때문이에요.",
@@ -802,7 +802,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "With a hydrogen halide": "할로젠화 수소와 반응할 때",
 
     // Electrophilic addition mechanisms > p
-    "<span class=\"chem\">HBr</span> is polar: H is δ+. The C=C electrons attack the H, and the H–Br bond breaks heterolytically, giving <span class=\"chem\">Br-</span>. Then <span class=\"chem\">Br-</span> attacks the carbocation.": "<span class=\"chem\">HBr</span>은 극성 분자예요. H는 δ+예요. C=C의 전자가 H를 공격하고, H–Br 결합이 이종 분해되어 <span class=\"chem\">Br-</span>가 생겨요. 그다음 <span class=\"chem\">Br-</span>가 탄소 양이온을 공격해요.",
+    "<span class=\"chem\">HBr</span> is polar: H is δ+. The C=C electrons attack the H, and the H–Br bond breaks heterolytically, giving <span class=\"chem\">Br-</span>. Then <span class=\"chem\">Br-</span> attacks the carbocation.": "<span class=\"chem\">HBr</span>은 극성 분자예요. H는 δ+예요. C=C의 전자가 H를 공격하고, H–Br 결합이 이종 분해되어 <span class=\"chem\">Br-</span> 이온이 생겨요. 그다음 <span class=\"chem\">Br-</span> 이온이 탄소 양이온을 공격해요.",
 
     // Electrophilic addition mechanisms > h3
     "With a halogen": "할로젠과 반응할 때",
@@ -847,7 +847,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class=\"chem\">Br2</span>, show the δ+ and δ− you have induced.": "메커니즘 하나에서 흔히 점수가 주어지는 부분이에요. C=C 결합에서 친전자체로 향하는 화살표, H–Br(또는 Br–Br) 결합에서 Br로 향하는 화살표, +가 알맞은 탄소에 있는 탄소 양이온, 친핵체의 비공유 전자쌍에서 C<sup>+</sup>로 향하는 화살표예요. <span class=\"chem\">Br2</span>에서는 유발된 δ+와 δ−를 나타내세요.",
 
     // Electrophilic addition mechanisms > common mistake > p
-    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "첫 번째 화살표는 이중 결합<em>에서</em> HBr의 H<em>로</em> 향해요. H에서 이중 결합으로 그리면 전자의 흐름이 거꾸로가 돼요. 또 탄소 양이온이 생기기 전에는 Br<sup>−</sup>가 공격할 수 없어요. Br<sup>−</sup>의 공격은 둘째 단계에 속해요.",
+    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "첫 번째 화살표는 이중 결합<em>에서</em> HBr의 H<em>로</em> 향해요. H에서 이중 결합으로 그리면 전자의 흐름이 거꾸로가 돼요. 또 탄소 양이온이 생기기 전에는 Br<sup>−</sup> 이온이 공격할 수 없어요. 이 이온의 공격은 둘째 단계에 속해요.",
 
     // Electrophilic addition mechanisms > not needed for IB > p
     "A carbocation intermediate is the mechanism expected here. Cyclic “bromonium ion” intermediates are not required. You need symmetric alkenes with halogens, water and hydrogen halides. Unsymmetrical alkenes are only needed with hydrogen halides and water (next section).": "여기서는 탄소 양이온 중간체를 메커니즘으로 써요. 고리 모양의 “브로모늄 이온” 중간체는 시험 범위가 아니에요. 할로젠, 물, 할로젠화 수소와 반응하는 대칭 알켄을 알아야 해요. 비대칭 알켄은 할로젠화 수소와 물에서만 필요해요(다음 절).",
@@ -917,10 +917,10 @@ S1.i18n.register('ko', 'r3-4h', {
     "In propene, <span class=\"chem\">CH2=CHCH3</span>, the two carbons of the double bond are different. The <span class=\"chem\">H+</span> from HBr can add to either of them.": "propene, <span class=\"chem\">CH2=CHCH3</span>에서는 이중 결합의 두 탄소가 서로 달라요. HBr의 <span class=\"chem\">H+</span>는 두 탄소 중 어느 쪽에든 붙을 수 있어요.",
 
     // Carbocation stability and the major product > li
-    "H adds to the end carbon (<span class=\"chem\">CH2</span>): the + is left on the middle carbon, a <strong>secondary</strong> carbocation. Br<sup>−</sup> then gives <strong>2-bromopropane</strong>.": "H가 끝 탄소(<span class=\"chem\">CH2</span>)에 붙으면 +는 가운데 탄소에 남아 <strong>2차</strong> 탄소 양이온이 돼요. 그다음 Br<sup>−</sup>가 붙어 <strong>2-bromopropane</strong>이 생겨요.",
+    "H adds to the end carbon (<span class=\"chem\">CH2</span>): the + is left on the middle carbon, a <strong>secondary</strong> carbocation. Br<sup>−</sup> then gives <strong>2-bromopropane</strong>.": "H가 끝 탄소(<span class=\"chem\">CH2</span>)에 붙으면 +는 가운데 탄소에 남아 <strong>2차</strong> 탄소 양이온이 돼요. 그다음 Br<sup>−</sup> 이온이 붙어 <strong>2-bromopropane</strong>이 생겨요.",
 
     // Carbocation stability and the major product > li
-    "H adds to the middle carbon: the + is left on the end carbon, a <strong>primary</strong> carbocation. Br<sup>−</sup> then gives 1-bromopropane.": "H가 가운데 탄소에 붙으면 +는 끝 탄소에 남아 <strong>1차</strong> 탄소 양이온이 돼요. 그다음 Br<sup>−</sup>가 붙어 1-bromopropane이 생겨요.",
+    "H adds to the middle carbon: the + is left on the end carbon, a <strong>primary</strong> carbocation. Br<sup>−</sup> then gives 1-bromopropane.": "H가 가운데 탄소에 붙으면 +는 끝 탄소에 남아 <strong>1차</strong> 탄소 양이온이 돼요. 그다음 Br<sup>−</sup> 이온이 붙어 1-bromopropane이 생겨요.",
 
     // Carbocation stability and the major product > p
     "The secondary carbocation is more stable, so it forms faster and much more often. 2-bromopropane is the <strong>major product</strong>. The same reasoning works for water with an acid catalyst: propene gives mainly propan-2-ol.": "2차 탄소 양이온이 더 안정하므로 더 빨리, 훨씬 자주 만들어져요. 2-bromopropane이 <strong>주 생성물</strong>이에요. 산 촉매를 쓴 물의 첨가에도 같은 논리가 적용돼요. propene에서는 주로 propan-2-ol이 생겨요.",
@@ -988,10 +988,10 @@ S1.i18n.register('ko', 'r3-4h', {
     "The + goes on the carbon that did not receive the H.": "+는 H를 받지 않은 탄소에 생겨요.",
 
     // Carbocation stability and the major product > worked example > maths line
-    "H on C1 → (CH<sub>3</sub>)<sub>2</sub>C<sup>+</sup>CH<sub>2</sub>CH<sub>3</sub>: tertiary (3 alkyl groups)": "C1에 H → (CH<sub>3</sub>)<sub>2</sub>C<sup>+</sup>CH<sub>2</sub>CH<sub>3</sub>: 3차(알킬기 3개)",
+    "H on C1 → (CH<sub>3</sub>)<sub>2</sub>C<sup>+</sup>CH<sub>2</sub>CH<sub>3</sub>: tertiary (3 alkyl groups)": "C1에 H → (CH<sub>3</sub>)<sub>2</sub>C<sup>+</sup>CH<sub>2</sub>CH<sub>3</sub>: 삼차(알킬기 3개)",
 
     // Carbocation stability and the major product > worked example > maths line
-    "H on C2 → <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>: primary (1 alkyl group)": "C2에 H → <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>: 1차(알킬기 1개)",
+    "H on C2 → <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>: primary (1 alkyl group)": "C2에 H → <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>: 일차(알킬기 1개)",
 
     // Carbocation stability and the major product > worked example > data-title attribute
     "Compare their stability": "안정성 비교하기",
@@ -1006,7 +1006,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Add the nucleophile": "친핵체 더하기",
 
     // Carbocation stability and the major product > worked example > p
-    "Cl<sup>−</sup> bonds to the carbon that carries the +.": "Cl<sup>−</sup>가 +를 띤 탄소에 결합해요.",
+    "Cl<sup>−</sup> bonds to the carbon that carries the +.": "Cl<sup>−</sup> 이온이 +를 띤 탄소에 결합해요.",
 
     // Carbocation stability and the major product > worked example > maths line
     "<b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>": "<b>주 생성물: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>",
@@ -1099,7 +1099,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Linking it up": "연결해 보기",
 
     // Linking it up > p
-    "Several questions in the syllabus connect this topic to others. Here are short answers in our own words.": "교수요목에는 이 주제를 다른 주제와 연결하는 질문이 여러 개 있어요. 아래는 우리 말로 쓴 짧은 답이에요.",
+    "Several questions in the syllabus connect this topic to others. Here are short answers in our own words.": "교수요목에는 이 주제를 다른 주제와 연결하는 질문이 여러 개 있어요. 아래는 쉬운 말로 쓴 짧은 답이에요.",
 
     // Linking it up > h3
     "Why does a Lewis acid–base reaction make a coordination bond?": "루이스 산-염기 반응은 왜 배위 결합을 만들까요?",

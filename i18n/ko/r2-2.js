@@ -30,7 +30,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Define rate of reaction and give its units.": "반응 속도를 정의하고 단위를 쓸 수 있어요.",
 
     // What you need to be able to do > checklist > span
-    "Choose a property (gas volume, mass, colour, pH, conductivity) to follow the rate of a given reaction.": "주어진 반응의 속도를 추적할 성질(기체 부피, 질량, 색, pH, 전기 전도도)을 고를 수 있어요.",
+    "Choose a property (gas volume, mass, colour, pH, conductivity) to follow the rate of a given reaction.": "주어진 반응의 속도를 추적할 성질(기체 부피, 질량, 색, pH, 전기 전도성)을 고를 수 있어요.",
 
     // What you need to be able to do > checklist > span
     "Find a rate from a graph of concentration, volume or mass against time, using a tangent, with units.": "농도, 부피, 질량을 시간에 대해 나타낸 그래프에서 접선을 이용해 단위와 함께 속도를 구할 수 있어요.",
@@ -90,7 +90,7 @@ S1.i18n.register('ko', 'r2-2', {
     "So the unit of rate is <span class=\"unit\">mol dm-3 s-1</span>. A rate is given as a positive number, whether a reactant is falling or a product is rising.": "그래서 속도의 단위는 <span class=\"unit\">mol dm-3 s-1</span>이에요. 반응물이 줄어들든 생성물이 늘어나든 속도는 양수로 나타내요.",
 
     // Rate of reaction and how to measure it > key idea > p
-    "Say which species the rate refers to. In <span class=\"chem\">2H2O2 -&gt; 2H2O + O2</span>, H<sub>2</sub>O<sub>2</sub> is used up twice as fast as O<sub>2</sub> is made. The mole ratio links the rates.": "속도가 어느 물질에 대한 것인지 밝히세요. <span class=\"chem\">2H2O2 -&gt; 2H2O + O2</span>에서 H<sub>2</sub>O<sub>2</sub>는 O<sub>2</sub>가 생기는 속도의 두 배로 소모돼요. 몰비가 속도들을 이어 줘요.",
+    "Say which species the rate refers to. In <span class=\"chem\">2H2O2 -&gt; 2H2O + O2</span>, H<sub>2</sub>O<sub>2</sub> is used up twice as fast as O<sub>2</sub> is made. The mole ratio links the rates.": "속도가 어느 화학종에 대한 것인지 밝히세요. <span class=\"chem\">2H2O2 -&gt; 2H2O + O2</span>에서 H<sub>2</sub>O<sub>2</sub>는 O<sub>2</sub>가 생기는 속도의 두 배로 소모돼요. 몰비가 속도들을 이어 줘요.",
 
     // Rate of reaction and how to measure it > h3
     "Following a reaction in the lab": "실험실에서 반응 추적하기",
@@ -148,10 +148,10 @@ S1.i18n.register('ko', 'r2-2', {
     "H<sup>+</sup> or OH<sup>−</sup> is used up or made": "H<sup>+</sup> 또는 OH<sup>−</sup>가 소모되거나 생겨요",
 
     // Rate of reaction and how to measure it > table > th
-    "Electrical conductivity": "전기 전도도",
+    "Electrical conductivity": "전기 전도성",
 
     // Rate of reaction and how to measure it > table > td
-    "conductivity probe": "전도도 프로브",
+    "conductivity probe": "전기 전도성 프로브",
 
     // Rate of reaction and how to measure it > table > td
     "the number or kind of ions changes": "이온의 수나 종류가 변해요",
@@ -385,7 +385,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Markschemes accept a range of gradients from a hand-drawn tangent, but the unit (for example <span class=\"unit\">cm3 s-1</span>) is often a separate mark. When evaluating a gas-collection method, pair each error with its effect: “gas escapes before the bung is inserted, so the volumes and the initial rate are too low.”": "손으로 그린 접선은 기울기가 어느 정도 범위에 있으면 채점 기준에서 인정하지만, 단위(예: <span class=\"unit\">cm3 s-1</span>)는 따로 1점인 경우가 많아요. 기체 포집 방법을 평가할 때는 오차마다 그 영향을 짝지어 쓰세요. “마개를 끼우기 전에 기체가 빠져나가므로 부피와 초기 속도가 실제보다 낮게 나온다.”",
 
     // Rate of reaction and how to measure it > data-title attribute
-    "Rate of reaction: quick check": "반응 속도: 간단 확인",
+    "Rate of reaction: quick check": "반응 속도: 빠른 확인",
 
     // Collision theory > data-toc attribute
     // Collision theory > h2
@@ -476,7 +476,7 @@ S1.i18n.register('ko', 'r2-2', {
     "You do not need formulas for collision frequency or for particle speeds. Collision theory is used in words here. The collision factor in the Arrhenius equation is HL (Reactivity 2.2.13).": "충돌 빈도나 입자 속력의 식은 알 필요가 없어요. 여기서 충돌 이론은 말로 설명하는 수준으로 써요. 아레니우스 식의 충돌 인자는 HL 내용이에요(Reactivity 2.2.13).",
 
     // Collision theory > data-title attribute
-    "Collision theory: quick check": "충돌 이론: 간단 확인",
+    "Collision theory: quick check": "충돌 이론: 빠른 확인",
 
     // Factors that change the rate > data-toc attribute
     "Factors affecting rate": "속도에 영향을 주는 요인",
@@ -785,7 +785,7 @@ S1.i18n.register('ko', 'r2-2', {
     "For temperature, the markscheme wants both points: “particles have more kinetic energy, so a <b>greater proportion of collisions have E ≥ Ea</b>” and “collisions are more frequent”. The first is the main reason.": "온도에 대해서는 채점 기준이 두 가지를 모두 요구해요. “입자의 운동 에너지가 더 크므로 <b>E ≥ Ea인 충돌의 비율이 더 크다</b>”와 “충돌이 더 잦다”예요. 첫 번째가 주된 이유예요.",
 
     // Factors that change the rate > data-title attribute
-    "Factors: quick check": "요인: 간단 확인",
+    "Factors: quick check": "요인: 빠른 확인",
 
     // Activation energy and the Maxwell–Boltzmann distribution > data-toc attribute
     "Ea and Maxwell–Boltzmann": "Ea와 맥스웰–볼츠만",
@@ -809,7 +809,7 @@ S1.i18n.register('ko', 'r2-2', {
     "The curve starts at the origin: no particle has zero energy.": "곡선은 원점에서 시작해요. 에너지가 0인 입자는 없어요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > li
-    "It rises to a peak (the most likely energy), then falls in a long tail.": "곡선은 최고점(가장 가능성이 높은 에너지)까지 올라갔다가 긴 꼬리를 그리며 내려가요.",
+    "It rises to a peak (the most likely energy), then falls in a long tail.": "곡선은 봉우리(가장 가능성이 높은 에너지)까지 올라갔다가 긴 꼬리를 그리며 내려가요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > li
     "It is not symmetrical. The tail never touches the energy axis: there is no maximum energy.": "좌우 대칭이 아니에요. 꼬리는 에너지 축에 닿지 않아요. 최대 에너지는 없어요.",
@@ -824,7 +824,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Two temperatures": "두 온도",
 
     // Activation energy and the Maxwell–Boltzmann distribution > p
-    "At a higher temperature the curve spreads out to higher energies. The peak moves to the right and becomes lower. The area stays the same, because the number of particles is the same. The area beyond Ea becomes much larger, so a greater proportion of collisions are successful.": "온도가 높아지면 곡선이 더 높은 에너지 쪽으로 퍼져요. 최고점은 오른쪽으로 옮겨 가고 낮아져요. 입자 수가 같으므로 넓이는 그대로예요. Ea 오른쪽의 넓이는 훨씬 커지므로 성공적인 충돌의 비율이 더 커져요.",
+    "At a higher temperature the curve spreads out to higher energies. The peak moves to the right and becomes lower. The area stays the same, because the number of particles is the same. The area beyond Ea becomes much larger, so a greater proportion of collisions are successful.": "온도가 높아지면 곡선이 더 높은 에너지 쪽으로 퍼져요. 봉우리은 오른쪽으로 옮겨 가고 낮아져요. 입자 수가 같으므로 넓이는 그대로예요. Ea 오른쪽의 넓이는 훨씬 커지므로 성공적인 충돌의 비율이 더 커져요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > widget > data-title attribute
     "Maxwell–Boltzmann distribution": "맥스웰–볼츠만 분포",
@@ -857,7 +857,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Raising the temperature: the curve flattens and shifts right, the area (the number of particles) stays the same, and the area beyond E<sub>a</sub> grows. The E<sub>a</sub> line does not move. The energy scale is schematic.": "온도를 높이면 곡선이 납작해지며 오른쪽으로 옮겨 가요. 넓이(입자 수)는 그대로이고 E<sub>a</sub> 오른쪽의 넓이는 커져요. E<sub>a</sub> 선은 움직이지 않아요. 에너지 눈금은 개략적이에요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > exam tip (shown in English + translation) > p
-    "A sketch earns marks for: labelled axes; a higher-temperature curve with a lower peak further right and a longer tail; both curves from the origin, not touching the x-axis at high energy; Ea marked; and the words “greater area / proportion of particles with E ≥ Ea”.": "스케치에서 점수를 받는 요소: 이름을 붙인 축, 최고점이 더 낮고 더 오른쪽에 있으며 꼬리가 더 긴 높은 온도의 곡선, 원점에서 시작하고 높은 에너지에서도 x축에 닿지 않는 두 곡선, 표시한 Ea, 그리고 “E ≥ Ea인 입자의 넓이/비율이 더 크다”는 표현이에요.",
+    "A sketch earns marks for: labelled axes; a higher-temperature curve with a lower peak further right and a longer tail; both curves from the origin, not touching the x-axis at high energy; Ea marked; and the words “greater area / proportion of particles with E ≥ Ea”.": "스케치에서 점수를 받는 요소: 이름을 붙인 축, 봉우리이 더 낮고 더 오른쪽에 있으며 꼬리가 더 긴 높은 온도의 곡선, 원점에서 시작하고 높은 에너지에서도 x축에 닿지 않는 두 곡선, 표시한 Ea, 그리고 “E ≥ Ea인 입자의 넓이/비율이 더 크다”는 표현이에요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > common mistake > p
     "Three drawing errors cost marks: a higher-temperature curve that is taller; a tail that crashes onto the axis; and a hotter curve that clearly has a larger area. Temperature does not change Ea either: the Ea line stays where it is.": "그림에서 세 가지 오류는 감점돼요. 더 높게 그린 높은 온도 곡선, 축에 뚝 떨어지는 꼬리, 넓이가 분명히 더 큰 뜨거운 곡선이에요. 온도는 Ea도 바꾸지 않아요. Ea 선은 그 자리에 그대로 있어요.",
@@ -866,14 +866,14 @@ S1.i18n.register('ko', 'r2-2', {
     "You do not need the mathematical equation of the Maxwell–Boltzmann distribution, or calculations of mean, most probable or root-mean-square speeds. The curves are sketched and explained in words.": "맥스웰–볼츠만 분포의 수학적 식이나, 평균 속력, 최빈 속력, 제곱 평균 제곱근 속력의 계산은 알 필요가 없어요. 곡선은 그리고 말로 설명해요.",
 
     // Activation energy and the Maxwell–Boltzmann distribution > data-title attribute
-    "Ea and Maxwell–Boltzmann: quick check": "Ea와 맥스웰–볼츠만: 간단 확인",
+    "Ea and Maxwell–Boltzmann: quick check": "Ea와 맥스웰–볼츠만: 빠른 확인",
 
     // Catalysts > data-toc attribute
     // Catalysts > h2
     "Catalysts": "촉매",
 
     // Catalysts > p
-    "A <dfn data-def=\"A substance that increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy. It is not used up.\">catalyst</dfn> increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy. It is chemically unchanged at the end. Biological catalysts are called <dfn data-def=\"Biological catalysts.\">enzymes</dfn>.": "<dfn data-def=\"활성화 에너지가 더 낮은 다른 반응 경로를 제공해서 반응 속도를 높이는 물질이에요. 소모되지 않아요.\">촉매 <span class=\"en-term\">(catalyst)</span></dfn>는 활성화 에너지가 더 낮은 다른 반응 경로를 제공해서 반응 속도를 높여요. 끝난 뒤에도 화학적으로 변하지 않아요. 생물학적 촉매는 <dfn data-def=\"생물학적 촉매예요.\">효소 <span class=\"en-term\">(enzyme)</span></dfn>라고 해요.",
+    "A <dfn data-def=\"A substance that increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy. It is not used up.\">catalyst</dfn> increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy. It is chemically unchanged at the end. Biological catalysts are called <dfn data-def=\"Biological catalysts.\">enzymes</dfn>.": "<dfn data-def=\"활성화 에너지가 더 낮은 다른 반응 경로를 제공해서 반응 속도를 높이는 물질이에요. 소모되지 않아요.\">촉매 <span class=\"en-term\">(catalyst)</span></dfn>는 활성화 에너지가 더 낮은 다른 반응 경로를 제공해서 반응 속도를 높여요. 끝난 뒤에도 화학적으로 변하지 않아요. 생물학적 촉매는 <dfn data-def=\"생물학적 촉매예요.\">효소 <span class=\"en-term\">(enzymes)</span></dfn>라고 해요.",
 
     // Catalysts > data-def attribute
     "A substance that increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy. It is not used up.": "활성화 에너지가 더 낮은 다른 반응 경로를 제공해서 반응 속도를 높이는 물질이에요. 소모되지 않아요.",
@@ -1030,7 +1030,7 @@ S1.i18n.register('ko', 'r2-2', {
     "The different mechanisms of homogeneous and heterogeneous catalysts (adsorption on a surface, intermediate compounds) will not be assessed.": "균일 촉매와 불균일 촉매의 서로 다른 메커니즘(표면 흡착, 중간 화합물)은 평가하지 않아요.",
 
     // Catalysts > data-title attribute
-    "Catalysts: quick check": "촉매: 간단 확인",
+    "Catalysts: quick check": "촉매: 빠른 확인",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2
@@ -1055,7 +1055,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Why are transition elements and their compounds often good catalysts?": "전이 원소와 그 화합물은 왜 좋은 촉매인 경우가 많을까요?",
 
     // Linking it up > p
-    "Structure 3.1: they have variable oxidation states and can bond to other species, so they can provide alternative pathways with lower Ea. Iron in the Haber process and MnO<sub>2</sub> with hydrogen peroxide are examples. (How they do this is not assessed.)": "Structure 3.1: 전이 원소는 산화 상태가 다양하고 다른 화학종과 결합할 수 있어서 Ea가 더 낮은 다른 경로를 제공할 수 있어요. 하버 공정의 철과 과산화 수소에 쓰는 MnO<sub>2</sub>가 예예요. (이것이 어떻게 이루어지는지는 평가하지 않아요.)",
+    "Structure 3.1: they have variable oxidation states and can bond to other species, so they can provide alternative pathways with lower Ea. Iron in the Haber process and MnO<sub>2</sub> with hydrogen peroxide are examples. (How they do this is not assessed.)": "Structure 3.1: 전이 원소는 산화수가 다양하고 다른 화학종과 결합할 수 있어서 Ea가 더 낮은 다른 경로를 제공할 수 있어요. 하버 공정의 철과 과산화 수소에 쓰는 MnO<sub>2</sub>가 예예요. (이것이 어떻게 이루어지는지는 평가하지 않아요.)",
 
     // Linking it up > h3
     "Why can a very exothermic reaction be very slow?": "매우 발열인 반응이 왜 매우 느릴 수 있을까요?",
@@ -1338,7 +1338,7 @@ S1.i18n.register('ko', 'r2-2', {
     "Kinetic energy, E": "운동 에너지, E",
 
     // widget string (assets/js/widgets-r2-2.js)
-    "vertical scale ×5: the peaks are off the top": "세로 눈금 ×5: 최고점이 위로 벗어남",
+    "vertical scale ×5: the peaks are off the top": "세로 눈금 ×5: 봉우리이 위로 벗어남",
 
     // widget string (assets/js/widgets-r2-2.js)
     "Ea": "Ea",
