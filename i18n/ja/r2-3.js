@@ -133,7 +133,7 @@ S1.i18n.register('ja', 'r2-3', {
     "Watching equilibrium arrive": "平衡に達するようすを見る",
 
     // Dynamic equilibrium > widget > figcaption
-    "Press Play, or drag the time slider. Then start from B instead of A: the same equilibrium mixture is reached from either side. A catalyst gets there sooner but does not change where the lines level off. A larger K gives more B at equilibrium.": "「再生」を押すか、時間のスライダーをドラッグしてください。次に、A ではなく B から始めてみましょう。どちらの側から始めても、同じ平衡混合物になります。触媒を使うと平衡に早く達しますが、グラフが水平になる位置は変わりません。<i>K</i> が大きいほど、平衡時の B が多くなります。",
+    "Press Play, or drag the time slider. Then start from B instead of A: the same equilibrium mixture is reached from either side. A catalyst gets there sooner but does not change where the lines level off. A larger K gives more B at equilibrium.": "「再生」を押すか、時間のスライダーをドラッグしてください。次に、A ではなく B から始めてみましょう。どちらの側から始めても、同じ平衡混合物になります。触媒を使うと平衡に早く達しますが、グラフが水平になる位置は変わりません。K が大きいほど、平衡時の B が多くなります。",
 
     // Dynamic equilibrium > h3
     "Characteristics of a system at equilibrium": "平衡状態にある系の特徴",
@@ -184,7 +184,7 @@ S1.i18n.register('ja', 'r2-3', {
     "The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.": "平衡濃度から計算した平衡の式の値。生成物の濃度の積を反応物の濃度の積で割ったもので、各濃度は係数を指数にする。一定の温度では一定である。",
 
     // The equilibrium law and the expression for K > p
-    "The <dfn data-def=\"For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b), using equilibrium concentrations at a given temperature.\">equilibrium law</dfn> says how to build it from the balanced equation:": "釣り合いのとれた反応式から <i>K</i> の式を作る方法を示すのが<dfn data-def=\"aA + bB ⇌ cC + dD では、ある温度での平衡濃度を使って K = [C]^c[D]^d / ([A]^a[B]^b) となる。\">平衡の法則 <span class=\"en-term\">(equilibrium law)</span></dfn>です。",
+    "The <dfn data-def=\"For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b), using equilibrium concentrations at a given temperature.\">equilibrium law</dfn> says how to build it from the balanced equation:": "釣り合いのとれた反応式から K の式を作る方法を示すのが<dfn data-def=\"aA + bB ⇌ cC + dD では、ある温度での平衡濃度を使って K = [C]^c[D]^d / ([A]^a[B]^b) となる。\">平衡の法則 <span class=\"en-term\">(equilibrium law)</span></dfn>です。",
 
     // The equilibrium law and the expression for K > data-def attribute
     "For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b), using equilibrium concentrations at a given temperature.": "aA + bB ⇌ cC + dD では、ある温度での平衡濃度を使って K = [C]^c[D]^d / ([A]^a[B]^b) となる。",
@@ -532,7 +532,7 @@ S1.i18n.register('ja', 'r2-3', {
     "Adding a catalyst": "触媒を加える",
 
     // Le Châtelier’s principle > p
-    "A catalyst provides an alternative pathway with a lower activation energy for the forward <em>and</em> the backward reaction, so both rates increase by the same factor. Equilibrium is reached sooner, but the position and K do not change.": "触媒は、正反応にも逆反応にも、活性化エネルギーのより低い別の経路を与えます。そのため、両方の速さが同じ倍率で大きくなります。平衡には早く達しますが、平衡の位置も K も変わりません。",
+    "A catalyst provides an alternative pathway with a lower activation energy for the forward <em>and</em> the backward reaction, so both rates increase by the same factor. Equilibrium is reached sooner, but the position and K do not change.": "触媒は、正反応<em>にも</em>逆反応にも、活性化エネルギーのより低い別の経路を与えます。そのため、両方の速さが同じ倍率で大きくなります。平衡には早く達しますが、平衡の位置も K も変わりません。",
 
     // Le Châtelier’s principle > table > caption
     "Summary: effect on position and on K": "まとめ：平衡の位置と K への影響",
@@ -706,7 +706,7 @@ S1.i18n.register('ja', 'r2-3', {
     "Concentration": "濃度",
 
     // Le Châtelier’s principle > figure label
-    "add R": "R を添加",
+    "add R": "R 添加",
 
     // Le Châtelier’s principle > figure label
     "one line jumps, then the others adjust": "1 本が跳ね上がり、ほかが調整される",
@@ -770,7 +770,7 @@ S1.i18n.register('ja', 'r2-3', {
     "equilibrium yield": "平衡収率",
 
     // Le Châtelier’s principle > figure label
-    "rate": "反応の速さ",
+    "rate": "速さ",
 
     // Le Châtelier’s principle > figure label
     "compromise": "折衷",
@@ -1184,7 +1184,7 @@ S1.i18n.register('ja', 'r2-3', {
     "reactants favoured": "反応物が有利",
 
     // The equilibrium constant and Gibbs energy > Additional HL > aria-label attribute
-    "Graph of log base 10 of K against ΔG° at 298 K: a straight line sloping down through K equals 1 at ΔG° zero; ΔG° of minus 33.0 gives K 6.13 times 10 to the 5, ΔG° of plus 27.1 gives K 1.8 times 10 to the minus 5.": "298 K での K の常用対数と ΔG° のグラフ。ΔG° が 0 のとき K = 1 を通る右下がりの直線。ΔG° が −33.0 のとき K は 6.13 × 10 の 5 乗、ΔG° が +27.1 のとき K は 1.8 × 10 の −5 乗。",
+    "Graph of log base 10 of K against ΔG° at 298 K: a straight line sloping down through K equals 1 at ΔG° zero; ΔG° of minus 33.0 gives K 6.13 times 10 to the 5, ΔG° of plus 27.1 gives K 1.8 times 10 to the minus 5.": "底を 10 とする K の対数（常用対数）と、298 K での ΔG° のグラフ。ΔG° が 0 のとき K = 1 を通る右下がりの直線。ΔG° が −33.0 のとき K は 6.13 × 10 の 5 乗、ΔG° が +27.1 のとき K は 1.8 × 10 の −5 乗。",
 
     // The equilibrium constant and Gibbs energy > Additional HL > figure label
     // widget string (assets/js/widgets-r2-3.js)

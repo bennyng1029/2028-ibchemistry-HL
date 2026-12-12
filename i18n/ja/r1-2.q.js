@@ -413,7 +413,7 @@ S1.i18n.register('ja', 'r1-2', {
     // ── r1-2-q019 · mcq · exam · SL · Reactivity 1.2.2 · 1 mark
     "r1-2-q019": {
       // EN: <p>In an energy cycle, reactants X can be turned into products Y directly (Δ<i>H</i><sub>x</sub>). Both X and Y can also be turned into the same substances Z: X → Z has Δ<i>H</i><sub>1</sub> and Y → Z has Δ<i>H</i><sub>2</sub>.</p><p>Which expression gives Δ<i>H</i><sub>x</sub>?</p>
-      stem: "<p>エネルギーサイクルで、反応物 X から生成物 Y へは直接変化できます（Δ<i>H</i><sub>x</sub>）。X も Y も、同じ物質 Z に変えることができます。X → Z の Δ<i>H</i> は Δ<i>H</i><sub>1</sub>、Y → Z の Δ<i>H</i> は Δ<i>H</i><sub>2</sub> です。</p><p>Δ<i>H</i><sub>x</sub> を表す式はどれですか。</p>",
+      stem: "<p>エネルギーサイクルで、反応物 X から生成物 Y へは直接変化できます（Δ<i>H</i><sub>x</sub>）。X も Y も、同じ物質 Z に変えることができます。X → Z は Δ<i>H</i><sub>1</sub>、Y → Z は Δ<i>H</i><sub>2</sub> です。</p><p>Δ<i>H</i><sub>x</sub> を表す式はどれですか。</p>",
       options: [
         // EN: Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub>
         "Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub>",
@@ -490,7 +490,7 @@ S1.i18n.register('ja', 'r1-2', {
         // EN: When an equation is reversed, Δ<i>H</i> stays the same because the same bonds are involved.
         "式を逆向きにしても、同じ結合が関わるので Δ<i>H</i> は変わらない。",
         // EN: When an equation is halved, Δ<i>H</i> is unchanged because Δ<i>H</i> is "per mole".
-        "式を半分にしても、Δ<i>H</i> は「1 mol あたり」なので変わらない。",
+        "式を半分にしても、Δ<i>H</i> は変わらない。Δ<i>H</i> は「1 mol あたり」だから。",
       ],
       hints: [
         // EN: Δ<i>H</i> belongs to the equation exactly as it is written.

@@ -314,7 +314,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "The rate equation is rate = <i>k</i>[P]. Find <i>k</i> from experiment 1, or scale experiment 1: [P] goes from 0.10 to 0.25.": "速度式は rate = <i>k</i>[P] です。実験 1 から <i>k</i> を求めるか、実験 1 を拡大して考えます。[P] は 0.10 から 0.25 になります。",
 
     // Rate equations come from experiments > try it > maths line
-    "[P] × 3, rate × 3: first order. [Q] × 2, rate × 1: zero order.": "[P] × 3 で速度 × 3：1 次。[Q] × 2 で速度 × 1：0 次。",
+    "[P] × 3, rate × 3: first order. [Q] × 2, rate × 1: zero order.": "[P] × 3 で速度 × 3：一次。[Q] × 2 で速度 × 1：ゼロ次。",
 
     // Rate equations come from experiments > try it > maths line
     "rate = 2.0 × 10<sup>−3</sup> × 0.25 = <b>5.0 × 10<sup>−4</sup> mol dm<sup>−3</sup> s<sup>−1</sup></b>": "rate = 2.0 × 10<sup>−3</sup> × 0.25 = <b>5.0 × 10<sup>−4</sup> mol dm<sup>−3</sup> s<sup>−1</sup></b>",
@@ -709,7 +709,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "NO₃ + CO → NO₂ + CO₂": "NO₃ + CO → NO₂ + CO₂",
 
     // Reaction mechanisms and the rate-determining step > figure label
-    "NO₃ is made": "NO₃ がつくられる",
+    "NO₃ is made": "NO₃ ができる",
 
     // Reaction mechanisms and the rate-determining step > figure label
     "NO₃ is used up": "NO₃ が使われる",
@@ -724,7 +724,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "add the steps, cancel": "段階を足して",
 
     // Reaction mechanisms and the rate-determining step > figure label
-    "NO₃ and one NO₂:": "NO₃ と NO₂ 1 個を消す：",
+    "NO₃ and one NO₂:": "NO₃ と NO₂ を消す：",
 
     // Reaction mechanisms and the rate-determining step > figure label
     "NO₂ + CO → NO + CO₂": "NO₂ + CO → NO + CO₂",
@@ -793,7 +793,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "Test 2: the slow step is step 1, and nothing comes before it.": "テスト 2：遅い段階は段階 1 で、その前には何もありません。",
 
     // Reaction mechanisms and the rate-determining step > worked example > maths line
-    "reactants in the RDS: one H<sub>2</sub>, one ICl → rate = <i>k</i>[H<sub>2</sub>][ICl] ✓": "RDS の反応物は H<sub>2</sub> が 1 個、ICl が 1 個 → rate = <i>k</i>[H<sub>2</sub>][ICl] ✓",
+    "reactants in the RDS: one H<sub>2</sub>, one ICl → rate = <i>k</i>[H<sub>2</sub>][ICl] ✓": "RDS の反応物は H<sub>2</sub> が一つ、ICl が一つ → rate = <i>k</i>[H<sub>2</sub>][ICl] ✓",
 
     // Reaction mechanisms and the rate-determining step > worked example > data-title attribute
     "Find the intermediate": "中間体を見つける",
@@ -878,7 +878,7 @@ S1.i18n.register('ja', 'r2-2h', {
 
     // Energy profiles of multistep reactions > figure label
     // widget string (assets/js/widgets-r2-2h.js)
-    "Potential energy": "ポテンシャルエネルギー",
+    "Potential energy": "エネルギー",
 
     // Energy profiles of multistep reactions > figure label
     // widget string (assets/js/widgets-r2-2h.js)
@@ -896,7 +896,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "step 2 is the RDS": "段階 2 が RDS",
 
     // Energy profiles of multistep reactions > figure label
-    "(larger Ea)": "（Ea が大きい）",
+    "(larger Ea)": "（Ea 大）",
 
     // Energy profiles of multistep reactions > figcaption
     "Levels from worked example 4 (kJ mol<sup>−1</sup>): TS 1 = +62, intermediate = +18, TS 2 = +95, products = −35. E<sub>a</sub>(1) = 62 and E<sub>a</sub>(2) = 77. Peaks are transition states (TS); the trough is the intermediate.": "例題 4 の準位 (kJ mol<sup>−1</sup>)：TS 1 = +62、中間体 = +18、TS 2 = +95、生成物 = −35。E<sub>a</sub>(1) = 62、E<sub>a</sub>(2) = 77。山は遷移状態 (TS)、谷は中間体です。",
@@ -932,7 +932,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "Step 2 has the larger activation energy (and the higher peak), so step 2 is the rate-determining step.": "段階 2 のほうが活性化エネルギーが大きい（山も高い）ので、段階 2 が律速段階です。",
 
     // Energy profiles of multistep reactions > worked example > data-title attribute
-    "Find ΔH": "Δ<i>H</i> を求める",
+    "Find ΔH": "ΔH を求める",
 
     // Energy profiles of multistep reactions > worked example > p
     "ΔH = products − reactants.": "ΔH = 生成物 − 反応物。",
@@ -1802,7 +1802,7 @@ S1.i18n.register('ja', 'r2-2h', {
     "Intercept = ln A": "切片 = ln A",
 
     // widget string (assets/js/widgets-r2-2h.js)
-    "A = e<sup>intercept</sup>": "A = e<sup>切片</sup>",
+    "A = e<sup>intercept</sup>": "A = e<sup>intercept</sup>",
 
     // widget string (assets/js/widgets-r2-2h.js)
     "(used: {v})": "（使った値：{v}）",
