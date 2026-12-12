@@ -227,7 +227,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "Know that the standard hydrogen electrode is the reference half-cell, set at 0.00 V. Exam-style questions can also ask you to describe it, so learn the set-up: a platinum electrode in 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with hydrogen gas at 100 kPa bubbling over it, at 298 K.": "標準水素電極が、0.00 V と定めた基準の半電池であることを知っておきましょう。試験では、その記述を求められることもあるので、装置を覚えましょう。1.00 mol dm<sup>−3</sup> の H<sup>+</sup>(aq) に白金電極を入れ、その上を 100 kPa の水素ガスが 298 K で泡立っています。",
 
     // Standard electrode potentials > data-title attribute
-    "Electrode potentials: quick check": "電極電位：確認問題",
+    "Electrode potentials: quick check": "電極電位：確認クイズ",
 
     // Cell potentials and spontaneity > data-toc attribute
     "Cell potential and spontaneity": "電池電位と自発性",
@@ -440,7 +440,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "Only standard cell potentials are needed. The Nernst equation, cell potentials at other concentrations, and concentration cells are not in the IB course. You may be asked, qualitatively, why a measured voltage differs from E<sup>⦵</sup><sub>cell</sub>: for example, the conditions are not standard.": "必要なのは標準電池電位だけです。ネルンストの式、ほかの濃度での電池電位、濃淡電池は、IB の課程には入っていません。測定した電圧が E<sup>⦵</sup><sub>cell</sub> と違う理由を、定性的に問われることはあります。たとえば、条件が標準状態ではないから、という理由です。",
 
     // Cell potentials and spontaneity > data-title attribute
-    "Cell potential and spontaneity: quick check": "電池電位と自発性：確認問題",
+    "Cell potential and spontaneity: quick check": "電池電位と自発性：確認クイズ",
 
     // Gibbs energy and cell potential > data-toc attribute
     "ΔG⦵ from E⦵cell": "E⦵cell から求める ΔG⦵",
@@ -542,7 +542,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "The data booklet gives ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> in its equations section and F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> in its constants section.": "データブックレットでは、ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> は式のセクションに、F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> は定数のセクションに載っています。",
 
     // Gibbs energy and cell potential > data-title attribute
-    "ΔG⦵ and E⦵: quick check": "ΔG⦵ と E⦵：確認問題",
+    "ΔG⦵ and E⦵: quick check": "ΔG⦵ と E⦵：確認クイズ",
 
     // Electrolysis of aqueous solutions > data-toc attribute
     // Electrolysis of aqueous solutions > h2
@@ -692,7 +692,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term \"overpotential\" and any explanation of it are not required.": "目標は、E<sup>⦵</sup> の値から生成物を導くことです。ここで取り上げた例 (水、濃い塩化ナトリウムとうすい塩化ナトリウム、不活性電極と銅電極での硫酸銅(II)) は、前の IB ガイドに書かれていたもので、現行のガイドでは確認されていませんが、標準的な例です。「過電圧」という用語と、その説明は求められません。",
 
     // Electrolysis of aqueous solutions > data-title attribute
-    "Aqueous electrolysis: quick check": "水溶液の電気分解：確認問題",
+    "Aqueous electrolysis: quick check": "水溶液の電気分解：確認クイズ",
 
     // Electroplating > data-toc attribute
     // Electroplating > h2
@@ -810,7 +810,7 @@ S1.i18n.register('ja', 'r3-2h', {
     "Calculations with Faraday’s laws (charge Q = It, mass of metal deposited, volume of gas evolved from the charge passed) are not in the current IB course. They were in the previous guide, so you may see them in older books and past papers.": "ファラデーの法則を使った計算 (電気量 Q = It、析出した金属の質量、流した電気量から発生した気体の体積) は、現行の IB の課程にはありません。前のガイドにはあったので、古い教科書や過去問で見かけることがあります。",
 
     // Electroplating > data-title attribute
-    "Electroplating: quick check": "電気めっき：確認問題",
+    "Electroplating: quick check": "電気めっき：確認クイズ",
 
     // Linking it up > h2
     "Linking it up": "つなげてみよう",

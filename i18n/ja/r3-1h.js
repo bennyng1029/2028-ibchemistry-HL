@@ -1051,7 +1051,7 @@ S1.i18n.register('ja', 'r3-1h', {
     "phenolphthalein": "フェノールフタレイン",
 
     // How indicators work > table > td
-    "colourless → pink": "無色 → 赤色（ピンク）",
+    "colourless → pink": "無色 → ピンク",
 
     // How indicators work > data booklet note > p
     "The data booklet has a table of indicators with p<i>K</i><sub>a</sub>, pH range and colours. Use the booklet in the exam; you do not need to learn the values. The values in the table above are the long-standing ones from earlier IB booklets. We could not check them against the current booklet, so use the numbers printed in your own copy if they differ.": "データブックレットには、p<i>K</i><sub>a</sub>、pH の範囲、色を載せた指示薬の表があります。試験ではブックレットを使うので、値を覚える必要はありません。上の表の値は、以前の IB のブックレットで長く使われてきたものです。現在のブックレットと照合できていないので、手元のブックレットの数値が違っていたら、そちらを使ってください。",

@@ -354,7 +354,7 @@ S1.i18n.register('ja', 'r3-1', {
       ],
       hints: [
         // EN: Check each species for a hydrogen that can be lost as H<sup>+</sup> <em>and</em> a lone pair that can accept one.
-        "それぞれの化学種に、H<sup>+</sup> として失える水素<em>と</em>、H<sup>+</sup> を受け取れる非共有電子対があるかを確かめましょう。",
+        "それぞれの化学種に、H<sup>+</sup> として失える水素<em>と</em>、それを受け取れる非共有電子対があるかを確かめましょう。",
       ],
       // EN: <p>Water (<span class="chem">OH-</span> / <span class="chem">H3O+</span>), dihydrogenphosphate (<span class="chem">HPO4^2-</span> / <span class="chem">H3PO4</span>) and glycine (–COOH donates, –NH<sub>2</sub> accepts) can all donate and accept a proton.</p>
       solution: "<p>水（<span class=\"chem\">OH-</span> / <span class=\"chem\">H3O+</span>）、リン酸二水素イオン（<span class=\"chem\">HPO4^2-</span> / <span class=\"chem\">H3PO4</span>）、グリシン（–COOH が与え、–NH<sub>2</sub> が受け取る）は、どれもプロトンを与えることも受け取ることもできます。</p>",
@@ -882,7 +882,7 @@ S1.i18n.register('ja', 'r3-1', {
       ],
       hints: [
         // EN: Strength and concentration are separate ideas. pH depends on [H<sup>+</sup>], which depends on both.
-        "強さと濃度は別の考え方です。pH は [H<sup>+</sup>] で決まり、[H<sup>+</sup>] は両方に左右されます。",
+        "強さと濃度は別の考え方です。pH は [H<sup>+</sup>] で決まり、それは両方に左右されます。",
       ],
       // EN: <p>For example, 0.0010 <span class="unit">mol dm-3</span> HCl has pH 3.00, while 1.0 <span class="unit">mol dm-3</span> ethanoic acid has a pH of about 2.4. A dilute strong acid can have the <strong>higher pH</strong>.</p>
       solution: "<p>たとえば、0.0010 <span class=\"unit\">mol dm-3</span> の HCl の pH は 3.00 ですが、1.0 <span class=\"unit\">mol dm-3</span> のエタン酸の pH は約 2.4 です。うすい強酸のほうが、<strong>pH が高く</strong>なることがあります。</p>",

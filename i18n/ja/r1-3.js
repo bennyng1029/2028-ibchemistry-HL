@@ -45,7 +45,7 @@ S1.i18n.register('ja', 'r1-3', {
     "Evaluate how much carbon dioxide different fuels add to the atmosphere for the same energy.": "同じエネルギーを得るとき、燃料ごとに大気に加わる二酸化炭素の量がどう違うかを評価する。",
 
     // What you need to be able to do > checklist > span
-    "Outline the link between carbon dioxide levels and the greenhouse effect.": "二酸化炭素の濃度と温室効果の関係を概説する。",
+    "Outline the link between carbon dioxide levels and the greenhouse effect.": "二酸化炭素の濃度と温室効果の関係の概要を述べる。",
 
     // What you need to be able to do > checklist > span
     "Write the equation for photosynthesis and explain how biofuels come from carbon fixed over a short time.": "光合成の反応式を書き、バイオ燃料が短期間に固定された炭素に由来することを説明する。",
@@ -293,7 +293,7 @@ S1.i18n.register('ja', 'r1-3', {
     "Fine particles of carbon formed when a fuel burns in a very limited supply of oxygen.": "燃料が非常に限られた量の酸素中で燃えるときにできる、炭素の微粒子。",
 
     // Incomplete combustion: carbon monoxide and soot > p
-    "Organic compounds, especially hydrocarbons, burn incompletely when the air supply is poor: a gas boiler with a blocked flue, a car engine, a candle, a Bunsen burner with its air hole closed.": "有機化合物、特に炭化水素は、空気の供給が悪いと不完全燃焼します。たとえば、煙突がふさがったガスボイラー、自動車のエンジン、ろうそく、空気穴を閉じたブンゼンバーナーなどです。",
+    "Organic compounds, especially hydrocarbons, burn incompletely when the air supply is poor: a gas boiler with a blocked flue, a car engine, a candle, a Bunsen burner with its air hole closed.": "有機化合物、特に炭化水素は、空気の供給が悪いと不完全燃焼します。たとえば、煙突がふさがったガスボイラー、自動車のエンジン、ろうそく、空気穴を閉じたガスバーナーなどです。",
 
     // Incomplete combustion: carbon monoxide and soot > aria-label attribute
     "Product map for combustion. A fuel burning in plenty of oxygen gives carbon dioxide and water; in limited oxygen it gives carbon monoxide and water; in very little oxygen it gives carbon (soot) and water. Below: a metal burning gives a metal oxide, a non-metal gives a non-metal oxide.": "燃焼の生成物の地図。燃料が十分な酸素中で燃えると二酸化炭素と水ができ、酸素が限られていると一酸化炭素と水ができ、酸素がごくわずかだと炭素（すす）と水ができます。下段：金属が燃えると金属酸化物、非金属が燃えると非金属酸化物ができます。",
@@ -847,7 +847,7 @@ S1.i18n.register('ja', 'r1-3', {
     "The greenhouse effect is not the hole in the ozone layer. Ozone depletion lets more ultraviolet radiation <em>in</em>; the greenhouse effect is about infrared radiation <em>leaving</em> the Earth being absorbed. They have different causes (CFCs against <span class=\"chem\">CO2</span> and other greenhouse gases).": "温室効果はオゾン層の穴とは別のものです。オゾン層の破壊では、より多くの紫外線が地上に<em>入り</em>ます。温室効果では、地球から<em>出ていく</em>赤外線が吸収されます。原因も違います（オゾン層はフロン類、温室効果は <span class=\"chem\">CO2</span> などの温室効果ガス）。",
 
     // Carbon dioxide and the greenhouse effect > exam tip (shown in English + translation) > p
-    "A two-mark outline needs both steps: the surface emits infrared radiation, and <span class=\"chem\">CO2</span> absorbs (and re-emits) that infrared radiation. Saying “CO<sub>2</sub> traps heat” on its own is too vague.": "2 点の概説 (outline) では、2 つの段階が必要です。地表が赤外線を放出することと、<span class=\"chem\">CO2</span> がその赤外線を吸収（して再放出）することです。「CO<sub>2</sub> が熱をとらえる」とだけ書くのでは、あいまいすぎます。",
+    "A two-mark outline needs both steps: the surface emits infrared radiation, and <span class=\"chem\">CO2</span> absorbs (and re-emits) that infrared radiation. Saying “CO<sub>2</sub> traps heat” on its own is too vague.": "2 点の「概要を述べなさい (outline)」では、2 つの段階が必要です。地表が赤外線を放出することと、<span class=\"chem\">CO2</span> がその赤外線を吸収（して再放出）することです。「CO<sub>2</sub> が熱をとらえる」とだけ書くのでは、あいまいすぎます。",
 
     // Carbon dioxide and the greenhouse effect > not needed for IB > p
     "Why <span class=\"chem\">CO2</span> absorbs infrared (its bond vibrations) and the global warming potentials of different gases are linked to infrared spectroscopy in Structure 3.2 (Additional HL). You do not need them here, and no calculations about global temperature are required.": "<span class=\"chem\">CO2</span> が赤外線を吸収する理由（結合の振動）や、気体ごとの地球温暖化係数は、Structure 3.2（HL 追加内容）の赤外分光法とつながっています。ここでは必要ありません。地球の気温に関する計算も求められません。",

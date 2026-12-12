@@ -437,7 +437,7 @@ S1.i18n.register('ja', 'r3-1h', {
         "最後に <i>K</i><sub>a</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub> です。",
       ],
       // EN: <div class="worked__math">pOH = 14.00 − 8.60 = 5.40, so [OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class="worked__math"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>This is p<i>K</i><sub>a</sub> = 4.20, the value for benzoic acid.</p>
-      solution: "<div class=\"worked__math\">pOH = 14.00 − 8.60 = 5.40, so [OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class=\"worked__math\"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>これは p<i>K</i><sub>a</sub> = 4.20 で、安息香酸の値です。</p>",
+      solution: "<div class=\"worked__math\">pOH = 14.00 − 8.60 = 5.40 なので、[OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class=\"worked__math\"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>これは p<i>K</i><sub>a</sub> = 4.20 で、安息香酸の値です。</p>",
     },
 
     // ── r3-1h-q009 · mcq · foundation · AHL · Reactivity 3.1.13 · 1 mark
@@ -513,7 +513,7 @@ S1.i18n.register('ja', 'r3-1h', {
         "半当量点では [HA] = [A<sup>−</sup>] なので、pH = p<i>K</i><sub>a</sub> です。",
       ],
       // EN: <div class="worked__math">8.20 = ½ × 16.40, so this is the half-equivalence point: p<i>K</i><sub>a</sub> = pH = 4.87</div><div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>Why: half of the HA has become A<sup>−</sup>, so [HA] = [A<sup>−</sup>] and <i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>].</p>
-      solution: "<div class=\"worked__math\">8.20 = ½ × 16.40, so this is the half-equivalence point: p<i>K</i><sub>a</sub> = pH = 4.87</div><div class=\"worked__math\"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>理由：HA の半分が A<sup>−</sup> になっているので、[HA] = [A<sup>−</sup>] となり、<i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>] です。</p>",
+      solution: "<div class=\"worked__math\">8.20 = ½ × 16.40 なので、これは半当量点です：p<i>K</i><sub>a</sub> = pH = 4.87</div><div class=\"worked__math\"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>理由：HA の半分が A<sup>−</sup> になっているので、[HA] = [A<sup>−</sup>] となり、<i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>] です。</p>",
     },
 
     // ── r3-1h-q023 · multi · exam · AHL · Reactivity 3.1.13 · 2 marks
@@ -735,342 +735,342 @@ S1.i18n.register('ja', 'r3-1h', {
     // ── r3-1h-q012 · mcq · foundation · AHL · Reactivity 3.1.16 · 1 mark
     "r3-1h-q012": {
       // EN: <p>Which mixture is an acidic buffer solution?</p>
-      stem: "",
+      stem: "<p>酸性の緩衝液はどの混合物ですか。</p>",
       options: [
         // EN: hydrochloric acid and sodium chloride
-        "",
+        "塩酸と塩化ナトリウム",
         // EN: ethanoic acid and sodium chloride
-        "",
+        "エタン酸と塩化ナトリウム",
         // EN: ammonia and ammonium chloride
-        "",
+        "アンモニアと塩化アンモニウム",
         // EN: ethanoic acid and sodium ethanoate
-        "",
+        "エタン酸とエタン酸ナトリウム",
       ],
       hints: [
         // EN: An acidic buffer contains a weak acid and its conjugate base, both in significant amounts.
-        "",
+        "酸性の緩衝液には、弱酸とその共役塩基が、どちらも十分な量含まれています。",
       ],
       // EN: <p>Ethanoic acid (weak acid) with ethanoate ions (its conjugate base, from the salt) is an acidic buffer, pH around 4.8. NH<sub>3</sub>/NH<sub>4</sub>Cl is a basic buffer.</p>
-      solution: "",
+      solution: "<p>エタン酸（弱酸）とエタン酸イオン（その共役塩基。塩に由来する）は、pH 約 4.8 の酸性の緩衝液です。NH<sub>3</sub>/NH<sub>4</sub>Cl は塩基性の緩衝液です。</p>",
       misconception: {
         // EN (option A): HCl is a strong acid and Cl<sup>−</sup> is too weak a base to remove added H<sup>+</sup>. A buffer needs a weak acid and its conjugate base.
-        "0": "",
+        "0": "HCl は強酸で、Cl<sup>−</sup> は塩基として弱すぎて、加えた H<sup>+</sup> を取り除けません。緩衝液には、弱酸とその共役塩基が必要です。",
         // EN (option B): Cl<sup>−</sup> is not the conjugate base of ethanoic acid, and it cannot react with added H<sup>+</sup>.
-        "1": "",
+        "1": "Cl<sup>−</sup> はエタン酸の共役塩基ではなく、加えた H<sup>+</sup> と反応できません。",
         // EN (option C): This is a buffer, but a basic one (pH about 9). The question asks for an acidic buffer.
-        "2": "",
+        "2": "これは緩衝液ですが、塩基性（pH 約 9）のものです。問われているのは酸性の緩衝液です。",
       },
     },
 
     // ── r3-1h-q032 · mcq · exam · AHL · Reactivity 3.1.16 · 1 mark
     "r3-1h-q032": {
       // EN: <p>A buffer contains ammonia and ammonium chloride. A small amount of hydrochloric acid is added. Which equation shows how the buffer resists the change in pH?</p>
-      stem: "",
+      stem: "<p>アンモニアと塩化アンモニウムを含む緩衝液に、少量の塩酸を加えます。緩衝液が pH の変化を抑えるしくみを示す反応式はどれですか。</p>",
       options: [
         // EN: <span class="chem">NH4+ + OH- -> NH3 + H2O</span>
-        "",
+        "<span class=\"chem\">NH4+ + OH- -> NH3 + H2O</span>",
         // EN: <span class="chem">NH4+ + H+ -> NH5^2+</span>
-        "",
+        "<span class=\"chem\">NH4+ + H+ -> NH5^2+</span>",
         // EN: <span class="chem">Cl- + H+ -> HCl</span>
-        "",
+        "<span class=\"chem\">Cl- + H+ -> HCl</span>",
         // EN: <span class="chem">NH3 + H+ -> NH4+</span>
-        "",
+        "<span class=\"chem\">NH3 + H+ -> NH4+</span>",
       ],
       hints: [
         // EN: Which component of the buffer is a base?
-        "",
+        "緩衝液の成分のうち、塩基はどちらでしょうか。",
       ],
       // EN: <p>The base form, NH<sub>3</sub>, removes the added H<sup>+</sup>: <span class="chem">NH3 + H+ -> NH4+</span>. There is a large reservoir of NH<sub>3</sub>, so [H<sup>+</sup>] hardly changes.</p>
-      solution: "",
+      solution: "<p>塩基の形の NH<sub>3</sub> が、加えた H<sup>+</sup> を取り除きます：<span class=\"chem\">NH3 + H+ -> NH4+</span>。NH<sub>3</sub> は多量にたくわえられているので、[H<sup>+</sup>] はほとんど変わりません。</p>",
       misconception: {
         // EN (option A): This is how the buffer removes added OH<sup>−</sup>, not added acid.
-        "0": "",
+        "0": "これは、緩衝液が加えた OH<sup>−</sup> を取り除く反応で、加えた酸に対するものではありません。",
         // EN (option B): NH<sub>4</sub><sup>+</sup> is already the acid form. It cannot accept another proton.
-        "1": "",
+        "1": "NH<sub>4</sub><sup>+</sup> はすでに酸の形です。これ以上プロトンを受け取れません。",
         // EN (option C): Cl<sup>−</sup> is the conjugate base of a strong acid. HCl does not stay un-ionized in water, so this reaction does not remove H<sup>+</sup>.
-        "2": "",
+        "2": "Cl<sup>−</sup> は強酸の共役塩基です。HCl は水中では電離せずに残ることはないので、この反応では H<sup>+</sup> は取り除かれません。",
       },
     },
 
     // ── r3-1h-q026 · short · exam · AHL · Reactivity 3.1.16 · 3 marks
     "r3-1h-q026": {
       // EN: <p>A buffer is made from ethanoic acid, <span class="chem">CH3COOH</span>, and sodium ethanoate, <span class="chem">CH3COONa</span>. Explain, with equations, how it resists a change in pH when a small amount of acid or of alkali is added.</p>
-      stem: "",
+      stem: "<p>エタン酸 <span class=\"chem\">CH3COOH</span> とエタン酸ナトリウム <span class=\"chem\">CH3COONa</span> から緩衝液をつくります。少量の酸、またはアルカリを加えたときに pH の変化を抑えるしくみを、反応式を使って説明しなさい。</p>",
       hints: [
         // EN: One component deals with added H<sup>+</sup>, the other with added OH<sup>−</sup>.
-        "",
+        "一方の成分は加えた H<sup>+</sup> に、もう一方は加えた OH<sup>−</sup> に対応します。",
         // EN: Why is the change in pH so small?
-        "",
+        "pH の変化がとても小さいのはなぜでしょうか。",
       ],
       // EN: <p>Write one equation for each addition, then say why the pH barely moves: both forms are present in large amounts, so their ratio changes little. Do not write that the pH “stays constant”: a buffer only resists change.</p>
-      solution: "",
+      solution: "<p>加えるものごとに反応式を 1 つずつ書き、そのうえで、pH がほとんど動かない理由を述べます。どちらの形も多量にあるので、比がほとんど変わらないからです。pH が「一定に保たれる」と書いてはいけません。緩衝液は変化を抑えるだけです。</p>",
       // EN: <p>Added acid: <span class="chem">CH3COO- + H+ -> CH3COOH</span>. Added alkali: <span class="chem">CH3COOH + OH- -> CH3COO- + H2O</span>. Both components are present in large amounts compared with what is added, so the ratio [CH<sub>3</sub>COO<sup>−</sup>]/[CH<sub>3</sub>COOH] changes only slightly, and so does the pH.</p>
-      answer: "",
+      answer: "<p>酸を加えた場合：<span class=\"chem\">CH3COO- + H+ -> CH3COOH</span>。アルカリを加えた場合：<span class=\"chem\">CH3COOH + OH- -> CH3COO- + H2O</span>。どちらの成分も、加えたものにくらべて多量にあるので、比 [CH<sub>3</sub>COO<sup>−</sup>]/[CH<sub>3</sub>COOH] はわずかしか変わらず、pH もわずかしか変わりません。</p>",
       markscheme: [
         // EN: Added H<sup>+</sup> is removed by ethanoate: CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> → CH<sub>3</sub>COOH.
-        "",
+        "加えた H<sup>+</sup> はエタン酸イオンが取り除く：CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> → CH<sub>3</sub>COOH。",
         // EN: Added OH<sup>−</sup> is removed by ethanoic acid: CH<sub>3</sub>COOH + OH<sup>−</sup> → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O.
-        "",
+        "加えた OH<sup>−</sup> はエタン酸が取り除く：CH<sub>3</sub>COOH + OH<sup>−</sup> → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O。",
         // EN: Large amounts / reservoir of both acid and conjugate base, so the ratio (and [H<sup>+</sup>] / pH) changes very little.
-        "",
+        "酸と共役塩基の両方が多量に（たくわえとして）あるので、比（および [H<sup>+</sup>] / pH）はほとんど変わらない。",
       ],
     },
 
     // ── r3-1h-q039 · multi · challenge · AHL · Reactivity 3.1.16 · 2 marks
     "r3-1h-q039": {
       // EN: <p>All solutions are 0.100 <span class="unit">mol dm-3</span>. Which mixtures form a buffer solution? Select all that apply.</p>
-      stem: "",
+      stem: "<p>すべての溶液は 0.100 <span class=\"unit\">mol dm-3</span> です。緩衝液になる混合物はどれですか。当てはまるものをすべて選びなさい。</p>",
       options: [
         // EN: 50 <span class="unit">cm3</span> ethanoic acid + 25 <span class="unit">cm3</span> sodium hydroxide
-        "",
+        "エタン酸 50 <span class=\"unit\">cm3</span> + 水酸化ナトリウム 25 <span class=\"unit\">cm3</span>",
         // EN: 50 <span class="unit">cm3</span> ethanoic acid + 50 <span class="unit">cm3</span> sodium hydroxide
-        "",
+        "エタン酸 50 <span class=\"unit\">cm3</span> + 水酸化ナトリウム 50 <span class=\"unit\">cm3</span>",
         // EN: 50 <span class="unit">cm3</span> aqueous ammonia + 25 <span class="unit">cm3</span> hydrochloric acid
-        "",
+        "アンモニア水 50 <span class=\"unit\">cm3</span> + 塩酸 25 <span class=\"unit\">cm3</span>",
         // EN: 50 <span class="unit">cm3</span> hydrochloric acid + 25 <span class="unit">cm3</span> sodium hydroxide
-        "",
+        "塩酸 50 <span class=\"unit\">cm3</span> + 水酸化ナトリウム 25 <span class=\"unit\">cm3</span>",
         // EN: 50 <span class="unit">cm3</span> nitric acid + 50 <span class="unit">cm3</span> sodium nitrate
-        "",
+        "硝酸 50 <span class=\"unit\">cm3</span> + 硝酸ナトリウム 50 <span class=\"unit\">cm3</span>",
       ],
       hints: [
         // EN: A weak acid (or base) partly neutralized by a strong base (or acid) leaves both the weak species and its conjugate.
-        "",
+        "弱酸（または弱塩基）を強塩基（または強酸）で部分的に中和すると、弱い化学種とその共役の両方が残ります。",
         // EN: Work out what is left after the reaction in each mixture.
-        "",
+        "それぞれの混合物で、反応のあとに何が残るかを求めます。",
       ],
       // EN: <p>Mixture 1: 5.0 mmol CH<sub>3</sub>COOH + 2.5 mmol OH<sup>−</sup> → 2.5 mmol CH<sub>3</sub>COOH and 2.5 mmol CH<sub>3</sub>COO<sup>−</sup>: buffer. Mixture 3: 5.0 mmol NH<sub>3</sub> + 2.5 mmol H<sup>+</sup> → 2.5 mmol each of NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup>: buffer. Mixture 2 has no acid left; mixtures 4 and 5 contain only strong species.</p>
-      solution: "",
+      solution: "<p>混合物 1：CH<sub>3</sub>COOH 5.0 mmol + OH<sup>−</sup> 2.5 mmol → CH<sub>3</sub>COOH 2.5 mmol と CH<sub>3</sub>COO<sup>−</sup> 2.5 mmol：緩衝液。混合物 3：NH<sub>3</sub> 5.0 mmol + H<sup>+</sup> 2.5 mmol → NH<sub>3</sub> と NH<sub>4</sub><sup>+</sup> が各 2.5 mmol：緩衝液。混合物 2 は酸が残りません。混合物 4 と 5 には強い化学種しか含まれません。</p>",
       misconception: {
         // EN (option B): Equal amounts react completely: all the acid becomes ethanoate, so there is no weak acid left. This is the equivalence point, not a buffer.
-        "1": "",
+        "1": "同じ物質量が完全に反応して、酸はすべてエタン酸イオンになるので、弱酸は残りません。これは当量点で、緩衝液ではありません。",
         // EN (option D): Both are strong. The mixture is just dilute HCl and NaCl, with no weak acid–conjugate base pair.
-        "3": "",
+        "3": "どちらも強い化学種です。この混合物は希薄な HCl と NaCl にすぎず、弱酸と共役塩基の対がありません。",
         // EN (option E): HNO<sub>3</sub> is a strong acid and NO<sub>3</sub><sup>−</sup> is not a useful base, so this cannot resist added acid.
-        "4": "",
+        "4": "HNO<sub>3</sub> は強酸で、NO<sub>3</sub><sup>−</sup> は塩基として役に立たないので、加えた酸の影響を抑えることはできません。",
       },
     },
 
     // ── r3-1h-q027 · numeric · exam · AHL · Reactivity 3.1.17 · 2 marks
     "r3-1h-q027": {
       // EN: <p>A buffer contains 0.250 <span class="unit">mol dm-3</span> ammonia and 0.400 <span class="unit">mol dm-3</span> ammonium chloride. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Calculate the pH of the buffer at 298 K.</p>
-      stem: "",
+      stem: "<p>0.250 <span class=\"unit\">mol dm-3</span> のアンモニアと 0.400 <span class=\"unit\">mol dm-3</span> の塩化アンモニウムを含む緩衝液があります。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75。298 K でのこの緩衝液の pH を計算しなさい。</p>",
       hints: [
         // EN: <i>K</i><sub>b</sub> = [NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>]/[NH<sub>3</sub>]. Rearrange for [OH<sup>−</sup>], or use pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>]).
-        "",
+        "<i>K</i><sub>b</sub> = [NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>]/[NH<sub>3</sub>]。[OH<sup>−</sup>] について変形するか、pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>]) を使います。",
         // EN: Then pH = 14.00 − pOH.
-        "",
+        "次に pH = 14.00 − pOH です。",
       ],
       // EN: <div class="worked__math">pOH = 4.75 + log(0.400 / 0.250) = 4.75 + 0.204 = 4.954</div><div class="worked__math">pH = 14.00 − 4.954 = <b>9.05</b></div><p>Or with p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 9.25: pH = 9.25 + log(0.250/0.400) = 9.05.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">pOH = 4.75 + log(0.400 / 0.250) = 4.75 + 0.204 = 4.954</div><div class=\"worked__math\">pH = 14.00 − 4.954 = <b>9.05</b></div><p>別解：p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 9.25 を使うと、pH = 9.25 + log(0.250/0.400) = 9.05。</p>",
     },
 
     // ── r3-1h-q028 · numeric · exam · AHL · Reactivity 3.1.17 · 3 marks
     "r3-1h-q028": {
       // EN: <p>40.0 <span class="unit">cm3</span> of 0.150 <span class="unit">mol dm-3</span> ethanoic acid is mixed with 15.0 <span class="unit">cm3</span> of 0.200 <span class="unit">mol dm-3</span> sodium hydroxide. p<i>K</i><sub>a</sub>(<span class="chem">CH3COOH</span>) = 4.76. Calculate the pH of the mixture.</p>
-      stem: "",
+      stem: "<p>0.150 <span class=\"unit\">mol dm-3</span> のエタン酸 40.0 <span class=\"unit\">cm3</span> と、0.200 <span class=\"unit\">mol dm-3</span> の水酸化ナトリウム 15.0 <span class=\"unit\">cm3</span> を混ぜます。p<i>K</i><sub>a</sub>(<span class=\"chem\">CH3COOH</span>) = 4.76。混合溶液の pH を計算しなさい。</p>",
       hints: [
         // EN: Find the amount of each reactant in mol, then what is left after <span class="chem">CH3COOH + OH- -> CH3COO- + H2O</span>.
-        "",
+        "それぞれの反応物の物質量を mol で求め、<span class=\"chem\">CH3COOH + OH- -> CH3COO- + H2O</span> のあとに何が残るかを求めます。",
         // EN: pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(CH<sub>3</sub>COO<sup>−</sup>)/<i>n</i>(CH<sub>3</sub>COOH)). The total volume cancels.
-        "",
+        "pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(CH<sub>3</sub>COO<sup>−</sup>)/<i>n</i>(CH<sub>3</sub>COOH))。全体の体積は約分されます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(CH<sub>3</sub>COOH) = 0.150 × 0.0400 = 6.00 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(OH<sup>−</sup>) = 0.200 × 0.0150 = 3.00 × 10<sup>−3</sup> mol</div><div class="worked__math">left: CH<sub>3</sub>COOH 3.00 × 10<sup>−3</sup> mol; CH<sub>3</sub>COO<sup>−</sup> 3.00 × 10<sup>−3</sup> mol</div><div class="worked__math">pH = 4.76 + log(1) = <b>4.76</b></div><p>Exactly half of the acid was neutralized: this is the half-equivalence point, where pH = p<i>K</i><sub>a</sub>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(CH<sub>3</sub>COOH) = 0.150 × 0.0400 = 6.00 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>n</i>(OH<sup>−</sup>) = 0.200 × 0.0150 = 3.00 × 10<sup>−3</sup> mol</div><div class=\"worked__math\">残り：CH<sub>3</sub>COOH 3.00 × 10<sup>−3</sup> mol、CH<sub>3</sub>COO<sup>−</sup> 3.00 × 10<sup>−3</sup> mol</div><div class=\"worked__math\">pH = 4.76 + log(1) = <b>4.76</b></div><p>酸のちょうど半分が中和されました。これは半当量点で、pH = p<i>K</i><sub>a</sub> になります。</p>",
     },
 
     // ── r3-1h-q029 · mcq · exam · AHL · Reactivity 3.1.17 · 1 mark
     "r3-1h-q029": {
       // EN: <p>A buffer of pH 4.64 is diluted with an equal volume of distilled water. What happens to its pH?</p>
-      stem: "",
+      stem: "<p>pH 4.64 の緩衝液を、同じ体積の蒸留水で希釈します。pH はどうなりますか。</p>",
       options: [
         // EN: It rises by about 0.30.
-        "",
+        "約 0.30 上がる。",
         // EN: It falls by about 0.30.
-        "",
+        "約 0.30 下がる。",
         // EN: It rises to 7.00.
-        "",
+        "7.00 まで上がる。",
         // EN: It stays almost the same.
-        "",
+        "ほとんど変わらない。",
       ],
       hints: [
         // EN: pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]). What happens to the ratio when both are halved?
-        "",
+        "pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA])。両方が半分になると、比はどうなるでしょうか。",
       ],
       // EN: <p>Dilution changes both concentrations by the same factor, so [A<sup>−</sup>]/[HA] and the pH stay (almost) the same. The diluted buffer can, however, neutralize less added acid or alkali before it is used up.</p>
-      solution: "",
+      solution: "<p>希釈すると、2 つの濃度が同じ倍率で変わるので、[A<sup>−</sup>]/[HA] と pH は（ほとんど）変わりません。ただし、希釈した緩衝液は、使い切られるまでに中和できる酸やアルカリの量が少なくなります。</p>",
       misconception: {
         // EN (option A): That would be true for a strong acid, where [H<sup>+</sup>] halves. In a buffer, both [HA] and [A<sup>−</sup>] halve, so their ratio is unchanged.
-        "0": "",
+        "0": "それは強酸の場合で、[H<sup>+</sup>] が半分になるときのことです。緩衝液では、[HA] と [A<sup>−</sup>] の両方が半分になるので、比は変わりません。",
         // EN (option B): Adding water cannot make a solution more acidic. And the ratio of the buffer components does not change.
-        "1": "",
+        "1": "水を加えても、溶液がより酸性になることはありません。また、緩衝液の成分の比は変わりません。",
         // EN (option C): Water does not neutralize the acid. The buffer keeps the ratio [A<sup>−</sup>]/[HA], which sets the pH.
-        "2": "",
+        "2": "水は酸を中和しません。緩衝液は、pH を決める比 [A<sup>−</sup>]/[HA] を保ちます。",
       },
     },
 
     // ── r3-1h-q030 · order · exam · AHL · Reactivity 3.1.17 · 1 mark
     "r3-1h-q030": {
       // EN: <p>A buffer is made by adding sodium hydroxide solution to an excess of a weak acid HA. Put the steps for calculating its pH in order.</p>
-      stem: "",
+      stem: "<p>過剰な弱酸 HA に水酸化ナトリウム水溶液を加えて、緩衝液をつくります。その pH を計算する手順を正しい順に並べなさい。</p>",
       options: [
         // EN: Calculate the amounts, in mol, of HA and of OH<sup>−</sup> mixed.
-        "",
+        "混ぜた HA と OH<sup>−</sup> の物質量を mol で計算する。",
         // EN: Subtract: the OH<sup>−</sup> converts the same amount of HA into A<sup>−</sup>.
-        "",
+        "引き算をする：OH<sup>−</sup> は、同じ物質量の HA を A<sup>−</sup> に変える。",
         // EN: Write the amounts of HA and A<sup>−</sup> left after the reaction.
-        "",
+        "反応のあとに残った HA と A<sup>−</sup> の物質量を書く。",
         // EN: Substitute into <i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] (the volume cancels) to find [H<sup>+</sup>].
-        "",
+        "<i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] に代入して（体積は約分される）[H<sup>+</sup>] を求める。",
         // EN: Calculate pH = −log[H<sup>+</sup>].
-        "",
+        "pH = −log[H<sup>+</sup>] を計算する。",
       ],
       hints: [
         // EN: React first, then use the equilibrium expression.
-        "",
+        "先に反応させ、そのあとで平衡の式を使います。",
       ],
       // EN: <p>Amounts mixed → reaction (OH<sup>−</sup> + HA → A<sup>−</sup> + H<sub>2</sub>O) → amounts left → <i>K</i><sub>a</sub> expression → pH. The most common error is to use the amounts before the reaction.</p>
-      solution: "",
+      solution: "<p>混ぜた物質量 → 反応（OH<sup>−</sup> + HA → A<sup>−</sup> + H<sub>2</sub>O）→ 残った物質量 → <i>K</i><sub>a</sub> の式 → pH。最も多いミスは、反応前の物質量を使ってしまうことです。</p>",
     },
 
     // ── r3-1h-q033 · numeric · challenge · AHL · Reactivity 3.1.17 · 3 marks
     "r3-1h-q033": {
       // EN: <p>What mass of sodium ethanoate, <span class="chem">CH3COONa</span> (<i>M</i> = 82.04 <span class="unit">g mol-1</span>), must be dissolved in 250.0 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> ethanoic acid to make a buffer of pH 5.00? p<i>K</i><sub>a</sub>(<span class="chem">CH3COOH</span>) = 4.76. Assume the volume does not change.</p>
-      stem: "",
+      stem: "<p>0.100 <span class=\"unit\">mol dm-3</span> のエタン酸 250.0 <span class=\"unit\">cm3</span> に、エタン酸ナトリウム <span class=\"chem\">CH3COONa</span>（<i>M</i> = 82.04 <span class=\"unit\">g mol-1</span>）を何 g 溶かすと、pH 5.00 の緩衝液ができますか。p<i>K</i><sub>a</sub>(<span class=\"chem\">CH3COOH</span>) = 4.76。体積は変わらないものとします。</p>",
       hints: [
         // EN: Use pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]) to find the ratio [A<sup>−</sup>]/[HA].
-        "",
+        "pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]) を使って、比 [A<sup>−</sup>]/[HA] を求めます。",
         // EN: <i>n</i>(HA) = 0.100 × 0.2500 mol. Multiply by the ratio to get <i>n</i>(A<sup>−</sup>), then the mass.
-        "",
+        "<i>n</i>(HA) = 0.100 × 0.2500 mol。これに比をかけて <i>n</i>(A<sup>−</sup>) を求め、そこから質量を求めます。",
       ],
       // EN: <div class="worked__math">log([A<sup>−</sup>]/[HA]) = 5.00 − 4.76 = 0.24, so ratio = 10<sup>0.24</sup> = 1.738</div><div class="worked__math"><i>n</i>(HA) = 0.100 × 0.2500 = 0.0250 mol</div><div class="worked__math"><i>n</i>(CH<sub>3</sub>COO<sup>−</sup>) = 1.738 × 0.0250 = 0.04345 mol</div><div class="worked__math"><i>m</i> = 0.04345 × 82.04 = <b>3.56 g</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">log([A<sup>−</sup>]/[HA]) = 5.00 − 4.76 = 0.24 なので、比 = 10<sup>0.24</sup> = 1.738</div><div class=\"worked__math\"><i>n</i>(HA) = 0.100 × 0.2500 = 0.0250 mol</div><div class=\"worked__math\"><i>n</i>(CH<sub>3</sub>COO<sup>−</sup>) = 1.738 × 0.0250 = 0.04345 mol</div><div class=\"worked__math\"><i>m</i> = 0.04345 × 82.04 = <b>3.56 g</b></div>",
     },
 
     // ── r3-1h-q038 · numeric · challenge · AHL · Reactivity 3.1.17 · 3 marks
     "r3-1h-q038": {
       // EN: <p>100.0 <span class="unit">cm3</span> of a buffer contains 0.100 <span class="unit">mol dm-3</span> ethanoic acid and 0.100 <span class="unit">mol dm-3</span> sodium ethanoate (pH 4.76). 2.0 <span class="unit">cm3</span> of 1.00 <span class="unit">mol dm-3</span> hydrochloric acid is added. p<i>K</i><sub>a</sub> = 4.76. Calculate the new pH.</p>
-      stem: "",
+      stem: "<p>0.100 <span class=\"unit\">mol dm-3</span> のエタン酸と 0.100 <span class=\"unit\">mol dm-3</span> のエタン酸ナトリウムを含む緩衝液 100.0 <span class=\"unit\">cm3</span>（pH 4.76）に、1.00 <span class=\"unit\">mol dm-3</span> の塩酸 2.0 <span class=\"unit\">cm3</span> を加えます。p<i>K</i><sub>a</sub> = 4.76。新しい pH を計算しなさい。</p>",
       hints: [
         // EN: <i>n</i>(H<sup>+</sup>) added = 0.0020 mol. It turns the same amount of CH<sub>3</sub>COO<sup>−</sup> into CH<sub>3</sub>COOH.
-        "",
+        "加えた <i>n</i>(H<sup>+</sup>) = 0.0020 mol です。これが、同じ物質量の CH<sub>3</sub>COO<sup>−</sup> を CH<sub>3</sub>COOH に変えます。",
         // EN: Start: 0.0100 mol of each. Then pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(A<sup>−</sup>)/<i>n</i>(HA)).
-        "",
+        "初めはどちらも 0.0100 mol です。次に pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(A<sup>−</sup>)/<i>n</i>(HA)) を使います。",
       ],
       // EN: <div class="worked__math">start: 0.0100 mol CH<sub>3</sub>COOH, 0.0100 mol CH<sub>3</sub>COO<sup>−</sup>; add 0.0020 mol H<sup>+</sup></div><div class="worked__math">after: CH<sub>3</sub>COOH 0.0120 mol; CH<sub>3</sub>COO<sup>−</sup> 0.0080 mol</div><div class="worked__math">pH = 4.76 + log(0.0080 / 0.0120) = 4.76 − 0.18 = <b>4.58</b></div><p>The same acid added to 100 <span class="unit">cm3</span> of pure water would give [H<sup>+</sup>] = 0.0020/0.102 = 0.020 <span class="unit">mol dm-3</span>, pH 1.71: a fall of more than 5 units instead of 0.18.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">初め：CH<sub>3</sub>COOH 0.0100 mol、CH<sub>3</sub>COO<sup>−</sup> 0.0100 mol；H<sup>+</sup> 0.0020 mol を加える</div><div class=\"worked__math\">反応後：CH<sub>3</sub>COOH 0.0120 mol；CH<sub>3</sub>COO<sup>−</sup> 0.0080 mol</div><div class=\"worked__math\">pH = 4.76 + log(0.0080 / 0.0120) = 4.76 − 0.18 = <b>4.58</b></div><p>同じ酸を純水 100 <span class=\"unit\">cm3</span> に加えると、[H<sup>+</sup>] = 0.0020/0.102 = 0.020 <span class=\"unit\">mol dm-3</span>、pH 1.71 になります。pH の低下は 0.18 ではなく、5 以上です。</p>",
     },
 
     // ── r3-1h-q040 · short · challenge · AHL · Reactivity 3.1.17 · 2 marks
     "r3-1h-q040": {
       // EN: <p>A student dilutes an ammonia–ammonium chloride buffer to ten times its volume with distilled water. Explain what happens to the pH, and to the ability of the buffer to resist added acid.</p>
-      stem: "",
+      stem: "<p>ある生徒が、アンモニアと塩化アンモニウムの緩衝液を、蒸留水で体積が 10 倍になるまで希釈します。pH はどうなるか、また、加えた酸に抵抗する緩衝液の能力はどうなるかを説明しなさい。</p>",
       hints: [
         // EN: What sets the pH of a buffer: the concentrations, or their ratio?
-        "",
+        "緩衝液の pH を決めるのは、濃度でしょうか、それとも濃度の比でしょうか。",
         // EN: What does a buffer use up when acid is added?
-        "",
+        "酸を加えたとき、緩衝液は何を使い果たしていくでしょうか。",
       ],
       // EN: <p>Ratio unchanged → pH unchanged (to a good approximation). Amount of base per cm<sup>3</sup> reduced → less acid can be absorbed before the buffer is overwhelmed.</p>
-      solution: "",
+      solution: "<p>比は変わらない → pH は変わらない（よい近似で）。1 cm<sup>3</sup> あたりの塩基の量が減る → 緩衝液の能力を超えるまでに吸収できる酸が少なくなる。</p>",
       // EN: <p>The pH stays almost the same: [NH<sub>3</sub>] and [NH<sub>4</sub><sup>+</sup>] are both divided by ten, so their ratio, which sets the pH (pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>])), is unchanged. But the same volume now holds a tenth of the amount of NH<sub>3</sub>, so a smaller amount of added acid uses it up: the buffer resists less well.</p>
-      answer: "",
+      answer: "<p>pH はほとんど変わりません。[NH<sub>3</sub>] と [NH<sub>4</sub><sup>+</sup>] はどちらも 10 分の 1 になるので、pH を決める比（pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>])）は変わりません。しかし、同じ体積に含まれる NH<sub>3</sub> の量は 10 分の 1 になっているので、加える酸が少なくても使い果たされます。緩衝液の抵抗力は弱くなります。</p>",
       markscheme: [
         // EN: pH (almost) unchanged, because the ratio [NH<sub>3</sub>]/[NH<sub>4</sub><sup>+</sup>] is unchanged (both diluted by the same factor).
-        "",
+        "pH は（ほとんど）変わらない。比 [NH<sub>3</sub>]/[NH<sub>4</sub><sup>+</sup>] が変わらないから（両方が同じ倍率で希釈される）。",
         // EN: Less NH<sub>3</sub> (and NH<sub>4</sub><sup>+</sup>) per unit volume, so a smaller amount of added acid can be neutralized before the pH changes sharply.
-        "",
+        "単位体積あたりの NH<sub>3</sub>（と NH<sub>4</sub><sup>+</sup>）が減るので、pH が急に変わるまでに中和できる酸の量が少なくなる。",
       ],
     },
 
     // ── r3-1h-q042 · mcq · foundation · AHL · Reactivity 3.1.14 · 1 mark
     "r3-1h-q042": {
       // EN: <p>Bromothymol blue is an indicator with p<i>K</i><sub>a</sub> = 7.0. Its acid form, HIn, is yellow and its conjugate base, In<sup>−</sup>, is blue. What colour does it show in a solution of pH 7.0?</p>
-      stem: "",
+      stem: "<p>ブロモチモールブルーは、p<i>K</i><sub>a</sub> = 7.0 の指示薬です。酸の形 HIn は黄色、共役塩基 In<sup>−</sup> は青色です。pH 7.0 の溶液では何色を示しますか。</p>",
       options: [
         // EN: yellow
-        "",
+        "黄",
         // EN: blue
-        "",
+        "青",
         // EN: colourless
-        "",
+        "無色",
         // EN: green, a mixture of the two colours
-        "",
+        "緑、2 つの色の混合",
       ],
       hints: [
         // EN: When pH = p<i>K</i><sub>a</sub>, [H<sup>+</sup>] = <i>K</i><sub>a</sub> of the indicator. What does that say about the amounts of HIn and In<sup>−</sup>?
-        "",
+        "pH = p<i>K</i><sub>a</sub> のとき、[H<sup>+</sup>] は指示薬の <i>K</i><sub>a</sub> に等しくなります。それは HIn と In<sup>−</sup> の量について何を表しているでしょうか。",
       ],
       // EN: <p>At pH = p<i>K</i><sub>a</sub> the two forms are present in equal amounts, [HIn] = [In<sup>−</sup>]. You see a mixture of yellow and blue: <strong>green</strong>.</p>
-      solution: "",
+      solution: "<p>pH = p<i>K</i><sub>a</sub> では、2 つの形は等量で、[HIn] = [In<sup>−</sup>] です。黄色と青色が混ざって見え、<strong>緑</strong>になります。</p>",
       misconception: {
         // EN (option A): Yellow is the colour of HIn alone. It is seen well below the p<i>K</i><sub>a</sub>, when HIn is at least ten times In<sup>−</sup>.
-        "0": "",
+        "0": "黄色は HIn だけの色です。p<i>K</i><sub>a</sub> よりずっと低い pH で、HIn が In<sup>−</sup> の 10 倍以上あるときに見えます。",
         // EN (option B): Blue is the colour of In<sup>−</sup> alone. It is seen well above the p<i>K</i><sub>a</sub>.
-        "1": "",
+        "1": "青色は In<sup>−</sup> だけの色です。p<i>K</i><sub>a</sub> よりずっと高い pH で見えます。",
         // EN (option C): Both forms are coloured, so the mixture is never colourless. (Phenolphthalein, whose acid form is colourless, is a different case.)
-        "2": "",
+        "2": "どちらの形にも色があるので、混合物が無色になることはありません。（酸の形が無色のフェノールフタレインは別の場合です。）",
       },
     },
 
     // ── r3-1h-q043 · numeric · exam · AHL · Reactivity 3.1.14 · 2 marks
     "r3-1h-q043": {
       // EN: <p>Methyl red is a weak acid, HIn, with p<i>K</i><sub>a</sub> = 5.1. Calculate the ratio [In<sup>−</sup>] / [HIn] in a solution of pH 4.50. Give your answer to 2 significant figures.</p>
-      stem: "",
+      stem: "<p>メチルレッドは弱酸 HIn で、p<i>K</i><sub>a</sub> = 5.1 です。pH 4.50 の溶液での比 [In<sup>−</sup>] / [HIn] を計算しなさい。答えは有効数字 2 桁で求めなさい。</p>",
       hints: [
         // EN: Rearrange <i>K</i><sub>a</sub> = [H<sup>+</sup>][In<sup>−</sup>] / [HIn] to give [In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>].
-        "",
+        "<i>K</i><sub>a</sub> = [H<sup>+</sup>][In<sup>−</sup>] / [HIn] を変形して、[In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] とします。",
         // EN: Or use log([In<sup>−</sup>] / [HIn]) = pH − p<i>K</i><sub>a</sub>.
-        "",
+        "または、log([In<sup>−</sup>] / [HIn]) = pH − p<i>K</i><sub>a</sub> を使います。",
       ],
       // EN: <div class="worked__math">[In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>−5.1</sup> / 10<sup>−4.50</sup> = 10<sup>−0.60</sup> = <strong>0.25</strong></div><p>The ratio is below 1, so more of the red acid form is present than of the yellow base form: the solution looks red-orange.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">[In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>−5.1</sup> / 10<sup>−4.50</sup> = 10<sup>−0.60</sup> = <strong>0.25</strong></div><p>比は 1 より小さいので、赤い酸の形のほうが、黄色い塩基の形より多くあります。溶液は赤みがかったオレンジ色に見えます。</p>",
     },
 
     // ── r3-1h-q044 · short · exam · AHL · Reactivity 3.1.14 · 2 marks
     "r3-1h-q044": {
       // EN: <p>Only two or three drops of indicator are added to the flask in a titration. Explain why a large volume of indicator should not be used.</p>
-      stem: "",
+      stem: "<p>滴定では、フラスコに指示薬を 2、3 滴しか加えません。指示薬を多量に加えてはいけない理由を説明しなさい。</p>",
       hints: [
         // EN: Remember what an indicator is chemically: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
-        "",
+        "指示薬が化学的に何であるかを思い出しましょう：HIn ⇌ H<sup>+</sup> + In<sup>−</sup>。",
       ],
       // EN: <p>Think of HIn as a very small extra amount of acid in the flask. A few drops contain a tiny amount, which is negligible. A large volume would not be.</p>
-      solution: "",
+      solution: "<p>HIn を、フラスコの中にごく少量加わった酸と考えましょう。数滴ならごくわずかな量で、無視できます。多量なら無視できません。</p>",
       // EN: <p>An indicator is itself a weak acid (or base), so it reacts with the alkali (or acid) being added. A large amount would use up some of the titrant, so the volume at the end point would no longer match the equivalence point. A few drops contain a negligible amount.</p>
-      answer: "",
+      answer: "<p>指示薬自身が弱酸（または弱塩基）なので、加えているアルカリ（または酸）と反応します。多量に加えると、滴下液の一部が消費されるので、終点の体積が当量点と合わなくなります。数滴なら、含まれる量はごくわずかで無視できます。</p>",
       markscheme: [
         // EN: The indicator is itself a weak acid / base, so it reacts with the titrant.
-        "",
+        "指示薬自身が弱酸 / 弱塩基なので、滴下液と反応する。",
         // EN: A large amount would change the volume of titrant needed, so the end point would not match the equivalence point (a few drops have a negligible effect).
-        "",
+        "多量に加えると、必要な滴下液の体積が変わるので、終点が当量点と一致しなくなる（数滴ならほとんど影響しない）。",
       ],
     },
 
     // ── r3-1h-q045 · multi · exam · AHL · Reactivity 3.1.14 · 1 mark
     "r3-1h-q045": {
       // EN: <p>Which statements about an indicator HIn with p<i>K</i><sub>a</sub> = 6.0 are correct? Select all that apply.</p>
-      stem: "",
+      stem: "<p>p<i>K</i><sub>a</sub> = 6.0 の指示薬 HIn について、正しい記述はどれですか。当てはまるものをすべて選びなさい。</p>",
       options: [
         // EN: At pH 6.0, [HIn] = [In<sup>−</sup>].
-        "",
+        "pH 6.0 では、[HIn] = [In<sup>−</sup>] である。",
         // EN: At pH 7.0, [In<sup>−</sup>] is ten times [HIn].
-        "",
+        "pH 7.0 では、[In<sup>−</sup>] は [HIn] の 10 倍である。",
         // EN: The colour changes sharply at exactly pH 6.0, with no mixed colour.
-        "",
+        "色は、ちょうど pH 6.0 で、混ざった色を経ずに急に変わる。",
         // EN: A strong acid would make a better indicator, because it ionizes completely.
-        "",
+        "強酸は完全に電離するので、よりよい指示薬になる。",
       ],
       hints: [
         // EN: Use [In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>pH − p<i>K</i><sub>a</sub></sup>.
-        "",
+        "[In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>pH − p<i>K</i><sub>a</sub></sup> を使います。",
       ],
       // EN: <p>At pH = p<i>K</i><sub>a</sub> the ratio is 10<sup>0</sup> = 1, so the amounts are equal. One pH unit higher, the ratio is 10<sup>1</sup> = 10.</p>
-      solution: "",
+      solution: "<p>pH = p<i>K</i><sub>a</sub> では、比は 10<sup>0</sup> = 1 なので、物質量は等しくなります。pH が 1 高いと、比は 10<sup>1</sup> = 10 になります。</p>",
       misconception: {
         // EN (option C): Near the p<i>K</i><sub>a</sub> both forms are present, so the colour passes through a mixed colour. The eye sees a change over about 2 pH units, around the p<i>K</i><sub>a</sub>.
-        "2": "",
+        "2": "p<i>K</i><sub>a</sub> の近くでは、どちらの形も存在するので、色は混ざった色を経て変わります。目には、p<i>K</i><sub>a</sub> のまわりのおよそ 2 pH 単位の範囲で変化が見えます。",
         // EN (option D): A strong acid is fully ionized, so there is no equilibrium between HIn and In<sup>−</sup> to respond to [H<sup>+</sup>]. An indicator must be a weak acid.
-        "3": "",
+        "3": "強酸は完全に電離しているので、[H<sup>+</sup>] に応じて動く HIn と In<sup>−</sup> の平衡がありません。指示薬は弱酸でなければなりません。",
       },
     },
 

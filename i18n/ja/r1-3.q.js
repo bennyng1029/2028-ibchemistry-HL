@@ -323,7 +323,7 @@ S1.i18n.register('ja', 'r1-3', {
     // ── r1-3-q013 · short · exam · SL · Reactivity 1.3.2 · 2 marks
     "r1-3-q013": {
       // EN: <p>Outline <strong>two</strong> harmful effects of the incomplete combustion of a fuel in a home heating boiler.</p>
-      stem: "<p>家庭用の暖房ボイラーで燃料が不完全燃焼したときの害を、<strong>2 つ</strong>概説しなさい (outline)。</p>",
+      stem: "<p>家庭用の暖房ボイラーで燃料が不完全燃焼したときの害を、<strong>2 つ</strong>、概要を述べなさい (outline)。</p>",
       hints: [
         // EN: Name the two products that form instead of <span class="chem">CO2</span>.
         "<span class=\"chem\">CO2</span> の代わりにできる 2 つの生成物の名前を挙げましょう。",
@@ -350,7 +350,7 @@ S1.i18n.register('ja', 'r1-3', {
       stem: "<p>不完全燃焼が<strong>より</strong>起こりやすくなる条件はどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: Closing the air hole of a Bunsen burner.
-        "ブンゼンバーナーの空気穴を閉じる。",
+        "ガスバーナーの空気穴を閉じる。",
         // EN: Burning a fuel whose molecules contain a high proportion of carbon compared with hydrogen.
         "分子中の水素に対する炭素の割合が高い燃料を燃やす。",
         // EN: Burning methane with a large excess of air.
@@ -629,7 +629,7 @@ S1.i18n.register('ja', 'r1-3', {
     // ── r1-3-q026 · short · challenge · SL · Reactivity 1.3.3 · 3 marks
     "r1-3-q026": {
       // EN: <p>Methane releases 55.5 <span class="unit">kJ g-1</span> and octane 47.9 <span class="unit">kJ g-1</span> when they burn completely. Yet most cars run on petrol (mainly octane-like hydrocarbons), not on methane.</p><p>Suggest reasons for this, and state one environmental advantage methane would have.</p>
-      stem: "<p>メタンは完全燃焼で 55.5 <span class=\"unit\">kJ g-1</span>、オクタンは 47.9 <span class=\"unit\">kJ g-1</span> を放出します。それでも、ほとんどの車は、メタンではなくガソリン（主にオクタンのような炭化水素）で走ります。</p><p>その理由を示し (suggest)、メタンがもつ環境面の長所を 1 つ述べなさい (state)。</p>",
+      stem: "<p>メタンは完全燃焼で 55.5 <span class=\"unit\">kJ g-1</span>、オクタンは 47.9 <span class=\"unit\">kJ g-1</span> を放出します。それでも、ほとんどの車は、メタンではなくガソリン（主にオクタンのような炭化水素）で走ります。</p><p>その理由を提案し (suggest)、メタンがもつ環境面の長所を 1 つ述べなさい (state)。</p>",
       hints: [
         // EN: Energy per gram is not the only thing that matters in a vehicle. What about the space the fuel takes up?
         "車では、1 g あたりのエネルギーだけが重要なのではありません。燃料が占める空間はどうでしょうか。",
@@ -653,7 +653,7 @@ S1.i18n.register('ja', 'r1-3', {
     // ── r1-3-q027 · order · exam · SL · Reactivity 1.3.3 · 1 mark
     "r1-3-q027": {
       // EN: <p>Given <i>ΔH</i><sub>c</sub> values (<span class="unit">kJ mol-1</span>): <span class="chem">CH4</span> −891, <span class="chem">C3H8</span> −2219, <span class="chem">C8H18</span> −5470, <span class="chem">C</span> −394.</p><p>Put the fuels in order of the mass of CO<sub>2</sub> released per kJ of energy, <strong>smallest first</strong>.</p>
-      stem: "<p>ΔH<sub>c</sub> の値（<span class=\"unit\">kJ mol-1</span>）が次のように与えられています。<span class=\"chem\">CH4</span> −891、<span class=\"chem\">C3H8</span> −2219、<span class=\"chem\">C8H18</span> −5470、<span class=\"chem\">C</span> −394。</p><p>放出されるエネルギー 1 kJ あたりの CO<sub>2</sub> の質量が<strong>小さい順</strong>に、燃料を並べなさい。</p>",
+      stem: "<p><i>ΔH</i><sub>c</sub> の値（<span class=\"unit\">kJ mol-1</span>）が次のように与えられています。<span class=\"chem\">CH4</span> −891、<span class=\"chem\">C3H8</span> −2219、<span class=\"chem\">C8H18</span> −5470、<span class=\"chem\">C</span> −394。</p><p>放出されるエネルギー 1 kJ あたりの CO<sub>2</sub> の質量が<strong>小さい順</strong>に、燃料を並べなさい。</p>",
       options: [
         // EN: methane, <span class="chem">CH4</span>
         "メタン <span class=\"chem\">CH4</span>",
