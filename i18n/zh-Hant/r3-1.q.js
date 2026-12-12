@@ -354,7 +354,7 @@ S1.i18n.register('zh-Hant', 'r3-1', {
       ],
       hints: [
         // EN: Check each species for a hydrogen that can be lost as H<sup>+</sup> <em>and</em> a lone pair that can accept one.
-        "檢查每個物種有沒有可以作為 H<sup>+</sup> 失去的氫，<em>而且</em>有沒有能接受質子的孤對電子。",
+        "檢查每個物種有沒有可以作為 H<sup>+</sup> 失去的氫，<em>而且</em>有沒有能接受質子的孤電子對。",
       ],
       // EN: <p>Water (<span class="chem">OH-</span> / <span class="chem">H3O+</span>), dihydrogenphosphate (<span class="chem">HPO4^2-</span> / <span class="chem">H3PO4</span>) and glycine (–COOH donates, –NH<sub>2</sub> accepts) can all donate and accept a proton.</p>
       solution: "<p>水（<span class=\"chem\">OH-</span> / <span class=\"chem\">H3O+</span>）、磷酸二氫根離子（<span class=\"chem\">HPO4^2-</span> / <span class=\"chem\">H3PO4</span>）和甘氨酸（–COOH 給出，–NH<sub>2</sub> 接受）都能給出和接受質子。</p>",
