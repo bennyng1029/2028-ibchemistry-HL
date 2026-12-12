@@ -37,6 +37,7 @@
 .am-eqrow__sign { font-family: var(--font-mono); font-size: 1.25rem; color: var(--ink-2); }
 .am-tablebox { margin: 0.5rem 0 0; }
 .am-atoms { max-width: 30rem; }
+.widget__stage .am-tablebox > table.data.am-atoms { min-width: 0; width: 100%; }
 .am-ok { color: var(--ok); font-weight: 700; }
 .am-bad { color: var(--bad); font-weight: 700; }
 
@@ -148,7 +149,7 @@
           <div class="worked__answer"><p><span class="chem">2C4H10(g) + 13O2(g) -> 8CO2(g) + 10H2O(l)</span></p></div>
         </div>
 
-        <div data-s1-numeric data-answer="8" data-tolerance="0" data-label="Coefficient of O2">
+        <div data-s1-numeric data-answer="8" data-tolerance="0.1" data-label="Coefficient of O2">
           <div class="tryit__q"><p>Balance the equation for the complete combustion of pentane, <span class="chem">C5H12</span>, using the lowest whole numbers. What is the coefficient of oxygen?</p></div>
           <ol class="tryit__hints">
             <li>Balance C first (5 CO<sub>2</sub>), then H (12 H atoms make 6 H<sub>2</sub>O).</li>

@@ -328,7 +328,7 @@
     N2: [['N', -7, 0], ['N', 7, 0]],
     O2: [['O', -7, 0], ['O', 7, 0]],
     Cl2: [['Cl', -8, 0], ['Cl', 8, 0]],
-    NH3: [['H', -11, 6], ['H', 11, 6], ['H', 0, -11], ['N', 0, 1]],
+    NH3: [['H', -10, 6], ['H', 10, 6], ['H', 0, -10], ['N', 0, 1]],
     H2O: [['H', -11, 6], ['H', 11, 6], ['O', 0, 0]],
     HCl: [['H', -9, 0], ['Cl', 4, 0]],
     CH4: [['H', -10, -8], ['H', 10, -8], ['H', -10, 8], ['H', 10, 8], ['C', 0, 0]],
@@ -351,7 +351,7 @@
     var sB = w.slider({ label: t('Molecules of reactant B'), min: 3, max: 18, step: 3, value: 9, onInput: update });
     var labA = sA.el.querySelector('label'), labB = sB.el.querySelector('label');
 
-    var cv = w.canvas({ height: function (wd) { return wd < 560 ? 540 : 300; }, label: t('Particle picture of the reaction mixture before and after the reaction, with the limiting reactant used up and the excess reactant left over') });
+    var cv = w.canvas({ height: function (wd) { return wd < 560 ? 600 : 300; }, label: t('Particle picture of the reaction mixture before and after the reaction, with the limiting reactant used up and the excess reactant left over') });
     var work = el('div', { class: 'am-work' }); w.stage.appendChild(work);
     var setLim = w.readoutItem(t('Limiting reactant'));
     var setProd = w.readoutItem(t('Product formed'));
@@ -377,7 +377,7 @@
       state = { r: r, a: a, b: b, prods: prods, leftA: leftA, leftB: leftB, lim: lim };
       var out = [];
       out.push(t('Divide each amount by its coefficient in the equation:'));
-      out.push(fm(A.f) + ': ' + a + ' ÷ ' + A.c + ' = ' + F(xa, 3) + ' &nbsp; ' + fm(B.f) + ': ' + b + ' ÷ ' + B.c + ' = ' + F(xb, 3));
+      out.push(fm(A.f) + ': ' + a + ' ÷ ' + A.c + ' = ' + xa + ' &nbsp; ' + fm(B.f) + ': ' + b + ' ÷ ' + B.c + ' = ' + xb);
       if (lim === 'both') out.push({ note: t('The two numbers are equal, so the reactants are in the exact mole ratio of the equation. Both are used up and nothing is left over.') });
       else out.push({ note: t('The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.', { f: fm(lim === 'A' ? A.f : B.f), g: fm(lim === 'A' ? B.f : A.f) }) });
       out.push(t('{f} that reacts = {n}; left over = {l}', { f: fm(lim === 'A' ? B.f : A.f), n: lim === 'A' ? B.c * x : A.c * x, l: lim === 'A' ? leftB : leftA }));
@@ -415,7 +415,7 @@
       ctx.strokeStyle = w.color('--line-strong'); ctx.lineWidth = 1.2; ctx.strokeRect(x0 + 0.5, y0 + 0.5, pw - 1, ph - 1);
       ctx.fillStyle = w.color('--ink'); ctx.font = '700 13px ' + w.color('--font-body'); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
       ctx.fillText(title, x0 + 10, y0 + 19);
-      var cellW = 40, cellH = 34, labW = 74, perRow = Math.max(1, Math.floor((pw - labW - 14) / cellW)), y = y0 + 34;
+      var cellW = 44, cellH = 34, labW = 74, perRow = Math.max(1, Math.floor((pw - labW - 14) / cellW)), y = y0 + 34;
       rows.forEach(function (rw) {
         if (!rw.n) return;
         ctx.fillStyle = w.color('--ink'); ctx.font = '600 12px ' + w.color('--font-mono'); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';

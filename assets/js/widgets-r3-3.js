@@ -132,7 +132,7 @@
     var fwd = w.button(t('Next step'), function () { if (step < LAST) { step++; render(); } }, { primary: true });
     w.button(t('Start again'), function () { step = 0; render(); });
 
-    var svg = w.svg('0 0 600 230', { label: t('Two atoms joined by a shared pair of electrons, and the arrows that show how the bond breaks') });
+    var svg = w.svg('60 0 480 230', { label: t('Two atoms joined by a shared pair of electrons, and the arrows that show how the bond breaks') });
     var say1 = el('p', { class: 'r33-say' }), eqn = el('p', { class: 'r33-eq' });
     w.stage.appendChild(say1); w.stage.appendChild(eqn);
     var setStep = w.readoutItem(t('Step'));
@@ -143,36 +143,36 @@
     function taker(m) { return m.enb >= m.ena ? 'b' : 'a'; }   // the more electronegative atom (B for equal values)
     function render() {
       var m = MOLS[key], homo = mode === 'homo', tk = taker(m), s = svgMarkers(uid);
-      var y = 140, ax = 210, bx = 390;
-      if (step >= 2) { ax = 150; bx = 450; }
+      var y = 140, ax = 236, bx = 364;
+      if (step >= 2) { ax = 170; bx = 430; }
       // atoms
       s += txt(ax, y + 12, m.a, { off: true }) + txt(bx, y + 12, m.b, { off: true });
       if (step < 2) {
         // the shared pair between the atoms
         s += dot(292, y) + dot(308, y);
-        if (step === 0) s += txt(300, 205, t('shared pair'), { size: 17, weight: 400, fill: 'var(--ink-2)' }) +
+        if (step === 0) s += txt(300, 205, t('shared pair'), { size: 20, weight: 400, fill: 'var(--ink-2)' }) +
           '<path d="M300 186 L300 154" style="stroke:var(--ink-2);stroke-width:1.5;fill:none" marker-end="url(#' + uid + '-plain)"/>';
         if (step === 1) {
           if (homo) {
-            s += '<path d="M296 128 C 290 70, 238 64, 226 108" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-fh)"/>';
-            s += '<path d="M304 128 C 310 70, 362 64, 374 108" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-fh)"/>';
-            s += txt(300, 34, t('two fishhook arrows: one electron each'), { size: 17, weight: 400, fill: 'var(--ink-2)' });
+            s += '<path d="M296 128 C 290 74, 254 70, 244 104" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-fh)"/>';
+            s += '<path d="M304 128 C 310 74, 346 70, 356 104" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-fh)"/>';
+            s += txt(300, 34, t('two fishhook arrows: one electron each'), { size: 20, weight: 400, fill: 'var(--ink-2)' });
           } else {
-            s += tk === 'b' ? '<path d="M300 128 C 306 62, 368 58, 384 108" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-full)"/>'
-              : '<path d="M300 128 C 294 62, 232 58, 216 108" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-full)"/>';
-            s += txt(300, 34, t('one full curly arrow: the whole pair'), { size: 17, weight: 400, fill: 'var(--ink-2)' });
+            s += tk === 'b' ? '<path d="M300 128 C 306 66, 346 62, 360 104" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-full)"/>'
+              : '<path d="M300 128 C 294 66, 254 62, 240 104" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + uid + '-full)"/>';
+            s += txt(300, 34, t('one full curly arrow: the whole pair'), { size: 20, weight: 400, fill: 'var(--ink-2)' });
           }
         }
       } else {
-        var wa = m.a.length * 11 + 14, wb = m.b.length * 11 + 14;
+        var wa = m.a.length * 10 + 12, wb = m.b.length * 10 + 12;
         if (homo) {
           s += dot(ax + wa + 4, y) + dot(bx - wb - 4, y);
-          s += txt(ax, 205, t('radical'), { size: 17, weight: 400, fill: 'var(--ink-2)' }) + txt(bx, 205, t('radical'), { size: 17, weight: 400, fill: 'var(--ink-2)' });
+          s += txt(ax, 205, t('radical'), { size: 20, weight: 400, fill: 'var(--ink-2)' }) + txt(bx, 205, t('radical'), { size: 20, weight: 400, fill: 'var(--ink-2)' });
         } else {
           var gx = tk === 'b' ? bx : ax, lx = tk === 'b' ? ax : bx, gw = tk === 'b' ? wb : wa, lw = tk === 'b' ? wa : wb;
           s += tk === 'b' ? dot(gx - gw - 4, y - 8) + dot(gx - gw - 4, y + 8) : dot(gx + gw + 4, y - 8) + dot(gx + gw + 4, y + 8);
           s += txt(gx + gw + (tk === 'b' ? 8 : 22), y - 18, '−', { size: 28, off: true }) + txt(lx + lw + 8, y - 18, '+', { size: 28, off: true });
-          s += txt(gx, 205, t('negative ion'), { size: 17, weight: 400, fill: 'var(--ink-2)' }) + txt(lx, 205, t('positive ion'), { size: 17, weight: 400, fill: 'var(--ink-2)' });
+          s += txt(gx, 205, t('negative ion'), { size: 20, weight: 400, fill: 'var(--ink-2)' }) + txt(lx, 205, t('positive ion'), { size: 20, weight: 400, fill: 'var(--ink-2)' });
         }
         s += txt(300, y + 10, '+', { size: 30, off: true });
       }
