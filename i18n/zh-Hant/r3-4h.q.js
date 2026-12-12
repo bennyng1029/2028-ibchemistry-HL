@@ -96,7 +96,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN (option B): <span class="chem">F<sup>−</sup><span></span></span> has four lone pairs and donates one of them. It is the Lewis base.
         "1": "<span class=\"chem\">F<sup>−</sup><span></span></span> 有四個孤電子對，並給出其中一個。它是路易斯鹼。",
         // EN (option C): <span class="chem">BF<sub>4</sub><sup>−</sup><span></span></span> is the product. Acid and base are the reactants that accept and donate the pair.
-        "2": "<span class=\"chem\">BF<sub>4</sub><sup>−</sup><span></span></span> 是產物。酸和鹼是接受和給出電子對的反應物。",
+        "2": "<span class=\"chem\">BF<sub>4</sub><sup>−</sup><span></span></span> 是生成物。酸和鹼是接受和給出電子對的反應物。",
         // EN (option D): The Lewis theory does not need a proton. Any electron-pair acceptor is a Lewis acid.
         "3": "路易斯理論不需要質子。任何電子對接受體都是路易斯酸。",
       },
@@ -258,7 +258,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: Count the outer electrons on Al in <span class="chem">AlCl<sub>3</sub><span></span></span>.
         "數一數 <span class=\"chem\">AlCl<sub>3</sub><span></span></span> 中 Al 的外層電子。",
         // EN: For the shape, count the electron domains around Al in the product (Structure 2.2).
-        "至於形狀，數一數產物中 Al 周圍的電子域（Structure 2.2）。",
+        "至於形狀，數一數生成物中 Al 周圍的電子域（Structure 2.2）。",
       ],
       // EN: <p>The same pattern as <span class="chem">BF<sub>3</sub><span></span></span> + <span class="chem">NH<sub>3</sub><span></span></span>: an atom with an incomplete octet accepts a donated pair. After the reaction all four Al–Cl bonds are identical.</p>
       solution: "<p>模式與 <span class=\"chem\">BF<sub>3</sub><span></span></span> + <span class=\"chem\">NH<sub>3</sub><span></span></span> 相同：八隅體不完整的原子接受被給出的電子對。反應後，四個 Al–Cl 鍵完全相同。</p>",
@@ -617,7 +617,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q024 · short · exam · AHL · Reactivity 3.4.9 · 4 marks
     "r3-4h-q024": {
       // EN: <p>1-bromopropane, <span class="chem">CH3CH2CH2Br</span>, reacts with aqueous sodium hydroxide.</p><p>Describe the mechanism of this reaction. State what your curly arrows, any transition state and the products would show.</p>
-      stem: "<p>1-溴丙烷 <span class=\"chem\">CH3CH2CH2Br</span> 與氫氧化鈉水溶液反應。</p><p>描述這個反應的機理。說明你的彎箭嘴、任何過渡態和產物會顯示甚麼。</p>",
+      stem: "<p>1-溴丙烷 <span class=\"chem\">CH3CH2CH2Br</span> 與氫氧化鈉水溶液反應。</p><p>描述這個反應的機理。說明你的彎箭嘴、任何過渡態和生成物會顯示甚麼。</p>",
       hints: [
         // EN: Is 1-bromopropane primary or tertiary? So how many steps?
         "1-溴丙烷是一級還是三級？那麼有多少個步驟？",
@@ -627,7 +627,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       // EN: <p>1-bromopropane is primary, so the mechanism is SN2. Both arrows belong to the same single step. A drawing with the arrow pointing from carbon to the oxygen would reverse the electron flow and lose the mark.</p>
       solution: "<p>1-溴丙烷是一級，所以機理是 SN2。兩個箭嘴屬於同一個步驟。如果把箭嘴畫成由碳指向氧，電子的流向就相反，會失去分數。</p>",
       // EN: <p>SN2 (one step). A curly arrow goes from a lone pair on the O of OH<sup>−</sup> to the δ+ carbon bonded to Br, attacking from the side opposite Br. A second curly arrow goes from the C–Br bond to the Br atom. The transition state is drawn in square brackets: HO····C····Br with dashed partial bonds, the other three groups (CH<sub>2</sub>CH<sub>3</sub>, H, H) in one plane, and an overall charge of −1. The products are propan-1-ol, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH, and Br<sup>−</sup>.</p>
-      answer: "<p>SN2（一個步驟）。一個彎箭嘴由 OH<sup>−</sup> 的 O 上的孤電子對指向與 Br 相連的 δ+ 碳，從與 Br 相反的一邊進攻。第二個彎箭嘴由 C–Br 鍵指向 Br 原子。過渡態畫在方括號內：HO····C····Br，部分鍵用虛線表示，其餘三個基團（CH<sub>2</sub>CH<sub>3</sub>、H、H）在同一平面上，整體電荷是 −1。產物是丙-1-醇 CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH 和 Br<sup>−</sup>。</p>",
+      answer: "<p>SN2（一個步驟）。一個彎箭嘴由 OH<sup>−</sup> 的 O 上的孤電子對指向與 Br 相連的 δ+ 碳，從與 Br 相反的一邊進攻。第二個彎箭嘴由 C–Br 鍵指向 Br 原子。過渡態畫在方括號內：HO····C····Br，部分鍵用虛線表示，其餘三個基團（CH<sub>2</sub>CH<sub>3</sub>、H、H）在同一平面上，整體電荷是 −1。生成物是丙-1-醇 CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH 和 Br<sup>−</sup>。</p>",
       markscheme: [
         // EN: Curly arrow from a lone pair (or the negative charge) on the O of OH⁻ to the C bonded to Br.
         "彎箭嘴由 OH⁻ 的 O 上的孤電子對（或負電荷）指向與 Br 相連的 C。",
@@ -636,7 +636,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: Transition state in square brackets with partial bonds to both O and Br, and a negative charge.
         "過渡態放在方括號內，與 O 和 Br 都有部分鍵，並有負電荷。",
         // EN: Products: CH₃CH₂CH₂OH and Br⁻.
-        "產物：CH₃CH₂CH₂OH 和 Br⁻。",
+        "生成物：CH₃CH₂CH₂OH 和 Br⁻。",
       ],
     },
 
@@ -695,7 +695,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q028 · mcq · challenge · AHL · Reactivity 3.4.9 · 1 mark
     "r3-4h-q028": {
       // EN: <p>In an SN2 reaction, the nucleophile approaches the carbon atom from the side opposite the leaving group. Which statement describes the product?</p>
-      stem: "<p>在 SN2 反應中，親核試劑從與離去基團相反的一邊接近碳原子。以下哪項陳述描述產物？</p>",
+      stem: "<p>在 SN2 反應中，親核試劑從與離去基團相反的一邊接近碳原子。以下哪項陳述描述生成物？</p>",
       options: [
         // EN: The nucleophile takes the exact place of the leaving group, so the configuration is unchanged.
         "親核試劑取代離去基團原來的位置，所以構型不變。",
@@ -718,14 +718,14 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN (option B): Attack from either side happens when there is a planar carbocation, in SN1. SN2 has no carbocation.
         "1": "從兩邊進攻發生在有平面碳正離子的時候，即 SN1。SN2 沒有碳正離子。",
         // EN (option D): The three groups are planar only in the transition state. In the product they point the other way, like an umbrella turned inside out.
-        "3": "三個基團只在過渡態中是平面的。在產物中，它們指向另一個方向，就像被吹翻的雨傘。",
+        "3": "三個基團只在過渡態中是平面的。在生成物中，它們指向另一個方向，就像被吹翻的雨傘。",
       },
     },
 
     // ── r3-4h-q029 · short · challenge · AHL · Reactivity 3.4.9 · 3 marks
     "r3-4h-q029": {
       // EN: <p>3-bromo-3-methylhexane, <span class="chem">CH3CH2C(CH3)(Br)CH2CH2CH3</span>, has a chiral carbon atom. A sample containing only one enantiomer reacts with <span class="chem">OH-</span>(aq) by an SN1 mechanism.</p><p>Predict whether the alcohol product rotates plane-polarized light. Explain your answer.</p>
-      stem: "<p>3-溴-3-甲基己烷 <span class=\"chem\">CH3CH2C(CH3)(Br)CH2CH2CH3</span> 有一個手性碳原子。只含一種對映異構體的樣本以 SN1 機理與 <span class=\"chem\">OH-</span>(aq) 反應。</p><p>預測醇產物是否會旋轉平面偏振光，並解釋你的答案。</p>",
+      stem: "<p>3-溴-3-甲基己烷 <span class=\"chem\">CH3CH2C(CH3)(Br)CH2CH2CH3</span> 有一個手性碳原子。只含一種對映異構體的樣本以 SN1 機理與 <span class=\"chem\">OH-</span>(aq) 反應。</p><p>預測醇生成物是否會旋轉平面偏振光，並解釋你的答案。</p>",
       hints: [
         // EN: What is the shape of the carbocation?
         "碳正離子的形狀是怎樣的？",
@@ -735,7 +735,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       // EN: <p>Compare SN2: back-side attack in one step gives only one, inverted, enantiomer. In SN1 the planar intermediate loses the memory of the original arrangement.</p>
       solution: "<p>與 SN2 比較：在一個步驟內從背面進攻，只得到一種構型翻轉了的對映異構體。在 SN1 中，平面的中間體不再保留原來的排列。</p>",
       // EN: <p>The product does not rotate plane-polarized light. In SN1 the C–Br bond breaks first, giving a carbocation that is trigonal planar. OH<sup>−</sup> can attack either face of the planar carbocation with equal probability, so the two enantiomers of the alcohol form in equal amounts: a racemic mixture, which is optically inactive.</p>
-      answer: "<p>產物不會旋轉平面偏振光。在 SN1 中，C–Br 鍵先斷開，形成平面三角形的碳正離子。OH<sup>−</sup> 可以以相等的機會攻擊平面碳正離子的任何一面，所以醇的兩種對映異構體以相等的量形成：即外消旋混合物，它沒有旋光性。</p>",
+      answer: "<p>生成物不會旋轉平面偏振光。在 SN1 中，C–Br 鍵先斷開，形成平面三角形的碳正離子。OH<sup>−</sup> 可以以相等的機會攻擊平面碳正離子的任何一面，所以醇的兩種對映異構體以相等的量形成：即外消旋混合物，它沒有旋光性。</p>",
       markscheme: [
         // EN: Carbocation intermediate is (trigonal) planar.
         "碳正離子中間體是（平面三角形的）平面。",
@@ -749,7 +749,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q030 · mcq · challenge · AHL · Reactivity 3.4.9 · 1 mark
     "r3-4h-q030": {
       // EN: <p>Two energy profiles are sketched for substitution reactions. Profile P has one maximum. Profile Q has two maxima with a dip between them, and the first maximum is higher. Which row is correct?</p>
-      stem: "<p>畫出兩個取代反應的能量曲線。曲線 P 有一個極大值。曲線 Q 有兩個極大值，中間有一個低谷，而且第一個極大值較高。哪一行是正確的？</p>",
+      stem: "<p>繪畫兩個取代反應的能量曲線。曲線 P 有一個極大值。曲線 Q 有兩個極大值，中間有一個低谷，而且第一個極大值較高。哪一行是正確的？</p>",
       options: [
         // EN: P: SN1, tertiary; Q: SN2, primary, with the transition state in the dip
         "P：SN1，三級；Q：SN2，一級，過渡態在低谷中",
@@ -828,7 +828,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: The rate depends on how easily the C–X bond breaks.
         "速率取決於 C–X 鍵有多容易斷開。",
         // EN: Bond strength increases up group 17.
-        "在第 17 族中向上，鍵的強度增加。",
+        "在第 17 族中向上，鍵強度增加。",
       ],
       // EN: <p>C–I &lt; C–Br &lt; C–Cl &lt; C–F in bond enthalpy, so the rate order is the reverse: iodo &gt; bromo &gt; chloro &gt; fluoro.</p>
       solution: "<p>鍵焓的次序是 C–I &lt; C–Br &lt; C–Cl &lt; C–F，所以速率次序剛好相反：碘烷 &gt; 溴烷 &gt; 氯烷 &gt; 氟烷。</p>",
@@ -842,7 +842,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: Compare the two bond enthalpies.
         "比較兩個鍵焓。",
         // EN: Link bond strength to activation energy.
-        "把鍵的強度與活化能連繫起來。",
+        "把鍵強度與活化能連繫起來。",
       ],
       // EN: <p>Quote the data and finish the chain: weaker bond → lower activation energy → faster reaction.</p>
       solution: "<p>引用數據，並完成整條推理鏈：鍵較弱 → 活化能較低 → 反應較快。</p>",
@@ -866,7 +866,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: The claim is wrong because C–F is the least polar C–X bond.
         "這個說法錯誤，因為 C–F 是極性最小的 C–X 鍵。",
         // EN: The polarity argument is reasonable, but bond strength matters more: C–F is much the strongest bond, so fluoroalkanes react slowest.
-        "極性的論點合理，但鍵的強度更重要：C–F 是迄今最強的鍵，所以氟烷反應最慢。",
+        "極性的論點合理，但鍵強度更重要：C–F 是迄今最強的鍵，所以氟烷反應最慢。",
         // EN: The claim is wrong because fluoride ions cannot exist in water.
         "這個說法錯誤，因為氟離子不能存在於水中。",
       ],
@@ -877,7 +877,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         "哪一個因素與鍵焓數據相符？",
       ],
       // EN: <p>Polarity favours fluoroalkanes, but the C–X bond must break in the mechanism. The C–F bond (492 kJ mol<sup>−1</sup>) is far stronger than C–I (228 kJ mol<sup>−1</sup>). Bond strength wins, so the rate order is R–I &gt; R–Br &gt; R–Cl &gt; R–F.</p>
-      solution: "<p>極性有利於氟烷，但機理中 C–X 鍵必須斷開。C–F 鍵 (492 kJ mol<sup>−1</sup>) 遠比 C–I (228 kJ mol<sup>−1</sup>) 強。鍵的強度佔上風，所以速率次序是 R–I &gt; R–Br &gt; R–Cl &gt; R–F。</p>",
+      solution: "<p>極性有利於氟烷，但機理中 C–X 鍵必須斷開。C–F 鍵 (492 kJ mol<sup>−1</sup>) 遠比 C–I (228 kJ mol<sup>−1</sup>) 強。鍵強度佔上風，所以速率次序是 R–I &gt; R–Br &gt; R–Cl &gt; R–F。</p>",
       misconception: {
         // EN (option A): Experiments show the opposite order (iodo fastest). Polarity alone does not explain the data.
         "0": "實驗顯示相反的次序（碘烷最快）。單憑極性不能解釋這些數據。",
@@ -914,7 +914,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN (option B): AgCl is white, but 1-chlorobutane has the strongest C–X bond of the three, so it releases its halide ion last.
         "1": "AgCl 是白色，但 1-氯丁烷在三者中 C–X 鍵最強，所以最遲釋出鹵離子。",
         // EN (option C): The mechanism is the same, but the leaving group is different. The C–X bond strength changes the rate.
-        "2": "機理相同，但離去基團不同。C–X 鍵的強度改變了速率。",
+        "2": "機理相同，但離去基團不同。C–X 鍵強度改變了速率。",
         // EN (option D): C–Br is weaker than C–Cl but stronger than C–I, so the bromo compound is in the middle.
         "3": "C–Br 比 C–Cl 弱，但比 C–I 強，所以溴化合物在中間。",
       },
@@ -960,7 +960,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: Bromine molecules are permanently polar.
         "溴分子有永久極性。",
         // EN: The π electrons of the C=C bond repel the electrons in Br–Br, inducing a dipole; the nearer Br becomes δ+.
-        "C=C 鍵的 π 電子排斥 Br–Br 中的電子，誘導出偶極；較近的 Br 變成 δ+。",
+        "C=C 鍵的 π 電子排斥 Br–Br 中的電子，誘發偶極；較近的 Br 變成 δ+。",
         // EN: Bromine molecules split into Br<sup>+</sup> and Br<sup>−</sup> ions in the bottle before they reach the alkene.
         "溴分子在瓶中、未接觸烯烴之前，就已分裂成 Br<sup>+</sup> 和 Br<sup>−</sup> 離子。",
         // EN: Ethene is electron-poor, so it attracts the electrons of bromine.
@@ -1041,7 +1041,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q040 · short · exam · AHL · Reactivity 3.4.11 · 4 marks
     "r3-4h-q040": {
       // EN: <p>Describe the mechanism of the reaction between ethene and bromine. Include what the curly arrows, the intermediate and the product would show.</p>
-      stem: "<p>描述乙烯與溴反應的機理。包括彎箭嘴、中間體和產物所顯示的內容。</p>",
+      stem: "<p>描述乙烯與溴反應的機理。包括彎箭嘴、中間體和生成物所顯示的內容。</p>",
       hints: [
         // EN: Bromine has no permanent dipole. What does the alkene do to it?
         "溴沒有永久偶極。烯烴對它有甚麼作用？",
@@ -1051,10 +1051,10 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       // EN: <p>The carbocation intermediate is the expected mechanism at this level. A cyclic bromonium ion is not required.</p>
       solution: "<p>在這個程度，預期的機理是碳正離子中間體。環狀的溴鎓離子不需要掌握。</p>",
       // EN: <p>As Br<sub>2</sub> approaches the C=C bond, a dipole is induced (Br<sup>δ+</sup>–Br<sup>δ−</sup>). A curly arrow goes from the C=C bond to the δ+ Br, and a second arrow goes from the Br–Br bond to the δ− Br. This gives a carbocation, CH<sub>2</sub>BrCH<sub>2</sub><sup>+</sup>, and a bromide ion. A curly arrow from a lone pair on Br<sup>−</sup> to C<sup>+</sup> forms the product, 1,2-dibromoethane, CH<sub>2</sub>BrCH<sub>2</sub>Br.</p>
-      answer: "<p>Br<sub>2</sub> 接近 C=C 鍵時，誘導出偶極 (Br<sup>δ+</sup>–Br<sup>δ−</sup>)。一個彎箭嘴由 C=C 鍵指向 δ+ Br，第二個箭嘴由 Br–Br 鍵指向 δ− Br。這形成碳正離子 CH<sub>2</sub>BrCH<sub>2</sub><sup>+</sup> 和溴離子。一個由 Br<sup>−</sup> 上的孤電子對指向 C<sup>+</sup> 的彎箭嘴，形成產物 1,2-二溴乙烷 CH<sub>2</sub>BrCH<sub>2</sub>Br。</p>",
+      answer: "<p>Br<sub>2</sub> 接近 C=C 鍵時，誘發偶極 (Br<sup>δ+</sup>–Br<sup>δ−</sup>)。一個彎箭嘴由 C=C 鍵指向 δ+ Br，第二個箭嘴由 Br–Br 鍵指向 δ− Br。這形成碳正離子 CH<sub>2</sub>BrCH<sub>2</sub><sup>+</sup> 和溴離子。一個由 Br<sup>−</sup> 上的孤電子對指向 C<sup>+</sup> 的彎箭嘴，形成生成物 1,2-二溴乙烷 CH<sub>2</sub>BrCH<sub>2</sub>Br。</p>",
       markscheme: [
         // EN: Induced dipole in Br₂ / δ+ and δ− shown; curly arrow from C=C bond to the δ+ Br.
-        "Br₂ 中的誘導偶極／標出 δ+ 和 δ−；彎箭嘴由 C=C 鍵指向 δ+ Br。",
+        "Br₂ 中的誘發偶極／標出 δ+ 和 δ−；彎箭嘴由 C=C 鍵指向 δ+ Br。",
         // EN: Curly arrow from the Br–Br bond to the other Br.
         "彎箭嘴由 Br–Br 鍵指向另一個 Br。",
         // EN: Carbocation intermediate CH₂BrCH₂⁺ (+ on the correct carbon) and Br⁻.
@@ -1135,7 +1135,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q044 · mcq · foundation · AHL · Reactivity 3.4.12 · 1 mark
     "r3-4h-q044": {
       // EN: <p>What is the major product when propene reacts with hydrogen bromide?</p>
-      stem: "<p>丙烯與溴化氫反應時，主要產物是甚麼？</p>",
+      stem: "<p>丙烯與溴化氫反應時，主要生成物是甚麼？</p>",
       options: [
         // EN: 1-bromopropane
         "1-溴丙烷",
@@ -1154,7 +1154,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       solution: "<p>H 加到 CH<sub>2</sub> 碳上，形成二級碳正離子 CH<sub>3</sub>C<sup>+</sup>HCH<sub>3</sub>。Br<sup>−</sup> 與它成鍵，得到 2-溴丙烷 CH<sub>3</sub>CHBrCH<sub>3</sub>。</p>",
       misconception: {
         // EN (option A): 1-bromopropane forms through the primary carbocation, which is less stable. It is only the minor product.
-        "0": "1-溴丙烷經由一級碳正離子形成，它較不穩定。它只是次要產物。",
+        "0": "1-溴丙烷經由一級碳正離子形成，它較不穩定。它只是次要生成物。",
         // EN (option C): Two Br atoms add when the reagent is Br<sub>2</sub>. HBr adds one H and one Br.
         "2": "試劑是 Br<sub>2</sub> 時才會加上兩個 Br 原子。HBr 加上一個 H 和一個 Br。",
         // EN (option D): An alcohol forms with water and an acid catalyst, not with HBr.
@@ -1195,17 +1195,17 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q046 · short · exam · AHL · Reactivity 3.4.12 · 3 marks
     "r3-4h-q046": {
       // EN: <p>2-methylpropene, <span class="chem">CH2=C(CH3)2</span>, reacts with hydrogen chloride. Predict the major product and explain why it is formed.</p>
-      stem: "<p>2-甲基丙烯 <span class=\"chem\">CH2=C(CH3)2</span> 與氯化氫反應。預測主要產物，並解釋它為何形成。</p>",
+      stem: "<p>2-甲基丙烯 <span class=\"chem\">CH2=C(CH3)2</span> 與氯化氫反應。預測主要生成物，並解釋它為何形成。</p>",
       hints: [
         // EN: Draw both carbocations.
-        "畫出兩個碳正離子。",
+        "繪畫兩個碳正離子。",
         // EN: Which one has more alkyl groups on C<sup>+</sup>?
         "哪一個的 C<sup>+</sup> 上有較多烷基？",
       ],
       // EN: <p>Naming a rule earns nothing here; the marks are for the carbocation reasoning.</p>
       solution: "<p>在這裏只寫出規則的名稱得不到分；分數是給予碳正離子的推理。</p>",
       // EN: <p>Major product: 2-chloro-2-methylpropane, (CH<sub>3</sub>)<sub>3</sub>CCl. When H adds to the CH<sub>2</sub> carbon, the tertiary carbocation (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup> forms. The other carbocation would be primary, <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>. The tertiary carbocation is more stable because its three alkyl groups push electron density towards C<sup>+</sup> (positive inductive effect), so it forms preferentially and Cl<sup>−</sup> bonds to it.</p>
-      answer: "<p>主要產物：2-氯-2-甲基丙烷 (CH<sub>3</sub>)<sub>3</sub>CCl。H 加到 CH<sub>2</sub> 碳上時，形成三級碳正離子 (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>。另一個碳正離子會是一級的 <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>。三級碳正離子較穩定，因為它的三個烷基把電子密度推向 C<sup>+</sup>（正誘導效應），所以優先形成，然後 Cl<sup>−</sup> 與它成鍵。</p>",
+      answer: "<p>主要生成物：2-氯-2-甲基丙烷 (CH<sub>3</sub>)<sub>3</sub>CCl。H 加到 CH<sub>2</sub> 碳上時，形成三級碳正離子 (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>。另一個碳正離子會是一級的 <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>。三級碳正離子較穩定，因為它的三個烷基把電子密度推向 C<sup>+</sup>（正誘導效應），所以優先形成，然後 Cl<sup>−</sup> 與它成鍵。</p>",
       markscheme: [
         // EN: 2-chloro-2-methylpropane / (CH₃)₃CCl.
         "2-氯-2-甲基丙烷／(CH₃)₃CCl。",
@@ -1219,7 +1219,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q047 · mcq · exam · AHL · Reactivity 3.4.12 · 1 mark
     "r3-4h-q047": {
       // EN: <p>2-methylbut-2-ene, <span class="chem">(CH3)2C=CHCH3</span>, reacts with steam in the presence of an acid catalyst. What is the major product?</p>
-      stem: "<p>2-甲基丁-2-烯 <span class=\"chem\">(CH3)2C=CHCH3</span> 在酸催化劑存在下與水蒸氣反應。主要產物是甚麼？</p>",
+      stem: "<p>2-甲基丁-2-烯 <span class=\"chem\">(CH3)2C=CHCH3</span> 在酸催化劑存在下與水蒸氣反應。主要生成物是甚麼？</p>",
       options: [
         // EN: 3-methylbutan-2-ol
         "3-甲基丁-2-醇",
@@ -1254,19 +1254,19 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       stem: "<p>丁-1-烯與溴化氫反應。以下哪些陳述正確？選出<strong>所有</strong>正確的選項。</p>",
       options: [
         // EN: The major product is 2-bromobutane.
-        "主要產物是 2-溴丁烷。",
+        "主要生成物是 2-溴丁烷。",
         // EN: The major product contains a chiral carbon atom.
-        "主要產物含有手性碳原子。",
+        "主要生成物含有手性碳原子。",
         // EN: The major product forms as a racemic mixture, because Br<sup>−</sup> can attack the planar carbocation from either face.
-        "主要產物以外消旋混合物形成，因為 Br<sup>−</sup> 可以從任何一面攻擊平面碳正離子。",
+        "主要生成物以外消旋混合物形成，因為 Br<sup>−</sup> 可以從任何一面攻擊平面碳正離子。",
         // EN: The major product forms through a primary carbocation.
-        "主要產物經由一級碳正離子形成。",
+        "主要生成物經由一級碳正離子形成。",
         // EN: The minor product, 1-bromobutane, is chiral.
-        "次要產物 1-溴丁烷是手性的。",
+        "次要生成物 1-溴丁烷是手性的。",
       ],
       hints: [
         // EN: Find the major product first.
-        "先找出主要產物。",
+        "先找出主要生成物。",
         // EN: Does C2 of 2-bromobutane have four different groups? What shape is the carbocation?
         "2-溴丁烷的 C2 有四個不同的基團嗎？碳正離子是甚麼形狀？",
       ],
@@ -1274,7 +1274,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       solution: "<p>H 加到 C1，形成二級碳正離子；Br<sup>−</sup> 得出 2-溴丁烷。C2 連着 H、Br、CH<sub>3</sub> 和 CH<sub>2</sub>CH<sub>3</sub>，所以是手性的。碳正離子是平面的，所以兩面受到相同機會的進攻：形成外消旋混合物。</p>",
       misconception: {
         // EN (option D): The major product comes from the secondary carbocation, CH<sub>3</sub>C<sup>+</sup>HCH<sub>2</sub>CH<sub>3</sub>.
-        "3": "主要產物來自二級碳正離子 CH<sub>3</sub>C<sup>+</sup>HCH<sub>2</sub>CH<sub>3</sub>。",
+        "3": "主要生成物來自二級碳正離子 CH<sub>3</sub>C<sup>+</sup>HCH<sub>2</sub>CH<sub>3</sub>。",
         // EN (option E): In 1-bromobutane every carbon has at least two identical groups (two H atoms), so it has no chiral carbon.
         "4": "在 1-溴丁烷中，每個碳至少有兩個相同的基團（兩個 H 原子），所以沒有手性碳。",
       },
@@ -1293,7 +1293,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       // EN: <p>Both steps go through the same tertiary carbocation, (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>. The direct route, steam with an acid catalyst, gives the same alcohol in one step.</p>
       solution: "<p>兩個步驟都經過同一個三級碳正離子 (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>。直接的途徑（水蒸氣加酸催化劑）一步就得到相同的醇。</p>",
       // EN: <p>(a) Step 1: HBr (or HCl) adds to 2-methylpropene, giving 2-bromo-2-methylpropane (major product, via the tertiary carbocation). Step 2: warm with aqueous NaOH (OH<sup>−</sup>), giving 2-methylpropan-2-ol. (b) SN1: the halogenoalkane is tertiary, so it forms a stable tertiary carbocation (inductive effect of three alkyl groups), and the crowded carbon blocks back-side attack.</p>
-      answer: "<p>(a) 第 1 步：HBr（或 HCl）加到 2-甲基丙烯上，得到 2-溴-2-甲基丙烷（主要產物，經由三級碳正離子）。第 2 步：與氫氧化鈉水溶液 (OH<sup>−</sup>) 一起加熱，得到 2-甲基丙-2-醇。(b) SN1：這個鹵烷是三級，所以它形成穩定的三級碳正離子（三個烷基的誘導效應），而且擁擠的碳阻擋背面進攻。</p>",
+      answer: "<p>(a) 第 1 步：HBr（或 HCl）加到 2-甲基丙烯上，得到 2-溴-2-甲基丙烷（主要生成物，經由三級碳正離子）。第 2 步：與氫氧化鈉水溶液 (OH<sup>−</sup>) 一起加熱，得到 2-甲基丙-2-醇。(b) SN1：這個鹵烷是三級，所以它形成穩定的三級碳正離子（三個烷基的誘導效應），而且擁擠的碳阻擋背面進攻。</p>",
       markscheme: [
         // EN: Step 1: HBr/HCl, giving 2-bromo- (or 2-chloro-) 2-methylpropane.
         "第 1 步：HBr/HCl，得到 2-溴-（或 2-氯-）2-甲基丙烷。",
@@ -1401,7 +1401,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     // ── r3-4h-q053 · short · exam · AHL · Reactivity 3.4.13 · 4 marks
     "r3-4h-q053": {
       // EN: <p>Describe the mechanism of the reaction between benzene and an electrophile E<sup>+</sup>. State what the curly arrows, the intermediate and the products would show.</p>
-      stem: "<p>描述苯與親電試劑 E<sup>+</sup> 反應的機理。說明彎箭嘴、中間體和產物所顯示的內容。</p>",
+      stem: "<p>描述苯與親電試劑 E<sup>+</sup> 反應的機理。說明彎箭嘴、中間體和生成物所顯示的內容。</p>",
       hints: [
         // EN: Three stages: attack, intermediate, restore the ring.
         "三個階段：進攻、中間體、環復原。",
@@ -1411,7 +1411,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
       // EN: <p>A common lost mark: drawing a full circle in the intermediate. The carbon bonded to H and E is no longer part of the delocalized system.</p>
       solution: "<p>常見的失分位：在中間體中畫完整的圓圈。與 H 和 E 相連的碳已不屬於離域系統。</p>",
       // EN: <p>A curly arrow goes from the delocalized π ring (inside the circle) to E<sup>+</sup>. The intermediate has E and H on the same carbon, with a horseshoe-shaped partial ring (open towards that carbon) and a + charge inside it. A curly arrow goes from the C–H bond back into the ring. The products are C<sub>6</sub>H<sub>5</sub>E and H<sup>+</sup>.</p>
-      answer: "<p>一個彎箭嘴由離域的 π 環（圓圈內）指向 E<sup>+</sup>。中間體的 E 和 H 在同一個碳上，帶有馬蹄形的部分環（開口朝向那個碳），環內有 + 電荷。一個彎箭嘴由 C–H 鍵指回環內。產物是 C<sub>6</sub>H<sub>5</sub>E 和 H<sup>+</sup>。</p>",
+      answer: "<p>一個彎箭嘴由離域的 π 環（圓圈內）指向 E<sup>+</sup>。中間體的 E 和 H 在同一個碳上，帶有馬蹄形的部分環（開口朝向那個碳），環內有 + 電荷。一個彎箭嘴由 C–H 鍵指回環內。生成物是 C<sub>6</sub>H<sub>5</sub>E 和 H<sup>+</sup>。</p>",
       markscheme: [
         // EN: Curly arrow from the delocalized ring / π electrons to E⁺.
         "彎箭嘴由離域的環／π 電子指向 E⁺。",
@@ -1420,7 +1420,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         // EN: Curly arrow from the C–H bond into the ring.
         "彎箭嘴由 C–H 鍵指向環內。",
         // EN: Products C₆H₅E and H⁺.
-        "產物 C₆H₅E 和 H⁺。",
+        "生成物 C₆H₅E 和 H⁺。",
       ],
     },
 
@@ -1443,7 +1443,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         "親電試劑受電子吸引。哪一個物種帶正電？",
       ],
       // EN: <p>The nitronium ion, NO<sub>2</sub><sup>+</sup>, forms in the acid mixture: <span class="chem">HNO3 + 2H2SO4 -> NO2+ + H3O+ + 2HSO4-</span>. It attacks the ring as E<sup>+</sup>. The product is nitrobenzene, C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub>.</p>
-      solution: "<p>硝鎓離子 NO<sub>2</sub><sup>+</sup> 在混合酸中形成：<span class=\"chem\">HNO3 + 2H2SO4 -> NO2+ + H3O+ + 2HSO4-</span>。它以 E<sup>+</sup> 的身分攻擊環。產物是硝基苯 C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub>。</p>",
+      solution: "<p>硝鎓離子 NO<sub>2</sub><sup>+</sup> 在混合酸中形成：<span class=\"chem\">HNO3 + 2H2SO4 -> NO2+ + H3O+ + 2HSO4-</span>。它以 E<sup>+</sup> 的身分攻擊環。生成物是硝基苯 C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub>。</p>",
       misconception: {
         // EN (option B): The nitrate ion is negative. It would be repelled by the electron-rich ring, not attracted to it.
         "1": "硝酸根離子帶負電。它會被富含電子的環排斥，而不是被吸引。",
@@ -1475,7 +1475,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
         "親電試劑必須先存在，才可以被進攻。",
       ],
       // EN: <p>Form the electrophile → attack by the ring → intermediate → loss of H<sup>+</sup> → product with the ring restored.</p>
-      solution: "<p>形成親電試劑 → 環進攻 → 中間體 → 失去 H<sup>+</sup> → 環復原的產物。</p>",
+      solution: "<p>形成親電試劑 → 環進攻 → 中間體 → 失去 H<sup>+</sup> → 環復原的生成物。</p>",
     },
 
     // ── r3-4h-q056 · multi · challenge · AHL · Reactivity 3.4.13 · 1 mark

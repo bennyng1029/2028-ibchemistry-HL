@@ -33,16 +33,16 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Identify the Lewis acid and the Lewis base in inorganic and organic reactions, including nucleophiles and electrophiles.": "指出無機反應和有機反應中的路易斯酸和路易斯鹼，包括親核試劑和親電試劑。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw Lewis formulas that show a coordination bond forming in a Lewis acid–base reaction.": "畫出路易斯結構式，表示路易斯酸鹼反應中形成的配位鍵。",
+    "Draw Lewis formulas that show a coordination bond forming in a Lewis acid–base reaction.": "繪畫路易斯結構式，表示路易斯酸鹼反應中形成的配位鍵。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Deduce the charge on a complex ion from the metal ion and the ligands, and work backwards to the oxidation state of the metal.": "由金屬離子和配位體推斷絡離子的電荷，並倒過來推斷金屬的氧化態。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw the SN2 mechanism for a primary halogenoalkane, with curly arrows, the transition state and inversion of configuration.": "畫出一級鹵烷的 SN2 機理，包括彎箭嘴、過渡態和構型翻轉。",
+    "Draw the SN2 mechanism for a primary halogenoalkane, with curly arrows, the transition state and inversion of configuration.": "繪畫一級鹵烷的 SN2 機理，包括彎箭嘴、過渡態和構型翻轉。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw the SN1 mechanism for a tertiary halogenoalkane, with heterolytic fission and the carbocation intermediate.": "畫出三級鹵烷的 SN1 機理，包括異裂和碳正離子中間體。",
+    "Draw the SN1 mechanism for a tertiary halogenoalkane, with heterolytic fission and the carbocation intermediate.": "繪畫三級鹵烷的 SN1 機理，包括異裂和碳正離子中間體。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Explain why primary halogenoalkanes react by SN2 and tertiary ones by SN1, and write the rate equation for each.": "解釋為何一級鹵烷以 SN2 反應、三級鹵烷以 SN1 反應，並寫出各自的速率方程式。",
@@ -51,16 +51,16 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Predict and explain the relative rates of substitution of chloro-, bromo- and iodoalkanes.": "預測並解釋氯烷、溴烷和碘烷取代反應的相對速率。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw the electrophilic addition mechanisms of a symmetric alkene with a hydrogen halide, a halogen and water.": "畫出對稱烯烴與鹵化氫、鹵素和水的親電加成機理。",
+    "Draw the electrophilic addition mechanisms of a symmetric alkene with a hydrogen halide, a halogen and water.": "繪畫對稱烯烴與鹵化氫、鹵素和水的親電加成機理。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Explain the order of stability of primary, secondary and tertiary carbocations.": "解釋一級、二級和三級碳正離子的穩定性次序。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Predict and explain the major product when a hydrogen halide or water adds to an unsymmetrical alkene.": "預測並解釋鹵化氫或水加到不對稱烯烴時的主要產物。",
+    "Predict and explain the major product when a hydrogen halide or water adds to an unsymmetrical alkene.": "預測並解釋鹵化氫或水加到不對稱烯烴時的主要生成物。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw the mechanism of electrophilic substitution of benzene with an electrophile E<sup>+</sup>.": "畫出苯與親電試劑 E<sup>+</sup> 的親電取代機理。",
+    "Draw the mechanism of electrophilic substitution of benzene with an electrophile E<sup>+</sup>.": "繪畫苯與親電試劑 E<sup>+</sup> 的親電取代機理。",
 
     // Before you start > data-toc attribute
     // Before you start > h2
@@ -116,7 +116,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "A Lewis base needs a lone pair (or, for an alkene or benzene, π electrons it can share). A Lewis acid needs room for a pair: an empty orbital, an incomplete octet, or a positive charge.": "路易斯鹼需要有孤電子對（烯烴或苯則是可供共用的 π 電子）。路易斯酸需要有空位容納一對電子：空軌態、不足八隅體，或帶正電荷。",
 
     // Lewis acids and bases > aria-label attribute
-    "A Lewis base donating an electron pair to a Lewis acid. Ammonia has a lone pair on nitrogen. Boron trifluoride has an empty orbital on boron. A curly arrow starts at the lone pair on nitrogen and ends at boron. The product, H3N–BF3, has a new N–B bond made from the lone pair, so both bonding electrons came from nitrogen.": "路易斯鹼把電子對給予路易斯酸。氨的氮原子上有一個孤電子對。三氟化硼的硼原子上有一個空軌態。彎箭嘴由氮上的孤電子對出發，終止於硼。產物 H3N–BF3 有一個由該孤電子對形成的新 N–B 鍵，所以兩個鍵合電子都來自氮。",
+    "A Lewis base donating an electron pair to a Lewis acid. Ammonia has a lone pair on nitrogen. Boron trifluoride has an empty orbital on boron. A curly arrow starts at the lone pair on nitrogen and ends at boron. The product, H3N–BF3, has a new N–B bond made from the lone pair, so both bonding electrons came from nitrogen.": "路易斯鹼把電子對給予路易斯酸。氨的氮原子上有一個孤電子對。三氟化硼的硼原子上有一個空軌態。彎箭嘴由氮上的孤電子對出發，終止於硼。生成物 H3N–BF3 有一個由該孤電子對形成的新 N–B 鍵，所以兩個鍵合電子都來自氮。",
 
     // Lewis acids and bases > figure label
     "Lewis base": "路易斯鹼",
@@ -143,7 +143,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "bond": "鍵",
 
     // Lewis acids and bases > figcaption
-    "A Lewis base donates a pair; a Lewis acid accepts it. The curly arrow starts at the lone pair on the base and ends at the acid. In the product the new bond is a coordination (dative covalent) bond.": "路易斯鹼給出一對電子，路易斯酸接受這對電子。彎箭嘴由鹼上的孤電子對出發，終止於酸。在產物中，新形成的鍵是配位（又稱配位共價）鍵。",
+    "A Lewis base donates a pair; a Lewis acid accepts it. The curly arrow starts at the lone pair on the base and ends at the acid. In the product the new bond is a coordination (dative covalent) bond.": "路易斯鹼給出一對電子，路易斯酸接受這對電子。彎箭嘴由鹼上的孤電子對出發，終止於酸。在生成物中，新形成的鍵是配位（又稱配位共價）鍵。",
 
     // Lewis acids and bases > h3
     "Some examples": "一些例子",
@@ -259,13 +259,13 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "In [Cu(H₂O)₆]²⁺ each of the six bonds is a coordination bond. The arrow points from the donor (the lone pair on oxygen) to the metal ion, the acceptor. The sketch is a perspective drawing: wedges come towards you and dashes go away.": "在 [Cu(H₂O)₆]²⁺ 中，六個鍵全是配位鍵。箭嘴由給予體（氧上的孤電子對）指向接受體（金屬離子）。這幅示意圖是透視圖：楔形線朝向你，虛線背向你。",
 
     // Coordination bonds in Lewis acid–base reactions > widget > data-title attribute
-    "Draw the arrow": "畫出箭嘴",
+    "Draw the arrow": "繪畫箭嘴",
 
     // Coordination bonds in Lewis acid–base reactions > widget > figcaption
     "Click where the arrow starts, then where it ends. Dashed rings mark the places you can choose. The first two reactions are Lewis acid–base reactions; the rest come from later sections.": "先點選箭嘴的起點，再點選終點。虛線圓圈標示可以選擇的位置。頭兩個反應是路易斯酸鹼反應，其餘的來自後面的小節。",
 
     // Coordination bonds in Lewis acid–base reactions > exam tip (shown in English + translation) > p
-    "When you draw a coordination bond, show the lone pair on the donor atom in the reactant. In the product, an arrow from donor to acceptor (or a line, with the formal charges) is accepted. Say “electron-pair donor” and “electron-pair acceptor”, not just “donor” and “acceptor”.": "畫配位鍵時，要在反應物中畫出給予體原子上的孤電子對。在產物中，可以畫一個由給予體指向接受體的箭嘴（或畫一條線並標明形式電荷）。要寫「electron-pair donor」和「electron-pair acceptor」，不要只寫「donor」和「acceptor」。",
+    "When you draw a coordination bond, show the lone pair on the donor atom in the reactant. In the product, an arrow from donor to acceptor (or a line, with the formal charges) is accepted. Say “electron-pair donor” and “electron-pair acceptor”, not just “donor” and “acceptor”.": "畫配位鍵時，要在反應物中畫出給予體原子上的孤電子對。在生成物中，可以畫一個由給予體指向接受體的箭嘴（或畫一條線並標明形式電荷）。要寫「electron-pair donor」和「electron-pair acceptor」，不要只寫「donor」和「acceptor」。",
 
     // Coordination bonds in Lewis acid–base reactions > data-title attribute
     "Coordination bonds: quick check": "配位鍵：快速小測",
@@ -275,7 +275,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Complex ions and their charge": "絡離子及其電荷",
 
     // Complex ions and their charge > p
-    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "過渡元素的離子是良好的路易斯酸。它們帶正電，並有可以接受電子對的空軌態。帶孤電子對的分子或離子會聚集在它們周圍，形成配位鍵。這些給予體稱為<dfn data-def=\"向過渡元素陽離子給出電子對、從而形成配位鍵的物種。\">配位體 <span class=\"en-term\">(ligands)</span></dfn>。產物是<dfn>絡離子 <span class=\"en-term\">(complex ion)</span></dfn>。",
+    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "過渡元素的離子是良好的路易斯酸。它們帶正電，並有可以接受電子對的空軌態。帶孤電子對的分子或離子會聚集在它們周圍，形成配位鍵。這些給予體稱為<dfn data-def=\"向過渡元素陽離子給出電子對、從而形成配位鍵的物種。\">配位體 <span class=\"en-term\">(ligands)</span></dfn>。生成物是<dfn>絡離子 <span class=\"en-term\">(complex ion)</span></dfn>。",
 
     // Complex ions and their charge > data-def attribute
     "A species that donates an electron pair to a transition element cation, forming a coordination bond.": "向過渡元素陽離子給出電子對、從而形成配位鍵的物種。",
@@ -392,7 +392,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Complex-ion charge builder": "絡離子電荷計算器",
 
     // Complex ions and their charge > widget > figcaption
-    "Build a complex and watch the working. Then use “Test yourself”: answer with a sign, for example +2 or −3.": "砌出一個絡離子，觀察計算過程。然後使用「自我測試」：以帶正負號的數作答，例如 +2 或 −3。",
+    "Build a complex and watch the working. Then use “Test yourself”: answer with a sign, for example +2 or −3.": "砌出一個絡離子，觀察計算步驟。然後使用「自我測試」：以帶正負號的數作答，例如 +2 或 −3。",
 
     // Complex ions and their charge > try it > data-label attribute
     // widget string (assets/js/widgets-r3-4h.js)
@@ -474,10 +474,10 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "The nucleophile comes in from the back, opposite the leaving group. So the three other groups are pushed through a flat arrangement to the other side, like an umbrella turned inside out in the wind. This is called <dfn>inversion of configuration</dfn>.": "親核試劑從背面進攻，方向與離去基團相反。所以其餘三個基團被推過一個平面排列，翻到另一邊，就像雨傘在風中被吹翻。這稱為<dfn>構型翻轉 <span class=\"en-term\">(inversion of configuration)</span></dfn>。",
 
     // SN1 and SN2 mechanisms > p
-    "Because the configuration of the product is fixed by the configuration of the reactant, SN2 is <dfn data-def=\"A reaction in which the stereochemistry of the reactant determines the stereochemistry of the product.\">stereospecific</dfn>. If the reactant were a single enantiomer, the product would be a single enantiomer with the inverted arrangement.": "由於產物的構型由反應物的構型決定，SN2 具有<dfn data-def=\"反應物的立體化學決定產物的立體化學的反應。\">立體專一性 <span class=\"en-term\">(stereospecific)</span></dfn>。如果反應物是單一的對映異構體，產物也會是構型相反的單一對映異構體。",
+    "Because the configuration of the product is fixed by the configuration of the reactant, SN2 is <dfn data-def=\"A reaction in which the stereochemistry of the reactant determines the stereochemistry of the product.\">stereospecific</dfn>. If the reactant were a single enantiomer, the product would be a single enantiomer with the inverted arrangement.": "由於生成物的構型由反應物的構型決定，SN2 具有<dfn data-def=\"反應物的立體化學決定生成物的立體化學的反應。\">立體專一性 <span class=\"en-term\">(stereospecific)</span></dfn>。如果反應物是單一的對映異構體，生成物也會是構型相反的單一對映異構體。",
 
     // SN1 and SN2 mechanisms > data-def attribute
-    "A reaction in which the stereochemistry of the reactant determines the stereochemistry of the product.": "反應物的立體化學決定產物的立體化學的反應。",
+    "A reaction in which the stereochemistry of the reactant determines the stereochemistry of the product.": "反應物的立體化學決定生成物的立體化學的反應。",
 
     // SN1 and SN2 mechanisms > h3
     "SN1: two steps, one species in the slow step": "SN1：兩個步驟，慢步驟只有一個物種",
@@ -564,7 +564,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "attack from either face": "可從任何一面進攻",
 
     // SN1 and SN2 mechanisms > aria-label attribute
-    "Two reaction profiles side by side. SN2, on the left: one smooth hump. The reactants, a halogenoalkane and hydroxide, rise to a single transition state with hydroxide and bromine both partly bonded to carbon, then fall to the products. SN1, on the right: two humps with a valley between them. The first, higher hump leads to a carbocation intermediate in the valley; this is the slow step. The second, lower hump is the fast attack of the nucleophile on the carbocation.": "並排的兩個反應歷程圖。左邊是 SN2：一個平滑的山峰。反應物（鹵烷和氫氧離子）上升到唯一的過渡態，氫氧離子和溴都與碳部分成鍵，然後下降至產物。右邊是 SN1：兩個山峰，中間有一個低谷。第一個較高的山峰通向低谷中的碳正離子中間體，這是慢步驟。第二個較低的山峰是親核試劑快速進攻碳正離子。",
+    "Two reaction profiles side by side. SN2, on the left: one smooth hump. The reactants, a halogenoalkane and hydroxide, rise to a single transition state with hydroxide and bromine both partly bonded to carbon, then fall to the products. SN1, on the right: two humps with a valley between them. The first, higher hump leads to a carbocation intermediate in the valley; this is the slow step. The second, lower hump is the fast attack of the nucleophile on the carbocation.": "並排的兩個反應歷程圖。左邊是 SN2：一個平滑的山峰。反應物（鹵烷和氫氧離子）上升到唯一的過渡態，氫氧離子和溴都與碳部分成鍵，然後下降至生成物。右邊是 SN1：兩個山峰，中間有一個低谷。第一個較高的山峰通向低谷中的碳正離子中間體，這是慢步驟。第二個較低的山峰是親核試劑快速進攻碳正離子。",
 
     // SN1 and SN2 mechanisms > figure label
     // Electrophilic addition mechanisms > figure label
@@ -690,7 +690,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Doubling [OH<sup>−</sup>] has no effect, because OH<sup>−</sup> is not in the slow step.": "把 [OH<sup>−</sup>] 加倍沒有影響，因為 OH<sup>−</sup> 不在慢步驟中。",
 
     // SN1 and SN2 mechanisms > exam tip (shown in English + translation) > p
-    "For an SN2 mechanism, examiners look for: an arrow from a lone pair (or the negative charge) on the O of <span class=\"chem\">OH-</span> to the C; an arrow from the C–Br bond to Br; a transition state in square brackets with dashed partial bonds and a negative charge; and the products. For SN1, the two steps must be separate, with the + charge on the correct carbon.": "對於 SN2 機理，考官會留意：由 <span class=\"chem\">OH-</span> 的 O 上的孤電子對（或負電荷）指向 C 的箭嘴；由 C–Br 鍵指向 Br 的箭嘴；放在方括號內、有虛線部分鍵和負電荷的過渡態；以及產物。對於 SN1，兩個步驟必須分開畫，並且 + 電荷要標在正確的碳上。",
+    "For an SN2 mechanism, examiners look for: an arrow from a lone pair (or the negative charge) on the O of <span class=\"chem\">OH-</span> to the C; an arrow from the C–Br bond to Br; a transition state in square brackets with dashed partial bonds and a negative charge; and the products. For SN1, the two steps must be separate, with the + charge on the correct carbon.": "對於 SN2 機理，考官會留意：由 <span class=\"chem\">OH-</span> 的 O 上的孤電子對（或負電荷）指向 C 的箭嘴；由 C–Br 鍵指向 Br 的箭嘴；放在方括號內、有虛線部分鍵和負電荷的過渡態；以及生成物。對於 SN1，兩個步驟必須分開畫，並且 + 電荷要標在正確的碳上。",
 
     // SN1 and SN2 mechanisms > common mistake > p
     "Two slips are common. Drawing SN1 in one step (the carbocation must form first). And putting <span class=\"chem\">[OH-]</span> into the SN1 rate equation. The nucleophile only arrives after the slow step.": "有兩個常見的失誤：把 SN1 畫成一個步驟（必須先形成碳正離子），以及把 <span class=\"chem\">[OH-]</span> 寫進 SN1 的速率方程式。親核試劑要到慢步驟之後才參與。",
@@ -772,7 +772,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "The time for the precipitate to appear measures the rate. The order matches the bond enthalpies.": "沉澱出現所需的時間可用來量度速率。次序與鍵焓相符。",
 
     // The leaving group and the rate of substitution > common mistake > p
-    "“C–F is the most polar bond, so its carbon is the most δ+ and fluoroalkanes react fastest.” The data say the opposite. Bond strength matters more than bond polarity: the C–F bond is so strong that fluoroalkanes hardly react.": "「C–F 是極性最大的鍵，所以它的碳 δ+ 程度最高，氟烷反應最快。」數據顯示的結果剛好相反。鍵的強度比鍵的極性更重要：C–F 鍵非常強，所以氟烷幾乎不反應。",
+    "“C–F is the most polar bond, so its carbon is the most δ+ and fluoroalkanes react fastest.” The data say the opposite. Bond strength matters more than bond polarity: the C–F bond is so strong that fluoroalkanes hardly react.": "「C–F 是極性最大的鍵，所以它的碳 δ+ 程度最高，氟烷反應最快。」數據顯示的結果剛好相反。鍵強度比鍵的極性更重要：C–F 鍵非常強，所以氟烷幾乎不反應。",
 
     // The leaving group and the rate of substitution > exam tip (shown in English + translation) > p
     "A full explanation links three things: the C–I bond is the weakest (lowest bond enthalpy), so it needs the least energy to break, so the activation energy is lowest and the reaction is fastest. Name the bond, not “iodine is weaker”.": "完整的解釋要連繫三點：C–I 鍵最弱（鍵焓最低），所以斷開所需的能量最少，因此活化能最低，反應最快。要指明是哪一個鍵，不要寫「碘較弱」。",
@@ -808,13 +808,13 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "With a halogen": "與鹵素反應",
 
     // Electrophilic addition mechanisms > p
-    "<span class=\"chem\">Br2</span> is not polar. But as it comes close to the C=C bond, the π electrons repel the electrons in the Br–Br bond. This <strong>induces a dipole</strong>: the nearer Br becomes δ+ and the further Br becomes δ−. The mechanism then runs like the one for HBr.": "<span class=\"chem\">Br2</span> 沒有極性。但當它靠近 C=C 鍵時，π 電子排斥 Br–Br 鍵中的電子。這會<strong>誘導出偶極</strong>：較近的 Br 變成 δ+，較遠的 Br 變成 δ−。之後的機理與 HBr 的相似。",
+    "<span class=\"chem\">Br2</span> is not polar. But as it comes close to the C=C bond, the π electrons repel the electrons in the Br–Br bond. This <strong>induces a dipole</strong>: the nearer Br becomes δ+ and the further Br becomes δ−. The mechanism then runs like the one for HBr.": "<span class=\"chem\">Br2</span> 沒有極性。但當它靠近 C=C 鍵時，π 電子排斥 Br–Br 鍵中的電子。這會<strong>誘發偶極</strong>：較近的 Br 變成 δ+，較遠的 Br 變成 δ−。之後的機理與 HBr 的相似。",
 
     // Electrophilic addition mechanisms > h3
     "With water": "與水反應",
 
     // Electrophilic addition mechanisms > p
-    "Water needs an acid catalyst, such as concentrated sulfuric or phosphoric acid. <span class=\"chem\">H+</span> is the electrophile. Water then acts as the nucleophile, using a lone pair on O. Finally the product loses <span class=\"chem\">H+</span>, so the catalyst is regenerated.": "水需要酸催化劑，例如濃硫酸或磷酸。<span class=\"chem\">H+</span> 是親電試劑。然後水利用 O 上的孤電子對充當親核試劑。最後產物失去 <span class=\"chem\">H+</span>，催化劑便得以再生。",
+    "Water needs an acid catalyst, such as concentrated sulfuric or phosphoric acid. <span class=\"chem\">H+</span> is the electrophile. Water then acts as the nucleophile, using a lone pair on O. Finally the product loses <span class=\"chem\">H+</span>, so the catalyst is regenerated.": "水需要酸催化劑，例如濃硫酸或磷酸。<span class=\"chem\">H+</span> 是親電試劑。然後水利用 O 上的孤電子對充當親核試劑。最後生成物失去 <span class=\"chem\">H+</span>，催化劑便得以再生。",
 
     // Electrophilic addition mechanisms > aria-label attribute
     "A reaction profile for ethene plus hydrogen bromide. The energy rises to a first, higher transition state, falls to a valley holding the carbocation and bromide ion, rises to a second, lower transition state, and then falls to bromoethane, which is below the reactants. The first step is slow and rate-determining.": "乙烯與溴化氫反應的反應歷程圖。能量上升至第一個較高的過渡態，下降至一個低谷（內有碳正離子和溴離子），再上升至第二個較低的過渡態，然後下降至溴乙烷，溴乙烷的能量低於反應物。第一步慢，是速率決定步驟。",
@@ -844,7 +844,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Choose a reagent and step through. Notice that every first step makes a carbocation, and every arrow starts at electrons.": "選擇一種試劑，逐步觀看。留意每個第一步都形成碳正離子，而每個箭嘴都由電子出發。",
 
     // Electrophilic addition mechanisms > exam tip (shown in English + translation) > p
-    "Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class=\"chem\">Br2</span>, show the δ+ and δ− you have induced.": "一個機理的典型得分點：由 C=C 鍵指向親電試劑的箭嘴；由 H–Br（或 Br–Br）鍵指向 Br 的箭嘴；+ 標在正確的碳上的碳正離子；由親核試劑的孤電子對指向 C<sup>+</sup> 的箭嘴。對於 <span class=\"chem\">Br2</span>，要標出你誘導出來的 δ+ 和 δ−。",
+    "Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class=\"chem\">Br2</span>, show the δ+ and δ− you have induced.": "一個機理的典型得分點：由 C=C 鍵指向親電試劑的箭嘴；由 H–Br（或 Br–Br）鍵指向 Br 的箭嘴；+ 標在正確的碳上的碳正離子；由親核試劑的孤電子對指向 C<sup>+</sup> 的箭嘴。對於 <span class=\"chem\">Br2</span>，要標出你誘發出來的 δ+ 和 δ−。",
 
     // Electrophilic addition mechanisms > common mistake > p
     "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "第一個箭嘴<em>由</em>雙鍵出發，<em>指向</em> HBr 的 H。如果由 H 畫向雙鍵，電子的流向便相反了。此外，碳正離子形成之前，Br<sup>−</sup> 不能進攻：它屬於第二步。",
@@ -856,10 +856,10 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Electrophilic addition: quick check": "親電加成：快速小測",
 
     // Carbocation stability and the major product > data-toc attribute
-    "Carbocations and major products": "碳正離子與主要產物",
+    "Carbocations and major products": "碳正離子與主要生成物",
 
     // Carbocation stability and the major product > h2
-    "Carbocation stability and the major product": "碳正離子的穩定性與主要產物",
+    "Carbocation stability and the major product": "碳正離子的穩定性與主要生成物",
 
     // Carbocation stability and the major product > p
     "Carbocations are classified like halogenoalkanes and alcohols: by the number of alkyl groups (carbon atoms) bonded to the positive carbon.": "碳正離子的分類方法與鹵烷和醇相同：按與帶正電的碳相連的烷基（碳原子）數目分類。",
@@ -923,10 +923,10 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "H adds to the middle carbon: the + is left on the end carbon, a <strong>primary</strong> carbocation. Br<sup>−</sup> then gives 1-bromopropane.": "H 加到中間的碳：+ 留在末端的碳上，形成<strong>一級</strong>碳正離子。然後 Br<sup>−</sup> 得出 1-溴丙烷。",
 
     // Carbocation stability and the major product > p
-    "The secondary carbocation is more stable, so it forms faster and much more often. 2-bromopropane is the <strong>major product</strong>. The same reasoning works for water with an acid catalyst: propene gives mainly propan-2-ol.": "二級碳正離子較穩定，所以形成得較快，次數也多得多。2-溴丙烷是<strong>主要產物</strong>。水在酸催化劑下反應，道理相同：丙烯主要生成丙-2-醇。",
+    "The secondary carbocation is more stable, so it forms faster and much more often. 2-bromopropane is the <strong>major product</strong>. The same reasoning works for water with an acid catalyst: propene gives mainly propan-2-ol.": "二級碳正離子較穩定，所以形成得較快，次數也多得多。2-溴丙烷是<strong>主要生成物</strong>。水在酸催化劑下反應，道理相同：丙烯主要生成丙-2-醇。",
 
     // Carbocation stability and the major product > aria-label attribute
-    "Two possible routes for propene plus hydrogen bromide. Upper route: H adds to the middle carbon, leaving a primary carbocation, which gives 1-bromopropane as the minor product. Lower route: H adds to the end carbon, leaving a secondary carbocation, which is more stable and forms faster, and gives 2-bromopropane as the major product.": "丙烯與溴化氫反應的兩條可能途徑。上面的途徑：H 加到中間的碳，剩下一級碳正離子，生成次要產物 1-溴丙烷。下面的途徑：H 加到末端的碳，剩下二級碳正離子，它較穩定，形成得較快，生成主要產物 2-溴丙烷。",
+    "Two possible routes for propene plus hydrogen bromide. Upper route: H adds to the middle carbon, leaving a primary carbocation, which gives 1-bromopropane as the minor product. Lower route: H adds to the end carbon, leaving a secondary carbocation, which is more stable and forms faster, and gives 2-bromopropane as the major product.": "丙烯與溴化氫反應的兩條可能途徑。上面的途徑：H 加到中間的碳，剩下一級碳正離子，生成次要生成物 1-溴丙烷。下面的途徑：H 加到末端的碳，剩下二級碳正離子，它較穩定，形成得較快，生成主要生成物 2-溴丙烷。",
 
     // Carbocation stability and the major product > figure label
     "propene": "丙烯",
@@ -942,35 +942,35 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "1-bromopropane": "1-溴丙烷",
 
     // Carbocation stability and the major product > figure label
-    "minor product": "次要產物",
+    "minor product": "次要生成物",
 
     // Carbocation stability and the major product > figure label
     // widget string (assets/js/widgets-r3-4h.js)
     "2-bromopropane": "2-溴丙烷",
 
     // Carbocation stability and the major product > figure label
-    "major product": "主要產物",
+    "major product": "主要生成物",
 
     // Carbocation stability and the major product > figure label
     "the secondary route is faster": "二級途徑較快",
 
     // Carbocation stability and the major product > figure label
-    "so it makes most of the product": "所以產生大部分產物",
+    "so it makes most of the product": "所以產生大部分生成物",
 
     // Carbocation stability and the major product > figcaption
-    "Same reactants, two routes. The route through the more stable (secondary) carbocation is faster, so 2-bromopropane is the major product and 1-bromopropane the minor one.": "相同的反應物，兩條途徑。經過較穩定（二級）碳正離子的途徑較快，所以 2-溴丙烷是主要產物，1-溴丙烷是次要產物。",
+    "Same reactants, two routes. The route through the more stable (secondary) carbocation is faster, so 2-bromopropane is the major product and 1-bromopropane the minor one.": "相同的反應物，兩條途徑。經過較穩定（二級）碳正離子的途徑較快，所以 2-溴丙烷是主要生成物，1-溴丙烷是次要生成物。",
 
     // Carbocation stability and the major product > widget > data-title attribute
-    "Which carbocation? Which product?": "哪一個碳正離子？哪一個產物？",
+    "Which carbocation? Which product?": "哪一個碳正離子？哪一個生成物？",
 
     // Carbocation stability and the major product > widget > figcaption
     "Choose an alkene and a reagent, then pick the more stable carbocation. The small arrowheads on the bonds show alkyl groups pushing electron density towards C<sup>+</sup>.": "選擇一種烯烴和一種試劑，然後挑選較穩定的碳正離子。鍵上的小箭頭表示烷基把電子密度推向 C<sup>+</sup>。",
 
     // Carbocation stability and the major product > worked example > h3
-    "Predict and explain the major product": "預測並解釋主要產物",
+    "Predict and explain the major product": "預測並解釋主要生成物",
 
     // Carbocation stability and the major product > worked example > p
-    "Predict the major product when 2-methylbut-1-ene, <span class=\"chem\">CH2=C(CH3)CH2CH3</span>, reacts with <span class=\"chem\">HCl</span>. Explain your answer.": "預測 2-甲基丁-1-烯 <span class=\"chem\">CH2=C(CH3)CH2CH3</span> 與 <span class=\"chem\">HCl</span> 反應時的主要產物，並解釋你的答案。",
+    "Predict the major product when 2-methylbut-1-ene, <span class=\"chem\">CH2=C(CH3)CH2CH3</span>, reacts with <span class=\"chem\">HCl</span>. Explain your answer.": "預測 2-甲基丁-1-烯 <span class=\"chem\">CH2=C(CH3)CH2CH3</span> 與 <span class=\"chem\">HCl</span> 反應時的主要生成物，並解釋你的答案。",
 
     // Carbocation stability and the major product > worked example > data-title attribute
     "Find the two carbons of C=C": "找出 C=C 的兩個碳",
@@ -982,7 +982,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "C1 is <span class=\"chem\">CH2</span>. C2 carries a <span class=\"chem\">CH3</span> and a <span class=\"chem\">CH2CH3</span> group.": "C1 是 <span class=\"chem\">CH2</span>。C2 連着一個 <span class=\"chem\">CH3</span> 和一個 <span class=\"chem\">CH2CH3</span>。",
 
     // Carbocation stability and the major product > worked example > data-title attribute
-    "Draw both carbocations": "畫出兩個碳正離子",
+    "Draw both carbocations": "繪畫兩個碳正離子",
 
     // Carbocation stability and the major product > worked example > p
     "The + goes on the carbon that did not receive the H.": "+ 標在沒有接上 H 的那個碳上。",
@@ -1009,19 +1009,19 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Cl<sup>−</sup> bonds to the carbon that carries the +.": "Cl<sup>−</sup> 與帶有 + 的碳成鍵。",
 
     // Carbocation stability and the major product > worked example > maths line
-    "<b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>": "<b>主要產物：(CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>，2‑氯‑2‑甲基丁烷</b>",
+    "<b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>": "<b>主要生成物：(CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>，2‑氯‑2‑甲基丁烷</b>",
 
     // Carbocation stability and the major product > worked example > p
     "2-chloro-2-methylbutane, formed through the more stable tertiary carbocation.": "2-氯-2-甲基丁烷，經由較穩定的三級碳正離子形成。",
 
     // Carbocation stability and the major product > exam tip (shown in English + translation) > p
-    "“Predict and explain” needs both parts: name or draw the major product, and explain it by the stability of the carbocation intermediate (more alkyl groups, positive inductive effect, charge spread). A rule name alone earns no explanation mark.": "「預測並解釋」要答兩部分：寫出主要產物的名稱或畫出其結構，並以碳正離子中間體的穩定性來解釋（烷基較多、正誘導效應、電荷分散）。只寫一個規則的名稱，得不到解釋分。",
+    "“Predict and explain” needs both parts: name or draw the major product, and explain it by the stability of the carbocation intermediate (more alkyl groups, positive inductive effect, charge spread). A rule name alone earns no explanation mark.": "「預測並解釋」要答兩部分：寫出主要生成物的名稱或畫出其結構，並以碳正離子中間體的穩定性來解釋（烷基較多、正誘導效應、電荷分散）。只寫一個規則的名稱，得不到解釋分。",
 
     // Carbocation stability and the major product > not needed for IB > p
     "Some books call this result Markovnikov's rule. The IB guide does not use the name, and you do not need it: the carbocation explanation is what is assessed. Rearrangements of carbocations are not required.": "有些書把這個結果稱為馬可尼可夫規則（Markovnikov's rule）。IB 學科指南沒有使用這個名稱，你也不需要它：評核的是碳正離子的解釋。碳正離子的重排不需要掌握。",
 
     // Carbocation stability and the major product > data-title attribute
-    "Carbocations and major products: quick check": "碳正離子與主要產物：快速小測",
+    "Carbocations and major products: quick check": "碳正離子與主要生成物：快速小測",
 
     // Electrophilic substitution of benzene > data-toc attribute
     "Substitution of benzene": "苯的取代反應",
@@ -1054,7 +1054,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Step through the mechanism with E<sup>+</sup>, then with the nitronium ion as an example.": "逐步觀看與 E<sup>+</sup> 的機理，然後以硝鎓離子為例再看一次。",
 
     // Electrophilic substitution of benzene > aria-label attribute
-    "A reaction profile for electrophilic substitution of benzene. Benzene plus an electrophile rises to a high first transition state, the slow step, and falls to a valley holding the arenium ion intermediate, which sits above the reactants. It then rises to a smaller second transition state and falls to the substituted benzene plus a hydrogen ion, which is below the reactants. Below the graph are three sketches: the benzene ring with E plus; the arenium ion, a ring with a gap in the delocalisation, a plus charge, and H and E on one carbon; and the product ring with E.": "苯的親電取代反應的反應歷程圖。苯加親電試劑上升至較高的第一個過渡態（慢步驟），再下降至低谷，內有芳鎓離子中間體，其能量高於反應物。然後再上升至較低的第二個過渡態，下降至取代苯和氫離子，其能量低於反應物。圖下方有三個示意圖：帶 E 加的苯環；芳鎓離子，即離域有缺口的環，帶正電荷，H 和 E 在同一個碳上；以及帶 E 的產物環。",
+    "A reaction profile for electrophilic substitution of benzene. Benzene plus an electrophile rises to a high first transition state, the slow step, and falls to a valley holding the arenium ion intermediate, which sits above the reactants. It then rises to a smaller second transition state and falls to the substituted benzene plus a hydrogen ion, which is below the reactants. Below the graph are three sketches: the benzene ring with E plus; the arenium ion, a ring with a gap in the delocalisation, a plus charge, and H and E on one carbon; and the product ring with E.": "苯的親電取代反應的反應歷程圖。苯加親電試劑上升至較高的第一個過渡態（慢步驟），再下降至低谷，內有芳鎓離子中間體，其能量高於反應物。然後再上升至較低的第二個過渡態，下降至取代苯和氫離子，其能量低於反應物。圖下方有三個示意圖：帶 E 加的苯環；芳鎓離子，即離域有缺口的環，帶正電荷，H 和 E 在同一個碳上；以及帶 E 的生成物環。",
 
     // Electrophilic substitution of benzene > figure label
     "arenium ion": "芳鎓離子",
@@ -1063,7 +1063,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "benzene + E⁺": "苯 + E⁺",
 
     // Electrophilic substitution of benzene > figure label
-    "product + H⁺": "產物 + H⁺",
+    "product + H⁺": "生成物 + H⁺",
 
     // Electrophilic substitution of benzene > figcaption
     "Benzene substitution has an arenium ion intermediate (a valley). The first step is slow because it breaks the stable delocalized ring. The second step restores it and is fast.": "苯的取代反應有芳鎓離子中間體（低谷）。第一步很慢，因為它要破壞穩定的離域環。第二步使環復原，速率很快。",
@@ -1075,19 +1075,19 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "A mixture of concentrated nitric and sulfuric acids produces the nitronium ion, <span class=\"chem\">NO2+</span>. It is the electrophile.": "濃硝酸和濃硫酸的混合物會產生硝鎓離子 <span class=\"chem\">NO2+</span>，它就是親電試劑。",
 
     // Electrophilic substitution of benzene > p
-    "Benzene and <span class=\"chem\">NO2+</span> then react by the mechanism above. The product is nitrobenzene, <span class=\"chem\">C6H5NO2</span>.": "然後苯與 <span class=\"chem\">NO2+</span> 按上述機理反應。產物是硝基苯 <span class=\"chem\">C6H5NO2</span>。",
+    "Benzene and <span class=\"chem\">NO2+</span> then react by the mechanism above. The product is nitrobenzene, <span class=\"chem\">C6H5NO2</span>.": "然後苯與 <span class=\"chem\">NO2+</span> 按上述機理反應。生成物是硝基苯 <span class=\"chem\">C6H5NO2</span>。",
 
     // Electrophilic substitution of benzene > common mistake > p
     "In the intermediate, the ring is <em>not</em> fully delocalized. Drawing a whole circle there is wrong: the carbon bonded to H and E is no longer part of the delocalized system. Also, do not forget the last step. Without the loss of H<sup>+</sup>, you have drawn addition, not substitution.": "在中間體中，環<em>不是</em>完全離域的。在這裏畫整個圓圈是錯的：與 H 和 E 相連的碳已不屬於離域系統。此外，不要忘記最後一步。如果沒有 H<sup>+</sup> 的失去，你畫的就是加成而不是取代。",
 
     // Electrophilic substitution of benzene > exam tip (shown in English + translation) > p
-    "Marks usually go to: the arrow from the ring (inside the circle) to E<sup>+</sup>; the intermediate with a horseshoe and a + charge, with H and E on the same carbon; the arrow from the C–H bond back into the ring; and the products, including H<sup>+</sup>.": "分數通常給予：由環（圓圈內）指向 E<sup>+</sup> 的箭嘴；有馬蹄形和 + 電荷、H 和 E 在同一個碳上的中間體；由 C–H 鍵指回環內的箭嘴；以及包括 H<sup>+</sup> 在內的產物。",
+    "Marks usually go to: the arrow from the ring (inside the circle) to E<sup>+</sup>; the intermediate with a horseshoe and a + charge, with H and E on the same carbon; the arrow from the C–H bond back into the ring; and the products, including H<sup>+</sup>.": "分數通常給予：由環（圓圈內）指向 E<sup>+</sup> 的箭嘴；有馬蹄形和 + 電荷、H 和 E 在同一個碳上的中間體；由 C–H 鍵指回環內的箭嘴；以及包括 H<sup>+</sup> 在內的生成物。",
 
     // Electrophilic substitution of benzene > not needed for IB > p
     "The outcome uses a general electrophile E<sup>+</sup>. Nitration is shown as a familiar example; how <span class=\"chem\">NO2+</span> forms may not be assessed. Halogenation with a halogen carrier, Friedel–Crafts reactions and the effect of groups already on the ring are not required.": "學習成果使用一般的親電試劑 E<sup>+</sup>。硝化反應只是用作熟悉的例子；<span class=\"chem\">NO2+</span> 怎樣形成，未必會被評核。以鹵素載體進行的鹵化反應、傅–克反應，以及環上原有基團的影響，都不需要掌握。",
 
     // Electrophilic substitution of benzene > widget > data-title attribute
-    "Draw the arrow: mechanism practice": "畫出箭嘴：機理練習",
+    "Draw the arrow: mechanism practice": "繪畫箭嘴：機理練習",
 
     // Electrophilic substitution of benzene > widget > figcaption
     "Review every mechanism on this page. Use “Next reaction” to move on.": "複習本頁的每一個機理。按「下一個反應」繼續。",
@@ -1123,13 +1123,13 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "How can isotopes give evidence for a mechanism?": "同位素怎樣為機理提供證據？",
 
     // Linking it up > p
-    "Label one reactant with an isotope, then find where the isotope ends up. For example, if hydroxide ions containing oxygen-18 react with a halogenoalkane and all the oxygen-18 appears in the alcohol, the oxygen of the product must come from the nucleophile. A mass spectrometer detects the heavier ions (Structure 1.2).": "用同位素標記其中一種反應物，然後找出該同位素最後在哪裏。例如，含氧-18 的氫氧離子與鹵烷反應，若所有氧-18 都出現在醇中，產物的氧就必定來自親核試劑。質譜儀可偵測較重的離子（Structure 1.2）。",
+    "Label one reactant with an isotope, then find where the isotope ends up. For example, if hydroxide ions containing oxygen-18 react with a halogenoalkane and all the oxygen-18 appears in the alcohol, the oxygen of the product must come from the nucleophile. A mass spectrometer detects the heavier ions (Structure 1.2).": "用同位素標記其中一種反應物，然後找出該同位素最後在哪裏。例如，含氧-18 的氫氧離子與鹵烷反應，若所有氧-18 都出現在醇中，生成物的氧就必定來自親核試劑。質譜儀可偵測較重的離子（Structure 1.2）。",
 
     // Linking it up > h3
     "How can reactions be chained into a pathway?": "怎樣把反應連成一條途徑？",
 
     // Linking it up > p
-    "The reactions on this page connect with others. An alkene can add HBr to give a halogenoalkane; substitution with <span class=\"chem\">OH-</span> gives an alcohol; oxidation (Reactivity 3.2) gives an aldehyde, ketone or carboxylic acid. Knowing each mechanism helps you predict which product forms at each step.": "本頁的反應可以與其他反應連接起來。烯烴可以加成 HBr 得到鹵烷；與 <span class=\"chem\">OH-</span> 取代得到醇；氧化（Reactivity 3.2）得到醛、酮或羧酸。認識每個機理，有助預測每一步生成哪種產物。",
+    "The reactions on this page connect with others. An alkene can add HBr to give a halogenoalkane; substitution with <span class=\"chem\">OH-</span> gives an alcohol; oxidation (Reactivity 3.2) gives an aldehyde, ketone or carboxylic acid. Knowing each mechanism helps you predict which product forms at each step.": "本頁的反應可以與其他反應連接起來。烯烴可以加成 HBr 得到鹵烷；與 <span class=\"chem\">OH-</span> 取代得到醇；氧化（Reactivity 3.2）得到醛、酮或羧酸。認識每個機理，有助預測每一步生成哪種生成物。",
 
     // Exam-style practice > h2
     "Exam-style practice": "考試題型練習",
@@ -1153,7 +1153,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "For nucleophiles, electrophiles, heterolytic fission and the equations for alkene additions, go back to <a href=\"r3-4.html\">3.4 Electron-pair sharing reactions</a>.": "有關親核試劑、親電試劑、異裂和烯烴加成的方程式，請回到 <a href=\"r3-4.html\">3.4 電子對共用反應</a>。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "induced dipole": "誘導偶極",
+    "induced dipole": "誘發偶極",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "SN2: bromoethane + hydroxide ion (primary)": "SN2：溴乙烷 + 氫氧離子（一級）",
@@ -1174,7 +1174,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Transition state, in square brackets: the C–O bond is half made and the C–Br bond is half broken (dashed). The three other groups lie flat, in one plane. The overall charge is −1.": "過渡態放在方括號內：C–O 鍵形成了一半，C–Br 鍵斷開了一半（虛線）。其餘三個基團位於同一平面上。整體電荷是 −1。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Products: ethanol and Br⁻. The three groups have flipped to the other side, like an umbrella turned inside out by the wind. This inversion of configuration is why SN2 is stereospecific.": "產物：乙醇和 Br⁻。三個基團已翻到另一邊，就像雨傘被風吹翻。這個構型翻轉就是 SN2 具有立體專一性的原因。",
+    "Products: ethanol and Br⁻. The three groups have flipped to the other side, like an umbrella turned inside out by the wind. This inversion of configuration is why SN2 is stereospecific.": "生成物：乙醇和 Br⁻。三個基團已翻到另一邊，就像雨傘被風吹翻。這個構型翻轉就是 SN2 具有立體專一性的原因。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "SN1: 2-bromo-2-methylpropane + hydroxide ion (tertiary)": "SN1：2-溴-2-甲基丙烷 + 氫氧離子（三級）",
@@ -1195,7 +1195,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Step 2 (fast): a lone pair on OH⁻ forms a bond to C⁺. The carbocation is flat, so the nucleophile can attack from either face.": "第 2 步（快）：OH⁻ 上的孤電子對與 C⁺ 形成鍵。碳正離子是平面的，所以親核試劑可以從任何一面進攻。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Products: 2-methylpropan-2-ol and Br⁻. Only the halogenoalkane is in the rate-determining step, so the rate does not depend on [OH⁻].": "產物：2-甲基丙-2-醇和 Br⁻。速率決定步驟中只有鹵烷，所以速率與 [OH⁻] 無關。",
+    "Products: 2-methylpropan-2-ol and Br⁻. Only the halogenoalkane is in the rate-determining step, so the rate does not depend on [OH⁻].": "生成物：2-甲基丙-2-醇和 Br⁻。速率決定步驟中只有鹵烷，所以速率與 [OH⁻] 無關。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Ethene + hydrogen bromide": "乙烯 + 溴化氫",
@@ -1219,16 +1219,16 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Arrow 3 starts at a lone pair on Br⁻ and ends at C⁺.": "箭嘴 3 由 Br⁻ 上的孤電子對出發，指向 C⁺。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Product: bromoethane, CH₃CH₂Br. H and Br have added across the double bond.": "產物：溴乙烷 CH₃CH₂Br。H 和 Br 加在雙鍵的兩端。",
+    "Product: bromoethane, CH₃CH₂Br. H and Br have added across the double bond.": "生成物：溴乙烷 CH₃CH₂Br。H 和 Br 加在雙鍵的兩端。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Ethene + bromine": "乙烯 + 溴",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "electrophilic addition; electrophile: the δ+ end of Br₂ (induced dipole)": "親電加成；親電試劑：Br₂ 的 δ+ 一端（誘導偶極）",
+    "electrophilic addition; electrophile: the δ+ end of Br₂ (induced dipole)": "親電加成；親電試劑：Br₂ 的 δ+ 一端（誘發偶極）",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Br₂ is not polar on its own. As it nears the electron-rich C=C, the π electrons repel the electrons in Br–Br. This induces a dipole: the nearer Br becomes δ+.": "Br₂ 本身沒有極性。當它靠近富含電子的 C=C 時，π 電子排斥 Br–Br 中的電子。這誘導出偶極：較近的 Br 變成 δ+。",
+    "Br₂ is not polar on its own. As it nears the electron-rich C=C, the π electrons repel the electrons in Br–Br. This induces a dipole: the nearer Br becomes δ+.": "Br₂ 本身沒有極性。當它靠近富含電子的 C=C 時，π 電子排斥 Br–Br 中的電子。這誘發偶極：較近的 Br 變成 δ+。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Arrow 1: from the C=C bond to the δ+ Br. Arrow 2: the Br–Br bond pair moves onto the far Br atom, forming Br⁻.": "箭嘴 1：由 C=C 鍵指向 δ+ Br。箭嘴 2：Br–Br 鍵的電子對移到較遠的 Br 原子上，形成 Br⁻。",
@@ -1240,7 +1240,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "A lone pair on Br⁻ forms a bond to C⁺.": "Br⁻ 上的孤電子對與 C⁺ 形成鍵。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Product: 1,2-dibromoethane, CH₂BrCH₂Br. This is why bromine water is decolourized by alkenes.": "產物：1,2-二溴乙烷 CH₂BrCH₂Br。這就是烯烴能使溴水褪色的原因。",
+    "Product: 1,2-dibromoethane, CH₂BrCH₂Br. This is why bromine water is decolourized by alkenes.": "生成物：1,2-二溴乙烷 CH₂BrCH₂Br。這就是烯烴能使溴水褪色的原因。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Ethene + water (acid catalyst)": "乙烯 + 水（酸催化劑）",
@@ -1261,13 +1261,13 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "The oxygen now has three bonds and a positive charge. The electron pair of one O–H bond moves onto O, releasing H⁺.": "氧現在有三個鍵和正電荷。其中一個 O–H 鍵的電子對移到 O 上，釋出 H⁺。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Product: ethanol. H⁺ is given back, so it is a catalyst: used in step 1 and regenerated in the last step.": "產物：乙醇。H⁺ 被交還，所以它是催化劑：在第 1 步消耗，在最後一步再生。",
+    "Product: ethanol. H⁺ is given back, so it is a catalyst: used in step 1 and regenerated in the last step.": "生成物：乙醇。H⁺ 被交還，所以它是催化劑：在第 1 步消耗，在最後一步再生。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Propene + hydrogen bromide (unsymmetrical)": "丙烯 + 溴化氫（不對稱）",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "major product from the more stable (secondary) carbocation": "主要產物來自較穩定的（二級）碳正離子",
+    "major product from the more stable (secondary) carbocation": "主要生成物來自較穩定的（二級）碳正離子",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Propene is unsymmetrical: the two carbons of C=C carry different groups. H can add to either carbon.": "丙烯是不對稱的：C=C 的兩個碳連着不同的基團。H 可以加到任何一個碳上。",
@@ -1282,7 +1282,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Br⁻ attacks the secondary carbocation.": "Br⁻ 進攻二級碳正離子。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Major product: 2-bromopropane. The minor product, 1-bromopropane, comes from the less stable primary carbocation.": "主要產物：2-溴丙烷。次要產物 1-溴丙烷，來自較不穩定的一級碳正離子。",
+    "Major product: 2-bromopropane. The minor product, 1-bromopropane, comes from the less stable primary carbocation.": "主要生成物：2-溴丙烷。次要生成物 1-溴丙烷，來自較不穩定的一級碳正離子。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Benzene + an electrophile E⁺": "苯 + 親電試劑 E⁺",
@@ -1303,7 +1303,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Arrow 2 starts at the C–H bond and ends in the ring. H leaves as H⁺.": "箭嘴 2 由 C–H 鍵出發，指向環內。H 以 H⁺ 離去。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Product: C₆H₅E and H⁺. The delocalized ring is restored, which is why benzene substitutes rather than adds.": "產物：C₆H₅E 和 H⁺。離域的環得以復原，所以苯進行取代而不進行加成。",
+    "Product: C₆H₅E and H⁺. The delocalized ring is restored, which is why benzene substitutes rather than adds.": "生成物：C₆H₅E 和 H⁺。離域的環得以復原，所以苯進行取代而不進行加成。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Benzene + NO₂⁺ (nitration, an example)": "苯 + NO₂⁺（硝化反應，一個例子）",
@@ -1321,7 +1321,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Intermediate with the + horseshoe. Arrow 2: the C–H bond pair moves into the ring and H⁺ leaves.": "帶有 + 的馬蹄形中間體。箭嘴 2：C–H 鍵的電子對移入環內，H⁺ 離去。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Product: nitrobenzene, C₆H₅NO₂. The H⁺ joins HSO₄⁻ to give back H₂SO₄, so sulfuric acid is a catalyst.": "產物：硝基苯 C₆H₅NO₂。H⁺ 與 HSO₄⁻ 結合，重新形成 H₂SO₄，所以硫酸是催化劑。",
+    "Product: nitrobenzene, C₆H₅NO₂. The H⁺ joins HSO₄⁻ to give back H₂SO₄, so sulfuric acid is a catalyst.": "生成物：硝基苯 C₆H₅NO₂。H⁺ 與 HSO₄⁻ 結合，重新形成 H₂SO₄，所以硫酸是催化劑。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Mechanism": "機理",
@@ -1354,7 +1354,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Lewis acid–base: NH₃ + BF₃": "路易斯酸鹼：NH₃ + BF₃",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Ammonia reacts with boron trifluoride to form a coordination bond. Draw the one curly arrow.": "氨與三氟化硼反應，形成配位鍵。畫出那個彎箭嘴。",
+    "Ammonia reacts with boron trifluoride to form a coordination bond. Draw the one curly arrow.": "氨與三氟化硼反應，形成配位鍵。繪畫那個彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "lone pair on N": "N 上的孤電子對",
@@ -1411,7 +1411,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Ligand + metal ion: H₂O + Cu²⁺": "配位體 + 金屬離子：H₂O + Cu²⁺",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "A water molecule bonds to a copper(II) ion as a ligand. Draw the one curly arrow.": "一個水分子作為配位體與銅(II)離子成鍵。畫出那個彎箭嘴。",
+    "A water molecule bonds to a copper(II) ion as a ligand. Draw the one curly arrow.": "一個水分子作為配位體與銅(II)離子成鍵。繪畫那個彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "lone pair on O": "O 上的孤電子對",
@@ -1516,7 +1516,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "SN1 step 1: heterolytic fission": "SN1 第 1 步：異裂",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Draw the curly arrow for the slow first step of the SN1 mechanism of 2-bromo-2-methylpropane.": "畫出 2-溴-2-甲基丙烷的 SN1 機理中慢的第一步的彎箭嘴。",
+    "Draw the curly arrow for the slow first step of the SN1 mechanism of 2-bromo-2-methylpropane.": "繪畫 2-溴-2-甲基丙烷的 SN1 機理中慢的第一步的彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "central C atom": "中央的 C 原子",
@@ -1540,7 +1540,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Ethene + HBr: first step": "乙烯 + HBr：第一步",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Draw the two curly arrows of the first step of the addition of HBr to ethene.": "畫出 HBr 與乙烯加成的第一步的兩個彎箭嘴。",
+    "Draw the two curly arrows of the first step of the addition of HBr to ethene.": "繪畫 HBr 與乙烯加成的第一步的兩個彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "C=C double bond": "C=C 雙鍵",
@@ -1594,7 +1594,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Carbocation + Br⁻": "碳正離子 + Br⁻",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Draw the curly arrow for the second step of the addition of HBr to ethene.": "畫出 HBr 與乙烯加成的第二步的彎箭嘴。",
+    "Draw the curly arrow for the second step of the addition of HBr to ethene.": "繪畫 HBr 與乙烯加成的第二步的彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "lone pair on Br⁻": "Br⁻ 上的孤電子對",
@@ -1630,13 +1630,13 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Draw the arrow to the C atom itself.": "要把箭嘴畫到 C 原子本身。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "A lone pair on Br⁻ forms a bond to C⁺. Product: bromoethane.": "Br⁻ 上的孤電子對與 C⁺ 形成鍵。產物：溴乙烷。",
+    "A lone pair on Br⁻ forms a bond to C⁺. Product: bromoethane.": "Br⁻ 上的孤電子對與 C⁺ 形成鍵。生成物：溴乙烷。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Benzene + E⁺": "苯 + E⁺",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Draw the curly arrow for the attack of benzene on the electrophile E⁺.": "畫出苯攻擊親電試劑 E⁺ 的彎箭嘴。",
+    "Draw the curly arrow for the attack of benzene on the electrophile E⁺.": "繪畫苯攻擊親電試劑 E⁺ 的彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "delocalized ring (π electrons)": "離域的環（π 電子）",
@@ -1663,7 +1663,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Benzene intermediate loses H⁺": "苯的中間體失去 H⁺",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Draw the curly arrow that restores the delocalized ring.": "畫出使離域的環復原的彎箭嘴。",
+    "Draw the curly arrow that restores the delocalized ring.": "繪畫使離域的環復原的彎箭嘴。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "C–E bond": "C–E 鍵",
@@ -1783,7 +1783,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Complex": "絡離子",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Working": "計算過程",
+    "Working": "計算步驟",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "0 (a neutral complex)": "0（中性絡合物）",
@@ -1951,7 +1951,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Carbocation B": "碳正離子 B",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Major product": "主要產物",
+    "Major product": "主要生成物",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "They are equally stable": "兩者同樣穩定",
@@ -1975,19 +1975,19 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Adding H⁺ to one carbon of the C=C or the other gives carbocation A or B. Choose the more stable one, or say they are equally stable.": "把 H⁺ 加到 C=C 的這個碳或那個碳上，分別得到碳正離子 A 或 B。選出較穩定的一個，或指出兩者同樣穩定。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "{f} ({name}), the only product": "{f}（{name}），唯一的產物",
+    "{f} ({name}), the only product": "{f}（{name}），唯一的生成物",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "{f} ({name}). Minor product: {f2} ({name2}).": "{f}（{name}）。次要產物：{f2}（{name2}）。",
+    "{f} ({name}). Minor product: {f2} ({name2}).": "{f}（{name}）。次要生成物：{f2}（{name2}）。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Choose a carbocation first.": "請先選擇一個碳正離子。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Both carbons of the C=C carry the same groups, so both routes give the same secondary carbocation and the same product.": "C=C 的兩個碳連着相同的基團，所以兩條途徑得到相同的二級碳正離子和相同的產物。",
+    "Both carbons of the C=C carry the same groups, so both routes give the same secondary carbocation and the same product.": "C=C 的兩個碳連着相同的基團，所以兩條途徑得到相同的二級碳正離子和相同的生成物。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Carbocation A is {ca} ({na} alkyl groups); carbocation B is {cb} ({nb}). Alkyl groups push electron density towards C⁺ (positive inductive effect). More alkyl groups spread the positive charge more, so the carbocation is more stable and forms faster. The major product comes from it.": "碳正離子 A 是 {ca}（{na} 個烷基）；碳正離子 B 是 {cb}（{nb}）。烷基把電子密度推向 C⁺（正誘導效應）。烷基越多，正電荷分散得越多，所以碳正離子越穩定，形成得越快。主要產物就由它而來。",
+    "Carbocation A is {ca} ({na} alkyl groups); carbocation B is {cb} ({nb}). Alkyl groups push electron density towards C⁺ (positive inductive effect). More alkyl groups spread the positive charge more, so the carbocation is more stable and forms faster. The major product comes from it.": "碳正離子 A 是 {ca}（{na} 個烷基）；碳正離子 B 是 {cb}（{nb}）。烷基把電子密度推向 C⁺（正誘導效應）。烷基越多，正電荷分散得越多，所以碳正離子越穩定，形成得越快。主要生成物就由它而來。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Not this one": "不是這個",
