@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.1 How much? The amount of chemical change | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 2.1: balanced equations, reacting masses, gas volumes and solution concentrations from the mole ratio, titration calculations, limiting and excess reactants, theoretical and percentage yield, and atom economy, with worked calculations and interactive models.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 2.1. Tokens only. */
+.am-steps { list-style: none; margin: 1.5rem 0; padding: 0; counter-reset: am; border-top: 2px solid var(--ink); max-width: 46rem; }
+.am-steps > li { counter-increment: am; margin: 0; padding: 0.85rem 0 0.9rem 3.2rem; position: relative; border-bottom: 1px solid var(--line); }
+.am-steps > li::before { content: counter(am); position: absolute; left: 0; top: 0.85rem; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 600; border: 1.5px solid var(--accent); color: var(--accent-ink); background: var(--surface); }
+.am-steps strong { display: block; font-family: var(--font-display); }
+.am-steps span { color: var(--ink-2); font-size: 0.95rem; }
+
+.am-field { flex: 0 1 11rem; min-width: 0; }
+.am-field--wide { flex: 1 1 16rem; }
+.am-input { width: 100%; max-width: 100%; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.am-note { margin: 0.5rem 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.am-unitnote { font-family: var(--font-body); font-size: 0.8rem; font-weight: 400; color: var(--ink-3); }
+.am-work { margin-top: 0.75rem; max-width: 100%; }
+.am-work:empty { display: none; }
+.am-eqline { margin: 0 0 0.75rem; font-size: 1.05rem; max-width: none; }
+
+.am-eqrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.5rem; margin: 0.25rem 0 0.75rem; }
+.am-term { display: inline-flex; flex-direction: column; align-items: center; gap: 0.3rem; padding: 0.4rem 0.5rem; border: 1.5px solid var(--line-strong); background: var(--surface-2); }
+.am-term__ctl { display: inline-flex; align-items: center; gap: 0.25rem; }
+.am-step { min-width: 2.1rem; padding-inline: 0.4rem; font-family: var(--font-mono); }
+.am-coef { min-width: 1.8rem; text-align: center; font-family: var(--font-mono); font-weight: 600; font-size: 1.1rem; color: var(--accent-ink); }
+.am-term__f { font-size: 1.1rem; }
+.am-eqrow__sign { font-family: var(--font-mono); font-size: 1.25rem; color: var(--ink-2); }
+.am-tablebox { margin: 0.5rem 0 0; }
+.am-atoms { max-width: 30rem; }
+.am-ok { color: var(--ok); font-weight: 700; }
+.am-bad { color: var(--bad); font-weight: 700; }
+
+.am-strip { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.4rem; }
+.am-strip__cell { flex: 1 1 6.5rem; display: flex; flex-direction: column; padding: 0.55rem 0.7rem; border: 1.5px solid var(--line-strong); background: var(--surface-2); min-width: 0; }
+.am-strip__cell.is-on { border-color: var(--accent); border-width: 3px; background: var(--accent-soft); }
+.am-strip__title { font-size: 0.8rem; color: var(--ink-2); }
+.am-strip__val { font-family: var(--font-mono); font-weight: 600; font-size: 1.02rem; overflow-wrap: anywhere; }
+.am-strip__unit { font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-2); }
+.am-strip__op { flex: 0 0 auto; display: flex; align-items: center; font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 34em) { .am-strip { flex-direction: column; } .am-strip__op { padding-left: 0.7rem; } }
+
+.am-ae__route { padding: 0.25rem 0 1rem; border-bottom: 1px solid var(--line); margin-bottom: 0.75rem; }
+.am-ae__route:last-child { border-bottom: 0; margin-bottom: 0; }
+.am-ae__title { margin: 0.25rem 0 0.4rem; font-size: 1rem; }
+.am-bar { display: flex; height: 1.4rem; margin-top: 0.6rem; border: 1.5px solid var(--ink-2); max-width: 32rem; }
+.am-bar__good { background: var(--accent); }
+.am-bar__waste { background: repeating-linear-gradient(45deg, var(--surface-2) 0 5px, var(--line-strong) 5px 7px); }
+.am-bar__key { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--ink-2); }
+</style>
+</head>
+<body data-page="r2-1">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r2-1"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 2.1</p>
+      <h1>How much? The amount of chemical change</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How are chemical equations used to calculate reacting ratios?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>Structure 1.4 taught you to turn a mass, a gas volume or a solution into moles. This topic adds the chemical equation: it tells you how the moles of one substance are linked to the moles of another. All of Reactivity 2.1 is SL and HL core. There is no Additional HL content here.</p>
+        <ul class="checklist" data-s1-checklist="r2-1">
+          <li data-id="balance" data-level="sl">Deduce a balanced equation, with state symbols, when the reactants and products are given.</li>
+          <li data-id="reacting-mass" data-level="sl">Use the mole ratio of an equation to calculate reacting masses.</li>
+          <li data-id="gas-volume" data-level="sl">Calculate reacting gas volumes, at STP with 22.7 dm<sup>3</sup> mol<sup>−1</sup> and from volume ratios.</li>
+          <li data-id="solution" data-level="sl">Calculate reacting volumes and concentrations of solutions, including the result of a titration.</li>
+          <li data-id="limiting" data-level="sl">Identify the limiting and the excess reactant from given data, and show the working.</li>
+          <li data-id="excess-left" data-level="sl">Calculate how much of the excess reactant is left over.</li>
+          <li data-id="theoretical" data-level="sl">Distinguish between theoretical yield and experimental yield.</li>
+          <li data-id="percent-yield" data-level="sl">Calculate percentage yield, and work backwards from a yield to the mass of reactant needed.</li>
+          <li data-id="atom-economy" data-level="sl">Calculate the atom economy of a reaction from its balanced equation and compare two routes.</li>
+          <li data-id="yield-vs-ae" data-level="sl">Explain the difference between percentage yield and atom economy, and link atom economy to waste in green chemistry.</li>
+        </ul>
+        <aside class="callout callout--key">
+          <p>Every calculation on this page has the same three-step spine: <strong>convert what you know to moles, use the mole ratio from the equation, convert moles to what you want</strong>. The first and last steps are Structure 1.4 and 1.5. The middle step is new.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="equations" data-toc="Balanced equations">
+        <span class="section-code">Reactivity 2.1.1</span>
+        <h2>Balanced equations</h2>
+        <p>In a chemical reaction, atoms are rearranged. None are made and none are destroyed. So every atom on the left of an equation must appear on the right. That is why mass is conserved: the same atoms, joined differently, have the same total mass.</p>
+        <p>A <dfn data-def="An equation with the same number of atoms of each element on both sides. The coefficients give the mole ratio of the reaction.">balanced equation</dfn> shows this by putting a <dfn data-def="The number in front of a formula in an equation. It multiplies the whole formula. An unwritten coefficient is 1.">coefficient</dfn> in front of each formula. The coefficients give the ratio in which particles react, and so the ratio in moles.</p>
+        <p><span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span> means 2 molecules of hydrogen react with 1 molecule of oxygen to make 2 molecules of water. Scale it up by <i>N</i><sub>A</sub>: 2 mol of <span class="chem">H2</span> react with 1 mol of <span class="chem">O2</span> to make 2 mol of <span class="chem">H2O</span>.</p>
+
+        <h3>Method in words</h3>
+        <ol class="am-steps">
+          <li><strong>Write the correct formula of every substance</strong><span>Use the formulas you are given, or work them out from the ion charges. Never change a formula afterwards.</span></li>
+          <li><strong>Count the atoms of each element on each side</strong><span>A coefficient multiplies everything in the formula, including atoms inside brackets.</span></li>
+          <li><strong>Balance one element at a time with coefficients</strong><span>Start with an element that is in only one substance on each side. Leave an element that appears on its own, such as <span class="chem">O2</span> or <span class="chem">Fe</span>, until last.</span></li>
+          <li><strong>Clear fractions and check</strong><span>If you used ½, multiply every coefficient by 2. Recount every element. Give the lowest whole-number ratio.</span></li>
+          <li><strong>Add state symbols</strong><span>(s), (l), (g) and (aq) for aqueous, meaning dissolved in water.</span></li>
+        </ol>
+
+        <aside class="callout callout--mistake">
+          <p>Changing a subscript to balance an equation changes the substance. Writing <span class="chem">H2O2</span> instead of <span class="chem">2H2O</span> “balances” the oxygen, but hydrogen peroxide is not water. Only change the coefficients.</p>
+        </aside>
+
+        <figure data-s1-widget="r2-1.balancer" data-title="Equation balancer" data-start="1">
+          <p class="widget__fallback">Example: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). Left: 1 C, 4 H, 4 O. Right: 1 C, 4 H, 2 + 2 = 4 O.</p>
+          <figcaption>Pick a reaction and change the coefficients with the − and + buttons. The table counts the atoms of each element on each side. The readout also adds up the molar masses on each side: when the equation balances, the masses are equal, because mass is conserved.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Combustion of butane</h3>
+          <div class="worked__problem">
+            <p>Deduce the balanced equation, with state symbols, for the complete combustion of butane gas, <span class="chem">C4H10</span>, to give carbon dioxide and liquid water.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the formulas">
+              <p class="worked__why">Complete combustion of a hydrocarbon gives only carbon dioxide and water.</p>
+              <div class="worked__math"><span class="chem">C4H10 + O2 -> CO2 + H2O</span></div>
+            </li>
+            <li data-title="Balance carbon, then hydrogen">
+              <p class="worked__why">Carbon and hydrogen are each in only one substance on each side, so they are easy to fix first.</p>
+              <div class="worked__math"><span class="chem">C4H10 + O2 -> 4CO2 + 5H2O</span></div>
+            </li>
+            <li data-title="Balance oxygen last">
+              <p class="worked__why">There are 4 × 2 + 5 × 1 = 13 O atoms on the right. Oxygen is on its own on the left, so a fraction is allowed for now.</p>
+              <div class="worked__math"><span class="chem">C4H10 + 6.5O2 -> 4CO2 + 5H2O</span></div>
+            </li>
+            <li data-title="Clear the fraction and add states">
+              <p class="worked__why">Multiply every coefficient by 2. Then recount: C 8 = 8, H 20 = 20, O 26 = 26.</p>
+              <div class="worked__math"><b><span class="chem">2C4H10(g) + 13O2(g) -> 8CO2(g) + 10H2O(l)</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">2C4H10(g) + 13O2(g) -> 8CO2(g) + 10H2O(l)</span></p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="8" data-tolerance="0" data-label="Coefficient of O2">
+          <div class="tryit__q"><p>Balance the equation for the complete combustion of pentane, <span class="chem">C5H12</span>, using the lowest whole numbers. What is the coefficient of oxygen?</p></div>
+          <ol class="tryit__hints">
+            <li>Balance C first (5 CO<sub>2</sub>), then H (12 H atoms make 6 H<sub>2</sub>O).</li>
+            <li>Count the O atoms on the right: 5 × 2 + 6 × 1. Halve it for the number of O<sub>2</sub>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><span class="chem">C5H12(g) + 8O2(g) -> 5CO2(g) + 6H2O(l)</span></div>
+            <p>O on the right: 10 + 6 = 16 atoms, so 8 <span class="chem">O2</span>. No fraction, so <strong>8</strong> is already the lowest whole number.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>When a question asks for an equation “with state symbols”, a missing or wrong state symbol can cost the mark. A mark for “correct formulas” and a separate mark for “correct coefficients” is common, so write the formulas carefully even if you cannot balance it.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to balance redox equations with half-equations here: that is Reactivity 3.2. Ionic equations for precipitation and neutralization appear in Reactivity 3, but the counting rule is the same.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q001,r2-1-q002,r2-1-q003,r2-1-q004,r2-1-q005" data-shuffle="false" data-count="0" data-title="Balanced equations: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="masses" data-toc="Reacting masses">
+        <span class="section-code">Reactivity 2.1.2</span>
+        <h2>Reacting masses from the mole ratio</h2>
+        <p>A balance measures grams, but an equation counts moles. To get from the mass of one substance to the mass of another, you have to pass through moles twice: once for the substance you know and once for the substance you want. The coefficients join the two.</p>
+        <div class="eq">
+          <div class="eq__formula"><i>n</i>(wanted) = <i>n</i>(given) × <span class="frac"><span>coefficient of wanted</span><span>coefficient of given</span></span></div>
+          <dl class="eq__legend">
+            <div><dt>n</dt><dd>amount of substance <span class="unit">mol</span></dd></div>
+            <div><dt>coefficients</dt><dd>from the balanced equation (exact numbers)</dd></div>
+          </dl>
+        </div>
+        <p>If you need to review <i>n</i> = <i>m</i> / <i>M</i> or molar mass, go back to <a href="s1-4.html#molar-mass">Structure 1.4: molar mass</a>.</p>
+
+        <figure data-s1-widget="r2-1.route" data-title="Reacting quantities: the equation route">
+          <p class="widget__fallback">Example: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). 5.00 g CaCO₃ ÷ 100.09 g mol⁻¹ = 0.04996 mol; × 1/1 = 0.04996 mol CO₂; × 22.7 dm³ mol⁻¹ = 1.13 dm³ at STP.</p>
+          <figcaption>Pick a reaction, the substance you know and the substance you want. The strip shows the three steps: to moles, across with the mole ratio, out of moles. You can give a mass, a gas volume at STP, or a solution's concentration and volume. The working appears line by line, with molar masses from the data booklet.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Mass of product from mass of reactant</h3>
+          <div class="worked__problem">
+            <p>Calculate the mass of carbon dioxide formed when 10.0 g of propane burns completely.</p>
+            <p><span class="chem">C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)</span></p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Convert the given mass to moles">
+              <p class="worked__why">The equation works in moles, so this is always step 1.</p>
+              <div class="worked__math"><i>M</i>(C<sub>3</sub>H<sub>8</sub>) = 3(12.01) + 8(1.01) = 44.11 g mol<sup>−1</sup></div>
+              <div class="worked__math"><i>n</i>(C<sub>3</sub>H<sub>8</sub>) = 10.0 g ÷ 44.11 g mol<sup>−1</sup> = 0.22671 mol</div>
+            </li>
+            <li data-title="Use the mole ratio">
+              <p class="worked__why">1 mol of propane gives 3 mol of carbon dioxide.</p>
+              <div class="worked__math"><i>n</i>(CO<sub>2</sub>) = 0.22671 mol × <span class="frac"><span>3</span><span>1</span></span> = 0.68012 mol</div>
+            </li>
+            <li data-title="Convert moles to mass">
+              <p class="worked__why">Use the molar mass of the substance you want, not the one you started with.</p>
+              <div class="worked__math"><i>M</i>(CO<sub>2</sub>) = 12.01 + 2(16.00) = 44.01 g mol<sup>−1</sup></div>
+              <div class="worked__math"><i>m</i>(CO<sub>2</sub>) = 0.68012 mol × 44.01 g mol<sup>−1</sup> = 29.932 g</div>
+            </li>
+            <li data-title="Round to the data">
+              <p class="worked__why">10.0 g has 3 significant figures. The coefficients are exact.</p>
+              <div class="worked__math"><i>m</i>(CO<sub>2</sub>) = <b>29.9 g</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>29.9 g of CO<sub>2</sub></p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The masses in an equation are not in the ratio of the coefficients. 10.0 g of propane does not make 30.0 g of carbon dioxide. Only <em>moles</em> follow the coefficients, so never skip the conversion to moles.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="9.5864" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>Copper(II) oxide is reduced by hydrogen: <span class="chem">CuO(s) + H2(g) -> Cu(s) + H2O(l)</span>. Calculate the mass of copper formed from 12.0 g of copper(II) oxide.</p></div>
+          <ol class="tryit__hints">
+            <li>Find <i>n</i>(CuO) with <i>M</i>(CuO) = 63.55 + 16.00 = 79.55 g mol<sup>−1</sup>.</li>
+            <li>The ratio CuO : Cu is 1 : 1. Multiply the moles of Cu by 63.55 g mol<sup>−1</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(CuO) = 12.0 ÷ 79.55 = 0.15085 mol = <i>n</i>(Cu)</div>
+            <div class="worked__math"><i>m</i>(Cu) = 0.15085 × 63.55 = 9.5864 g</div>
+            <p>To 3 significant figures: <strong>9.59 g</strong>.</p>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="24.154" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>In the thermite reaction, <span class="chem">Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s)</span>. Calculate the mass of aluminium needed to make 50.0 g of iron.</p></div>
+          <ol class="tryit__hints">
+            <li>Here you know the product and want a reactant. The method is the same: product mass → moles first.</li>
+            <li><i>n</i>(Fe) = 50.0 ÷ 55.85. The ratio Al : Fe is 2 : 2, which is 1 : 1.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(Fe) = 50.0 ÷ 55.85 = 0.89526 mol</div>
+            <div class="worked__math"><i>n</i>(Al) = 0.89526 × <span class="frac"><span>2</span><span>2</span></span> = 0.89526 mol</div>
+            <div class="worked__math"><i>m</i>(Al) = 0.89526 × 26.98 = 24.154 g</div>
+            <p>To 3 significant figures: <strong>24.2 g</strong>.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--booklet">
+          <p>Use the relative atomic masses to two decimal places from the periodic table in the data booklet (H 1.01, C 12.01, O 16.00 …). <i>n</i> = <i>m</i> / <i>M</i> is printed there too.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q009,r2-1-q010,r2-1-q011,r2-1-q012" data-shuffle="false" data-count="0" data-title="Reacting masses: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="gases" data-toc="Reacting gas volumes">
+        <span class="section-code">Reactivity 2.1.2</span>
+        <h2>Reacting gas volumes</h2>
+        <p>Gases are usually measured by volume, not mass. There are two ways in, depending on what the question gives you.</p>
+        <ul>
+          <li><strong>Gas volume at STP.</strong> One mole of any ideal gas at STP (273.15 K and 100 kPa) takes up 22.7 dm<sup>3</sup>. So <i>n</i> = <i>V</i> ÷ 22.7 dm<sup>3</sup> mol<sup>−1</sup>, and <i>V</i> = <i>n</i> × 22.7. See <a href="s1-5.html#molar-volume">Structure 1.5: molar volume</a>. At other conditions, use <i>PV</i> = <i>nRT</i> (<a href="s1-5.html#pvnrt">Structure 1.5</a>).</li>
+          <li><strong>Gas to gas at the same temperature and pressure.</strong> By Avogadro’s law, the volume ratio equals the mole ratio, so you never need moles at all. See <a href="s1-4.html#avogadro">Structure 1.4: Avogadro’s law</a>.</li>
+        </ul>
+
+        <aside class="callout callout--booklet">
+          <p>Molar volume of an ideal gas at STP: <span class="mono">22.7 dm<sup>3</sup> mol<sup>−1</sup></span> (2.27 × 10<sup>−2</sup> m<sup>3</sup> mol<sup>−1</sup>). STP is 273.15 K and 100 kPa. The ideal gas equation <i>PV</i> = <i>nRT</i> and <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> are also in the booklet.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Mass to gas volume at STP</h3>
+          <div class="worked__problem">
+            <p>Potassium chlorate decomposes on heating: <span class="chem">2KClO3(s) -> 2KCl(s) + 3O2(g)</span>. Calculate the volume of oxygen, measured at STP, produced from 2.45 g of potassium chlorate.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Moles of the given substance">
+              <div class="worked__math"><i>M</i>(KClO<sub>3</sub>) = 39.10 + 35.45 + 3(16.00) = 122.55 g mol<sup>−1</sup></div>
+              <div class="worked__math"><i>n</i>(KClO<sub>3</sub>) = 2.45 g ÷ 122.55 g mol<sup>−1</sup> = 0.019992 mol</div>
+            </li>
+            <li data-title="Mole ratio">
+              <p class="worked__why">2 mol of KClO<sub>3</sub> give 3 mol of O<sub>2</sub>.</p>
+              <div class="worked__math"><i>n</i>(O<sub>2</sub>) = 0.019992 mol × <span class="frac"><span>3</span><span>2</span></span> = 0.029988 mol</div>
+            </li>
+            <li data-title="Moles to volume at STP">
+              <p class="worked__why">The question says STP, so the molar volume applies.</p>
+              <div class="worked__math"><i>V</i>(O<sub>2</sub>) = 0.029988 mol × 22.7 dm<sup>3</sup> mol<sup>−1</sup> = 0.68072 dm<sup>3</sup></div>
+            </li>
+            <li data-title="Round to the data">
+              <div class="worked__math"><i>V</i>(O<sub>2</sub>) = <b>0.681 dm<sup>3</sup></b> (681 cm<sup>3</sup>)</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>0.681 dm<sup>3</sup> of O<sub>2</sub> at STP</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>22.4 dm<sup>3</sup> mol<sup>−1</sup> is the old value for 101.3 kPa. The IB data booklet uses <strong>22.7</strong>. And 22.7 is only for gases at STP: never use it for a liquid such as water, or for a gas at 25 °C.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="2.2046" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>Calcium carbonate reacts with excess hydrochloric acid: <span class="chem">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span>. Calculate the mass of calcium carbonate needed to produce 0.500 dm<sup>3</sup> of carbon dioxide at STP.</p></div>
+          <ol class="tryit__hints">
+            <li>Start from what you know: the gas volume. <i>n</i>(CO<sub>2</sub>) = 0.500 ÷ 22.7.</li>
+            <li>CaCO<sub>3</sub> : CO<sub>2</sub> = 1 : 1. Then <i>m</i> = <i>n</i> × 100.09 g mol<sup>−1</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(CO<sub>2</sub>) = 0.500 ÷ 22.7 = 0.022026 mol = <i>n</i>(CaCO<sub>3</sub>)</div>
+            <div class="worked__math"><i>m</i>(CaCO<sub>3</sub>) = 0.022026 × 100.09 = 2.2046 g</div>
+            <p>To 3 significant figures: <strong>2.20 g</strong>.</p>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="0.50933" data-tolerance="1%" data-sigfigs="3" data-unit="dm3">
+          <div class="tryit__q"><p>0.500 g of magnesium reacts with excess dilute hydrochloric acid: <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>. Calculate the volume of hydrogen at 298 K and 100 kPa, in dm<sup>3</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>These are not STP conditions, so 22.7 does not apply. Find <i>n</i>(H<sub>2</sub>), then use <i>PV</i> = <i>nRT</i>.</li>
+            <li><i>V</i> = <i>nRT</i> ÷ <i>P</i>. With <i>P</i> in kPa, the volume comes out in dm<sup>3</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(H<sub>2</sub>) = <i>n</i>(Mg) = 0.500 ÷ 24.31 = 0.020568 mol</div>
+            <div class="worked__math"><i>V</i> = (0.020568 × 8.31 × 298) ÷ 100 = 0.50933 dm<sup>3</sup></div>
+            <p>To 3 significant figures: <strong>0.509 dm<sup>3</sup></strong>.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>In a gas question, write the conditions next to the volume (“at STP”). If water is a product, check its state symbol: <span class="chem">H2O(l)</span> has no gas volume.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q013,r2-1-q014,r2-1-q016,r2-1-q015" data-shuffle="false" data-count="0" data-title="Reacting gas volumes: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="solutions" data-toc="Solutions and titrations">
+        <span class="section-code">Reactivity 2.1.2</span>
+        <h2>Reacting solutions and titration calculations</h2>
+        <p>For a solution, the amount comes from <i>n</i> = <i>CV</i>, with <i>V</i> in dm<sup>3</sup> (see <a href="s1-4.html#concentration">Structure 1.4: concentration</a>). Once you have moles, the mole ratio works exactly as before.</p>
+        <p>A <dfn data-def="A method in which a solution of known concentration is added from a burette to a measured volume of another solution until the reaction is just complete (the end point).">titration</dfn> is the practical use of this. A pipette delivers an exact volume of one solution. A burette adds the second solution until an indicator changes colour at the <dfn data-def="The point in a titration at which the indicator changes colour, showing that the reactants have been added in the mole ratio of the equation.">end point</dfn>. The volume added is the <dfn data-def="The volume of solution added from the burette to reach the end point.">titre</dfn>.</p>
+
+        <h3>Which titres to use</h3>
+        <p>The first run is a rough one, to find roughly where the end point is. Accurate runs are repeated until two or more are <dfn data-def="Titres that agree closely, usually within 0.10 cm³ of each other.">concordant</dfn>, which usually means within 0.10 cm<sup>3</sup>. Average only the concordant titres.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Titration results (burette readings in cm<sup>3</sup>)</caption>
+            <thead><tr><th scope="col">Run</th><th scope="col" class="num">Rough</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Titre / cm<sup>3</sup></th><td class="num">24.10</td><td class="num">23.65</td><td class="num">23.40</td><td class="num">23.50</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Runs 2 and 3 agree within 0.10 cm<sup>3</sup>. Run 1 does not, and the rough run is never used. Mean titre = (23.40 + 23.50) ÷ 2 = <span class="mono">23.45 cm<sup>3</sup></span>.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Concentration from a titration</h3>
+          <div class="worked__problem">
+            <p>25.00 cm<sup>3</sup> of sulfuric acid is titrated with 0.100 mol dm<sup>−3</sup> sodium hydroxide. The mean titre is 23.45 cm<sup>3</sup>. Calculate the concentration of the sulfuric acid.</p>
+            <p><span class="chem">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Moles of the solution you know fully">
+              <p class="worked__why">You know both <i>C</i> and <i>V</i> for the sodium hydroxide. Convert cm<sup>3</sup> to dm<sup>3</sup>.</p>
+              <div class="worked__math"><i>n</i>(NaOH) = 0.100 mol dm<sup>−3</sup> × 0.02345 dm<sup>3</sup> = 2.345 × 10<sup>−3</sup> mol</div>
+            </li>
+            <li data-title="Mole ratio">
+              <p class="worked__why">Sulfuric acid is diprotic: 1 mol reacts with 2 mol of NaOH.</p>
+              <div class="worked__math"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 2.345 × 10<sup>−3</sup> × <span class="frac"><span>1</span><span>2</span></span> = 1.1725 × 10<sup>−3</sup> mol</div>
+            </li>
+            <li data-title="Concentration">
+              <p class="worked__why">Divide by the volume of acid in the flask, in dm<sup>3</sup>.</p>
+              <div class="worked__math"><i>C</i>(H<sub>2</sub>SO<sub>4</sub>) = 1.1725 × 10<sup>−3</sup> mol ÷ 0.02500 dm<sup>3</sup> = 0.0469 mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="Round to the data">
+              <div class="worked__math"><i>C</i> = <b>0.0469 mol dm<sup>−3</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>0.0469 mol dm<sup>−3</sup></p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two classic slips: assuming a 1 : 1 ratio when the acid is diprotic (such as <span class="chem">H2SO4</span>) or the base is a carbonate (<span class="chem">Na2CO3</span> needs 2 <span class="chem">HCl</span>), and putting cm<sup>3</sup> straight into <i>n</i> = <i>CV</i>.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="20.833" data-tolerance="1%" data-sigfigs="3" data-unit="cm3">
+          <div class="tryit__q"><p>What volume of 0.120 mol dm<sup>−3</sup> hydrochloric acid exactly reacts with 25.00 cm<sup>3</sup> of 0.0500 mol dm<sup>−3</sup> sodium carbonate? <span class="chem">Na2CO3(aq) + 2HCl(aq) -> 2NaCl(aq) + H2O(l) + CO2(g)</span></p></div>
+          <ol class="tryit__hints">
+            <li><i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 0.0500 × 0.02500. Then use the ratio 1 : 2.</li>
+            <li><i>V</i>(HCl) = <i>n</i>(HCl) ÷ 0.120 gives dm<sup>3</sup>. Multiply by 1000 for cm<sup>3</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 0.0500 × 0.02500 = 1.25 × 10<sup>−3</sup> mol</div>
+            <div class="worked__math"><i>n</i>(HCl) = 2 × 1.25 × 10<sup>−3</sup> = 2.50 × 10<sup>−3</sup> mol</div>
+            <div class="worked__math"><i>V</i> = 2.50 × 10<sup>−3</sup> ÷ 0.120 = 0.020833 dm<sup>3</sup> = 20.8 cm<sup>3</sup></div>
+            <p><strong>20.8 cm<sup>3</sup></strong>.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>Back titrations are not named in the guide, and the acid–base theory behind indicators belongs to Reactivity 3.1. Here you only need the calculation: amounts from <i>n</i> = <i>CV</i>, the mole ratio, and a concentration or volume at the end.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q017,r2-1-q019,r2-1-q018,r2-1-q022" data-shuffle="false" data-count="0" data-title="Solutions and titrations: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="limiting" data-toc="Limiting reactant">
+        <span class="section-code">Reactivity 2.1.3</span>
+        <h2>Limiting and excess reactants</h2>
+        <p>Reactants are rarely mixed in exactly the ratio of the equation. Usually one runs out first. That reactant is the <dfn data-def="The reactant that is completely used up first. It determines the maximum amount of product (the theoretical yield).">limiting reactant</dfn>: when it is gone, the reaction stops. Some of the other reactant, the <dfn data-def="A reactant present in more than the amount needed to react with the limiting reactant. Some of it is left over at the end.">excess reactant</dfn>, is left over.</p>
+        <p>Think of making sandwiches with 2 slices of bread and 1 slice of cheese each. With 10 slices of bread and 7 of cheese, you make 5 sandwiches. Bread limits you, even though you have more bread than cheese, because each sandwich needs twice as much bread.</p>
+
+        <aside class="callout callout--key">
+          <p>To find the limiting reactant, <strong>divide the amount in moles of each reactant by its coefficient</strong>. The smallest result is the limiting reactant. Comparing masses, or comparing moles without the coefficients, does not work.</p>
+        </aside>
+
+        <figure data-s1-widget="r2-1.limiting" data-title="Which reactant runs out?">
+          <p class="widget__fallback">Example: N₂ + 3H₂ → 2NH₃ with 4 N₂ and 9 H₂. N₂: 4 ÷ 1 = 4; H₂: 9 ÷ 3 = 3. H₂ is limiting. 6 NH₃ form and 1 N₂ is left over.</p>
+          <figcaption>Choose a reaction and set the number of molecules of each reactant. The sliders move in steps of the coefficient so that whole molecules react. The “after” box shows the product and the left-over excess reactant in a dashed frame. Each letter marks an atom. The same reasoning works with moles, which are just very large numbers of molecules.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Limiting reactant, theoretical yield and excess left over</h3>
+          <div class="worked__problem">
+            <p>3.00 g of magnesium is added to 50.0 cm<sup>3</sup> of 0.800 mol dm<sup>−3</sup> hydrochloric acid.</p>
+            <p><span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></p>
+            <p>Identify the limiting reactant, calculate the maximum mass of magnesium chloride, and the mass of the excess reactant left over.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Moles of each reactant">
+              <div class="worked__math"><i>n</i>(Mg) = 3.00 g ÷ 24.31 g mol<sup>−1</sup> = 0.12341 mol</div>
+              <div class="worked__math"><i>n</i>(HCl) = 0.800 mol dm<sup>−3</sup> × 0.0500 dm<sup>3</sup> = 0.0400 mol</div>
+            </li>
+            <li data-title="Divide by the coefficients and compare">
+              <p class="worked__why">This puts both reactants on the same scale: “how many times could the equation run?”</p>
+              <div class="worked__math">Mg: 0.12341 ÷ 1 = 0.12341 &nbsp; HCl: 0.0400 ÷ 2 = 0.0200</div>
+              <div class="worked__math">0.0200 is smaller, so <b>HCl is limiting</b> and Mg is in excess</div>
+            </li>
+            <li data-title="Theoretical yield from the limiting reactant">
+              <p class="worked__why">Always calculate the product from the limiting reactant.</p>
+              <div class="worked__math"><i>n</i>(MgCl<sub>2</sub>) = 0.0400 × <span class="frac"><span>1</span><span>2</span></span> = 0.0200 mol</div>
+              <div class="worked__math"><i>m</i>(MgCl<sub>2</sub>) = 0.0200 × 95.21 = <b>1.90 g</b></div>
+            </li>
+            <li data-title="Excess left over">
+              <p class="worked__why">Amount present minus amount that reacts.</p>
+              <div class="worked__math"><i>n</i>(Mg reacting) = 0.0200 mol; <i>m</i> = 0.0200 × 24.31 = 0.4862 g</div>
+              <div class="worked__math"><i>m</i>(Mg left) = 3.00 − 0.4862 = <b>2.51 g</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>HCl is limiting; 1.90 g of MgCl<sub>2</sub> at most; 2.51 g of Mg left over</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Here Mg also has more moles than HCl, but that is not the reason HCl is limiting. With 0.050 mol of each, HCl would still be limiting because the equation needs twice as much HCl. Always divide by the coefficients first.</p>
+        </aside>
+
+        <p>The <dfn data-def="The maximum amount or mass of product that could form from the limiting reactant, assuming complete reaction and no losses.">theoretical yield</dfn> is the maximum amount of product that the limiting reactant can give, calculated from the equation. The <dfn data-def="The amount or mass of product actually obtained in an experiment.">experimental yield</dfn> is what you actually collect and weigh. They are rarely the same: see the next section.</p>
+
+        <div data-s1-numeric data-answer="72.08" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>10.0 g of hydrogen and 64.0 g of oxygen react: <span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span>. Calculate the theoretical yield of water, in g.</p></div>
+          <ol class="tryit__hints">
+            <li><i>n</i>(H<sub>2</sub>) = 10.0 ÷ 2.02 and <i>n</i>(O<sub>2</sub>) = 64.0 ÷ 32.00. Divide each by its coefficient.</li>
+            <li>H<sub>2</sub>: 4.950 ÷ 2 = 2.475; O<sub>2</sub>: 2.000 ÷ 1 = 2.000. The smaller one is limiting.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">O<sub>2</sub> is limiting. <i>n</i>(H<sub>2</sub>O) = 2.000 × 2 = 4.000 mol</div>
+            <div class="worked__math"><i>m</i>(H<sub>2</sub>O) = 4.000 × 18.02 = 72.08 g</div>
+            <p>To 3 significant figures: <strong>72.1 g</strong>. Notice that the reactant with the smaller mass, hydrogen, is the one in excess.</p>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="1.920" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>For the same mixture, calculate the mass of the excess reactant left over at the end.</p></div>
+          <ol class="tryit__hints">
+            <li>Hydrogen is in excess. How many moles of H<sub>2</sub> react with 2.000 mol of O<sub>2</sub>?</li>
+            <li>4.000 mol of H<sub>2</sub> react. Subtract from the 4.950 mol present and convert to grams.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(H<sub>2</sub> left) = 4.9505 − 4.000 = 0.9505 mol</div>
+            <div class="worked__math"><i>m</i>(H<sub>2</sub> left) = 0.9505 × 2.02 = 1.92 g</div>
+            <p><strong>1.92 g</strong> of hydrogen is left over.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>“Identify the limiting reactant” earns no mark for the name alone. Show both amounts in moles and compare them using the mole ratio, then name it.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q023,r2-1-q024,r2-1-q025,r2-1-q026,r2-1-q029" data-shuffle="false" data-count="0" data-title="Limiting reactant: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="yield" data-toc="Percentage yield">
+        <span class="section-code">Reactivity 2.1.4</span>
+        <h2>Percentage yield</h2>
+        <p>The percentage yield compares what you got with what you could have got.</p>
+        <div class="eq">
+          <div class="eq__formula">percentage yield = <span class="frac"><span>experimental yield</span><span>theoretical yield</span></span> × 100</div>
+          <dl class="eq__legend">
+            <div><dt>experimental yield</dt><dd>amount or mass actually obtained <span class="unit">g</span> or <span class="unit">mol</span></dd></div>
+            <div><dt>theoretical yield</dt><dd>maximum from the limiting reactant, in the same unit</dd></div>
+          </dl>
+        </div>
+        <aside class="callout callout--key">
+          <p>This equation is not printed in the data booklet, so learn it. Both yields must be in the same unit: both in grams or both in moles.</p>
+        </aside>
+
+        <h3>Why the yield is less than 100 %</h3>
+        <ul>
+          <li>The reaction does not go to completion, for example because it is reversible (Reactivity 2.3) or too slow.</li>
+          <li>Side reactions make other products from the same reactants.</li>
+          <li>Product is lost during transfer, filtration or purification, for example left on the filter paper or dissolved in the washings.</li>
+        </ul>
+        <p>A yield above 100 % does not mean extra product was made. It means the product weighed is not pure: it is still wet with solvent, or it contains an impurity such as unreacted solid.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Yield of a preparation</h3>
+          <div class="worked__problem">
+            <p>4.00 g of copper(II) oxide is reacted with excess sulfuric acid. The solution is crystallized and 10.2 g of hydrated copper(II) sulfate, <span class="chem">CuSO4.5H2O</span>, is collected. Each mole of CuO gives one mole of the hydrated salt. Calculate the percentage yield.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Moles of the limiting reactant">
+              <p class="worked__why">The acid is in excess, so CuO is limiting.</p>
+              <div class="worked__math"><i>n</i>(CuO) = 4.00 g ÷ 79.55 g mol<sup>−1</sup> = 0.050283 mol</div>
+            </li>
+            <li data-title="Theoretical yield">
+              <p class="worked__why">1 : 1 ratio. Include the water of crystallization in the molar mass, because that is what you weigh.</p>
+              <div class="worked__math"><i>M</i>(CuSO<sub>4</sub>·5H<sub>2</sub>O) = 249.72 g mol<sup>−1</sup></div>
+              <div class="worked__math">theoretical yield = 0.050283 × 249.72 = 12.557 g</div>
+            </li>
+            <li data-title="Percentage yield">
+              <div class="worked__math">percentage yield = 10.2 ÷ 12.557 × 100 = 81.23 %</div>
+            </li>
+            <li data-title="Round to the data">
+              <div class="worked__math">percentage yield = <b>81.2 %</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>81.2 %</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Dividing the theoretical yield by the experimental yield gives a value above 100 % for a normal experiment. Check: the experimental yield goes on top, and the answer is normally below 100 %.</p>
+        </aside>
+
+        <h3>Working backwards</h3>
+        <p>Industry and exam questions often reverse the problem: “how much reactant do I need to make a given mass of product, if the yield is only 85 %?” First find the theoretical yield you must aim for: theoretical = wanted ÷ (percentage yield ÷ 100). It is bigger than what you want. Then work back to the reactant.</p>
+
+        <div data-s1-numeric data-answer="10.499" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>Calcium oxide is made by heating calcium carbonate: <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>. The percentage yield is 85.0 %. Calculate the mass of calcium carbonate needed to obtain 5.00 g of calcium oxide.</p></div>
+          <ol class="tryit__hints">
+            <li>The theoretical yield must be larger than 5.00 g: 5.00 ÷ 0.850.</li>
+            <li>Convert that mass of CaO (56.08 g mol<sup>−1</sup>) to moles, use the 1 : 1 ratio, then multiply by 100.09 g mol<sup>−1</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">theoretical yield of CaO = 5.00 ÷ 0.850 = 5.8824 g</div>
+            <div class="worked__math"><i>n</i>(CaO) = 5.8824 ÷ 56.08 = 0.10489 mol = <i>n</i>(CaCO<sub>3</sub>)</div>
+            <div class="worked__math"><i>m</i>(CaCO<sub>3</sub>) = 0.10489 × 100.09 = 10.499 g</div>
+            <p>To 3 significant figures: <strong>10.5 g</strong>.</p>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="59.5" data-tolerance="0.5" data-sigfigs="3" data-unit="%">
+          <div class="tryit__q"><p>A product is made in two steps. Step 1 has a yield of 70.0 % and step 2 has a yield of 85.0 %. Calculate the overall percentage yield.</p></div>
+          <ol class="tryit__hints">
+            <li>Step 2 only gets 70.0 % of the material to start with. It then keeps 85.0 % of that.</li>
+            <li>Multiply the yields as decimals: 0.700 × 0.850.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">overall yield = 0.700 × 0.850 × 100 = 59.5 %</div>
+            <p><strong>59.5 %</strong>. Yields of steps multiply, so long syntheses lose a lot of material.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>“Suggest why the yield is less than 100 %” wants a reason that fits the method described: name the step where product is lost or the reason the reaction is incomplete. A general phrase such as “human error” earns nothing.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q033,r2-1-q034,r2-1-q035,r2-1-q038" data-shuffle="false" data-count="0" data-title="Percentage yield: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="atom-economy" data-toc="Atom economy">
+        <span class="section-code">Reactivity 2.1.5</span>
+        <h2>Atom economy and green chemistry</h2>
+        <p>A reaction can have a 100 % yield and still make a lot of waste. In <span class="chem">CaCO3 -> CaO + CO2</span>, even a perfect yield of lime releases 44 g of carbon dioxide for every 56 g of calcium oxide. <dfn data-def="The molar mass of the desired product divided by the total molar mass of all reactants in the balanced equation, as a percentage. It measures how much of the reactant mass ends up in the desired product.">Atom economy</dfn> measures this: what percentage of the mass of the reactants ends up in the product you want.</p>
+        <div class="eq">
+          <div class="eq__formula">% atom economy = <span class="frac"><span>molar mass of desired product</span><span>molar mass of all reactants</span></span> × 100</div>
+          <dl class="eq__legend">
+            <div><dt>desired product</dt><dd>coefficient × <i>M</i> of the product you want <span class="unit">g mol-1</span></dd></div>
+            <div><dt>all reactants</dt><dd>sum of coefficient × <i>M</i> for every reactant in the balanced equation <span class="unit">g mol-1</span></dd></div>
+          </dl>
+        </div>
+        <aside class="callout callout--booklet">
+          <p>The atom economy equation is given in the data booklet. Percentage yield is not.</p>
+        </aside>
+        <p>Atom economy is a key idea of <dfn data-def="Designing chemical products and processes that reduce or remove the use and production of hazardous substances and waste.">green chemistry</dfn>. The higher the atom economy, the less of the reactant atoms end up as by-products, so there is less waste to treat or dispose of, and fewer raw materials are used. <strong>Addition reactions</strong>, including addition polymerization (<a href="s2-4.html">Structure 2.4</a>), have an atom economy of 100 %: there is only one product.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Atom economy of steam reforming</h3>
+          <div class="worked__problem">
+            <p>Hydrogen is made from methane: <span class="chem">CH4(g) + H2O(g) -> CO(g) + 3H2(g)</span>. Calculate the atom economy for hydrogen.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Desired product, with its coefficient">
+              <p class="worked__why">Three moles of hydrogen form per mole of equation.</p>
+              <div class="worked__math">3 × <i>M</i>(H<sub>2</sub>) = 3 × 2.02 = 6.06 g mol<sup>−1</sup></div>
+            </li>
+            <li data-title="All the reactants, with coefficients">
+              <div class="worked__math"><i>M</i>(CH<sub>4</sub>) + <i>M</i>(H<sub>2</sub>O) = 16.05 + 18.02 = 34.07 g mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Divide and multiply by 100">
+              <div class="worked__math">atom economy = 6.06 ÷ 34.07 × 100 = 17.787 %</div>
+              <div class="worked__math">atom economy = <b>17.8 %</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>17.8 %. Most of the mass ends up as carbon monoxide, which can still be used in a further step.</p></div>
+        </div>
+
+        <figure data-s1-widget="r2-1.atomeconomy" data-title="Compare two routes">
+          <p class="widget__fallback">Ethanol by hydration of ethene: C₂H₄ + H₂O → C₂H₅OH, atom economy 100 %. Ethanol by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, atom economy 92.16 ÷ 180.18 × 100 = 51.1 %.</p>
+          <figcaption>Choose a product to compare two ways of making it, or type your own balanced equation and choose the desired product. The bar shows how the reactant mass is shared between the desired product (solid) and the other products (hatched). The working uses molar masses from the data booklet.</figcaption>
+        </figure>
+
+        <aside class="callout callout--mistake">
+          <p>Three slips: forgetting the coefficients (in <span class="chem">2C2H5OH</span> the product mass is 2 × 46.08), putting the desired product in the denominator, and using the masses actually weighed out in an experiment. Atom economy comes from the balanced equation only.</p>
+        </aside>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Percentage yield and atom economy are different measures</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Percentage yield</th><th scope="col">Atom economy</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Compares</th><td>product obtained with the maximum possible</td><td>mass of desired product with mass of all reactants</td></tr>
+              <tr><th scope="row">Needs</th><td>an experiment (a measured mass)</td><td>only the balanced equation</td></tr>
+              <tr><th scope="row">Tells you</th><td>how well the reaction and method worked</td><td>how much waste the reaction makes even if it works perfectly</td></tr>
+              <tr><th scope="row">Improved by</th><td>better technique, conditions, less loss</td><td>choosing a different reaction</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div data-s1-numeric data-answer="60.894" data-tolerance="0.5%" data-sigfigs="3" data-unit="%">
+          <div class="tryit__q"><p>Ethene can be made by dehydrating ethanol: <span class="chem">C2H5OH(g) -> C2H4(g) + H2O(g)</span>. Calculate the atom economy for ethene.</p></div>
+          <ol class="tryit__hints">
+            <li><i>M</i>(C<sub>2</sub>H<sub>4</sub>) = 28.06 g mol<sup>−1</sup> and <i>M</i>(C<sub>2</sub>H<sub>5</sub>OH) = 46.08 g mol<sup>−1</sup>.</li>
+            <li>There is only one reactant, so the denominator is 46.08.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">atom economy = 28.06 ÷ 46.08 × 100 = 60.894 %</div>
+            <p>To 3 significant figures: <strong>60.9 %</strong>.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>The twelve principles of green chemistry and other green metrics, such as the E-factor, are not required. Atom economy is the only quantitative green measure in the guide.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r2-1-q041,r2-1-q042,r2-1-q043,r2-1-q044" data-shuffle="false" data-count="0" data-title="Atom economy: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="not-here" data-toc="What is not in 2.1">
+        <h2>Where this topic stops</h2>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>In, elsewhere, or not needed</caption>
+            <thead><tr><th scope="col">Idea</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Balancing, mole ratios, limiting reactant, yields, atom economy</th><td>In this topic (2.1.1–2.1.5)</td></tr>
+              <tr><th scope="row"><i>n</i> = <i>m</i>/<i>M</i>, <i>n</i> = <i>CV</i>, Avogadro’s law, empirical formulas</th><td>Structure 1.4</td></tr>
+              <tr><th scope="row">Molar volume at STP, <i>PV</i> = <i>nRT</i></th><td>Structure 1.5</td></tr>
+              <tr><th scope="row">Acid–base theory, indicators, pH curves</th><td>Reactivity 3.1</td></tr>
+              <tr><th scope="row">Redox titrations and half-equations</th><td>Reactivity 3.2</td></tr>
+              <tr><th scope="row">Yield of reversible reactions at equilibrium</th><td>Reactivity 2.3</td></tr>
+              <tr><th scope="row">Back titration, ppm, E-factor, the twelve green-chemistry principles</th><td>Not in the IB guide</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>Some connections between this topic and others in the course, answered briefly.</p>
+
+        <h3>How does the law of conservation of mass underlie balancing equations?</h3>
+        <p>Atoms are not created or destroyed in a chemical reaction, only rearranged. Balancing makes the number of atoms of each element the same on both sides, and because the same atoms have the same total mass, the total mass of reactants equals the total mass of products. The balancer widget shows this: when the atoms balance, the molar masses on each side add up to the same value.</p>
+
+        <h3>How can titrations be used to find an unknown concentration?</h3>
+        <p>If you know the concentration and volume of one solution, you know its amount in moles. The titration tells you when the second solution has been added in exactly the mole ratio of the equation, so the equation gives the amount of the second substance. Dividing by its volume gives its concentration. The same logic works for acid–base (Reactivity 3.1) and redox (Reactivity 3.2) titrations.</p>
+
+        <h3>Why do experimental yields fall short of, or sometimes exceed, the theoretical yield?</h3>
+        <p>They fall short because reactions may be incomplete or reversible, side reactions use up reactants, and product is lost in transfers and purification. A measured yield above 100 % shows the product was impure, usually still wet or mixed with unreacted solid. These are systematic errors, so repeating the experiment does not remove them.</p>
+
+        <h3>Why is the atom economy of addition polymerization 100 %?</h3>
+        <p>All the monomer molecules join together into one product, the polymer, and nothing else is formed. So the mass of the desired product equals the mass of all the reactants (Structure 2.4). The same is true of any addition reaction, which is why addition routes score highly in green chemistry, while substitution and elimination always make a second product.</p>
+      </section>
+
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Work through the three levels in order. Write every calculation on paper with units before you type an answer. Each set draws questions you have not yet answered correctly first.</p>
+
+        <h3>Foundation: one idea at a time</h3>
+        <div data-s1-quiz data-topic="r2-1" data-tier="foundation" data-count="6" data-title="2.1 foundation"></div>
+
+        <h3>Exam standard</h3>
+        <div data-s1-quiz data-topic="r2-1" data-tier="exam" data-count="6" data-title="2.1 exam standard"></div>
+
+        <h3>Challenge: level 7 stretch</h3>
+        <div data-s1-quiz data-topic="r2-1" data-tier="challenge" data-count="4" data-title="2.1 challenge"></div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r2-1.js"></script>
+<script src="../assets/js/widgets-r2-1.js"></script>
+</body>
+</html>

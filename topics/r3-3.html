@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.3 Electron sharing reactions | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.3 (SL and HL): radicals, homolytic fission with fishhook arrows, and the radical substitution of alkanes by halogens: initiation, propagation and termination.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.3. Existing tokens only. */
+.r33-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r33-figure svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.5rem 0.75rem 0; }
+.r33-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.r33-figrow { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; align-items: flex-end; margin: 0.75rem 0 1.1rem; }
+.r33-fig { margin: 0; min-width: 0; max-width: 100%; }
+.r33-fig > p { margin: 0.3rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: 12rem; }
+.r33-fig .mol__svg { margin-inline: 0; }
+.r33-card { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; align-items: center; min-height: 3.2rem; margin: 0.3rem 0 0.4rem; }
+.r33-big { font-size: 2rem; font-family: var(--font-mono); }
+.r33-step { font-size: 1.15rem; border: 1px solid var(--line-strong); background: var(--surface); padding: 0.45rem 0.75rem; max-width: 100%; }
+.r33-prompt { margin: 0.4rem 0 0.5rem; max-width: 46rem; }
+.r33-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.25rem 0 0.5rem; }
+.r33-opt { text-align: left; }
+.r33-opt[data-state="right"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ink); opacity: 1; }
+.r33-opt[data-state="wrong"] { border-color: var(--bad); background: var(--bad-soft); color: var(--ink); }
+.r33-tick { font-weight: 700; }
+.r33-fb { margin-top: 0.6rem; max-width: 46rem; }
+.r33-fb ul { margin: 0.3rem 0 0.5rem; }
+.r33-say { margin: 0.5rem 0 0.2rem; max-width: 46rem; min-height: 3rem; }
+.r33-eq { margin: 0.2rem 0 0; font-size: 1.1rem; min-height: 1.6rem; }
+.r33-chips { margin: 0.3rem 0 0.6rem; }
+.r33-check { margin-top: 0.2rem; }
+.r33-cycle svg { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0.6rem 0 0; }
+.r33-cycle:empty { display: none; }
+</style>
+</head>
+<body data-page="r3-3">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-3"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.3</p>
+      <h1>Electron sharing reactions</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when a species possesses an unpaired electron?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p class="lede">Most reactions you have met so far involve ions or pairs of electrons. This short topic is about species with a single, unpaired electron. They are called radicals, and they react fast and in chains.</p>
+        <p>Everything on this page is for SL and HL students. Tick each item when you can do it without your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-3">
+          <li data-id="radical-def" data-level="sl">State what a radical is, and explain why radicals are very reactive.</li>
+          <li data-id="radical-draw" data-level="sl">Identify radicals and write them with a dot for the unpaired electron, for example <span class="chem">Cl•</span> and <span class="chem">•CH3</span>.</li>
+          <li data-id="homolytic" data-level="sl">Explain homolytic fission of a halogen, with an equation, and state that it needs UV light or heat.</li>
+          <li data-id="fishhook" data-level="sl">Use fishhook (single-barbed) arrows to show single electrons moving.</li>
+          <li data-id="initiation" data-level="sl">Write the initiation step of the reaction between an alkane and a halogen.</li>
+          <li data-id="propagation" data-level="sl">Write the two propagation steps for an alkane and a halogen.</li>
+          <li data-id="termination" data-level="sl">Write termination steps, and explain why the reaction gives a mixture of products.</li>
+        </ul>
+        <aside class="callout callout--scope" data-title="All of 3.3 is core">
+          <p>Reactivity 3.3 has no Additional HL content. SL and HL students learn exactly the same things here.</p>
+        </aside>
+      </section>
+
+      <!-- ============================================================ 3.3.1 -->
+      <section class="topic-section" id="radicals" data-toc="Radicals">
+        <span class="section-code">Reactivity 3.3.1</span>
+        <h2>Radicals: one unpaired electron</h2>
+        <p>In most molecules and ions, every electron is in a pair: a bonding pair or a lone pair. A <dfn data-def="A molecular entity that has an unpaired electron.">radical</dfn> is different. It is a molecular entity that has an <strong>unpaired electron</strong>.</p>
+        <p>An unpaired electron is unstable on its own. A radical reacts quickly with almost any molecule it meets, to pair that electron up again. That is why radicals are <strong>highly reactive</strong>.</p>
+
+        <h3>Writing a radical</h3>
+        <p>Show the unpaired electron with a single dot. Put the dot on the atom that has the unpaired electron.</p>
+        <div class="r33-figrow" data-i18n="off">
+          <div class="r33-fig"><span data-s1-mol="lewis" data-spec='{"atoms":[{"el":"Cl","x":0,"y":0,"lone":[180,90,270],"radical":true}],"bonds":[],"label":"Lewis formula of a chlorine radical: Cl with three lone pairs and one single dot"}'></span><p><span class="chem">Cl•</span></p></div>
+          <div class="r33-fig"><span data-s1-mol="lewis" data-spec='{"atoms":[{"el":"C","x":0,"y":0,"radical":true},{"el":"H","x":-1,"y":0},{"el":"H","x":1,"y":0},{"el":"H","x":0,"y":1}],"bonds":[{"a":0,"b":1},{"a":0,"b":2},{"a":0,"b":3}],"label":"Lewis formula of a methyl radical: carbon bonded to three hydrogen atoms, with one single dot on the carbon"}'></span><p><span class="chem">•CH3</span></p></div>
+          <div class="r33-fig"><span data-s1-mol="lewis" data-spec='{"atoms":[{"el":"O","x":0,"y":0,"lone":[90,270],"radical":true},{"el":"H","x":-1,"y":0}],"bonds":[{"a":0,"b":1}],"label":"Lewis formula of a hydroxyl radical: oxygen bonded to hydrogen, with two lone pairs and one single dot"}'></span><p><span class="chem">•OH</span></p></div>
+        </div>
+        <p>The quickest test: count the valence electrons in the species. If the total is <strong>odd</strong>, one electron must be unpaired, so it is a radical. A chlorine atom has 7 valence electrons, so <span class="chem">Cl•</span> is a radical. The methyl radical has 4 + 3 = 7.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>A radical is not the same as an ion</caption>
+            <thead><tr><th scope="col">Species</th><th scope="col" class="num">Valence electrons</th><th scope="col">Charge</th><th scope="col">Radical?</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="chem">Cl•</span></th><td class="num">7</td><td>none</td><td>yes: one unpaired electron</td></tr>
+              <tr><th scope="row"><span class="chem">Cl-</span></th><td class="num">8</td><td>1−</td><td>no: four pairs</td></tr>
+              <tr><th scope="row"><span class="chem">•CH3</span></th><td class="num">7</td><td>none</td><td>yes</td></tr>
+              <tr><th scope="row"><span class="chem">CH3+</span></th><td class="num">6</td><td>1+</td><td>no: three bonding pairs</td></tr>
+              <tr><th scope="row"><span class="chem">NO</span></th><td class="num">11</td><td>none</td><td>yes: an odd total, even with no dot written</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--mistake">
+          <p>A radical is not an ion. <span class="chem">Cl-</span> has a charge but all its electrons are paired, so it is not a radical. <span class="chem">Cl•</span> has no charge but has an unpaired electron. The dot, not a charge, is what matters.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Always draw the dot. An answer of "Cl" for a chlorine radical does not score. Writing <span class="chem">•CH3</span> puts the dot next to the carbon, where the unpaired electron is; <span class="chem">CH3•</span> is also widely used.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-3.spot" data-title="Radical or not?" data-kicker="Practice">
+          <p class="widget__fallback">A practice exercise appears here when JavaScript is on. It shows a species without dots. You decide whether it is a radical by counting its valence electrons.</p>
+          <figcaption>The formula is shown without a dot. Count the valence electrons, allow for any charge, then decide. Watch out for ions: a charge alone does not make a radical.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="13" data-tolerance="0.4" data-label="Valence electrons">
+          <div class="tryit__q"><p>How many valence electrons are there in the ethyl radical, <span class="chem">•C2H5</span>? Is the number odd or even?</p></div>
+          <ol class="tryit__hints">
+            <li>Carbon has 4 valence electrons and hydrogen has 1.</li>
+            <li>2 × 4 + 5 × 1.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">2 × 4 + 5 × 1 = 13</div>
+            <p>13 is odd, so one electron is unpaired: the ethyl group is a radical.</p>
+          </div>
+        </div>
+
+        <div data-s1-quiz data-topic="r3-3" data-syllabus="Reactivity 3.3.1" data-count="4" data-title="Radicals: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.3.2 -->
+      <section class="topic-section" id="homolytic" data-toc="Homolytic fission">
+        <span class="section-code">Reactivity 3.3.2</span>
+        <h2>Homolytic fission makes radicals</h2>
+        <p>A covalent bond is a shared pair of electrons. When the bond breaks, the pair can be split in two ways.</p>
+        <p>In <dfn data-def="Breaking of a covalent bond in which each fragment takes one of the two bonding electrons, forming two radicals.">homolytic fission</dfn>, the bond breaks evenly. Each atom takes back <strong>one</strong> of the two bonding electrons. Two radicals form.</p>
+        <p>Halogen molecules split like this when they absorb energy from <strong>ultraviolet (UV) light</strong> or are heated:</p>
+        <p class="r33-eq"><span class="chem">Cl2 -> 2Cl•</span> &nbsp; (UV light or heat)</p>
+
+        <figure class="r33-figure">
+          <svg viewBox="0 0 560 175" role="img" aria-label="Homolytic fission of chlorine. The shared pair of electrons sits between two Cl atoms. Two fishhook arrows start at the bond: one curves to the left Cl, one to the right Cl. The products are two chlorine radicals.">
+            <defs>
+              <marker id="r33-fig-fh" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" style="fill:var(--accent)"/></marker>
+              <marker id="r33-fig-pl" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" style="fill:var(--ink-2)"/></marker>
+            </defs>
+            <text x="140" y="122" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:34px;font-weight:700">Cl</text>
+            <text x="300" y="122" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:34px;font-weight:700">Cl</text>
+            <circle cx="212" cy="110" r="4" style="fill:var(--ink)"/><circle cx="228" cy="110" r="4" style="fill:var(--ink)"/>
+            <path d="M216 98 C 210 48, 162 44, 150 84" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#r33-fig-fh)"/>
+            <path d="M224 98 C 230 48, 278 44, 290 84" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#r33-fig-fh)"/>
+            <path d="M350 110 L405 110" style="fill:none;stroke:var(--ink-2);stroke-width:2.5" marker-end="url(#r33-fig-pl)"/>
+            <text x="378" y="92" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--font-body);font-size:15px">UV</text>
+            <text x="475" y="122" text-anchor="middle" data-i18n="off" style="fill:var(--ink);font-family:var(--font-body);font-size:34px;font-weight:700">2Cl•</text>
+          </svg>
+          <figcaption>Each fishhook arrow has a single barb. It shows <strong>one</strong> electron moving. The arrow starts at the bond and ends at the atom that keeps that electron.</figcaption>
+        </figure>
+
+        <aside class="callout callout--key">
+          <p>Half an arrowhead means one electron. A full arrowhead means a pair. Homolytic fission always needs two fishhook arrows, one for each electron of the pair.</p>
+        </aside>
+
+        <h3>Why the halogen bond breaks, not a C–H bond</h3>
+        <p>In a mixture of methane and chlorine, UV light breaks the Cl–Cl bonds. The Cl–Cl bond (242 <span class="unit">kJ mol-1</span>) is much weaker than a C–H bond (414 <span class="unit">kJ mol-1</span>), so it needs less energy to break. Bromine is similar: the Br–Br bond (193 <span class="unit">kJ mol-1</span>) is weaker still.</p>
+        <aside class="callout callout--booklet">
+          <p>Average bond enthalpies, including C–H, Cl–Cl and Br–Br, are in the data booklet. You will use them in Reactivity 1.2, and below to find the enthalpy change of each step.</p>
+        </aside>
+
+        <h3>The other way to break a bond</h3>
+        <p>A bond can also break <em>unevenly</em>, with one atom taking both electrons. That is <strong>heterolytic fission</strong>. It makes ions, not radicals, and it is drawn with one full curly arrow. You meet it in Reactivity 3.4. Use the next diagram to compare the two.</p>
+
+        <figure data-s1-widget="r3-3.fission" data-title="Breaking a bond, step by step" data-start="cl2">
+          <p class="widget__fallback">An interactive diagram appears here when JavaScript is on. It breaks a chosen bond one step at a time, homolytically or heterolytically, and draws the arrows.</p>
+          <figcaption>Choose a bond and a type of fission, then press Next step. Compare the arrows (one barb or two), how many electrons each fragment takes, and whether radicals or ions form.</figcaption>
+        </figure>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Homolytic and heterolytic fission</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Homolytic</th><th scope="col">Heterolytic</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Bonding electrons</th><td>one to each fragment</td><td>both to one fragment</td></tr>
+              <tr><th scope="row">Products</th><td>two radicals</td><td>a positive ion and a negative ion</td></tr>
+              <tr><th scope="row">Arrows</th><td>two fishhook arrows</td><td>one full curly arrow</td></tr>
+              <tr><th scope="row">Example</th><td><span class="chem">Br2 -> 2Br•</span></td><td><span class="chem">HBr -> H+ + Br-</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--exam">
+          <p>For "explain the initiation step", give three things: the equation <span class="chem">Cl2 -> 2Cl•</span>, the condition (UV light), and the type of bond breaking (homolytic fission: each atom takes one electron).</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-3" data-syllabus="Reactivity 3.3.2" data-count="4" data-title="Homolytic fission: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.3.3 -->
+      <section class="topic-section" id="substitution" data-toc="Radical substitution">
+        <span class="section-code">Reactivity 3.3.3</span>
+        <h2>Radical substitution of alkanes</h2>
+        <p>Alkanes are unreactive. Their C–C and C–H bonds are strong and almost non-polar, so ions and polar reagents leave them alone. Radicals are reactive enough to attack them.</p>
+        <p>In UV light, methane and chlorine react. A hydrogen atom is <strong>substituted</strong> (replaced) by a chlorine atom:</p>
+        <p class="r33-eq"><span class="chem">CH4 + Cl2 -> CH3Cl + HCl</span> &nbsp; (UV light)</p>
+        <p>The reaction is called <dfn>radical substitution</dfn>. It does not happen in one step. It happens as a <strong>chain reaction</strong> in three stages.</p>
+
+        <h3>1. Initiation: radicals are made</h3>
+        <p>UV light breaks some Cl–Cl bonds by homolytic fission.</p>
+        <p class="r33-eq"><span class="chem">Cl2 -> 2Cl•</span></p>
+
+        <h3>2. Propagation: radicals react, and new radicals form</h3>
+        <p>A chlorine radical takes a hydrogen atom from methane. The products are hydrogen chloride and a methyl radical.</p>
+        <p class="r33-eq"><span class="chem">CH4 + Cl• -> •CH3 + HCl</span></p>
+        <p>The methyl radical takes a chlorine atom from a chlorine molecule. This makes the product, chloromethane, and a <strong>new</strong> chlorine radical.</p>
+        <p class="r33-eq"><span class="chem">•CH3 + Cl2 -> CH3Cl + Cl•</span></p>
+        <p>That new <span class="chem">Cl•</span> can start the first propagation step again. So the two steps repeat in a cycle, and one radical from initiation can make thousands of product molecules. That is why it is a chain reaction. Add the two propagation steps and cancel the radicals: you get the overall equation.</p>
+
+        <h3>3. Termination: radicals are removed</h3>
+        <p>When two radicals meet, their unpaired electrons pair up and form a bond. No radical is left, so that chain stops.</p>
+        <p class="r33-eq"><span class="chem">Cl• + Cl• -> Cl2</span></p>
+        <p class="r33-eq"><span class="chem">•CH3 + Cl• -> CH3Cl</span></p>
+        <p class="r33-eq"><span class="chem">•CH3 + •CH3 -> C2H6</span></p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Counting radicals tells you the type of step</caption>
+            <thead><tr><th scope="col">Step</th><th scope="col" class="num">Radicals used</th><th scope="col" class="num">Radicals made</th><th scope="col">Effect</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">initiation</th><td class="num">0</td><td class="num">2</td><td>starts chains</td></tr>
+              <tr><th scope="row">propagation</th><td class="num">1</td><td class="num">1</td><td>keeps the chain going and makes the product</td></tr>
+              <tr><th scope="row">termination</th><td class="num">2</td><td class="num">0</td><td>ends a chain</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--mistake">
+          <p>A common wrong propagation step is <span class="chem">CH4 + Cl• -> CH3Cl + H•</span>. Hydrogen radicals are not formed. The chlorine radical takes a <em>hydrogen atom</em> and makes <span class="chem">HCl</span>, leaving <span class="chem">•CH3</span>.</p>
+        </aside>
+
+        <h3>Why you get a mixture of products</h3>
+        <ul>
+          <li><strong>Further substitution.</strong> Chloromethane still has C–H bonds. A chlorine radical can attack it too, giving <span class="chem">CH2Cl2</span>, then <span class="chem">CHCl3</span> and <span class="chem">CCl4</span>.</li>
+          <li><strong>Termination products.</strong> Two methyl radicals give ethane, <span class="chem">C2H6</span>, which was not in the starting mixture.</li>
+          <li><strong>Different hydrogen atoms.</strong> In a larger alkane, the halogen can replace different H atoms. Propane gives both 1-chloropropane and 2-chloropropane.</li>
+        </ul>
+        <p>So radical substitution is not a clean way to make one product. Using a large excess of the alkane makes the monosubstituted product the main one, because a chlorine radical then usually meets an alkane molecule, not a product molecule.</p>
+
+        <figure data-s1-widget="r3-3.chain" data-title="Radical chain workbench">
+          <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. You classify the steps of a radical substitution, find the chain carriers, and predict which products can form.</p>
+          <figcaption>Work through the three tasks for each reaction. In task 1, two of the steps are not part of the mechanism at all: counting radicals alone will not catch them.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The mechanism for ethane and bromine</h3>
+          <div class="worked__problem">
+            <p>Ethane reacts with bromine in UV light to form bromoethane. Write equations for the initiation step, the two propagation steps and one termination step that forms an unexpected hydrocarbon.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Initiation">
+              <p class="worked__why">UV light breaks the weakest bond, Br–Br, homolytically.</p>
+              <div class="worked__math"><span class="chem">Br2 -> 2Br•</span></div>
+            </li>
+            <li data-title="First propagation step">
+              <p class="worked__why">The halogen radical takes an H atom from the alkane: HBr and an alkyl radical form.</p>
+              <div class="worked__math"><span class="chem">C2H6 + Br• -> •C2H5 + HBr</span></div>
+            </li>
+            <li data-title="Second propagation step">
+              <p class="worked__why">The alkyl radical takes a Br atom from Br<sub>2</sub>, making the product and a new Br•.</p>
+              <div class="worked__math"><span class="chem">•C2H5 + Br2 -> C2H5Br + Br•</span></div>
+            </li>
+            <li data-title="Termination giving a hydrocarbon">
+              <p class="worked__why">Two ethyl radicals pair their electrons. The C4 chain is the unexpected product.</p>
+              <div class="worked__math"><span class="chem">•C2H5 + •C2H5 -> C4H10</span></div>
+            </li>
+            <li data-title="Check">
+              <p class="worked__why">Each propagation step has one radical on each side; the termination step has none on the right.</p>
+              <div class="worked__math">propagation: 1 radical → 1 radical; termination: 2 radicals → 0</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">Br2 -> 2Br•</span>; <span class="chem">C2H6 + Br• -> •C2H5 + HBr</span>; <span class="chem">•C2H5 + Br2 -> C2H5Br + Br•</span>; <span class="chem">•C2H5 + •C2H5 -> C4H10</span> (butane).</p></div>
+        </div>
+
+        <h3>Energy changes in the propagation steps</h3>
+        <p>You can find the enthalpy change of each step from bond enthalpies (Reactivity 1.2): bonds broken minus bonds formed. A radical has no bond to break where its dot is, so only the bonds that change count.</p>
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Enthalpy change of the propagation steps for chlorine</h3>
+          <div class="worked__problem">
+            <p>Use these bond enthalpies, in <span class="unit">kJ mol-1</span>: C–H 414, Cl–Cl 242, H–Cl 431, C–Cl 324. Calculate ΔH for each propagation step in the chlorination of methane, and show that they add up to ΔH for <span class="chem">CH4 + Cl2 -> CH3Cl + HCl</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="First propagation step">
+              <p class="worked__why">One C–H bond breaks; one H–Cl bond forms.</p>
+              <div class="worked__math"><span class="chem">CH4 + Cl• -> •CH3 + HCl</span></div>
+              <div class="worked__math">ΔH = 414 − 431 = −17 <span class="unit">kJ mol-1</span></div>
+            </li>
+            <li data-title="Second propagation step">
+              <p class="worked__why">One Cl–Cl bond breaks; one C–Cl bond forms.</p>
+              <div class="worked__math"><span class="chem">•CH3 + Cl2 -> CH3Cl + Cl•</span></div>
+              <div class="worked__math">ΔH = 242 − 324 = −82 <span class="unit">kJ mol-1</span></div>
+            </li>
+            <li data-title="Add the two steps">
+              <p class="worked__why">The radicals cancel when you add the steps, so the ΔH values add too (Hess's law).</p>
+              <div class="worked__math">ΔH = (−17) + (−82) = <b>−99 <span class="unit">kJ mol-1</span></b></div>
+            </li>
+            <li data-title="Check against the overall equation">
+              <p class="worked__why">Overall, one C–H and one Cl–Cl break; one C–Cl and one H–Cl form.</p>
+              <div class="worked__math">(414 + 242) − (324 + 431) = −99 <span class="unit">kJ mol-1</span></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>−17 <span class="unit">kJ mol-1</span> and −82 <span class="unit">kJ mol-1</span>; total −99 <span class="unit">kJ mol-1</span>. Both propagation steps are exothermic.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="48" data-tolerance="0.5" data-unit="kJ mol-1" data-label="ΔH">
+          <div class="tryit__q"><p>For bromine, use C–H 414, Br–Br 193, H–Br 366 and C–Br 285 <span class="unit">kJ mol-1</span>. Calculate ΔH for the first propagation step, <span class="chem">CH4 + Br• -> •CH3 + HBr</span>. Include the sign.</p></div>
+          <ol class="tryit__hints">
+            <li>Which bond breaks, and which bond forms, in this step?</li>
+            <li>ΔH = E(C–H) − E(H–Br).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">ΔH = 414 − 366 = +48 <span class="unit">kJ mol-1</span></div>
+            <p>This step is endothermic for bromine. It is one reason why bromine reacts with methane more slowly than chlorine does.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>Equations with dots are what you need for propagation and termination. Fishhook arrows for propagation steps, the order of stability of radicals, radical addition polymerization and the radical chemistry of CFCs and ozone are not required here.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-3" data-syllabus="Reactivity 3.3.3" data-count="5" data-title="Radical substitution: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <div class="prose">
+          <h3>Why does a reaction with radicals need light or heat to start, but then keep going?</h3>
+          <p>Making the first radicals means breaking a covalent bond, and that needs energy: UV light or heat (Reactivity 1.2, bond enthalpy). Once radicals exist, each propagation step uses one radical and makes another. Each step is fast because radicals are so reactive, so the chain continues until two radicals happen to meet.</p>
+
+          <h3>How is radical substitution different from the reactions in Reactivity 3.4?</h3>
+          <p>Radical reactions move single electrons and involve species with no charge. In Reactivity 3.4, bonds break and form by moving <em>pairs</em> of electrons: a nucleophile donates a pair, an electrophile accepts one, and ions are often involved. The arrows show the difference: fishhook arrows here, full curly arrows there.</p>
+
+          <h3>Why are alkanes so unreactive, yet useful as fuels?</h3>
+          <p>C–C and C–H bonds are strong and almost non-polar (Structure 2.2), so there is no partial charge for an ion or polar molecule to attack. Only very reactive species, such as radicals or oxygen at high temperature, react with them. Combustion (Reactivity 1.3) also goes by radical chain reactions, which is why a flame or spark is needed to start it.</p>
+
+          <h3>Why do radicals matter in the upper atmosphere?</h3>
+          <p>UV light in the stratosphere can break C–Cl bonds in CFCs homolytically. The chlorine radicals then destroy ozone in a chain reaction, so one radical removes many ozone molecules. You do not need the equations, but the idea is the same chain of initiation, propagation and termination.</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r3-3" data-tier="foundation" data-count="6" data-title="3.3 Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-3" data-tier="exam" data-count="6" data-title="3.3 Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-3" data-tier="challenge" data-count="4" data-title="3.3 Challenge"></div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/mol.js"></script>
+<script src="../data/questions-r3-3.js"></script>
+<script src="../assets/js/widgets-r3-3.js"></script>
+</body>
+</html>
