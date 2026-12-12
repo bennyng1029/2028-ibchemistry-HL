@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Structure 3.2 Functional groups:
+   IB Chem Lab — question bank for Structure 3.2 Functional groups:
    classification of organic compounds (SL + HL core, understandings 3.2.1–3.2.6).
    Schema: docs/AUTHORING.md section 4.  All questions are original.
    The Additional HL understandings 3.2.7–3.2.12 (stereoisomers and spectra)

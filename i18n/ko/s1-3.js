@@ -1,4 +1,4 @@
-/* s1-3 — ko translation overlay for Structure Lab (page text, attributes, widget strings).
+/* s1-3 — ko translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ko', 's1-3', {
   strings: {
 
     // page title (browser tab)
-    "1.3 Electron configurations | Structure Lab": "1.3 전자 배치 | Structure Lab",
+    "1.3 Electron configurations | IB Chem Lab": "1.3 전자 배치 | IB Chem Lab",
 
     // Electron configurations > page header > p
     "Structure 1.3": "Structure 1.3",

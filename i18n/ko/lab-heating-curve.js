@@ -1,4 +1,4 @@
-/* lab-heating-curve — ko translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-heating-curve — ko translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ko', 'lab-heating-curve', {
   strings: {
 
     // page title (browser tab)
-    "Lab 3 Heating and cooling curves | Structure Lab": "실험 3 가열 곡선과 냉각 곡선 | Structure Lab",
+    "Lab 3 Heating and cooling curves | IB Chem Lab": "실험 3 가열 곡선과 냉각 곡선 | IB Chem Lab",
 
     // Heating and cooling curves > page header > p
     "Lab 3 · Structure 1.1": "실험 3 · Structure 1.1",

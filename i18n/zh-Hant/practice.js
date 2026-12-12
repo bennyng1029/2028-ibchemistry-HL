@@ -1,9 +1,9 @@
-/* practice — zh-Hant translation overlay for Structure Lab.
+/* practice — zh-Hant translation overlay for IB Chem Lab.
    Keys are the English source text. Fill in the values; leave "" for "not translated yet" (English is shown).
    Do not edit keys. See docs/TRANSLATING.md. */
 S1.i18n.register('zh-Hant', 'practice', {
   "strings": {
-    "Practice | Structure Lab": "練習 | Structure Lab",
+    "Practice | IB Chem Lab": "練習 | IB Chem Lab",
     "Structure 1, 2 and 3 · all topics": "Structure 1、2 和 3 · 所有課題",
     "Choose what to practise, then answer one question at a time. You get feedback straight away, and anything you miss is saved so you can come back to it.": "先選擇想練習的內容，然後逐題作答。你會即時得到回饋，答錯的題目會儲存下來，方便之後再做。",
     "What the difficulty levels mean": "各難度的意思",

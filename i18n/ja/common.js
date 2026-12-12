@@ -1,4 +1,4 @@
-/* common — ja shared overlay for Structure Lab: strings repeated across topic pages.
+/* common — ja shared overlay for IB Chem Lab: strings repeated across topic pages.
    Looked up after a page's own file (the page file wins). Format and rules: docs/TRANSLATING.md.
    Element names: keys are the English names exactly as in S1.chem.elements (assets/js/chem.js);
    values are the Japanese names of docs/glossary-ja.md section 14 (Chemical Society of Japan names). */

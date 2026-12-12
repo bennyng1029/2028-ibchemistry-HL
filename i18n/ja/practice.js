@@ -1,9 +1,9 @@
-/* practice — ja translation overlay for Structure Lab.
+/* practice — ja translation overlay for IB Chem Lab.
    Keys are the English source text. Fill in the values; leave "" for "not translated yet" (English is shown).
    Do not edit keys. See docs/TRANSLATING.md. */
 S1.i18n.register('ja', 'practice', {
   "strings": {
-    "Practice | Structure Lab": "練習 | Structure Lab",
+    "Practice | IB Chem Lab": "練習 | IB Chem Lab",
     "Structure 1, 2 and 3 · all topics": "Structure 1・2・3 · 全トピック",
     "Choose what to practise, then answer one question at a time. You get feedback straight away, and anything you miss is saved so you can come back to it.": "練習する内容を選び、1 問ずつ答えましょう。答えるとすぐにフィードバックが表示されます。間違えた問題は保存されるので、あとでもう一度取り組めます。",
     "What the difficulty levels mean": "難易度の意味",

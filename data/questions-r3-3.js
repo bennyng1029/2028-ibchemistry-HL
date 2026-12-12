@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Reactivity 3.3 Electron sharing reactions
+   IB Chem Lab — question bank for Reactivity 3.3 Electron sharing reactions
    (SL and HL core, understandings 3.3.1–3.3.3; there is no AHL in 3.3).
    Schema: docs/AUTHORING.md section 4.  All questions are original.
 

@@ -1,4 +1,4 @@
-/* home — ko translation overlay for Structure Lab (page text, attributes, widget strings).
+/* home — ko translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ko', 'home', {
   strings: {
 
     // page title (browser tab)
-    "Structure Lab: IB Chemistry, the Structure theme": "Structure Lab: IB Chemistry, Structure 주제",
+    "IB Chem Lab: IB Chemistry, the Structure theme": "IB Chem Lab: IB Chemistry, Structure 주제",
 
     // What matter is made of, and how it holds together > p
     "IB Chemistry · Structure 1, 2 and 3": "IB Chemistry · Structure 1, 2, 3",

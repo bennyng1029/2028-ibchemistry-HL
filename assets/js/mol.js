@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — mol.js   (optional; load after chem.js and core.js)
+   IB Chem Lab — mol.js   (optional; load after chem.js and core.js)
    Shared drawing helpers for the bonding and organic topics: S1.mol.
 
      S1.mol.lewis(el, spec)        Lewis formula (SVG)

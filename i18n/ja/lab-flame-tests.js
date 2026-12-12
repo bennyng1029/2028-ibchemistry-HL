@@ -1,4 +1,4 @@
-/* lab-flame-tests — ja translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-flame-tests — ja translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ja', 'lab-flame-tests', {
   strings: {
 
     // page title (browser tab)
-    "Lab 4 Flame tests and emission spectra | Structure Lab": "実験 4 炎色反応と発光スペクトル | Structure Lab",
+    "Lab 4 Flame tests and emission spectra | IB Chem Lab": "実験 4 炎色反応と発光スペクトル | IB Chem Lab",
 
     // Flame tests and emission spectra > page header > p
     "Lab 4 · Structure 1.3": "実験 4 · Structure 1.3",

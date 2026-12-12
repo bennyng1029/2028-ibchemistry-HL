@@ -1,4 +1,4 @@
-/* s3-2h — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* s3-2h — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 's3-2h', {
   strings: {
 
     // page title (browser tab)
-    "3.2 Functional groups: Additional HL | Structure Lab": "3.2 官能基：HL 附加內容 | Structure Lab",
+    "3.2 Functional groups: Additional HL | IB Chem Lab": "3.2 官能基：HL 附加內容 | IB Chem Lab",
 
     // Functional groups: Additional HL > page header > p
     "Structure 3.2 <span class=\"badge badge--ahl\">Additional HL</span>": "Structure 3.2 <span class=\"badge badge--ahl\">HL 附加內容</span>",

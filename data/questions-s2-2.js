@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Structure 2.2 The covalent model
+   IB Chem Lab — question bank for Structure 2.2 The covalent model
    SL+HL core only: understandings 2.2.1–2.2.10 (all level 'sl').
    The Additional HL understandings 2.2.11–2.2.16 are in questions-s2-2h.js.
    Schema: docs/AUTHORING.md section 4.  All questions are original.

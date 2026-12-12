@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Reactivity 3.4 Electron-pair sharing
+   IB Chem Lab — question bank for Reactivity 3.4 Electron-pair sharing
    reactions: SL and HL core (understandings 3.4.1–3.4.5).
    Schema: docs/AUTHORING.md section 4.  All questions are original.
    The Additional HL understandings 3.4.6–3.4.13 (Lewis acids and bases,

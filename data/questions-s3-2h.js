@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Structure 3.2 Functional groups: Additional HL
+   IB Chem Lab — question bank for Structure 3.2 Functional groups: Additional HL
    (understandings 3.2.7–3.2.12: stereoisomers, mass spectrometry, infrared,
    1H NMR, splitting patterns, combined analysis).  Every question is AHL.
    Schema: docs/AUTHORING.md section 4.  All questions are original.

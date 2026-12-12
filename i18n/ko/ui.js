@@ -1,4 +1,4 @@
-/* ui — ko translation overlay for Structure Lab (page text, attributes, widget strings).
+/* ui — ko translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -30,7 +30,7 @@ S1.i18n.register('ko', 'ui', {
     "{shown} of {total} steps": "{total}단계 중 {shown}단계",
 
     // shell: core.js
-    "<strong>Structure Lab</strong> is an independent study guide for the Structure theme of IB Chemistry.": "<strong>Structure Lab</strong>은 IB Chemistry의 Structure 주제를 다루는 독립적인 학습 안내서예요.",
+    "<strong>IB Chem Lab</strong> is an independent study guide for the Structure and Reactivity themes of IB Chemistry.": "<strong>IB Chem Lab</strong>은 IB Chemistry의 Structure 주제와 Reactivity 주제를 다루는 독립적인 학습 안내서예요.",
 
     // shell: quiz.js
     "1 question matches": "조건에 맞는 문제 1개",

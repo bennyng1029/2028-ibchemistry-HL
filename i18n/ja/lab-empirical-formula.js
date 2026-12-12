@@ -1,4 +1,4 @@
-/* lab-empirical-formula — ja translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-empirical-formula — ja translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ja', 'lab-empirical-formula', {
   strings: {
 
     // page title (browser tab)
-    "Lab 5 Finding an empirical formula by experiment | Structure Lab": "実験 5 実験で組成式を求める | Structure Lab",
+    "Lab 5 Finding an empirical formula by experiment | IB Chem Lab": "実験 5 実験で組成式を求める | IB Chem Lab",
 
     // Finding an empirical formula by experiment > page header > p
     "Lab 5 · Structure 1.4": "実験 5 · Structure 1.4",

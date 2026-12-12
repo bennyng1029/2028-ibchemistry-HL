@@ -1,4 +1,4 @@
-/* lab-empirical-formula.q — ko question translations for Structure Lab.
+/* lab-empirical-formula.q — ko question translations for IB Chem Lab.
    Each field has the English above it as a comment. Fill in the "" values; "" means "not translated yet".
    Keep every tag, number, formula and unit. Do not translate numeric answers or option order.
    Markscheme points and model answers are shown in English with your translation underneath.

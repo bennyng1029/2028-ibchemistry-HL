@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — chart.js   (optional; load after core.js)
+   IB Chem Lab — chart.js   (optional; load after core.js)
    Small canvas charts in the site's theme: S1.chart.
 
      S1.chart.plot(el, spec)          axes + line / scatter / bar / stick series

@@ -1,4 +1,4 @@
-/* s1-4 — ja translation overlay for Structure Lab (page text, attributes, widget strings).
+/* s1-4 — ja translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ja', 's1-4', {
   strings: {
 
     // page title (browser tab)
-    "1.4 Counting particles by mass: the mole | Structure Lab": "1.4 質量で粒子を数える：モル | Structure Lab",
+    "1.4 Counting particles by mass: the mole | IB Chem Lab": "1.4 質量で粒子を数える：モル | IB Chem Lab",
 
     // Counting particles by mass: the mole > page header > p
     "Structure 1.4": "Structure 1.4",

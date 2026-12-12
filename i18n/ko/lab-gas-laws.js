@@ -1,4 +1,4 @@
-/* lab-gas-laws — ko translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-gas-laws — ko translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ko', 'lab-gas-laws', {
   strings: {
 
     // page title (browser tab)
-    "Lab 7 Investigating the gas laws | Structure Lab": "실험 7 기체 법칙 탐구 | Structure Lab",
+    "Lab 7 Investigating the gas laws | IB Chem Lab": "실험 7 기체 법칙 탐구 | IB Chem Lab",
 
     // Investigating the gas laws > page header > p
     "Lab 7 · Structure 1.5": "실험 7 · Structure 1.5",

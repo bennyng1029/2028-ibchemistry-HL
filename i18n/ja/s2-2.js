@@ -1,4 +1,4 @@
-/* s2-2 — ja translation overlay for Structure Lab (page text, attributes, widget strings).
+/* s2-2 — ja translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('ja', 's2-2', {
   strings: {
 
     // page title (browser tab)
-    "2.2 The covalent model | Structure Lab": "2.2 共有結合モデル | Structure Lab",
+    "2.2 The covalent model | IB Chem Lab": "2.2 共有結合モデル | IB Chem Lab",
 
     // The covalent model > page header > p
     "Structure 2.2": "Structure 2.2",

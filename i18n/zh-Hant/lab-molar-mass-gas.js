@@ -1,4 +1,4 @@
-/* lab-molar-mass-gas — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-molar-mass-gas — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 'lab-molar-mass-gas', {
   strings: {
 
     // page title (browser tab)
-    "Lab 8 Molar volume and the molar mass of a gas | Structure Lab": "實驗 8 摩爾體積和氣體的摩爾質量 | Structure Lab",
+    "Lab 8 Molar volume and the molar mass of a gas | IB Chem Lab": "實驗 8 摩爾體積和氣體的摩爾質量 | IB Chem Lab",
 
     // Molar volume and the molar mass of a gas > page header > p
     "Lab 8 · Structure 1.5 and 1.4": "實驗 8 · Structure 1.5 和 1.4",

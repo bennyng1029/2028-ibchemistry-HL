@@ -1,4 +1,4 @@
-/* ui — ja translation overlay for Structure Lab.
+/* ui — ja translation overlay for IB Chem Lab.
    Keys are the English source text. Fill in the values; leave "" for "not translated yet" (English is shown).
    Do not edit keys. See docs/TRANSLATING.md. */
 S1.i18n.register('ja', 'ui', {
@@ -9,7 +9,7 @@ S1.i18n.register('ja', 'ui', {
     "{label}, exact value": "{label}、正確な値",
     "{n} questions match": "{n} 問が該当します",
     "{shown} of {total} steps": "ステップ {shown} / {total}",
-    "<strong>Structure Lab</strong> is an independent study guide for the Structure theme of IB Chemistry.": "<strong>Structure Lab</strong> は、IB 化学の「Structure（構造）」テーマを学ぶための、IB とは独立した学習ガイドです。",
+    "<strong>IB Chem Lab</strong> is an independent study guide for the Structure and Reactivity themes of IB Chemistry.": "<strong>IB Chem Lab</strong> は、IB 化学の「Structure（構造）」と「Reactivity（反応性）」の 2 つのテーマを学ぶための、IB とは独立した学習ガイドです。",
     "1 question matches": "1 問が該当します",
     "10 questions": "10 問",
     "20 questions": "20 問",

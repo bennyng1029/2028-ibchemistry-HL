@@ -1,6 +1,6 @@
-# Structure Lab 한국어 용어집 (English → 한국어)
+# IB Chem Lab 한국어 용어집 (English → 한국어)
 
-Structure Lab(IB Chemistry, Structure 1·2·3, first assessment 2025)을 한국어로 옮길 때 따르는 **용어 기준**입니다.
+IB Chem Lab(IB Chemistry, Structure 1·2·3, first assessment 2025)을 한국어로 옮길 때 따르는 **용어 기준**입니다.
 여기 없는 용어를 쓸 때는 먼저 이 표에 추가하세요. 영어 용어 하나에는 번역어 하나를 씁니다.
 
 - 독자: 16세 학생. 시험은 영어로 보고, 설명은 한국어로 읽을 수 있습니다.

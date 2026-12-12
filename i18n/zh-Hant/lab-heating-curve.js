@@ -1,4 +1,4 @@
-/* lab-heating-curve — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-heating-curve — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 'lab-heating-curve', {
   strings: {
 
     // page title (browser tab)
-    "Lab 3 Heating and cooling curves | Structure Lab": "實驗 3 加熱曲線和冷卻曲線 | Structure Lab",
+    "Lab 3 Heating and cooling curves | IB Chem Lab": "實驗 3 加熱曲線和冷卻曲線 | IB Chem Lab",
 
     // Heating and cooling curves > page header > p
     "Lab 3 · Structure 1.1": "實驗 3 · Structure 1.1",

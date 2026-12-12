@@ -1,4 +1,4 @@
-/* common — zh-Hant translation overlay for Structure Lab: strings repeated across topic pages.
+/* common — zh-Hant translation overlay for IB Chem Lab: strings repeated across topic pages.
    Looked up after the page's own file. Keys are the English source text. Do not edit keys. See docs/TRANSLATING.md.
    Element names: docs/glossary-zh-Hant.md section 12 (Hong Kong forms), keyed by the English names in S1.chem.elements.
    Z = 105-108, 117 and 118 use rare characters; pages that list element names show them through S1.chem.elementLabel(),

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Structure Lab — question bank for Structure 2.2, Additional HL
+   IB Chem Lab — question bank for Structure 2.2, Additional HL
    (2.2.11 resonance, 2.2.12 benzene, 2.2.13 expanded octets and five/six
    electron domains, 2.2.14 formal charge, 2.2.15 sigma and pi bonds,
    2.2.16 hybridization, and the AHL guidance of 2.2.3: coordination bonds

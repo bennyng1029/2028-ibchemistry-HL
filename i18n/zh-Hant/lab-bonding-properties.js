@@ -1,4 +1,4 @@
-/* lab-bonding-properties — zh-Hant translation overlay for Structure Lab (page text, attributes, widget strings).
+/* lab-bonding-properties — zh-Hant translation overlay for IB Chem Lab (page text, attributes, widget strings).
    Each entry: a comment saying where the text appears, then "English source": "translation".
    Fill in the translation; leave "" for "not translated yet" (English is shown). Never edit the English key.
    Rules, lints and workflow: docs/TRANSLATING.md. */
@@ -6,7 +6,7 @@ S1.i18n.register('zh-Hant', 'lab-bonding-properties', {
   strings: {
 
     // page title (browser tab)
-    "Lab 9 Identifying the type of bonding from properties | Structure Lab": "實驗 9 從性質辨認鍵合類型 | Structure Lab",
+    "Lab 9 Identifying the type of bonding from properties | IB Chem Lab": "實驗 9 從性質辨認鍵合類型 | IB Chem Lab",
 
     // Identifying the type of bonding from properties > page header > p
     "Lab 9 · Structure 2.1–2.4": "實驗 9 · Structure 2.1–2.4",
