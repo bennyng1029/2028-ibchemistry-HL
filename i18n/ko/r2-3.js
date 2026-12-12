@@ -1184,7 +1184,7 @@ S1.i18n.register('ko', 'r2-3', {
     "reactants favoured": "반응물이 유리",
 
     // The equilibrium constant and Gibbs energy > Additional HL > aria-label attribute
-    "Graph of log base 10 of K against ΔG° at 298 K: a straight line sloping down through K equals 1 at ΔG° zero; ΔG° of minus 33.0 gives K 6.13 times 10 to the 5, ΔG° of plus 27.1 gives K 1.8 times 10 to the minus 5.": "298 K에서 K의 상용로그를 ΔG°에 대해 나타낸 그래프: ΔG°가 0일 때 K = 1을 지나는 오른쪽 아래로 향하는 직선. ΔG° = −33.0이면 K는 6.13 곱하기 10의 5제곱, ΔG° = +27.1이면 K는 1.8 곱하기 10의 마이너스 5제곱.",
+    "Graph of log base 10 of K against ΔG° at 298 K: a straight line sloping down through K equals 1 at ΔG° zero; ΔG° of minus 33.0 gives K 6.13 times 10 to the 5, ΔG° of plus 27.1 gives K 1.8 times 10 to the minus 5.": "298 K에서 K의 밑이 10인 로그를 ΔG°에 대해 나타낸 그래프: ΔG°가 0일 때 K = 1을 지나는 오른쪽 아래로 향하는 직선. ΔG° = −33.0이면 K는 6.13 곱하기 10의 5제곱, ΔG° = +27.1이면 K는 1.8 곱하기 10의 마이너스 5제곱.",
 
     // The equilibrium constant and Gibbs energy > Additional HL > figure label
     // widget string (assets/js/widgets-r2-3.js)
