@@ -9,377 +9,377 @@ S1.i18n.register('ja', 'r2-1', {
     // ── r2-1-q001 · mcq · foundation · SL · Reactivity 2.1.1 · 1 mark
     "r2-1-q001": {
       // EN: <p>Ethane burns completely in oxygen:</p><p><span class="chem">__C2H6(g) + __O2(g) -> __CO2(g) + __H2O(l)</span></p><p>What is the coefficient of <span class="chem">O2</span> when the equation is balanced using the lowest whole numbers?</p>
-      stem: "",
+      stem: "<p>エタンが酸素中で完全燃焼します。</p><p><span class=\"chem\">__C2H6(g) + __O2(g) -> __CO2(g) + __H2O(l)</span></p><p>最も小さい整数で化学反応式を釣り合わせたとき、<span class=\"chem\">O2</span> の係数はいくつですか。</p>",
       options: [
         // EN: 3.5
-        "",
+        "3.5",
         // EN: 4
-        "",
+        "4",
         // EN: 7
-        "",
+        "7",
         // EN: 14
-        "",
+        "14",
       ],
       hints: [
         // EN: Balance C, then H, and leave oxygen until last.
-        "",
+        "C を合わせ、次に H を合わせ、酸素は最後にします。",
         // EN: One <span class="chem">C2H6</span> gives 2 <span class="chem">CO2</span> and 3 <span class="chem">H2O</span>: 7 O atoms. That is 3.5 <span class="chem">O2</span>. Now clear the fraction.
-        "",
+        "<span class=\"chem\">C2H6</span> 1 個から <span class=\"chem\">CO2</span> 2 個と <span class=\"chem\">H2O</span> 3 個ができるので、O 原子は 7 個です。つまり <span class=\"chem\">O2</span> は 3.5 個です。次に分数をなくします。",
       ],
       // EN: <div class="worked__math"><span class="chem">C2H6 + 3.5O2 -> 2CO2 + 3H2O</span></div><div class="worked__math">× 2: <span class="chem">2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(l)</span></div><p>Check: C 4 = 4, H 12 = 12, O 14 = 8 + 6. The coefficient of oxygen is <strong>7</strong>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><span class=\"chem\">C2H6 + 3.5O2 -> 2CO2 + 3H2O</span></div><div class=\"worked__math\">× 2：<span class=\"chem\">2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(l)</span></div><p>確認：C 4 = 4、H 12 = 12、O 14 = 8 + 6。酸素の係数は <strong>7</strong> です。</p>",
       misconception: {
         // EN (option A): With one <span class="chem">C2H6</span> you need 3.5 <span class="chem">O2</span>, but a fraction is not a whole number. Multiply every coefficient by 2.
-        "0": "",
+        "0": "<span class=\"chem\">C2H6</span> 1 個には <span class=\"chem\">O2</span> が 3.5 個必要ですが、分数は整数ではありません。すべての係数を 2 倍します。",
         // EN (option B): Four <span class="chem">O2</span> supply the 8 O atoms in 4 <span class="chem">CO2</span> only. The 6 <span class="chem">H2O</span> molecules also contain oxygen atoms.
-        "1": "",
+        "1": "<span class=\"chem\">O2</span> 4 個では、<span class=\"chem\">CO2</span> 4 個の O 原子 8 個しかまかなえません。<span class=\"chem\">H2O</span> 6 個の分子にも酸素原子が含まれています。",
         // EN (option D): This balances the atoms, but it is double the lowest whole-number ratio (4C2H6 + 14O2 …). Divide every coefficient by 2.
-        "3": "",
+        "3": "これは原子の数は釣り合いますが、最も小さい整数比 (4C2H6 + 14O2 …) の 2 倍です。すべての係数を 2 で割ります。",
       },
     },
 
     // ── r2-1-q002 · mcq · foundation · SL · Reactivity 2.1.1 · 1 mark
     "r2-1-q002": {
       // EN: <p>A student is asked to balance <span class="chem">H2(g) + O2(g) -> H2O(l)</span> and writes <span class="chem">H2(g) + O2(g) -> H2O2(l)</span>. Why is this wrong?</p>
-      stem: "",
+      stem: "<p>ある生徒が <span class=\"chem\">H2(g) + O2(g) -> H2O(l)</span> を釣り合わせるように言われ、<span class=\"chem\">H2(g) + O2(g) -> H2O2(l)</span> と書きました。これが間違いなのはなぜですか。</p>",
       options: [
         // EN: The atoms are still not balanced.
-        "",
+        "それでも原子の数が釣り合っていないから。",
         // EN: Oxygen should be written as O, not <span class="chem">O2</span>.
-        "",
+        "酸素は <span class=\"chem\">O2</span> ではなく O と書くべきだから。",
         // EN: The state symbol of the product should be (g).
-        "",
+        "生成物の状態記号は (g) にすべきだから。",
         // EN: Changing a subscript changes the substance: <span class="chem">H2O2</span> is hydrogen peroxide, not water.
-        "",
+        "添え字を変えると物質が変わってしまうから。<span class=\"chem\">H2O2</span> は過酸化水素であり、水ではない。",
       ],
       hints: [
         // EN: Only coefficients may be changed when balancing.
-        "",
+        "釣り合わせるときに変えてよいのは係数だけです。",
         // EN: What substance has the formula <span class="chem">H2O2</span>?
-        "",
+        "化学式が <span class=\"chem\">H2O2</span> の物質は何でしょうか。",
       ],
       // EN: <p>Subscripts are fixed by the identity of each substance. To balance, change coefficients: <span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span>.</p>
-      solution: "",
+      solution: "<p>添え字は、各物質が何であるかによって決まっています。釣り合わせるには係数を変えます。<span class=\"chem\">2H2(g) + O2(g) -> 2H2O(l)</span>。</p>",
       misconception: {
         // EN (option A): Count again: 2 H and 2 O on each side. The atoms do balance, which is why the trick is tempting. The problem is the product.
-        "0": "",
+        "0": "もう一度数えましょう。両辺とも H 2 個と O 2 個です。原子の数は釣り合っています。だからこのごまかしはつい使いたくなります。問題は生成物のほうです。",
         // EN (option B): Oxygen gas is made of <span class="chem">O2</span> molecules. The formula of a reactant must not be changed.
-        "1": "",
+        "1": "酸素の気体は <span class=\"chem\">O2</span> 分子でできています。反応物の化学式を変えてはいけません。",
         // EN (option C): The state symbol is not the issue. Water at room temperature is a liquid.
-        "2": "",
+        "2": "状態記号は問題ではありません。室温の水は液体です。",
       },
     },
 
     // ── r2-1-q003 · numeric · foundation · SL · Reactivity 2.1.1 · 1 mark
     "r2-1-q003": {
       // EN: <p>Aluminium burns in oxygen to form aluminium oxide:</p><p><span class="chem">__Al(s) + __O2(g) -> __Al2O3(s)</span></p><p>Balance the equation using the lowest whole numbers. What is the <strong>sum</strong> of the coefficients?</p>
-      stem: "",
+      stem: "<p>アルミニウムが酸素中で燃えて、酸化アルミニウムができます。</p><p><span class=\"chem\">__Al(s) + __O2(g) -> __Al2O3(s)</span></p><p>最も小さい整数で化学反応式を釣り合わせなさい。係数の<strong>和</strong>はいくつですか。</p>",
       hints: [
         // EN: O<sub>2</sub> has 2 O atoms and Al<sub>2</sub>O<sub>3</sub> has 3. The lowest common multiple of 2 and 3 is 6.
-        "",
+        "O<sub>2</sub> には O 原子が 2 個、Al<sub>2</sub>O<sub>3</sub> には 3 個あります。2 と 3 の最小公倍数は 6 です。",
         // EN: You need 3 <span class="chem">O2</span> and 2 <span class="chem">Al2O3</span>. Now balance Al.
-        "",
+        "<span class=\"chem\">O2</span> が 3 個、<span class=\"chem\">Al2O3</span> が 2 個必要です。次に Al を合わせます。",
       ],
       // EN: <div class="worked__math"><span class="chem">4Al(s) + 3O2(g) -> 2Al2O3(s)</span></div><p>Check: Al 4 = 4, O 6 = 6. Sum = 4 + 3 + 2 = <strong>9</strong>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><span class=\"chem\">4Al(s) + 3O2(g) -> 2Al2O3(s)</span></div><p>確認：Al 4 = 4、O 6 = 6。和 = 4 + 3 + 2 = <strong>9</strong>。</p>",
     },
 
     // ── r2-1-q004 · order · foundation · SL · Reactivity 2.1.1 · 1 mark
     "r2-1-q004": {
       // EN: <p>Put these steps in order to deduce the balanced equation for the complete combustion of a hydrocarbon.</p>
-      stem: "",
+      stem: "<p>炭化水素の完全燃焼について、釣り合った化学反応式を導く (deduce) 手順を、正しい順に並べなさい。</p>",
       options: [
         // EN: Write the correct formulas of the hydrocarbon, oxygen, carbon dioxide and water.
-        "",
+        "炭化水素、酸素、二酸化炭素、水の正しい化学式を書く。",
         // EN: Balance the carbon atoms with a coefficient in front of <span class="chem">CO2</span>.
-        "",
+        "<span class=\"chem\">CO2</span> の前に係数を付けて、炭素原子の数を合わせる。",
         // EN: Balance the hydrogen atoms with a coefficient in front of <span class="chem">H2O</span>.
-        "",
+        "<span class=\"chem\">H2O</span> の前に係数を付けて、水素原子の数を合わせる。",
         // EN: Balance the oxygen atoms with a coefficient in front of <span class="chem">O2</span>, using a fraction if necessary.
-        "",
+        "<span class=\"chem\">O2</span> の前に係数を付けて、酸素原子の数を合わせる。必要なら分数を使う。",
         // EN: Multiply every coefficient by 2 if there is a fraction, then recount every element and add state symbols.
-        "",
+        "分数があるときはすべての係数を 2 倍し、すべての元素を数え直して、状態記号を付ける。",
       ],
       hints: [
         // EN: Formulas first, then elements that are in only one substance on each side.
-        "",
+        "まず化学式、次に両辺とも 1 つの物質にだけ含まれる元素です。",
         // EN: Oxygen is on its own on the left, so it can be adjusted last without upsetting the others.
-        "",
+        "酸素は左辺で単体として現れるので、最後に調整すれば、ほかの元素を乱しません。",
       ],
       // EN: <p>Formulas, carbon, hydrogen, oxygen, then clear fractions and check. Balancing the element that appears on its own last means one coefficient fixes it.</p>
-      solution: "",
+      solution: "<p>化学式、炭素、水素、酸素、そして分数をなくして確かめる、の順です。単体で現れる元素を最後に合わせれば、係数 1 つで決まります。</p>",
     },
 
     // ── r2-1-q005 · multi · exam · SL · Reactivity 2.1.1 · 2 marks
     "r2-1-q005": {
       // EN: <p>Which equations are balanced? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>釣り合っている化学反応式はどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: <span class="chem">Fe2O3 + 3CO -> 2Fe + 3CO2</span>
-        "",
+        "<span class=\"chem\">Fe2O3 + 3CO -> 2Fe + 3CO2</span>",
         // EN: <span class="chem">2KClO3 -> 2KCl + 3O2</span>
-        "",
+        "<span class=\"chem\">2KClO3 -> 2KCl + 3O2</span>",
         // EN: <span class="chem">CaCO3 + HCl -> CaCl2 + H2O + CO2</span>
-        "",
+        "<span class=\"chem\">CaCO3 + HCl -> CaCl2 + H2O + CO2</span>",
         // EN: <span class="chem">4NH3 + 5O2 -> 4NO + 6H2O</span>
-        "",
+        "<span class=\"chem\">4NH3 + 5O2 -> 4NO + 6H2O</span>",
         // EN: <span class="chem">Mg + HNO3 -> Mg(NO3)2 + H2</span>
-        "",
+        "<span class=\"chem\">Mg + HNO3 -> Mg(NO3)2 + H2</span>",
       ],
       hints: [
         // EN: Count each element on both sides. A subscript after a bracket multiplies everything inside it.
-        "",
+        "各元素を両辺で数えます。括弧のあとの添え字は、括弧の中のすべてにかかります。",
       ],
       // EN: <p>Balanced: <span class="chem">Fe2O3 + 3CO -> 2Fe + 3CO2</span> (Fe 2, C 3, O 6), <span class="chem">2KClO3 -> 2KCl + 3O2</span> (K 2, Cl 2, O 6) and <span class="chem">4NH3 + 5O2 -> 4NO + 6H2O</span> (N 4, H 12, O 10).</p><p>Not balanced: the calcium carbonate equation needs 2HCl, and the magnesium equation needs 2HNO3.</p>
-      solution: "",
+      solution: "<p>釣り合っているのは、<span class=\"chem\">Fe2O3 + 3CO -> 2Fe + 3CO2</span> (Fe 2、C 3、O 6)、<span class=\"chem\">2KClO3 -> 2KCl + 3O2</span> (K 2、Cl 2、O 6)、<span class=\"chem\">4NH3 + 5O2 -> 4NO + 6H2O</span> (N 4、H 12、O 10) です。</p><p>釣り合っていないもの：炭酸カルシウムの反応式には 2HCl が必要で、マグネシウムの反応式には 2HNO3 が必要です。</p>",
       misconception: {
         // EN (option C): Count Cl and H: 1 Cl and 1 H on the left, 2 Cl and 2 H on the right. It needs 2HCl.
-        "2": "",
+        "2": "Cl と H を数えましょう。左辺は Cl 1 個と H 1 個、右辺は Cl 2 個と H 2 個です。2HCl が必要です。",
         // EN (option E): There are 2 nitrate groups in <span class="chem">Mg(NO3)2</span> and 2 H in <span class="chem">H2</span>. It needs 2HNO3.
-        "4": "",
+        "4": "<span class=\"chem\">Mg(NO3)2</span> には硝酸基が 2 個あり、<span class=\"chem\">H2</span> には H が 2 個あります。2HNO3 が必要です。",
       },
     },
 
     // ── r2-1-q006 · short · exam · SL · Reactivity 2.1.1 · 2 marks
     "r2-1-q006": {
       // EN: <p>Solid sodium hydrogencarbonate, <span class="chem">NaHCO3</span>, reacts with dilute sulfuric acid to form sodium sulfate solution, water and carbon dioxide.</p><p>Deduce the balanced equation for this reaction, including state symbols.</p>
-      stem: "",
+      stem: "<p>固体の炭酸水素ナトリウム <span class=\"chem\">NaHCO3</span> が希硫酸と反応して、硫酸ナトリウム水溶液、水、二酸化炭素ができます。</p><p>この反応の、状態記号を含む釣り合った化学反応式を導きなさい (deduce)。</p>",
       hints: [
         // EN: <span class="chem">Na2SO4</span> contains 2 Na, so you need 2 <span class="chem">NaHCO3</span>.
-        "",
+        "<span class=\"chem\">Na2SO4</span> には Na が 2 個あるので、<span class=\"chem\">NaHCO3</span> が 2 個必要です。",
         // EN: Then count C, H and O. Each NaHCO<sub>3</sub> gives one CO<sub>2</sub>.
-        "",
+        "次に C、H、O を数えます。NaHCO<sub>3</sub> 1 個から CO<sub>2</sub> が 1 個できます。",
       ],
       // EN: <p>Balance Na first (2 <span class="chem">NaHCO3</span>), then C (2 <span class="chem">CO2</span>), then H: 2 + 2 = 4 H on the left, so 2 <span class="chem">H2O</span>. O: 6 + 4 = 10 on the left; 4 + 2 + 4 = 10 on the right.</p><div class="worked__math"><span class="chem">2NaHCO3(s) + H2SO4(aq) -> Na2SO4(aq) + 2H2O(l) + 2CO2(g)</span></div>
-      solution: "",
+      solution: "<p>まず Na を合わせ (<span class=\"chem\">NaHCO3</span> 2 個)、次に C (<span class=\"chem\">CO2</span> 2 個)、次に H です。左辺は 2 + 2 = 4 個の H なので、<span class=\"chem\">H2O</span> は 2 個です。O は、左辺が 6 + 4 = 10 個、右辺が 4 + 2 + 4 = 10 個です。</p><div class=\"worked__math\"><span class=\"chem\">2NaHCO3(s) + H2SO4(aq) -> Na2SO4(aq) + 2H2O(l) + 2CO2(g)</span></div>",
       // EN: <p><span class="chem">2NaHCO3(s) + H2SO4(aq) -> Na2SO4(aq) + 2H2O(l) + 2CO2(g)</span></p>
-      answer: "",
+      answer: "<p><span class=\"chem\">2NaHCO3(s) + H2SO4(aq) -> Na2SO4(aq) + 2H2O(l) + 2CO2(g)</span></p>",
       markscheme: [
         // EN: Correct formulas of all reactants and products, correctly balanced.
-        "",
+        "すべての反応物と生成物の化学式が正しく、正しく釣り合っている。",
         // EN: Correct state symbols: (s), (aq), (aq), (l), (g).
-        "",
+        "状態記号が正しい：(s)、(aq)、(aq)、(l)、(g)。",
       ],
     },
 
     // ── r2-1-q007 · mcq · exam · SL · Reactivity 2.1.1 · 1 mark
     "r2-1-q007": {
       // EN: <p>Which equation correctly represents the reaction of magnesium with dilute hydrochloric acid?</p>
-      stem: "",
+      stem: "<p>マグネシウムと希塩酸の反応を正しく表している化学反応式はどれですか。</p>",
       options: [
         // EN: <span class="chem">Mg(s) + HCl(aq) -> MgCl(aq) + H(g)</span>
-        "",
+        "<span class=\"chem\">Mg(s) + HCl(aq) -> MgCl(aq) + H(g)</span>",
         // EN: <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + 2H(g)</span>
-        "",
+        "<span class=\"chem\">Mg(s) + 2HCl(aq) -> MgCl2(aq) + 2H(g)</span>",
         // EN: <span class="chem">Mg(s) + HCl(aq) -> MgCl2(aq) + H2(g)</span>
-        "",
+        "<span class=\"chem\">Mg(s) + HCl(aq) -> MgCl2(aq) + H2(g)</span>",
         // EN: <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>
-        "",
+        "<span class=\"chem\">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>",
       ],
       hints: [
         // EN: Magnesium ions are Mg<sup>2+</sup> and chloride ions are Cl<sup>−</sup>.
-        "",
+        "マグネシウムイオンは Mg<sup>2+</sup>、塩化物イオンは Cl<sup>−</sup> です。",
         // EN: Hydrogen gas is diatomic.
-        "",
+        "水素の気体は二原子分子です。",
       ],
       // EN: <p>Magnesium chloride is <span class="chem">MgCl2</span> and hydrogen gas is <span class="chem">H2</span>. Two HCl provide the 2 Cl and 2 H: <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>.</p>
-      solution: "",
+      solution: "<p>塩化マグネシウムは <span class=\"chem\">MgCl2</span>、水素の気体は <span class=\"chem\">H2</span> です。HCl 2 個が Cl 2 個と H 2 個を与えます。<span class=\"chem\">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>。</p>",
       misconception: {
         // EN (option A): Magnesium forms Mg<sup>2+</sup>, so its chloride is <span class="chem">MgCl2</span>. Hydrogen gas is made of <span class="chem">H2</span> molecules, not single atoms.
-        "0": "",
+        "0": "マグネシウムは Mg<sup>2+</sup> になるので、その塩化物は <span class=\"chem\">MgCl2</span> です。水素の気体は、原子 1 個ではなく <span class=\"chem\">H2</span> 分子でできています。",
         // EN (option B): The atoms balance, but hydrogen gas is diatomic: write <span class="chem">H2(g)</span>, not 2H(g).
-        "1": "",
+        "1": "原子の数は釣り合いますが、水素の気体は二原子分子です。2H(g) ではなく <span class=\"chem\">H2(g)</span> と書きます。",
         // EN (option C): The formulas are right, but there is 1 Cl on the left and 2 on the right. It needs 2HCl.
-        "2": "",
+        "2": "化学式は正しいですが、Cl は左辺が 1 個、右辺が 2 個です。2HCl が必要です。",
       },
     },
 
     // ── r2-1-q008 · numeric · challenge · SL · Reactivity 2.1.1 · 2 marks
     "r2-1-q008": {
       // EN: <p>Pentan-1-ol, <span class="chem">C5H11OH</span>, burns completely in oxygen to form carbon dioxide and water.</p><p>Balance the equation using the lowest whole numbers. What is the coefficient of <span class="chem">O2</span>?</p>
-      stem: "",
+      stem: "<p>ペンタン-1-オール <span class=\"chem\">C5H11OH</span> が酸素中で完全燃焼して、二酸化炭素と水ができます。</p><p>最も小さい整数で化学反応式を釣り合わせなさい。<span class=\"chem\">O2</span> の係数はいくつですか。</p>",
       hints: [
         // EN: Count all the H atoms: 11 + 1 = 12, so 6 <span class="chem">H2O</span> per molecule of alcohol.
-        "",
+        "H 原子をすべて数えます。11 + 1 = 12 なので、アルコール分子 1 個あたり <span class=\"chem\">H2O</span> は 6 個です。",
         // EN: The alcohol already contains one O atom. O needed from O<sub>2</sub> per alcohol molecule = 10 + 6 − 1 = 15 atoms.
-        "",
+        "アルコールにはすでに O 原子が 1 個あります。アルコール分子 1 個あたりに O<sub>2</sub> から必要な O = 10 + 6 − 1 = 15 個です。",
       ],
       // EN: <div class="worked__math"><span class="chem">C5H11OH + 7.5O2 -> 5CO2 + 6H2O</span></div><div class="worked__math"><span class="chem">2C5H11OH(l) + 15O2(g) -> 10CO2(g) + 12H2O(l)</span></div><p>Check O: 2 + 30 = 32 on the left; 20 + 12 = 32 on the right. The coefficient is <strong>15</strong>. The common slip is to forget the O atom already in the alcohol, which gives 8 (one molecule) or 16.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><span class=\"chem\">C5H11OH + 7.5O2 -> 5CO2 + 6H2O</span></div><div class=\"worked__math\"><span class=\"chem\">2C5H11OH(l) + 15O2(g) -> 10CO2(g) + 12H2O(l)</span></div><p>O を確認：左辺は 2 + 30 = 32、右辺は 20 + 12 = 32。係数は <strong>15</strong> です。よくある間違いは、アルコールにすでにある O 原子を忘れることで、すると 8 (分子 1 個の場合) または 16 になります。</p>",
     },
 
     // ── r2-1-q009 · numeric · foundation · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q009": {
       // EN: <p>Magnesium burns in oxygen: <span class="chem">2Mg(s) + O2(g) -> 2MgO(s)</span>.</p><p>Calculate the mass, in g, of magnesium oxide formed from 6.00 g of magnesium.</p>
-      stem: "",
+      stem: "<p>マグネシウムが酸素中で燃えます。<span class=\"chem\">2Mg(s) + O2(g) -> 2MgO(s)</span>。</p><p>マグネシウム 6.00 g からできる酸化マグネシウムの質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: Find <i>n</i>(Mg) with <i>M</i> = 24.31 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i> = 24.31 g mol<sup>−1</sup> で <i>n</i>(Mg) を求めます。",
         // EN: Mg : MgO = 2 : 2 = 1 : 1. <i>M</i>(MgO) = 40.31 g mol<sup>−1</sup>.
-        "",
+        "Mg : MgO = 2 : 2 = 1 : 1。<i>M</i>(MgO) = 40.31 g mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math"><i>n</i>(Mg) = 6.00 ÷ 24.31 = 0.24681 mol</div><div class="worked__math"><i>n</i>(MgO) = 0.24681 × <span class="frac"><span>2</span><span>2</span></span> = 0.24681 mol</div><div class="worked__math"><i>m</i>(MgO) = 0.24681 × 40.31 = 9.949 g = <strong>9.95 g</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(Mg) = 6.00 ÷ 24.31 = 0.24681 mol</div><div class=\"worked__math\"><i>n</i>(MgO) = 0.24681 × <span class=\"frac\"><span>2</span><span>2</span></span> = 0.24681 mol</div><div class=\"worked__math\"><i>m</i>(MgO) = 0.24681 × 40.31 = 9.949 g = <strong>9.95 g</strong></div>",
     },
 
     // ── r2-1-q010 · mcq · foundation · SL · Reactivity 2.1.2 · 1 mark
     "r2-1-q010": {
       // EN: <p><span class="chem">2Al(s) + 3Cl2(g) -> 2AlCl3(s)</span></p><p>What amount of chlorine, in mol, reacts exactly with 0.40 mol of aluminium?</p>
-      stem: "",
+      stem: "<p><span class=\"chem\">2Al(s) + 3Cl2(g) -> 2AlCl3(s)</span></p><p>アルミニウム 0.40 mol とちょうど反応する塩素の物質量は何 mol ですか。</p>",
       options: [
         // EN: 0.27 mol
-        "",
+        "0.27 mol",
         // EN: 0.40 mol
-        "",
+        "0.40 mol",
         // EN: 0.60 mol
-        "",
+        "0.60 mol",
         // EN: 1.2 mol
-        "",
+        "1.2 mol",
       ],
       hints: [
         // EN: <i>n</i>(wanted) = <i>n</i>(given) × coefficient of wanted ÷ coefficient of given.
-        "",
+        "<i>n</i>(求める物質) = <i>n</i>(与えられた物質) × 求める物質の係数 ÷ 与えられた物質の係数。",
       ],
       // EN: <div class="worked__math"><i>n</i>(Cl<sub>2</sub>) = 0.40 mol × <span class="frac"><span>3</span><span>2</span></span> = <strong>0.60 mol</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(Cl<sub>2</sub>) = 0.40 mol × <span class=\"frac\"><span>3</span><span>2</span></span> = <strong>0.60 mol</strong></div>",
       misconception: {
         // EN (option A): The ratio is upside down: 0.40 × 2/3. Put the coefficient of the substance you want on top: 0.40 × 3/2.
-        "0": "",
+        "0": "比が逆になっています。0.40 × 2/3 ではありません。求める物質の係数を上に置きます。0.40 × 3/2 です。",
         // EN (option B): You assumed a 1 : 1 ratio. The coefficients say 2 Al react with 3 Cl<sub>2</sub>.
-        "1": "",
+        "1": "1 : 1 の比だと思い込んでいます。係数は、2 Al が 3 Cl<sub>2</sub> と反応することを表しています。",
         // EN (option D): You multiplied by 3 but did not divide by the 2 in front of Al.
-        "3": "",
+        "3": "3 を掛けましたが、Al の前の 2 で割っていません。",
       },
     },
 
     // ── r2-1-q011 · numeric · exam · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q011": {
       // EN: <p>Calcium oxide is made by heating calcium carbonate: <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>.</p><p>Calculate the mass of calcium carbonate that must be decomposed completely to make 2.50 g of calcium oxide.</p>
-      stem: "",
+      stem: "<p>酸化カルシウムは、炭酸カルシウムを加熱してつくります。<span class=\"chem\">CaCO3(s) -> CaO(s) + CO2(g)</span>。</p><p>酸化カルシウム 2.50 g をつくるために、完全に分解しなければならない炭酸カルシウムの質量を計算しなさい (calculate)。</p>",
       hints: [
         // EN: Start from the substance you know: <i>n</i>(CaO) = 2.50 ÷ 56.08.
-        "",
+        "わかっている物質から始めます。<i>n</i>(CaO) = 2.50 ÷ 56.08。",
         // EN: The ratio is 1 : 1. Multiply by <i>M</i>(CaCO<sub>3</sub>) = 100.09 g mol<sup>−1</sup>.
-        "",
+        "比は 1 : 1 です。<i>M</i>(CaCO<sub>3</sub>) = 100.09 g mol<sup>−1</sup> を掛けます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(CaO) = 2.50 ÷ 56.08 = 0.044579 mol = <i>n</i>(CaCO<sub>3</sub>)</div><div class="worked__math"><i>m</i>(CaCO<sub>3</sub>) = 0.044579 × 100.09 = 4.462 g = <strong>4.46 g</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(CaO) = 2.50 ÷ 56.08 = 0.044579 mol = <i>n</i>(CaCO<sub>3</sub>)</div><div class=\"worked__math\"><i>m</i>(CaCO<sub>3</sub>) = 0.044579 × 100.09 = 4.462 g = <strong>4.46 g</strong></div>",
     },
 
     // ── r2-1-q012 · numeric · exam · SL · Reactivity 2.1.2 · 3 marks
     "r2-1-q012": {
       // EN: <p>Iron is extracted from iron(III) oxide: <span class="chem">Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g)</span>.</p><p>Calculate the maximum mass of iron, in g, that can be made from 25.0 g of iron(III) oxide.</p>
-      stem: "",
+      stem: "<p>鉄は酸化鉄(III)から取り出します。<span class=\"chem\">Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g)</span>。</p><p>酸化鉄(III) 25.0 g からつくれる鉄の最大の質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>M</i>(Fe<sub>2</sub>O<sub>3</sub>) = 2(55.85) + 3(16.00) = 159.70 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(Fe<sub>2</sub>O<sub>3</sub>) = 2(55.85) + 3(16.00) = 159.70 g mol<sup>−1</sup>。",
         // EN: Each Fe<sub>2</sub>O<sub>3</sub> gives 2 Fe.
-        "",
+        "Fe<sub>2</sub>O<sub>3</sub> 1 個から Fe が 2 個できます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(Fe<sub>2</sub>O<sub>3</sub>) = 25.0 ÷ 159.70 = 0.15654 mol</div><div class="worked__math"><i>n</i>(Fe) = 2 × 0.15654 = 0.31309 mol</div><div class="worked__math"><i>m</i>(Fe) = 0.31309 × 55.85 = 17.486 g = <strong>17.5 g</strong></div><p>M1 amount of Fe<sub>2</sub>O<sub>3</sub>, M2 ratio applied, M3 mass. Forgetting the 2 gives 8.74 g.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(Fe<sub>2</sub>O<sub>3</sub>) = 25.0 ÷ 159.70 = 0.15654 mol</div><div class=\"worked__math\"><i>n</i>(Fe) = 2 × 0.15654 = 0.31309 mol</div><div class=\"worked__math\"><i>m</i>(Fe) = 0.31309 × 55.85 = 17.486 g = <strong>17.5 g</strong></div><p>M1 Fe<sub>2</sub>O<sub>3</sub> の物質量、M2 物質量の比の適用、M3 質量。2 を忘れると 8.74 g になります。</p>",
     },
 
     // ── r2-1-q013 · numeric · foundation · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q013": {
       // EN: <p>5.00 g of calcium carbonate reacts with excess hydrochloric acid:</p><p><span class="chem">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></p><p>Calculate the volume of carbon dioxide formed, in dm<sup>3</sup> at STP.</p>
-      stem: "",
+      stem: "<p>炭酸カルシウム 5.00 g が過剰な塩酸と反応します。</p><p><span class=\"chem\">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></p><p>できる二酸化炭素の STP での体積を dm<sup>3</sup> で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>n</i>(CaCO<sub>3</sub>) = 5.00 ÷ 100.09. The ratio CaCO<sub>3</sub> : CO<sub>2</sub> is 1 : 1.
-        "",
+        "<i>n</i>(CaCO<sub>3</sub>) = 5.00 ÷ 100.09。CaCO<sub>3</sub> : CO<sub>2</sub> の比は 1 : 1 です。",
         // EN: At STP, <i>V</i> = <i>n</i> × 22.7 dm<sup>3</sup> mol<sup>−1</sup>.
-        "",
+        "STP では <i>V</i> = <i>n</i> × 22.7 dm<sup>3</sup> mol<sup>−1</sup> です。",
       ],
       // EN: <div class="worked__math"><i>n</i>(CO<sub>2</sub>) = <i>n</i>(CaCO<sub>3</sub>) = 5.00 ÷ 100.09 = 0.049955 mol</div><div class="worked__math"><i>V</i> = 0.049955 × 22.7 = 1.134 dm<sup>3</sup> = <strong>1.13 dm<sup>3</sup></strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(CO<sub>2</sub>) = <i>n</i>(CaCO<sub>3</sub>) = 5.00 ÷ 100.09 = 0.049955 mol</div><div class=\"worked__math\"><i>V</i> = 0.049955 × 22.7 = 1.134 dm<sup>3</sup> = <strong>1.13 dm<sup>3</sup></strong></div>",
     },
 
     // ── r2-1-q014 · mcq · exam · SL · Reactivity 2.1.2 · 1 mark
     "r2-1-q014": {
       // EN: <p><span class="chem">C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)</span></p><p>What volume of oxygen, at STP, is needed to burn 0.100 mol of propane completely?</p>
-      stem: "",
+      stem: "<p><span class=\"chem\">C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)</span></p><p>プロパン 0.100 mol を完全燃焼させるのに必要な酸素の、STP での体積はどれですか。</p>",
       options: [
         // EN: 0.454 <span class="unit">dm3</span>
-        "",
+        "0.454 <span class=\"unit\">dm3</span>",
         // EN: 2.27 <span class="unit">dm3</span>
-        "",
+        "2.27 <span class=\"unit\">dm3</span>",
         // EN: 11.2 <span class="unit">dm3</span>
-        "",
+        "11.2 <span class=\"unit\">dm3</span>",
         // EN: 11.4 <span class="unit">dm3</span>
-        "",
+        "11.4 <span class=\"unit\">dm3</span>",
       ],
       hints: [
         // EN: <i>n</i>(O<sub>2</sub>) = 5 × 0.100 mol.
-        "",
+        "<i>n</i>(O<sub>2</sub>) = 5 × 0.100 mol。",
         // EN: Multiply by the molar volume from the data booklet.
-        "",
+        "データブックレットのモル体積を掛けます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(O<sub>2</sub>) = 0.100 × 5 = 0.500 mol</div><div class="worked__math"><i>V</i> = 0.500 × 22.7 = 11.35 dm<sup>3</sup> ≈ <strong>11.4 dm<sup>3</sup></strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(O<sub>2</sub>) = 0.100 × 5 = 0.500 mol</div><div class=\"worked__math\"><i>V</i> = 0.500 × 22.7 = 11.35 dm<sup>3</sup> ≈ <strong>11.4 dm<sup>3</sup></strong></div>",
       misconception: {
         // EN (option A): You divided by 5 instead of multiplying: 0.100 ÷ 5 = 0.0200 mol. Each propane needs 5 oxygen molecules, so you need more oxygen, not less.
-        "0": "",
+        "0": "掛けるべきところを 5 で割っています。0.100 ÷ 5 = 0.0200 mol です。プロパン 1 個に酸素分子が 5 個必要なので、酸素は少なくではなく多く必要です。",
         // EN (option B): This is the volume of 0.100 mol of gas. The equation needs 5 mol of O<sub>2</sub> for every mol of propane.
-        "1": "",
+        "1": "これは気体 0.100 mol の体積です。化学反応式では、プロパン 1 mol あたり O<sub>2</sub> が 5 mol 必要です。",
         // EN (option C): You used 22.4 dm<sup>3</sup> mol<sup>−1</sup>. The data booklet value at STP (100 kPa) is 22.7.
-        "2": "",
+        "2": "22.4 dm<sup>3</sup> mol<sup>−1</sup> を使っています。データブックレットの STP (100 kPa) の値は 22.7 です。",
       },
     },
 
     // ── r2-1-q015 · numeric · exam · SL · Reactivity 2.1.2 · 2 marks
     "r2-1-q015": {
       // EN: <p>Hydrogen is made by adding zinc to excess dilute hydrochloric acid:</p><p><span class="chem">Zn(s) + 2HCl(aq) -> ZnCl2(aq) + H2(g)</span></p><p>Calculate the mass of zinc, in g, needed to make 150 cm<sup>3</sup> of hydrogen measured at STP.</p>
-      stem: "",
+      stem: "<p>水素は、亜鉛を過剰な希塩酸に加えてつくります。</p><p><span class=\"chem\">Zn(s) + 2HCl(aq) -> ZnCl2(aq) + H2(g)</span></p><p>STP で測って水素 150 cm<sup>3</sup> をつくるのに必要な亜鉛の質量を g で計算しなさい (calculate)。</p>",
       hints: [
         // EN: Convert 150 cm<sup>3</sup> to dm<sup>3</sup> before dividing by 22.7.
-        "",
+        "22.7 で割る前に、150 cm<sup>3</sup> を dm<sup>3</sup> に直します。",
         // EN: Zn : H<sub>2</sub> = 1 : 1, and <i>A</i><sub>r</sub>(Zn) = 65.38.
-        "",
+        "Zn : H<sub>2</sub> = 1 : 1 で、<i>A</i><sub>r</sub>(Zn) = 65.38 です。",
       ],
       // EN: <div class="worked__math"><i>n</i>(H<sub>2</sub>) = 0.150 dm<sup>3</sup> ÷ 22.7 dm<sup>3</sup> mol<sup>−1</sup> = 6.6079 × 10<sup>−3</sup> mol = <i>n</i>(Zn)</div><div class="worked__math"><i>m</i>(Zn) = 6.6079 × 10<sup>−3</sup> × 65.38 = 0.432 g</div><p><strong>0.432 g</strong>. Using 150 instead of 0.150 gives an answer 1000 times too big.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(H<sub>2</sub>) = 0.150 dm<sup>3</sup> ÷ 22.7 dm<sup>3</sup> mol<sup>−1</sup> = 6.6079 × 10<sup>−3</sup> mol = <i>n</i>(Zn)</div><div class=\"worked__math\"><i>m</i>(Zn) = 6.6079 × 10<sup>−3</sup> × 65.38 = 0.432 g</div><p><strong>0.432 g</strong> です。0.150 ではなく 150 を使うと、答えが 1000 倍大きくなります。</p>",
     },
 
     // ── r2-1-q016 · numeric · foundation · SL · Reactivity 2.1.2 · 1 mark
     "r2-1-q016": {
       // EN: <p><span class="chem">2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(l)</span></p><p>What volume of oxygen, in cm<sup>3</sup>, reacts with 20.0 cm<sup>3</sup> of ethane? Both volumes are measured at the same temperature and pressure.</p>
-      stem: "",
+      stem: "<p><span class=\"chem\">2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(l)</span></p><p>エタン 20.0 cm<sup>3</sup> と反応する酸素の体積は何 cm<sup>3</sup> ですか。どちらの体積も同じ温度・圧力で測っています。</p>",
       hints: [
         // EN: Avogadro’s law: for gases at the same T and p, the volume ratio equals the mole ratio.
-        "",
+        "アボガドロの法則：同じ T と p の気体では、体積比は物質量の比に等しくなります。",
         // EN: C<sub>2</sub>H<sub>6</sub> : O<sub>2</sub> = 2 : 7.
-        "",
+        "C<sub>2</sub>H<sub>6</sub> : O<sub>2</sub> = 2 : 7。",
       ],
       // EN: <div class="worked__math"><i>V</i>(O<sub>2</sub>) = 20.0 cm<sup>3</sup> × <span class="frac"><span>7</span><span>2</span></span> = <strong>70.0 cm<sup>3</sup></strong></div><p>No conversion to moles is needed, and the volume unit can stay as cm<sup>3</sup>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>V</i>(O<sub>2</sub>) = 20.0 cm<sup>3</sup> × <span class=\"frac\"><span>7</span><span>2</span></span> = <strong>70.0 cm<sup>3</sup></strong></div><p>物質量に直す必要はなく、体積の単位は cm<sup>3</sup> のままでかまいません。</p>",
     },
 
     // ── r2-1-q017 · numeric · foundation · SL · Reactivity 2.1.2 · 1 mark
     "r2-1-q017": {
       // EN: <p>25.0 cm<sup>3</sup> of 0.100 mol dm<sup>−3</sup> sodium hydroxide is exactly neutralized by sulfuric acid:</p><p><span class="chem">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p><p>Calculate the amount, in mol, of sulfuric acid that reacted.</p>
-      stem: "",
+      stem: "<p>0.100 mol dm<sup>−3</sup> の水酸化ナトリウム 25.0 cm<sup>3</sup> が、硫酸でちょうど中和されます。</p><p><span class=\"chem\">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p><p>反応した硫酸の物質量を mol で計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>n</i>(NaOH) = <i>C</i> × <i>V</i>, with <i>V</i> in dm<sup>3</sup>.
-        "",
+        "<i>n</i>(NaOH) = <i>C</i> × <i>V</i>。<i>V</i> は dm<sup>3</sup> で表します。",
         // EN: H<sub>2</sub>SO<sub>4</sub> : NaOH = 1 : 2, so halve it.
-        "",
+        "H<sub>2</sub>SO<sub>4</sub> : NaOH = 1 : 2 なので、半分にします。",
       ],
       // EN: <div class="worked__math"><i>n</i>(NaOH) = 0.100 × 0.0250 = 2.50 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 2.50 × 10<sup>−3</sup> × <span class="frac"><span>1</span><span>2</span></span> = <strong>1.25 × 10<sup>−3</sup> mol</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(NaOH) = 0.100 × 0.0250 = 2.50 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 2.50 × 10<sup>−3</sup> × <span class=\"frac\"><span>1</span><span>2</span></span> = <strong>1.25 × 10<sup>−3</sup> mol</strong></div>",
     },
 
     // ── r2-1-q018 · numeric · exam · SL · Reactivity 2.1.2 · 3 marks
     "r2-1-q018": {
       // EN: <p>25.00 cm<sup>3</sup> of sodium hydroxide solution was titrated with 0.0500 mol dm<sup>−3</sup> sulfuric acid. The mean of the concordant titres was 21.60 cm<sup>3</sup>.</p><p><span class="chem">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p><p>Calculate the concentration of the sodium hydroxide, in mol dm<sup>−3</sup>.</p>
-      stem: "",
+      stem: "<p>水酸化ナトリウム水溶液 25.00 cm<sup>3</sup> を、0.0500 mol dm<sup>−3</sup> の硫酸で滴定しました。一致した滴定値の平均は 21.60 cm<sup>3</sup> でした。</p><p><span class=\"chem\">H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)</span></p><p>水酸化ナトリウムの濃度を mol dm<sup>−3</sup> で計算しなさい (calculate)。</p>",
       hints: [
         // EN: Start with the solution for which you know both <i>C</i> and <i>V</i>: the acid.
-        "",
+        "<i>C</i> と <i>V</i> の両方がわかっている溶液、つまり酸から始めます。",
         // EN: NaOH : H<sub>2</sub>SO<sub>4</sub> = 2 : 1. Then divide by 0.02500 dm<sup>3</sup>.
-        "",
+        "NaOH : H<sub>2</sub>SO<sub>4</sub> = 2 : 1。そのあと 0.02500 dm<sup>3</sup> で割ります。",
       ],
       // EN: <div class="worked__math"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.0500 × 0.02160 = 1.080 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(NaOH) = 2 × 1.080 × 10<sup>−3</sup> = 2.160 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>C</i>(NaOH) = 2.160 × 10<sup>−3</sup> ÷ 0.02500 = <strong>0.0864 mol dm<sup>−3</sup></strong></div><p>Using a 1 : 1 ratio gives 0.0432 mol dm<sup>−3</sup>, half the true value.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.0500 × 0.02160 = 1.080 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>n</i>(NaOH) = 2 × 1.080 × 10<sup>−3</sup> = 2.160 × 10<sup>−3</sup> mol</div><div class=\"worked__math\"><i>C</i>(NaOH) = 2.160 × 10<sup>−3</sup> ÷ 0.02500 = <strong>0.0864 mol dm<sup>−3</sup></strong></div><p>1 : 1 の比を使うと 0.0432 mol dm<sup>−3</sup> になり、本当の値の半分です。</p>",
     },
 
     // ── r2-1-q019 · mcq · exam · SL · Reactivity 2.1.2 · 1 mark

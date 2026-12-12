@@ -9,376 +9,376 @@ S1.i18n.register('ja', 'r3-1h', {
     // ── r3-1h-q001 · mcq · foundation · AHL · Reactivity 3.1.9 · 1 mark
     "r3-1h-q001": {
       // EN: <p>A solution at 298 K has a pH of 9.40. What is its pOH?</p>
-      stem: "",
+      stem: "<p>298 K で、ある水溶液の pH は 9.40 です。この水溶液の pOH はいくつですか。</p>",
       options: [
         // EN: 9.40
-        "",
+        "9.40",
         // EN: 23.40
-        "",
+        "23.40",
         // EN: 3.98 × 10<sup>−10</sup>
-        "",
+        "3.98 × 10<sup>−10</sup>",
         // EN: 4.60
-        "",
+        "4.60",
       ],
       hints: [
         // EN: At 298 K, pH + pOH = 14.00.
-        "",
+        "298 K では pH + pOH = 14.00 です。",
       ],
       // EN: <div class="worked__math">pOH = 14.00 − pH = 14.00 − 9.40 = <b>4.60</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">pOH = 14.00 − pH = 14.00 − 9.40 = <b>4.60</b></div>",
       misconception: {
         // EN (option A): pH and pOH are only equal in a neutral solution (both 7.00). This solution is alkaline, so its pOH is below 7.
-        "0": "",
+        "0": "pH と pOH が等しいのは、中性の水溶液（どちらも 7.00）のときだけです。この水溶液はアルカリ性なので、pOH は 7 より小さくなります。",
         // EN (option B): pH and pOH add up to 14.00 at 298 K. They are not added to 14 to give pOH.
-        "1": "",
+        "1": "298 K では pH と pOH の和が 14.00 になります。pOH を求めるのに 14 に足すのではありません。",
         // EN (option C): That is [H<sup>+</sup>] = 10<sup>−9.40</sup>, a concentration. pOH is a number on a log scale, like pH.
-        "2": "",
+        "2": "これは [H<sup>+</sup>] = 10<sup>−9.40</sup>、つまり濃度です。pOH は、pH と同じく対数目盛の数です。",
       },
     },
 
     // ── r3-1h-q002 · numeric · foundation · AHL · Reactivity 3.1.9 · 1 mark
     "r3-1h-q002": {
       // EN: <p>Calculate the pOH of 0.0050 <span class="unit">mol dm-3</span> potassium hydroxide, <span class="chem">KOH</span>, at 298 K. Give your answer to 2 decimal places.</p>
-      stem: "",
+      stem: "<p>298 K で、0.0050 <span class=\"unit\">mol dm-3</span> の水酸化カリウム <span class=\"chem\">KOH</span> の pOH を計算しなさい。答えは小数第 2 位まで求めなさい。</p>",
       hints: [
         // EN: KOH is a strong base: it is fully ionized, so [OH<sup>−</sup>] equals the concentration of KOH.
-        "",
+        "KOH は強塩基で、完全に電離するので、[OH<sup>−</sup>] は KOH の濃度に等しくなります。",
         // EN: pOH = −log[OH<sup>−</sup>].
-        "",
+        "pOH = −log[OH<sup>−</sup>]。",
       ],
       // EN: <div class="worked__math">[OH<sup>−</sup>] = 0.0050 <span class="unit">mol dm-3</span></div><div class="worked__math">pOH = −log(0.0050) = <b>2.30</b></div><p>The pH is then 14.00 − 2.30 = 11.70.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">[OH<sup>−</sup>] = 0.0050 <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\">pOH = −log(0.0050) = <b>2.30</b></div><p>pH は 14.00 − 2.30 = 11.70 になります。</p>",
     },
 
     // ── r3-1h-q003 · numeric · foundation · AHL · Reactivity 3.1.9 · 2 marks
     "r3-1h-q003": {
       // EN: <p>A cleaning solution has [OH<sup>−</sup>] = 2.5 × 10<sup>−4</sup> <span class="unit">mol dm-3</span> at 298 K. Calculate its pH, to 2 decimal places.</p>
-      stem: "",
+      stem: "<p>ある洗浄液の 298 K での [OH<sup>−</sup>] は 2.5 × 10<sup>−4</sup> <span class=\"unit\">mol dm-3</span> です。この pH を小数第 2 位まで計算しなさい。</p>",
       hints: [
         // EN: Find pOH first, from [OH<sup>−</sup>].
-        "",
+        "まず [OH<sup>−</sup>] から pOH を求めます。",
         // EN: Then use pH + pOH = 14.00.
-        "",
+        "次に pH + pOH = 14.00 を使います。",
       ],
       // EN: <div class="worked__math">pOH = −log(2.5 × 10<sup>−4</sup>) = 3.602</div><div class="worked__math">pH = 14.00 − 3.602 = <b>10.40</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">pOH = −log(2.5 × 10<sup>−4</sup>) = 3.602</div><div class=\"worked__math\">pH = 14.00 − 3.602 = <b>10.40</b></div>",
     },
 
     // ── r3-1h-q031 · mcq · exam · AHL · Reactivity 3.1.9 · 1 mark
     "r3-1h-q031": {
       // EN: <p>The pH of a solution at 298 K is 2.70. What is [OH<sup>−</sup>] in the solution, in <span class="unit">mol dm-3</span>?</p>
-      stem: "",
+      stem: "<p>298 K で、ある水溶液の pH は 2.70 です。この水溶液の [OH<sup>−</sup>] は <span class=\"unit\">mol dm-3</span> でいくらですか。</p>",
       options: [
         // EN: 2.0 × 10<sup>−3</sup>
-        "",
+        "2.0 × 10<sup>−3</sup>",
         // EN: 5.0 × 10<sup>−12</sup>
-        "",
+        "5.0 × 10<sup>−12</sup>",
         // EN: 5.0 × 10<sup>−3</sup>
-        "",
+        "5.0 × 10<sup>−3</sup>",
         // EN: 11.30
-        "",
+        "11.30",
       ],
       hints: [
         // EN: First find the pOH.
-        "",
+        "まず pOH を求めます。",
         // EN: [OH<sup>−</sup>] = 10<sup>−pOH</sup>.
-        "",
+        "[OH<sup>−</sup>] = 10<sup>−pOH</sup>。",
       ],
       // EN: <div class="worked__math">pOH = 14.00 − 2.70 = 11.30</div><div class="worked__math">[OH<sup>−</sup>] = 10<sup>−11.30</sup> = <b>5.0 × 10<sup>−12</sup> <span class="unit">mol dm-3</span></b></div><p>Check: [H<sup>+</sup>] × [OH<sup>−</sup>] = (2.0 × 10<sup>−3</sup>)(5.0 × 10<sup>−12</sup>) = 1.0 × 10<sup>−14</sup> = <i>K</i><sub>w</sub>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">pOH = 14.00 − 2.70 = 11.30</div><div class=\"worked__math\">[OH<sup>−</sup>] = 10<sup>−11.30</sup> = <b>5.0 × 10<sup>−12</sup> <span class=\"unit\">mol dm-3</span></b></div><p>確認：[H<sup>+</sup>] × [OH<sup>−</sup>] = (2.0 × 10<sup>−3</sup>)(5.0 × 10<sup>−12</sup>) = 1.0 × 10<sup>−14</sup> = <i>K</i><sub>w</sub>。</p>",
       misconception: {
         // EN (option A): That is [H<sup>+</sup>] = 10<sup>−2.70</sup>. An acidic solution has a very small [OH<sup>−</sup>].
-        "0": "",
+        "0": "これは [H<sup>+</sup>] = 10<sup>−2.70</sup> です。酸性の水溶液では、[OH<sup>−</sup>] はとても小さくなります。",
         // EN (option C): Check the power of ten: pOH is 11.30, so [OH<sup>−</sup>] = 10<sup>−11.30</sup>, not 10<sup>−2.30</sup>.
-        "2": "",
+        "2": "10 の指数を確かめましょう。pOH は 11.30 なので、[OH<sup>−</sup>] = 10<sup>−11.30</sup> で、10<sup>−2.30</sup> ではありません。",
         // EN (option D): 11.30 is the pOH, not the concentration. Convert it with [OH<sup>−</sup>] = 10<sup>−pOH</sup>.
-        "3": "",
+        "3": "11.30 は pOH であって、濃度ではありません。[OH<sup>−</sup>] = 10<sup>−pOH</sup> で変換します。",
       },
     },
 
     // ── r3-1h-q004 · mcq · foundation · AHL · Reactivity 3.1.10 · 1 mark
     "r3-1h-q004": {
       // EN: <p>Data for four weak acids are given. Which is the <strong>strongest</strong> acid?</p>
-      stem: "",
+      stem: "<p>4 つの弱酸のデータが与えられています。<strong>最も強い</strong>酸はどれですか。</p>",
       options: [
         // EN: Acid X: <i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup>
-        "",
+        "酸 X：<i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup>",
         // EN: Acid W: p<i>K</i><sub>a</sub> = 4.20
-        "",
+        "酸 W：p<i>K</i><sub>a</sub> = 4.20",
         // EN: Acid Y: p<i>K</i><sub>a</sub> = 4.87
-        "",
+        "酸 Y：p<i>K</i><sub>a</sub> = 4.87",
         // EN: Acid Z: <i>K</i><sub>a</sub> = 6.3 × 10<sup>−6</sup>
-        "",
+        "酸 Z：<i>K</i><sub>a</sub> = 6.3 × 10<sup>−6</sup>",
       ],
       hints: [
         // EN: Put all four on the same scale: p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>.
-        "",
+        "4 つを同じ尺度にそろえます。p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>。",
         // EN: Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>.
-        "",
+        "強い酸ほど、<i>K</i><sub>a</sub> は大きく、p<i>K</i><sub>a</sub> は小さくなります。",
       ],
       // EN: <p>Convert: X has p<i>K</i><sub>a</sub> = −log(1.8 × 10<sup>−4</sup>) = 3.74; Z has p<i>K</i><sub>a</sub> = 5.20. The order of p<i>K</i><sub>a</sub> is X 3.74 &lt; W 4.20 &lt; Y 4.87 &lt; Z 5.20. The smallest p<i>K</i><sub>a</sub> is the strongest acid: <b>X</b>.</p>
-      solution: "",
+      solution: "<p>変換します。X の p<i>K</i><sub>a</sub> = −log(1.8 × 10<sup>−4</sup>) = 3.74、Z の p<i>K</i><sub>a</sub> = 5.20 です。p<i>K</i><sub>a</sub> の順は X 3.74 &lt; W 4.20 &lt; Y 4.87 &lt; Z 5.20 です。p<i>K</i><sub>a</sub> が最も小さいものが最も強い酸なので、答えは <b>X</b> です。</p>",
       misconception: {
         // EN (option B): Convert before you compare. <i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup> is a p<i>K</i><sub>a</sub> of 3.74, which is smaller than 4.20.
-        "1": "",
+        "1": "くらべる前に変換しましょう。<i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup> は p<i>K</i><sub>a</sub> 3.74 にあたり、4.20 より小さい値です。",
         // EN (option C): A larger p<i>K</i><sub>a</sub> means a weaker acid, not a stronger one. pKa = −log Ka, so the scale runs the other way.
-        "2": "",
+        "2": "p<i>K</i><sub>a</sub> が大きいほど弱い酸で、強い酸ではありません。pKa = −log Ka なので、尺度の向きが逆です。",
         // EN (option D): Z has the smallest <i>K</i><sub>a</sub> (p<i>K</i><sub>a</sub> 5.20), so it is the weakest acid here.
-        "3": "",
+        "3": "Z は <i>K</i><sub>a</sub> が最も小さい（p<i>K</i><sub>a</sub> 5.20）ので、ここでは最も弱い酸です。",
       },
     },
 
     // ── r3-1h-q005 · mcq · foundation · AHL · Reactivity 3.1.10 · 1 mark
     "r3-1h-q005": {
       // EN: <p>Which is the acid dissociation constant expression for methanoic acid, <span class="chem">HCOOH</span>?</p>
-      stem: "",
+      stem: "<p>メタン酸 <span class=\"chem\">HCOOH</span> の酸解離定数の式として正しいものはどれですか。</p>",
       options: [
         // EN: <i>K</i><sub>a</sub> = [HCOOH] / [HCOO<sup>−</sup>][H<sup>+</sup>]
-        "",
+        "<i>K</i><sub>a</sub> = [HCOOH] / [HCOO<sup>−</sup>][H<sup>+</sup>]",
         // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH]
-        "",
+        "<i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH]",
         // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>]
-        "",
+        "<i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>]",
         // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH][H<sub>2</sub>O]
-        "",
+        "<i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH][H<sub>2</sub>O]",
       ],
       hints: [
         // EN: Write the ionization first: <span class="chem">HCOOH <=> H+ + HCOO-</span>.
-        "",
+        "まず電離の式を書きます：<span class=\"chem\">HCOOH <=> H+ + HCOO-</span>。",
       ],
       // EN: <p><span class="chem">HCOOH(aq) <=> H+(aq) + HCOO-(aq)</span></p><div class="worked__math"><i>K</i><sub>a</sub> = [H<sup>+</sup>][HCOO<sup>−</sup>] / [HCOOH]</div>
-      solution: "",
+      solution: "<p><span class=\"chem\">HCOOH(aq) <=> H+(aq) + HCOO-(aq)</span></p><div class=\"worked__math\"><i>K</i><sub>a</sub> = [H<sup>+</sup>][HCOO<sup>−</sup>] / [HCOOH]</div>",
       misconception: {
         // EN (option A): This is upside down. Products of the ionization go on top: <span class="chem">HCOOH <=> H+ + HCOO-</span>.
-        "0": "",
+        "0": "分母と分子が逆です。電離の生成物が上（分子）に来ます：<span class=\"chem\">HCOOH <=> H+ + HCOO-</span>。",
         // EN (option C): The concentration of the un-ionized acid must be on the bottom of the expression.
-        "2": "",
+        "2": "電離していない酸の濃度が、式の下（分母）になければなりません。",
         // EN (option D): Water is the solvent. Its concentration is almost constant and is not written in the expression.
-        "3": "",
+        "3": "水は溶媒です。濃度はほぼ一定で、式には書きません。",
       },
     },
 
     // ── r3-1h-q013 · order · foundation · AHL · Reactivity 3.1.10 · 1 mark
     "r3-1h-q013": {
       // EN: <p>Put these bases in order of strength, <strong>weakest first</strong>. The values are given.</p>
-      stem: "",
+      stem: "<p>これらの塩基を、強さの順に並べなさい。<strong>最も弱いものを先に</strong>します。値は与えられています。</p>",
       options: [
         // EN: phenylamine, p<i>K</i><sub>b</sub> = 9.13
-        "",
+        "フェニルアミン、p<i>K</i><sub>b</sub> = 9.13",
         // EN: pyridine, <i>K</i><sub>b</sub> = 1.7 × 10<sup>−9</sup>
-        "",
+        "ピリジン、<i>K</i><sub>b</sub> = 1.7 × 10<sup>−9</sup>",
         // EN: ammonia, p<i>K</i><sub>b</sub> = 4.75
-        "",
+        "アンモニア、p<i>K</i><sub>b</sub> = 4.75",
         // EN: methylamine, <i>K</i><sub>b</sub> = 4.6 × 10<sup>−4</sup>
-        "",
+        "メチルアミン、<i>K</i><sub>b</sub> = 4.6 × 10<sup>−4</sup>",
       ],
       hints: [
         // EN: Convert the <i>K</i><sub>b</sub> values to p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub>.
-        "",
+        "<i>K</i><sub>b</sub> の値を p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub> に変換します。",
         // EN: Weaker base: smaller <i>K</i><sub>b</sub>, larger p<i>K</i><sub>b</sub>.
-        "",
+        "弱い塩基ほど、<i>K</i><sub>b</sub> は小さく、p<i>K</i><sub>b</sub> は大きくなります。",
       ],
       // EN: <p>p<i>K</i><sub>b</sub> values: phenylamine 9.13, pyridine 8.77, ammonia 4.75, methylamine 3.34. Weakest base has the largest p<i>K</i><sub>b</sub>: phenylamine &lt; pyridine &lt; ammonia &lt; methylamine.</p>
-      solution: "",
+      solution: "<p>p<i>K</i><sub>b</sub> の値：フェニルアミン 9.13、ピリジン 8.77、アンモニア 4.75、メチルアミン 3.34。最も弱い塩基は p<i>K</i><sub>b</sub> が最大のものです。フェニルアミン &lt; ピリジン &lt; アンモニア &lt; メチルアミン。</p>",
     },
 
     // ── r3-1h-q014 · numeric · exam · AHL · Reactivity 3.1.10 · 3 marks
     "r3-1h-q014": {
       // EN: <p>Calculate the pH of 0.200 <span class="unit">mol dm-3</span> methanoic acid, <span class="chem">HCOOH</span>. p<i>K</i><sub>a</sub>(HCOOH) = 3.75. State one assumption you make.</p><p>Enter the pH to 2 decimal places.</p>
-      stem: "",
+      stem: "<p>0.200 <span class=\"unit\">mol dm-3</span> のメタン酸 <span class=\"chem\">HCOOH</span> の pH を計算しなさい。p<i>K</i><sub>a</sub>(HCOOH) = 3.75。使った仮定を 1 つ述べなさい。</p><p>pH を小数第 2 位まで入力しなさい。</p>",
       hints: [
         // EN: <i>K</i><sub>a</sub> = 10<sup>−3.75</sup>. Write the <i>K</i><sub>a</sub> expression with [H<sup>+</sup>] = [HCOO<sup>−</sup>].
-        "",
+        "<i>K</i><sub>a</sub> = 10<sup>−3.75</sup>。[H<sup>+</sup>] = [HCOO<sup>−</sup>] として <i>K</i><sub>a</sub> の式を書きます。",
         // EN: Assume [HCOOH] ≈ 0.200 <span class="unit">mol dm-3</span>, so [H<sup>+</sup>]<sup>2</sup> = <i>K</i><sub>a</sub> × 0.200.
-        "",
+        "[HCOOH] ≈ 0.200 <span class=\"unit\">mol dm-3</span> と仮定すると、[H<sup>+</sup>]<sup>2</sup> = <i>K</i><sub>a</sub> × 0.200 です。",
       ],
       // EN: <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−3.75</sup> = 1.778 × 10<sup>−4</sup></div><div class="worked__math">[H<sup>+</sup>]<sup>2</sup> = 1.778 × 10<sup>−4</sup> × 0.200 = 3.557 × 10<sup>−5</sup></div><div class="worked__math">[H<sup>+</sup>] = 5.964 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pH = −log(5.964 × 10<sup>−3</sup>) = <b>2.22</b></div><p>Assumptions: the ionization is so small that [HCOOH] at equilibrium ≈ 0.200 <span class="unit">mol dm-3</span> (here 3 % ionizes); [H<sup>+</sup>] = [HCOO<sup>−</sup>] (H<sup>+</sup> from water is negligible).</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>K</i><sub>a</sub> = 10<sup>−3.75</sup> = 1.778 × 10<sup>−4</sup></div><div class=\"worked__math\">[H<sup>+</sup>]<sup>2</sup> = 1.778 × 10<sup>−4</sup> × 0.200 = 3.557 × 10<sup>−5</sup></div><div class=\"worked__math\">[H<sup>+</sup>] = 5.964 × 10<sup>−3</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\">pH = −log(5.964 × 10<sup>−3</sup>) = <b>2.22</b></div><p>仮定：電離はごくわずかなので、平衡時の [HCOOH] ≈ 0.200 <span class=\"unit\">mol dm-3</span>（ここでは 3 % が電離）。[H<sup>+</sup>] = [HCOO<sup>−</sup>]（水から生じる H<sup>+</sup> は無視できる）。</p>",
     },
 
     // ── r3-1h-q015 · numeric · exam · AHL · Reactivity 3.1.10 · 2 marks
     "r3-1h-q015": {
       // EN: <p>A 0.150 <span class="unit">mol dm-3</span> solution of a weak monoprotic acid, HA, has a pH of 2.85. Calculate <i>K</i><sub>a</sub> for HA.</p>
-      stem: "",
+      stem: "<p>弱い 1 価の酸 HA の 0.150 <span class=\"unit\">mol dm-3</span> 水溶液の pH は 2.85 です。HA の <i>K</i><sub>a</sub> を計算しなさい。</p>",
       hints: [
         // EN: [H<sup>+</sup>] = 10<sup>−2.85</sup>, and [A<sup>−</sup>] = [H<sup>+</sup>].
-        "",
+        "[H<sup>+</sup>] = 10<sup>−2.85</sup>、また [A<sup>−</sup>] = [H<sup>+</sup>] です。",
         // EN: <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / 0.150. Do not forget to square.
-        "",
+        "<i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / 0.150。2 乗を忘れないようにしましょう。",
       ],
       // EN: <div class="worked__math">[H<sup>+</sup>] = 10<sup>−2.85</sup> = 1.413 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>a</sub> = (1.413 × 10<sup>−3</sup>)<sup>2</sup> / 0.150 = <b>1.33 × 10<sup>−5</sup></b></div><p>[HA] is taken as 0.150 <span class="unit">mol dm-3</span>, because under 1 % of it ionizes.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">[H<sup>+</sup>] = 10<sup>−2.85</sup> = 1.413 × 10<sup>−3</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\"><i>K</i><sub>a</sub> = (1.413 × 10<sup>−3</sup>)<sup>2</sup> / 0.150 = <b>1.33 × 10<sup>−5</sup></b></div><p>電離するのは 1 % 未満なので、[HA] は 0.150 <span class=\"unit\">mol dm-3</span> とします。</p>",
     },
 
     // ── r3-1h-q016 · numeric · exam · AHL · Reactivity 3.1.10 · 3 marks
     "r3-1h-q016": {
       // EN: <p>Calculate the pH of 0.0500 <span class="unit">mol dm-3</span> aqueous ammonia at 298 K. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Give the pH to 2 decimal places.</p>
-      stem: "",
+      stem: "<p>298 K で、0.0500 <span class=\"unit\">mol dm-3</span> のアンモニア水の pH を計算しなさい。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75。pH は小数第 2 位まで答えなさい。</p>",
       hints: [
         // EN: Use <i>K</i><sub>b</sub>: <span class="chem">NH3 + H2O <=> NH4+ + OH-</span>, with [NH<sub>4</sub><sup>+</sup>] = [OH<sup>−</sup>].
-        "",
+        "<i>K</i><sub>b</sub> を使います。<span class=\"chem\">NH3 + H2O <=> NH4+ + OH-</span> で、[NH<sub>4</sub><sup>+</sup>] = [OH<sup>−</sup>] です。",
         // EN: Find [OH<sup>−</sup>], then pOH, then pH = 14.00 − pOH.
-        "",
+        "[OH<sup>−</sup>] を求め、次に pOH、そして pH = 14.00 − pOH を求めます。",
       ],
       // EN: <div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−4.75</sup> = 1.778 × 10<sup>−5</sup></div><div class="worked__math">[OH<sup>−</sup>] = √(1.778 × 10<sup>−5</sup> × 0.0500) = 9.43 × 10<sup>−4</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pOH = 3.03</div><div class="worked__math">pH = 14.00 − 3.03 = <b>10.97</b></div><p>A common slip is to stop at the pOH, or to treat [OH<sup>−</sup>] as [H<sup>+</sup>].</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>K</i><sub>b</sub> = 10<sup>−4.75</sup> = 1.778 × 10<sup>−5</sup></div><div class=\"worked__math\">[OH<sup>−</sup>] = √(1.778 × 10<sup>−5</sup> × 0.0500) = 9.43 × 10<sup>−4</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\">pOH = 3.03</div><div class=\"worked__math\">pH = 14.00 − 3.03 = <b>10.97</b></div><p>よくあるミスは、pOH で止めてしまうことや、[OH<sup>−</sup>] を [H<sup>+</sup>] として扱ってしまうことです。</p>",
     },
 
     // ── r3-1h-q017 · mcq · exam · AHL · Reactivity 3.1.11 · 1 mark
     "r3-1h-q017": {
       // EN: <p>p<i>K</i><sub>a</sub>(HCOOH) = 3.75 and p<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 4.76. Which statement is correct?</p>
-      stem: "",
+      stem: "<p>p<i>K</i><sub>a</sub>(HCOOH) = 3.75、p<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 4.76 です。正しい記述はどれですか。</p>",
       options: [
         // EN: Methanoate is a stronger base than ethanoate, because methanoic acid is the stronger acid.
-        "",
+        "メタン酸の酸としての強さが大きいので、メタン酸イオンはエタン酸イオンより強い塩基である。",
         // EN: Both conjugate bases have the same strength, because both acids are weak.
-        "",
+        "どちらの酸も弱酸なので、2 つの共役塩基の強さは同じである。",
         // EN: Ethanoate is a stronger base, because ethanoic acid has the larger <i>K</i><sub>a</sub>.
-        "",
+        "エタン酸のほうが <i>K</i><sub>a</sub> が大きいので、エタン酸イオンのほうが強い塩基である。",
         // EN: Ethanoate, <span class="chem">CH3COO-</span>, is a stronger base than methanoate, <span class="chem">HCOO-</span>.
-        "",
+        "エタン酸イオン <span class=\"chem\">CH3COO-</span> は、メタン酸イオン <span class=\"chem\">HCOO-</span> より強い塩基である。",
       ],
       hints: [
         // EN: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.
-        "",
+        "共役な対では p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 です。",
       ],
       // EN: <p>p<i>K</i><sub>b</sub>(HCOO<sup>−</sup>) = 14.00 − 3.75 = 10.25; p<i>K</i><sub>b</sub>(CH<sub>3</sub>COO<sup>−</sup>) = 14.00 − 4.76 = 9.24. The smaller p<i>K</i><sub>b</sub> belongs to ethanoate, so ethanoate is the stronger base. Ethanoic acid is the weaker acid, so its conjugate base is stronger.</p>
-      solution: "",
+      solution: "<p>p<i>K</i><sub>b</sub>(HCOO<sup>−</sup>) = 14.00 − 3.75 = 10.25、p<i>K</i><sub>b</sub>(CH<sub>3</sub>COO<sup>−</sup>) = 14.00 − 4.76 = 9.24 です。p<i>K</i><sub>b</sub> が小さいのはエタン酸イオンなので、エタン酸イオンのほうが強い塩基です。エタン酸は弱いほうの酸なので、その共役塩基は強くなります。</p>",
       misconception: {
         // EN (option A): It is the other way round. The stronger the acid, the weaker its conjugate base, because <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub>.
-        "0": "",
+        "0": "逆です。酸が強いほど共役塩基は弱くなります。<i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> だからです。",
         // EN (option B): Weak acids differ in strength, so their conjugate bases differ too. Use p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.
-        "1": "",
+        "1": "弱酸でも強さは異なるので、共役塩基の強さも異なります。p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub> を使います。",
         // EN (option C): The conclusion is right but the reason is wrong: ethanoic acid has the larger p<i>K</i><sub>a</sub>, so the <em>smaller</em> <i>K</i><sub>a</sub>.
-        "2": "",
+        "2": "結論は正しいですが、理由が間違っています。エタン酸は p<i>K</i><sub>a</sub> が大きいので、<i>K</i><sub>a</sub> は<em>小さい</em>のです。",
       },
     },
 
     // ── r3-1h-q006 · mcq · foundation · AHL · Reactivity 3.1.11 · 1 mark
     "r3-1h-q006": {
       // EN: <p>The conjugate acid of a weak base B has p<i>K</i><sub>a</sub> = 10.64 at 298 K. What is p<i>K</i><sub>b</sub> of B?</p>
-      stem: "",
+      stem: "<p>弱塩基 B の共役酸の p<i>K</i><sub>a</sub> は、298 K で 10.64 です。B の p<i>K</i><sub>b</sub> はいくつですか。</p>",
       options: [
         // EN: 10.64
-        "",
+        "10.64",
         // EN: 24.64
-        "",
+        "24.64",
         // EN: 2.3 × 10<sup>−11</sup>
-        "",
+        "2.3 × 10<sup>−11</sup>",
         // EN: 3.36
-        "",
+        "3.36",
       ],
       hints: [
         // EN: For a conjugate pair at 298 K: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.
-        "",
+        "298 K の共役な対では、p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 です。",
       ],
       // EN: <div class="worked__math">p<i>K</i><sub>b</sub> = 14.00 − 10.64 = <b>3.36</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">p<i>K</i><sub>b</sub> = 14.00 − 10.64 = <b>3.36</b></div>",
       misconception: {
         // EN (option A): p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub> of a conjugate pair are only equal if both are 7.00. Here they add up to 14.00.
-        "0": "",
+        "0": "共役な対の p<i>K</i><sub>a</sub> と p<i>K</i><sub>b</sub> が等しいのは、どちらも 7.00 のときだけです。ここでは、和が 14.00 になります。",
         // EN (option B): p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00, so subtract from 14.00, do not add.
-        "1": "",
+        "1": "p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 なので、14.00 から引きます。足してはいけません。",
         // EN (option C): That is <i>K</i><sub>a</sub> = 10<sup>−10.64</sup>, not a p<i>K</i><sub>b</sub>.
-        "2": "",
+        "2": "これは <i>K</i><sub>a</sub> = 10<sup>−10.64</sup> であって、p<i>K</i><sub>b</sub> ではありません。",
       },
     },
 
     // ── r3-1h-q018 · numeric · exam · AHL · Reactivity 3.1.11 · 2 marks
     "r3-1h-q018": {
       // EN: <p>Benzoic acid, <span class="chem">C6H5COOH</span>, has p<i>K</i><sub>a</sub> = 4.20. Calculate <i>K</i><sub>b</sub> of the benzoate ion, <span class="chem">C6H5COO-</span>, at 298 K.</p>
-      stem: "",
+      stem: "<p>安息香酸 <span class=\"chem\">C6H5COOH</span> の p<i>K</i><sub>a</sub> は 4.20 です。298 K での安息香酸イオン <span class=\"chem\">C6H5COO-</span> の <i>K</i><sub>b</sub> を計算しなさい。</p>",
       hints: [
         // EN: p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.
-        "",
+        "p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>。",
         // EN: <i>K</i><sub>b</sub> = 10<sup>−p<i>K</i><sub>b</sub></sup>.
-        "",
+        "<i>K</i><sub>b</sub> = 10<sup>−p<i>K</i><sub>b</sub></sup>。",
       ],
       // EN: <div class="worked__math">p<i>K</i><sub>b</sub> = 14.00 − 4.20 = 9.80</div><div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−9.80</sup> = <b>1.58 × 10<sup>−10</sup></b></div><p>Or: <i>K</i><sub>a</sub> = 10<sup>−4.20</sup> = 6.31 × 10<sup>−5</sup>, and <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>a</sub> = 1.00 × 10<sup>−14</sup> / 6.31 × 10<sup>−5</sup> = 1.58 × 10<sup>−10</sup>.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">p<i>K</i><sub>b</sub> = 14.00 − 4.20 = 9.80</div><div class=\"worked__math\"><i>K</i><sub>b</sub> = 10<sup>−9.80</sup> = <b>1.58 × 10<sup>−10</sup></b></div><p>別解：<i>K</i><sub>a</sub> = 10<sup>−4.20</sup> = 6.31 × 10<sup>−5</sup> で、<i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>a</sub> = 1.00 × 10<sup>−14</sup> / 6.31 × 10<sup>−5</sup> = 1.58 × 10<sup>−10</sup>。</p>",
     },
 
     // ── r3-1h-q007 · multi · foundation · AHL · Reactivity 3.1.12 · 2 marks
     "r3-1h-q007": {
       // EN: <p>Which of these salts give an aqueous solution with a pH <strong>greater than 7</strong> at 298 K? Select all that apply.</p>
-      stem: "",
+      stem: "<p>次の塩のうち、298 K で水溶液の pH が <strong>7 より大きく</strong>なるものはどれですか。当てはまるものをすべて選びなさい。</p>",
       options: [
         // EN: sodium ethanoate, <span class="chem">CH3COONa</span>
-        "",
+        "エタン酸ナトリウム <span class=\"chem\">CH3COONa</span>",
         // EN: sodium carbonate, <span class="chem">Na2CO3</span>
-        "",
+        "炭酸ナトリウム <span class=\"chem\">Na2CO3</span>",
         // EN: ammonium chloride, <span class="chem">NH4Cl</span>
-        "",
+        "塩化アンモニウム <span class=\"chem\">NH4Cl</span>",
         // EN: sodium chloride, <span class="chem">NaCl</span>
-        "",
+        "塩化ナトリウム <span class=\"chem\">NaCl</span>",
         // EN: sodium hydrogencarbonate, <span class="chem">NaHCO3</span>
-        "",
+        "炭酸水素ナトリウム <span class=\"chem\">NaHCO3</span>",
       ],
       hints: [
         // EN: Ask for each ion: is it the conjugate of a weak acid or a weak base? Only those ions react with water.
-        "",
+        "それぞれのイオンについて、弱酸または弱塩基の共役かどうかを考えます。水と反応するのは、そのようなイオンだけです。",
         // EN: Anions of weak acids (CH<sub>3</sub>COO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup>, HCO<sub>3</sub><sup>−</sup>) accept H<sup>+</sup> from water and make OH<sup>−</sup>.
-        "",
+        "弱酸の陰イオン（CH<sub>3</sub>COO<sup>−</sup>、CO<sub>3</sub><sup>2−</sup>、HCO<sub>3</sub><sup>−</sup>）は、水から H<sup>+</sup> を受け取って OH<sup>−</sup> をつくります。",
       ],
       // EN: <p>CH<sub>3</sub>COO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup> and HCO<sub>3</sub><sup>−</sup> are conjugate bases of weak acids. Each accepts a proton from water and releases OH<sup>−</sup>, so these solutions are alkaline. NaHCO<sub>3</sub>(aq) is only weakly alkaline. NH<sub>4</sub>Cl is acidic and NaCl is neutral.</p>
-      solution: "",
+      solution: "<p>CH<sub>3</sub>COO<sup>−</sup>、CO<sub>3</sub><sup>2−</sup>、HCO<sub>3</sub><sup>−</sup> は、弱酸の共役塩基です。どれも水からプロトンを受け取って OH<sup>−</sup> を生じるので、これらの水溶液はアルカリ性です。NaHCO<sub>3</sub>(aq) は弱いアルカリ性にとどまります。NH<sub>4</sub>Cl は酸性、NaCl は中性です。</p>",
       misconception: {
         // EN (option C): NH<sub>4</sub><sup>+</sup> is the conjugate acid of a weak base. It donates H<sup>+</sup> to water, so the solution is acidic.
-        "2": "",
+        "2": "NH<sub>4</sub><sup>+</sup> は弱塩基の共役酸です。水に H<sup>+</sup> を与えるので、水溶液は酸性になります。",
         // EN (option D): Na<sup>+</sup> and Cl<sup>−</sup> come from a strong base and a strong acid. Neither reacts with water, so the solution is neutral.
-        "3": "",
+        "3": "Na<sup>+</sup> と Cl<sup>−</sup> は、強塩基と強酸からできたイオンです。どちらも水と反応しないので、水溶液は中性です。",
       },
     },
 
     // ── r3-1h-q008 · mcq · foundation · AHL · Reactivity 3.1.12 · 1 mark
     "r3-1h-q008": {
       // EN: <p>Which equation shows why a solution of ammonium chloride is acidic?</p>
-      stem: "",
+      stem: "<p>塩化アンモニウム水溶液が酸性になる理由を示す反応式はどれですか。</p>",
       options: [
         // EN: <span class="chem">NH4Cl(aq) -> NH4+(aq) + Cl-(aq)</span>
-        "",
+        "<span class=\"chem\">NH4Cl(aq) -> NH4+(aq) + Cl-(aq)</span>",
         // EN: <span class="chem">Cl-(aq) + H2O(l) <=> HCl(aq) + OH-(aq)</span>
-        "",
+        "<span class=\"chem\">Cl-(aq) + H2O(l) <=> HCl(aq) + OH-(aq)</span>",
         // EN: <span class="chem">NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)</span>
-        "",
+        "<span class=\"chem\">NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)</span>",
         // EN: <span class="chem">NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)</span>
-        "",
+        "<span class=\"chem\">NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)</span>",
       ],
       hints: [
         // EN: Which ion is the conjugate of a weak species? That ion reacts with water.
-        "",
+        "弱いものの共役にあたるイオンはどれでしょうか。そのイオンが水と反応します。",
       ],
       // EN: <p>NH<sub>4</sub><sup>+</sup> is the conjugate acid of the weak base NH<sub>3</sub>. It donates a proton to water: <span class="chem">NH4+ + H2O <=> NH3 + H3O+</span>. The H<sub>3</sub>O<sup>+</sup> lowers the pH below 7.</p>
-      solution: "",
+      solution: "<p>NH<sub>4</sub><sup>+</sup> は弱塩基 NH<sub>3</sub> の共役酸です。水にプロトンを与えます：<span class=\"chem\">NH4+ + H2O <=> NH3 + H3O+</span>。H<sub>3</sub>O<sup>+</sup> が pH を 7 より小さくします。</p>",
       misconception: {
         // EN (option A): This only shows the salt dissolving into ions. It produces no H<sup>+</sup>, so it cannot explain the acidity.
-        "0": "",
+        "0": "これは塩がイオンに溶けて分かれるようすを示すだけです。H<sup>+</sup> を生じないので、酸性の理由にはなりません。",
         // EN (option B): Cl<sup>−</sup> is the conjugate base of a strong acid. It is too weak a base to take a proton from water. (This equation would also make the solution alkaline.)
-        "1": "",
+        "1": "Cl<sup>−</sup> は強酸の共役塩基です。塩基としては弱すぎて、水からプロトンを取れません。（この式だと、水溶液はアルカリ性になってしまいます。）",
         // EN (option C): This is ammonia acting as a base. It makes OH<sup>−</sup>, not H<sub>3</sub>O<sup>+</sup>.
-        "2": "",
+        "2": "これは、アンモニアが塩基としてはたらく反応です。生じるのは H<sub>3</sub>O<sup>+</sup> ではなく OH<sup>−</sup> です。",
       },
     },
 
     // ── r3-1h-q019 · short · exam · AHL · Reactivity 3.1.12 · 2 marks
     "r3-1h-q019": {
       // EN: <p>A solution of sodium carbonate, <span class="chem">Na2CO3</span>, has a pH of about 11. Explain this, with an equation.</p>
-      stem: "",
+      stem: "<p>炭酸ナトリウム <span class=\"chem\">Na2CO3</span> の水溶液の pH は約 11 です。これを、反応式を使って説明しなさい。</p>",
       hints: [
         // EN: Which ion comes from a weak acid?
-        "",
+        "弱酸からできたイオンはどちらでしょうか。",
         // EN: Show that ion taking H<sup>+</sup> from H<sub>2</sub>O.
-        "",
+        "そのイオンが H<sub>2</sub>O から H<sup>+</sup> を取る反応を示します。",
       ],
       // EN: <p>The carbonate ion hydrolyses: it accepts a proton from water. <span class="chem">CO3^2- + H2O <=> HCO3- + OH-</span>. The OH<sup>−</sup> produced makes the solution alkaline. Do not write H<sup>+</sup> as a product: a carbonate cannot make the solution acidic.</p>
-      solution: "",
+      solution: "<p>炭酸イオンは加水分解します。水からプロトンを受け取ります。<span class=\"chem\">CO3^2- + H2O <=> HCO3- + OH-</span>。生じた OH<sup>−</sup> が水溶液をアルカリ性にします。生成物に H<sup>+</sup> を書いてはいけません。炭酸イオンは水溶液を酸性にできません。</p>",
       // EN: <p><span class="chem">CO3^2-(aq) + H2O(l) <=> HCO3-(aq) + OH-(aq)</span>. The carbonate ion is the conjugate base of a weak acid (HCO<sub>3</sub><sup>−</sup>). It accepts a proton from water, which releases OH<sup>−</sup> ions, so [OH<sup>−</sup>] &gt; [H<sup>+</sup>]. Na<sup>+</sup> does not react with water.</p>
-      answer: "",
+      answer: "<p><span class=\"chem\">CO3^2-(aq) + H2O(l) <=> HCO3-(aq) + OH-(aq)</span>。炭酸イオンは、弱酸（HCO<sub>3</sub><sup>−</sup>）の共役塩基です。水からプロトンを受け取って OH<sup>−</sup> イオンを放出するので、[OH<sup>−</sup>] &gt; [H<sup>+</sup>] になります。Na<sup>+</sup> は水と反応しません。</p>",
       markscheme: [
         // EN: Equation: CO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O ⇌ HCO<sub>3</sub><sup>−</sup> + OH<sup>−</sup> (water must be a reactant; equilibrium or single arrow accepted).
-        "",
+        "反応式：CO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O ⇌ HCO<sub>3</sub><sup>−</sup> + OH<sup>−</sup>（水が反応物になっていること。平衡の矢印でも片矢印でもよい）。",
         // EN: CO<sub>3</sub><sup>2−</sup> is a (Brønsted–Lowry) base / conjugate base of a weak acid that accepts a proton from water, producing OH<sup>−</sup> ions (so [OH<sup>−</sup>] &gt; [H<sup>+</sup>]).
-        "",
+        "CO<sub>3</sub><sup>2−</sup> は（ブレンステッド・ローリーの）塩基、すなわち弱酸の共役塩基で、水からプロトンを受け取って OH<sup>−</sup> イオンを生じる（したがって [OH<sup>−</sup>] &gt; [H<sup>+</sup>]）。",
       ],
     },
 

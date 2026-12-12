@@ -1,9 +1,9 @@
-/* r2-3.q — ja question translations for IB Chem Lab.
+/* r2-3 — ja question translations for IB Chem Lab.
    Each field has the English above it as a comment. Fill in the "" values; "" means "not translated yet".
    Keep every tag, number, formula and unit. Do not translate numeric answers or option order.
    Markscheme points and model answers are shown in English with your translation underneath.
    Rules, lints and workflow: docs/TRANSLATING.md. */
-S1.i18n.register('ja', 'r2-3.q', {
+S1.i18n.register('ja', 'r2-3', {
   questions: {
 
     // ── r2-3-q001 · mcq · foundation · SL · Reactivity 2.3.1 · 1 mark

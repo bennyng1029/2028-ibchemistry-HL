@@ -434,824 +434,824 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Give E<sup>⦵</sup><sub>cell</sub> with its sign and unit (+0.23 V). When you claim a reaction is spontaneous, the value you quote must be positive. Name the oxidizing agent as the species (<span class=\"chem\">Fe^3+</span>), not just the element.": "寫出 E<sup>⦵</sup><sub>cell</sub>，要有正負號和單位（+0.23 V）。當你說反應是自發的，你引用的數值必須是正數。要以物種（<span class=\"chem\">Fe^3+</span>）作為氧化劑的名稱，不要只寫元素。",
 
     // Cell potentials and spontaneity > key idea > p
-    "A positive E<sup>⦵</sup><sub>cell</sub> says that a reaction is thermodynamically favourable. It says nothing about how fast it is. A reaction with a high activation energy can be too slow to see.": "",
+    "A positive E<sup>⦵</sup><sub>cell</sub> says that a reaction is thermodynamically favourable. It says nothing about how fast it is. A reaction with a high activation energy can be too slow to see.": "正的 E<sup>⦵</sup><sub>cell</sub> 表示反應在熱力學上是有利的，但沒有說明反應有多快。活化能很高的反應可能慢得看不到。",
 
     // Cell potentials and spontaneity > not needed for IB > p
-    "Only standard cell potentials are needed. The Nernst equation, cell potentials at other concentrations, and concentration cells are not in the IB course. You may be asked, qualitatively, why a measured voltage differs from E<sup>⦵</sup><sub>cell</sub>: for example, the conditions are not standard.": "",
+    "Only standard cell potentials are needed. The Nernst equation, cell potentials at other concentrations, and concentration cells are not in the IB course. You may be asked, qualitatively, why a measured voltage differs from E<sup>⦵</sup><sub>cell</sub>: for example, the conditions are not standard.": "只需要標準電池電勢。能斯特方程、其他濃度下的電池電勢和濃差電池都不在 IB 課程內。題目可能會定性地問你，為甚麼量度到的電壓與 E<sup>⦵</sup><sub>cell</sub> 不同：例如條件不是標準條件。",
 
     // Cell potentials and spontaneity > data-title attribute
-    "Cell potential and spontaneity: quick check": "",
+    "Cell potential and spontaneity: quick check": "電池電勢和自發性：小測",
 
     // Gibbs energy and cell potential > data-toc attribute
-    "ΔG⦵ from E⦵cell": "",
+    "ΔG⦵ from E⦵cell": "由 E⦵cell 求 ΔG⦵",
 
     // Gibbs energy and cell potential > h2
-    "Gibbs energy and cell potential": "",
+    "Gibbs energy and cell potential": "吉布斯自由能和電池電勢",
 
     // Gibbs energy and cell potential > p
-    "In Reactivity 1.4 you met the Gibbs energy change, ΔG<sup>⦵</sup>. A reaction is spontaneous when ΔG<sup>⦵</sup> is negative. A positive E<sup>⦵</sup><sub>cell</sub> also means spontaneous. The two are linked by one equation:": "",
+    "In Reactivity 1.4 you met the Gibbs energy change, ΔG<sup>⦵</sup>. A reaction is spontaneous when ΔG<sup>⦵</sup> is negative. A positive E<sup>⦵</sup><sub>cell</sub> also means spontaneous. The two are linked by one equation:": "在 Reactivity 1.4 你已認識吉布斯自由能變 ΔG<sup>⦵</sup>。ΔG<sup>⦵</sup> 為負時，反應是自發的。E<sup>⦵</sup><sub>cell</sub> 為正同樣表示自發。兩者由一條方程式連繫起來：",
 
     // Gibbs energy and cell potential > equation > dd
-    "standard change in Gibbs energy, per mole of the equation as written <span class=\"unit\">J mol-1</span>": "",
+    "standard change in Gibbs energy, per mole of the equation as written <span class=\"unit\">J mol-1</span>": "標準吉布斯自由能變，按所寫方程式每摩爾計 <span class=\"unit\">J mol-1</span>",
 
     // Gibbs energy and cell potential > equation > dd
-    "amount of electrons transferred in the equation as written <span class=\"unit\">mol</span>": "",
+    "amount of electrons transferred in the equation as written <span class=\"unit\">mol</span>": "按所寫方程式轉移的電子的物質的量 <span class=\"unit\">mol</span>",
 
     // Gibbs energy and cell potential > equation > dd
-    "Faraday constant, 9.65 × 10<sup>4</sup> <span class=\"unit\">C mol-1</span>": "",
+    "Faraday constant, 9.65 × 10<sup>4</sup> <span class=\"unit\">C mol-1</span>": "法拉第常數，9.65 × 10<sup>4</sup> <span class=\"unit\">C mol-1</span>",
 
     // Gibbs energy and cell potential > equation > dd
-    "standard cell potential, E⦵cell <span class=\"unit\">V</span>": "",
+    "standard cell potential, E⦵cell <span class=\"unit\">V</span>": "標準電池電勢，E⦵cell <span class=\"unit\">V</span>",
 
     // Gibbs energy and cell potential > p
-    "Because of the minus sign, a positive E<sup>⦵</sup><sub>cell</sub> always gives a negative ΔG<sup>⦵</sup>. Coulombs × volts = joules, so the answer comes out in J mol<sup>−1</sup>. Divide by 1000 to give kJ mol<sup>−1</sup>.": "",
+    "Because of the minus sign, a positive E<sup>⦵</sup><sub>cell</sub> always gives a negative ΔG<sup>⦵</sup>. Coulombs × volts = joules, so the answer comes out in J mol<sup>−1</sup>. Divide by 1000 to give kJ mol<sup>−1</sup>.": "由於有負號，正的 E<sup>⦵</sup><sub>cell</sub> 一定給出負的 ΔG<sup>⦵</sup>。庫侖 × 伏特 = 焦耳，所以答案的單位是 J mol<sup>−1</sup>。除以 1000 就得出 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > p
-    "Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.": "",
+    "Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.": "由配平的方程式求 <i>n</i>。它是把兩個半方程式相加時抵消掉的電子數目。",
 
     // Gibbs energy and cell potential > aria-label attribute
-    "Three rows linking the sign of the standard cell potential to the sign of delta G and the spontaneity. A positive cell potential gives a negative delta G, so the reaction is spontaneous under standard conditions and K is greater than 1. A negative cell potential gives a positive delta G, so it is not spontaneous and K is less than 1. A cell potential of zero gives delta G of zero and K equal to 1.": "",
+    "Three rows linking the sign of the standard cell potential to the sign of delta G and the spontaneity. A positive cell potential gives a negative delta G, so the reaction is spontaneous under standard conditions and K is greater than 1. A negative cell potential gives a positive delta G, so it is not spontaneous and K is less than 1. A cell potential of zero gives delta G of zero and K equal to 1.": "三行把標準電池電勢的正負號、ΔG 的正負號和自發性連繫起來。電池電勢為正，ΔG 為負，所以反應在標準條件下是自發的，K 大於 1。電池電勢為負，ΔG 為正，所以反應不是自發的，K 小於 1。電池電勢為零，ΔG 為零，K 等於 1。",
 
     // Gibbs energy and cell potential > figure label
-    "spontaneous": "",
+    "spontaneous": "自發",
 
     // Gibbs energy and cell potential > figure label
-    "not spontaneous": "",
+    "not spontaneous": "非自發",
 
     // Gibbs energy and cell potential > figure label
-    "at equilibrium": "",
+    "at equilibrium": "達至平衡",
 
     // Gibbs energy and cell potential > figcaption
-    "One sign decides all three. Because ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, the signs of <i>E</i><sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are always opposite. The zinc–copper cell gives ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>.": "",
+    "One sign decides all three. Because ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, the signs of <i>E</i><sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are always opposite. The zinc–copper cell gives ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>.": "一個正負號決定全部三項。因為 ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>，<i>E</i><sup>⦵</sup><sub>cell</sub> 和 ΔG<sup>⦵</sup> 的正負號永遠相反。鋅銅電池得出 ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > aria-label attribute
-    "A unit trace for delta G equals minus n F E using the zinc–copper cell. Two moles of electrons times 96500 coulombs per mole times 1.10 volts. One volt is one joule per coulomb, so the coulombs cancel and the answer is in joules per mole: minus 212300 joules per mole, which is minus 212 kilojoules per mole after dividing by 1000.": "",
+    "A unit trace for delta G equals minus n F E using the zinc–copper cell. Two moles of electrons times 96500 coulombs per mole times 1.10 volts. One volt is one joule per coulomb, so the coulombs cancel and the answer is in joules per mole: minus 212300 joules per mole, which is minus 212 kilojoules per mole after dividing by 1000.": "以鋅銅電池為例，追蹤 ΔG 等於負 n F E 的單位。兩摩爾電子乘以每摩爾 96500 庫侖，再乘以 1.10 伏特。一伏特等於每庫侖一焦耳，所以庫侖互相抵消，答案以每摩爾焦耳計：負 212300 焦耳每摩爾，除以 1000 後是負 212 千焦耳每摩爾。",
 
     // Gibbs energy and cell potential > figcaption
-    "Following the units through ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>. Volts are joules per coulomb, so the coulombs cancel and the result is in J mol<sup>−1</sup>. Divide by 1000 for kJ mol<sup>−1</sup>.": "",
+    "Following the units through ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>. Volts are joules per coulomb, so the coulombs cancel and the result is in J mol<sup>−1</sup>. Divide by 1000 for kJ mol<sup>−1</sup>.": "追蹤 ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> 中的單位。伏特等於焦耳每庫侖，所以庫侖互相抵消，結果以 J mol<sup>−1</sup> 表示。除以 1000 得出 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > worked example > data-kicker attribute
-    "Worked example 4": "",
+    "Worked example 4": "例題 4",
 
     // Gibbs energy and cell potential > worked example > h3
-    "ΔG<sup>⦵</sup> for an aluminium–copper cell": "",
+    "ΔG<sup>⦵</sup> for an aluminium–copper cell": "鋁銅電池的 ΔG<sup>⦵</sup>",
 
     // Gibbs energy and cell potential > worked example > p
-    "Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>, for <span class=\"chem\">2Al + 3Cu^2+ -&gt; 2Al^3+ + 3Cu</span>. E<sup>⦵</sup><sub>cell</sub> = +2.00 V.": "",
+    "Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>, for <span class=\"chem\">2Al + 3Cu^2+ -&gt; 2Al^3+ + 3Cu</span>. E<sup>⦵</sup><sub>cell</sub> = +2.00 V.": "計算 <span class=\"chem\">2Al + 3Cu^2+ -&gt; 2Al^3+ + 3Cu</span> 的 ΔG<sup>⦵</sup>，以 kJ mol<sup>−1</sup> 表示。E<sup>⦵</sup><sub>cell</sub> = +2.00 V。",
 
     // Gibbs energy and cell potential > worked example > data-title attribute
-    "Find n": "",
+    "Find n": "求 n",
 
     // Gibbs energy and cell potential > worked example > p
-    "Two aluminium atoms each lose 3 electrons; three copper ions each gain 2.": "",
+    "Two aluminium atoms each lose 3 electrons; three copper ions each gain 2.": "兩個鋁原子各失去 3 個電子；三個銅離子各得到 2 個電子。",
 
     // Gibbs energy and cell potential > worked example > maths line
-    "2 × 3 = 3 × 2 = 6, so <i>n</i> = 6": "",
+    "2 × 3 = 3 × 2 = 6, so <i>n</i> = 6": "2 × 3 = 3 × 2 = 6，所以 <i>n</i> = 6",
 
     // Gibbs energy and cell potential > worked example > data-title attribute
-    "Substitute": "",
+    "Substitute": "代入",
 
     // Gibbs energy and cell potential > worked example > p
-    "F and E<sup>⦵</sup> in SI units give J mol<sup>−1</sup>.": "",
+    "F and E<sup>⦵</sup> in SI units give J mol<sup>−1</sup>.": "F 和 E<sup>⦵</sup> 用 SI 單位，得出 J mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > worked example > data-title attribute
-    "Convert and round": "",
+    "Convert and round": "換算並修約",
 
     // Gibbs energy and cell potential > worked example > p
-    "The question asks for kJ mol<sup>−1</sup>. E<sup>⦵</sup> has 3 significant figures.": "",
+    "The question asks for kJ mol<sup>−1</sup>. E<sup>⦵</sup> has 3 significant figures.": "題目要求以 kJ mol<sup>−1</sup> 表示。E<sup>⦵</sup> 有 3 位有效數字。",
 
     // Gibbs energy and cell potential > worked example > p
-    "ΔG<sup>⦵</sup> = −1.16 × 10<sup>3</sup> kJ mol<sup>−1</sup>. Negative, so spontaneous, as the positive E<sup>⦵</sup><sub>cell</sub> already said.": "",
+    "ΔG<sup>⦵</sup> = −1.16 × 10<sup>3</sup> kJ mol<sup>−1</sup>. Negative, so spontaneous, as the positive E<sup>⦵</sup><sub>cell</sub> already said.": "ΔG<sup>⦵</sup> = −1.16 × 10<sup>3</sup> kJ mol<sup>−1</sup>。為負，所以是自發的，與正的 E<sup>⦵</sup><sub>cell</sub> 已顯示的一樣。",
 
     // Gibbs energy and cell potential > try it > p
-    "For <span class=\"chem\">Zn + 2Ag^+ -&gt; Zn^2+ + 2Ag</span>, E<sup>⦵</sup><sub>cell</sub> = +1.56 V. Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>.": "",
+    "For <span class=\"chem\">Zn + 2Ag^+ -&gt; Zn^2+ + 2Ag</span>, E<sup>⦵</sup><sub>cell</sub> = +1.56 V. Calculate ΔG<sup>⦵</sup>, in kJ mol<sup>−1</sup>.": "對於 <span class=\"chem\">Zn + 2Ag^+ -&gt; Zn^2+ + 2Ag</span>，E<sup>⦵</sup><sub>cell</sub> = +1.56 V。計算 ΔG<sup>⦵</sup>，以 kJ mol<sup>−1</sup> 表示。",
 
     // Gibbs energy and cell potential > try it > li
-    "How many electrons does one zinc atom give away? That is <i>n</i>.": "",
+    "How many electrons does one zinc atom give away? That is <i>n</i>.": "一個鋅原子放出多少個電子？那就是 <i>n</i>。",
 
     // Gibbs energy and cell potential > try it > li
-    "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, in J mol<sup>−1</sup>. Then divide by 1000.": "",
+    "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, in J mol<sup>−1</sup>. Then divide by 1000.": "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56，以 J mol<sup>−1</sup> 表示。然後除以 1000。",
 
     // Gibbs energy and cell potential > common mistake > p
-    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "",
+    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "這裏最容易失分的有兩個錯誤。一是用錯 <i>n</i>（它是整條方程式中轉移的電子數目，不是一個離子所帶的電荷）。二是題目要求 kJ mol<sup>−1</sup>，卻以 J 作答。",
 
     // Gibbs energy and cell potential > exam tip (shown in English + translation) > p
-    "Show <i>n</i> clearly, then the substitution. Give ΔG<sup>⦵</sup> with its sign and units, to 3 significant figures: −301 kJ mol<sup>−1</sup>.": "",
+    "Show <i>n</i> clearly, then the substitution. Give ΔG<sup>⦵</sup> with its sign and units, to 3 significant figures: −301 kJ mol<sup>−1</sup>.": "清楚列出 <i>n</i>，然後列出代入的算式。ΔG<sup>⦵</sup> 要寫出正負號和單位，並取 3 位有效數字：−301 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > data booklet note > p
-    "The data booklet gives ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> in its equations section and F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> in its constants section.": "",
+    "The data booklet gives ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> in its equations section and F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> in its constants section.": "數據手冊在方程式部分提供 ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup>，在常數部分提供 F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > data-title attribute
-    "ΔG⦵ and E⦵: quick check": "",
+    "ΔG⦵ and E⦵: quick check": "ΔG⦵ 和 E⦵：小測",
 
     // Electrolysis of aqueous solutions > data-toc attribute
     // Electrolysis of aqueous solutions > h2
-    "Electrolysis of aqueous solutions": "",
+    "Electrolysis of aqueous solutions": "水溶液的電解",
 
     // Electrolysis of aqueous solutions > p
-    "In a molten salt there is one cation and one anion, so the products are easy to predict. In an aqueous solution there is a competitor: water. Water can be reduced at the cathode and oxidized at the anode.": "",
+    "In a molten salt there is one cation and one anion, so the products are easy to predict. In an aqueous solution there is a competitor: water. Water can be reduced at the cathode and oxidized at the anode.": "在熔融鹽中，只有一種陽離子和一種陰離子，所以產物很容易預測。在水溶液中就多了一個競爭者：水。水可以在陰極被還原，也可以在陽極被氧化。",
 
     // Electrolysis of aqueous solutions > table > caption
-    "The two water half-equations": "",
+    "The two water half-equations": "水的兩個半方程式",
 
     // Electrolysis of aqueous solutions > table > th
-    "Electrode": "",
+    "Electrode": "電極",
 
     // Electrolysis of aqueous solutions > table > th
-    "Half-equation": "",
+    "Half-equation": "半方程式",
 
     // Electrolysis of aqueous solutions > table > th
-    "cathode (−), reduction": "",
+    "cathode (−), reduction": "陰極 (−)，還原",
 
     // Electrolysis of aqueous solutions > table > td
-    "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>": "",
+    "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>": "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>",
 
     // Electrolysis of aqueous solutions > table > th
-    "anode (+), oxidation": "",
+    "anode (+), oxidation": "陽極 (+)，氧化",
 
     // Electrolysis of aqueous solutions > p
-    "The anode value is the one printed for <span class=\"chem\">O2 + 4H^+ + 4e- &lt;=&gt; 2H2O</span>. At the anode this half-equation runs backwards.": "",
+    "The anode value is the one printed for <span class=\"chem\">O2 + 4H^+ + 4e- &lt;=&gt; 2H2O</span>. At the anode this half-equation runs backwards.": "陽極的數值，取自 <span class=\"chem\">O2 + 4H^+ + 4e- &lt;=&gt; 2H2O</span> 所印出的數值。在陽極，這條半方程式是反方向進行的。",
 
     // Electrolysis of aqueous solutions > aria-label attribute
-    "A decision tree for electrolysing an aqueous solution. Cathode: if the metal ion has an electrode potential more positive than minus 0.83 volts, the metal is deposited, for example copper or silver; otherwise hydrogen forms from water, for example with sodium or potassium ions. Anode: if the anode is copper, it dissolves. If not, and the anion is iodide, bromide or concentrated chloride, the halogen forms. Otherwise oxygen forms from water, for example from sulfate, nitrate or dilute chloride.": "",
+    "A decision tree for electrolysing an aqueous solution. Cathode: if the metal ion has an electrode potential more positive than minus 0.83 volts, the metal is deposited, for example copper or silver; otherwise hydrogen forms from water, for example with sodium or potassium ions. Anode: if the anode is copper, it dissolves. If not, and the anion is iodide, bromide or concentrated chloride, the halogen forms. Otherwise oxygen forms from water, for example from sulfate, nitrate or dilute chloride.": "水溶液電解的判斷樹。陰極：如果金屬離子的電極電勢比負 0.83 伏特更正，就會析出金屬，例如銅或銀；否則由水生成氫，例如鈉離子或鉀離子。陽極：如果陽極是銅，它會溶解。如果不是，而陰離子是碘離子、溴離子或濃的氯離子，就生成鹵素。否則由水生成氧，例如硫酸根離子、硝酸根離子或稀的氯離子。",
 
     // Electrolysis of aqueous solutions > figure label
     // Electroplating > figure label
-    "Cathode (−): reduction": "",
+    "Cathode (−): reduction": "陰極 (−)：還原",
 
     // Electrolysis of aqueous solutions > figure label
-    "Metal is deposited": "",
+    "Metal is deposited": "析出金屬",
 
     // Electrolysis of aqueous solutions > figure label
-    "Hydrogen forms": "",
+    "Hydrogen forms": "生成氫",
 
     // Electrolysis of aqueous solutions > figure label
     // Electroplating > figure label
-    "Anode (+): oxidation": "",
+    "Anode (+): oxidation": "陽極 (+)：氧化",
 
     // Electrolysis of aqueous solutions > figure label
-    "Anode dissolves": "",
+    "Anode dissolves": "陽極溶解",
 
     // Electrolysis of aqueous solutions > figure label
-    "Halogen forms": "",
+    "Halogen forms": "生成鹵素",
 
     // Electrolysis of aqueous solutions > figure label
-    "Oxygen forms": "",
+    "Oxygen forms": "生成氧",
 
     // Electrolysis of aqueous solutions > figcaption
-    "Decision tree for the products of electrolysis in aqueous solution. Work down each side separately: the cathode and the anode do not affect each other.": "",
+    "Decision tree for the products of electrolysis in aqueous solution. Work down each side separately: the cathode and the anode do not affect each other.": "水溶液電解產物的判斷樹。兩邊分開處理：陰極和陽極不會互相影響。",
 
     // Electrolysis of aqueous solutions > h3
-    "The rules": "",
+    "The rules": "規則",
 
     // Electrolysis of aqueous solutions > li
-    "<strong>Cathode:</strong> the species with the <strong>more positive</strong> E<sup>⦵</sup> is reduced. <span class=\"chem\">Cu^2+</span> (+0.34 V) and <span class=\"chem\">Ag^+</span> (+0.80 V) beat water, so the metal is deposited. <span class=\"chem\">Na^+</span> (−2.71 V) and <span class=\"chem\">K^+</span> (−2.93 V) lose to water, so hydrogen forms.": "",
+    "<strong>Cathode:</strong> the species with the <strong>more positive</strong> E<sup>⦵</sup> is reduced. <span class=\"chem\">Cu^2+</span> (+0.34 V) and <span class=\"chem\">Ag^+</span> (+0.80 V) beat water, so the metal is deposited. <span class=\"chem\">Na^+</span> (−2.71 V) and <span class=\"chem\">K^+</span> (−2.93 V) lose to water, so hydrogen forms.": "<strong>陰極：</strong><strong>E<sup>⦵</sup> 較正</strong>的物種被還原。<span class=\"chem\">Cu^2+</span>（+0.34 V）和 <span class=\"chem\">Ag^+</span>（+0.80 V）勝過水，所以析出金屬。<span class=\"chem\">Na^+</span>（−2.71 V）和 <span class=\"chem\">K^+</span>（−2.93 V）輸給水，所以生成氫。",
 
     // Electrolysis of aqueous solutions > li
-    "<strong>Anode:</strong> the species with the <strong>less positive</strong> E<sup>⦵</sup> is oxidized. <span class=\"chem\">I^-</span> (+0.54 V) and <span class=\"chem\">Br^-</span> (+1.07 V) beat water, so the halogen forms. Sulfate and nitrate ions are very hard to oxidize, so water is oxidized and oxygen forms.": "",
+    "<strong>Anode:</strong> the species with the <strong>less positive</strong> E<sup>⦵</sup> is oxidized. <span class=\"chem\">I^-</span> (+0.54 V) and <span class=\"chem\">Br^-</span> (+1.07 V) beat water, so the halogen forms. Sulfate and nitrate ions are very hard to oxidize, so water is oxidized and oxygen forms.": "<strong>陽極：</strong><strong>E<sup>⦵</sup> 較不正</strong>的物種被氧化。<span class=\"chem\">I^-</span>（+0.54 V）和 <span class=\"chem\">Br^-</span>（+1.07 V）勝過水，所以生成鹵素。硫酸根離子和硝酸根離子非常難氧化，所以是水被氧化，生成氧。",
 
     // Electrolysis of aqueous solutions > li
-    "<strong>Chloride is the close case.</strong> <span class=\"chem\">Cl^-</span> (+1.36 V) and water (+1.23 V) are close. In a <strong>concentrated</strong> chloride solution chlorine is the main product. In a <strong>dilute</strong> solution, mainly oxygen forms.": "",
+    "<strong>Chloride is the close case.</strong> <span class=\"chem\">Cl^-</span> (+1.36 V) and water (+1.23 V) are close. In a <strong>concentrated</strong> chloride solution chlorine is the main product. In a <strong>dilute</strong> solution, mainly oxygen forms.": "<strong>氯離子是很接近的情況。</strong><span class=\"chem\">Cl^-</span>（+1.36 V）和水（+1.23 V）很接近。在<strong>濃</strong>氯離子溶液中，主要產物是氯。在<strong>稀</strong>溶液中，主要生成氧。",
 
     // Electrolysis of aqueous solutions > li
-    "<strong>The electrode can take part.</strong> A copper anode (+0.34 V) is oxidized more readily than water or any anion here. It dissolves: <span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>. Inert electrodes (graphite or platinum) do not react.": "",
+    "<strong>The electrode can take part.</strong> A copper anode (+0.34 V) is oxidized more readily than water or any anion here. It dissolves: <span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>. Inert electrodes (graphite or platinum) do not react.": "<strong>電極可以參與反應。</strong>銅陽極（+0.34 V）比水或這裏的任何陰離子更容易被氧化，所以它會溶解：<span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>。惰性電極（石墨或鉑）不會反應。",
 
     // Electrolysis of aqueous solutions > widget > data-title attribute
-    "Aqueous electrolysis explorer": "",
+    "Aqueous electrolysis explorer": "水溶液電解探究器",
 
     // Electrolysis of aqueous solutions > widget > figcaption
-    "Choose a solution, its concentration (for chlorides) and the electrode material. The tables show which species compete at each electrode and which one wins.": "",
+    "Choose a solution, its concentration (for chlorides) and the electrode material. The tables show which species compete at each electrode and which one wins.": "選擇溶液、濃度（氯化物適用）和電極材料。表格顯示每個電極上有哪些物種競爭，以及哪一個勝出。",
 
     // Electrolysis of aqueous solutions > worked example > data-kicker attribute
-    "Worked example 5": "",
+    "Worked example 5": "例題 5",
 
     // Electrolysis of aqueous solutions > worked example > h3
-    "Concentrated and dilute sodium chloride": "",
+    "Concentrated and dilute sodium chloride": "濃和稀氯化鈉溶液",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Deduce the products at each electrode when aqueous sodium chloride is electrolysed with inert electrodes, (a) as a concentrated solution and (b) as a dilute solution. Write the half-equations.": "",
+    "Deduce the products at each electrode when aqueous sodium chloride is electrolysed with inert electrodes, (a) as a concentrated solution and (b) as a dilute solution. Write the half-equations.": "推斷用惰性電極電解氯化鈉水溶液時，每個電極上的產物，(a) 溶液為濃溶液，(b) 溶液為稀溶液。寫出半方程式。",
 
     // Electrolysis of aqueous solutions > worked example > data-title attribute
-    "List the species": "",
+    "List the species": "列出物種",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Every species in the beaker could react.": "",
+    "Every species in the beaker could react.": "燒杯中的每個物種都有可能反應。",
 
     // Electrolysis of aqueous solutions > worked example > data-title attribute
-    "Cathode": "",
+    "Cathode": "陰極",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Compare <span class=\"chem\">Na^+</span> (−2.71 V) with water (−0.83 V). The more positive value is reduced.": "",
+    "Compare <span class=\"chem\">Na^+</span> (−2.71 V) with water (−0.83 V). The more positive value is reduced.": "比較 <span class=\"chem\">Na^+</span>（−2.71 V）和水（−0.83 V）。較正的數值被還原。",
 
     // Electrolysis of aqueous solutions > worked example > maths line
-    "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>: hydrogen, in both solutions": "",
+    "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>: hydrogen, in both solutions": "<span class=\"chem\">2H2O + 2e- -&gt; H2 + 2OH^-</span>：兩種溶液都生成氫",
 
     // Electrolysis of aqueous solutions > worked example > data-title attribute
-    "Anode, concentrated": "",
+    "Anode, concentrated": "陽極，濃溶液",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Water (+1.23 V) and chloride (+1.36 V) are close, and there is a lot of chloride.": "",
+    "Water (+1.23 V) and chloride (+1.36 V) are close, and there is a lot of chloride.": "水（+1.23 V）和氯離子（+1.36 V）很接近，而且氯離子的量很多。",
 
     // Electrolysis of aqueous solutions > worked example > maths line
-    "<span class=\"chem\">2Cl^- -&gt; Cl2 + 2e-</span>: chlorine": "",
+    "<span class=\"chem\">2Cl^- -&gt; Cl2 + 2e-</span>: chlorine": "<span class=\"chem\">2Cl^- -&gt; Cl2 + 2e-</span>：氯",
 
     // Electrolysis of aqueous solutions > worked example > data-title attribute
-    "Anode, dilute": "",
+    "Anode, dilute": "陽極，稀溶液",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Few chloride ions, and E<sup>⦵</sup> slightly favours water.": "",
+    "Few chloride ions, and E<sup>⦵</sup> slightly favours water.": "氯離子很少，而且 E<sup>⦵</sup> 稍為有利於水。",
 
     // Electrolysis of aqueous solutions > worked example > maths line
-    "<span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span>: mainly oxygen": "",
+    "<span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span>: mainly oxygen": "<span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span>：主要是氧",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Concentrated: hydrogen and chlorine (Na<sup>+</sup> and OH<sup>−</sup> remain, so the solution becomes alkaline). Dilute: hydrogen and mainly oxygen; in effect, water is electrolysed.": "",
+    "Concentrated: hydrogen and chlorine (Na<sup>+</sup> and OH<sup>−</sup> remain, so the solution becomes alkaline). Dilute: hydrogen and mainly oxygen; in effect, water is electrolysed.": "濃溶液：氫和氯（Na<sup>+</sup> 和 OH<sup>−</sup> 留在溶液中，所以溶液變成鹼性）。稀溶液：氫和主要是氧；實際上是水被電解。",
 
     // Electrolysis of aqueous solutions > try it > p
-    "Water acidified with dilute sulfuric acid is electrolysed with inert electrodes. 15.0 cm<sup>3</sup> of oxygen is collected at the anode. What volume of hydrogen is collected at the cathode, at the same temperature and pressure, in cm<sup>3</sup>?": "",
+    "Water acidified with dilute sulfuric acid is electrolysed with inert electrodes. 15.0 cm<sup>3</sup> of oxygen is collected at the anode. What volume of hydrogen is collected at the cathode, at the same temperature and pressure, in cm<sup>3</sup>?": "用惰性電極電解以稀硫酸酸化的水。在陽極收集到 15.0 cm<sup>3</sup> 的氧。在相同的溫度和壓強下，陰極收集到的氫的體積是多少 cm<sup>3</sup>？",
 
     // Electrolysis of aqueous solutions > try it > li
-    "Make the electrons equal: <span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span> and <span class=\"chem\">4H^+ + 4e- -&gt; 2H2</span>.": "",
+    "Make the electrons equal: <span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span> and <span class=\"chem\">4H^+ + 4e- -&gt; 2H2</span>.": "使電子數相等：<span class=\"chem\">2H2O -&gt; O2 + 4H^+ + 4e-</span> 和 <span class=\"chem\">4H^+ + 4e- -&gt; 2H2</span>。",
 
     // Electrolysis of aqueous solutions > try it > li
-    "For every 1 mol of oxygen, 2 mol of hydrogen form. Equal amounts of gas have equal volumes.": "",
+    "For every 1 mol of oxygen, 2 mol of hydrogen form. Equal amounts of gas have equal volumes.": "每生成 1 mol 氧，就生成 2 mol 氫。相同物質的量的氣體有相同的體積。",
 
     // Electrolysis of aqueous solutions > common mistake > p
-    "Wrong idea: “sodium is deposited at the cathode from sodium chloride solution.” That only happens in molten sodium chloride. In water, water is reduced instead, because its E<sup>⦵</sup> is far more positive.": "",
+    "Wrong idea: “sodium is deposited at the cathode from sodium chloride solution.” That only happens in molten sodium chloride. In water, water is reduced instead, because its E<sup>⦵</sup> is far more positive.": "錯誤想法：「在氯化鈉溶液中，鈉在陰極析出。」這只會在熔融的氯化鈉中發生。在水中，被還原的是水，因為水的 E<sup>⦵</sup> 正得多。",
 
     // Electrolysis of aqueous solutions > common mistake > p
-    "With copper electrodes in copper(II) sulfate, there is no oxygen. The copper anode itself is oxidized and dissolves. Copper moves from the anode to the cathode, so the solution does not change.": "",
+    "With copper electrodes in copper(II) sulfate, there is no oxygen. The copper anode itself is oxidized and dissolves. Copper moves from the anode to the cathode, so the solution does not change.": "在硫酸銅(II)溶液中用銅電極，不會生成氧。銅陽極本身被氧化而溶解。銅由陽極移到陰極，所以溶液沒有改變。",
 
     // Electrolysis of aqueous solutions > exam tip (shown in English + translation) > p
-    "To explain a product, name the competing species at that electrode and compare their E<sup>⦵</sup> values. For sodium chloride, say how the concentration affects the anode product.": "",
+    "To explain a product, name the competing species at that electrode and compare their E<sup>⦵</sup> values. For sodium chloride, say how the concentration affects the anode product.": "解釋產物時，要說出該電極上互相競爭的物種，並比較它們的 E<sup>⦵</sup> 值。對氯化鈉來說，要說明濃度怎樣影響陽極的產物。",
 
     // Electrolysis of aqueous solutions > not needed for IB > data-title attribute
-    "How far to go": "",
+    "How far to go": "要學到多深",
 
     // Electrolysis of aqueous solutions > not needed for IB > p
-    "The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term \"overpotential\" and any explanation of it are not required.": "",
+    "The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term \"overpotential\" and any explanation of it are not required.": "學習成果是由 E<sup>⦵</sup> 值推斷產物。這裏的例子（水、濃和稀氯化鈉溶液、用惰性電極和銅電極電解硫酸銅(II)）在上一版 IB 指引中列出，在現行指引中尚未確認，但它們是標準的說明例子。「過電勢」一詞及其任何解釋都不作要求。",
 
     // Electrolysis of aqueous solutions > data-title attribute
-    "Aqueous electrolysis: quick check": "",
+    "Aqueous electrolysis: quick check": "水溶液電解：小測",
 
     // Electroplating > data-toc attribute
     // Electroplating > h2
-    "Electroplating": "",
+    "Electroplating": "電鍍",
 
     // Electroplating > p
-    "<dfn data-def=\"Using electrolysis to coat an object with a thin layer of metal. The object is the cathode.\">Electroplating</dfn> uses electrolysis to coat an object with a thin layer of metal. It protects steel from corrosion, or makes a cheap object look like silver or gold.": "",
+    "<dfn data-def=\"Using electrolysis to coat an object with a thin layer of metal. The object is the cathode.\">Electroplating</dfn> uses electrolysis to coat an object with a thin layer of metal. It protects steel from corrosion, or makes a cheap object look like silver or gold.": "<dfn data-def=\"利用電解在物件表面鍍上一薄層金屬。物件是陰極。\">電鍍 <span class=\"en-term\">(electroplating)</span></dfn>利用電解在物件表面鍍上一薄層金屬。它可以保護鋼鐵免受腐蝕，也可以令廉價的物件看來像銀或金。",
 
     // Electroplating > data-def attribute
-    "Using electrolysis to coat an object with a thin layer of metal. The object is the cathode.": "",
+    "Using electrolysis to coat an object with a thin layer of metal. The object is the cathode.": "利用電解在物件表面鍍上一薄層金屬。物件是陰極。",
 
     // Electroplating > p
-    "It is the copper-electrode cell from the last section, with the object as the cathode:": "",
+    "It is the copper-electrode cell from the last section, with the object as the cathode:": "它就是上一節的銅電極電池，只是以物件作為陰極：",
 
     // Electroplating > li
-    "The <strong>object</strong> is the <strong>cathode</strong>, connected to the negative terminal. Metal ions are reduced onto it.": "",
+    "The <strong>object</strong> is the <strong>cathode</strong>, connected to the negative terminal. Metal ions are reduced onto it.": "<strong>物件</strong>是<strong>陰極</strong>，連接到負極接線柱。金屬離子在它上面被還原。",
 
     // Electroplating > li
-    "The <strong>anode</strong> is a bar of the <strong>plating metal</strong>. It is oxidized and dissolves.": "",
+    "The <strong>anode</strong> is a bar of the <strong>plating metal</strong>. It is oxidized and dissolves.": "<strong>陽極</strong>是一條<strong>鍍層金屬</strong>棒。它被氧化而溶解。",
 
     // Electroplating > li
-    "The <strong>electrolyte</strong> is an aqueous solution of a salt of the <strong>plating metal</strong>.": "",
+    "The <strong>electrolyte</strong> is an aqueous solution of a salt of the <strong>plating metal</strong>.": "<strong>電解質</strong>是<strong>鍍層金屬</strong>的鹽的水溶液。",
 
     // Electroplating > p
-    "The anode puts metal ions into the solution as fast as the cathode removes them, so the concentration of the electrolyte stays the same.": "",
+    "The anode puts metal ions into the solution as fast as the cathode removes them, so the concentration of the electrolyte stays the same.": "陽極把金屬離子放進溶液的速率，與陰極移走金屬離子的速率相同，所以電解質的濃度保持不變。",
 
     // Electroplating > widget > data-title attribute
-    "Electroplating set-up": "",
+    "Electroplating set-up": "電鍍裝置",
 
     // Electroplating > widget > figcaption
-    "The set-up starts with two mistakes. Change the connections, the other electrode and the electrolyte until the key is plated with the metal you chose. The time slider shows the coating grow.": "",
+    "The set-up starts with two mistakes. Change the connections, the other electrode and the electrolyte until the key is plated with the metal you chose. The time slider shows the coating grow.": "裝置一開始有兩處錯誤。改變接線、另一個電極和電解質，直到鑰匙鍍上你選擇的金屬。時間滑桿會顯示鍍層增厚。",
 
     // Electroplating > aria-label attribute
-    "An electroplating cell. A direct-current supply is connected by wires. The negative terminal goes to the object being plated, which is the cathode on the left. The positive terminal goes to a copper bar, the anode on the right. Both dip into copper(II) sulfate solution. Electrons travel round the wire from the anode to the cathode. At the cathode copper ions are reduced and copper deposits on the object. At the anode copper dissolves as copper ions. Copper ions move through the solution towards the cathode.": "",
+    "An electroplating cell. A direct-current supply is connected by wires. The negative terminal goes to the object being plated, which is the cathode on the left. The positive terminal goes to a copper bar, the anode on the right. Both dip into copper(II) sulfate solution. Electrons travel round the wire from the anode to the cathode. At the cathode copper ions are reduced and copper deposits on the object. At the anode copper dissolves as copper ions. Copper ions move through the solution towards the cathode.": "電鍍池。直流電源以導線連接。負極接線柱接到被電鍍的物件，即左邊的陰極。正極接線柱接到右邊的銅棒，即陽極。兩者都浸在硫酸銅(II)溶液中。電子沿導線由陽極流向陰極。在陰極，銅離子被還原，銅沉積在物件上。在陽極，銅溶解成銅離子。銅離子在溶液中向陰極移動。",
 
     // Electroplating > figure label
-    "DC supply": "",
+    "DC supply": "直流電源",
 
     // Electroplating > figure label
-    "object": "",
+    "object": "物件",
 
     // Electroplating > figure label
-    "Cu bar": "",
+    "Cu bar": "銅棒",
 
     // Electroplating > figure label
-    "Cu²⁺ move to the cathode": "",
+    "Cu²⁺ move to the cathode": "Cu²⁺ 移向陰極",
 
     // Electroplating > figure label
-    "copper plates the object": "",
+    "copper plates the object": "銅鍍在物件上",
 
     // Electroplating > figure label
-    "the bar dissolves": "",
+    "the bar dissolves": "銅棒溶解",
 
     // Electroplating > figcaption
-    "An electroplating cell. The object is the cathode, the plating metal is the anode, and the electrolyte contains ions of the plating metal. The anode replaces the ions the cathode uses, so the concentration stays constant.": "",
+    "An electroplating cell. The object is the cathode, the plating metal is the anode, and the electrolyte contains ions of the plating metal. The anode replaces the ions the cathode uses, so the concentration stays constant.": "電鍍池。物件是陰極，鍍層金屬是陽極，電解質含有鍍層金屬的離子。陽極補充陰極用掉的離子，所以濃度保持不變。",
 
     // Electroplating > worked example > data-kicker attribute
-    "Worked example 6": "",
+    "Worked example 6": "例題 6",
 
     // Electroplating > worked example > h3
-    "Copper-plating an iron key": "",
+    "Copper-plating an iron key": "給鐵鑰匙鍍銅",
 
     // Electroplating > worked example > p
-    "An iron key is to be plated with copper. State the electrode the key should be, choose the anode and the electrolyte, and deduce the equations at both electrodes.": "",
+    "An iron key is to be plated with copper. State the electrode the key should be, choose the anode and the electrolyte, and deduce the equations at both electrodes.": "要給一把鐵鑰匙鍍銅。指出鑰匙應該是哪個電極，選擇陽極和電解質，並推斷兩個電極上的方程式。",
 
     // Electroplating > worked example > data-title attribute
-    "Place the object": "",
+    "Place the object": "放置物件",
 
     // Electroplating > worked example > p
-    "Copper must be deposited by reduction, which happens at the cathode.": "",
+    "Copper must be deposited by reduction, which happens at the cathode.": "銅必須通過還原來沉積，而還原發生在陰極。",
 
     // Electroplating > worked example > p
-    "The key is the cathode, connected to the negative terminal.": "",
+    "The key is the cathode, connected to the negative terminal.": "鑰匙是陰極，連接到負極接線柱。",
 
     // Electroplating > worked example > data-title attribute
-    "Choose the electrolyte": "",
+    "Choose the electrolyte": "選擇電解質",
 
     // Electroplating > worked example > p
-    "The ions to be reduced must be copper ions.": "",
+    "The ions to be reduced must be copper ions.": "要被還原的離子必須是銅離子。",
 
     // Electroplating > worked example > p
-    "Aqueous copper(II) sulfate. Cu<sup>2+</sup> (+0.34 V) is reduced in preference to water (−0.83 V).": "",
+    "Aqueous copper(II) sulfate. Cu<sup>2+</sup> (+0.34 V) is reduced in preference to water (−0.83 V).": "硫酸銅(II)水溶液。Cu<sup>2+</sup>（+0.34 V）比水（−0.83 V）優先被還原。",
 
     // Electroplating > worked example > data-title attribute
-    "Choose the anode": "",
+    "Choose the anode": "選擇陽極",
 
     // Electroplating > worked example > p
-    "A copper anode replaces the ions that are used up.": "",
+    "A copper anode replaces the ions that are used up.": "銅陽極補充被用掉的離子。",
 
     // Electroplating > worked example > p
-    "A bar of copper, connected to the positive terminal.": "",
+    "A bar of copper, connected to the positive terminal.": "一條銅棒，連接到正極接線柱。",
 
     // Electroplating > worked example > data-title attribute
-    "Write the equations": "",
+    "Write the equations": "寫出方程式",
 
     // Electroplating > worked example > p
-    "Reduction at the cathode, oxidation at the anode.": "",
+    "Reduction at the cathode, oxidation at the anode.": "還原在陰極，氧化在陽極。",
 
     // Electroplating > worked example > maths line
-    "cathode (key): <span class=\"chem\">Cu^2+ + 2e- -&gt; Cu</span>": "",
+    "cathode (key): <span class=\"chem\">Cu^2+ + 2e- -&gt; Cu</span>": "陰極（鑰匙）：<span class=\"chem\">Cu^2+ + 2e- -&gt; Cu</span>",
 
     // Electroplating > worked example > maths line
-    "anode: <span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>": "",
+    "anode: <span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>": "陽極：<span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>",
 
     // Electroplating > worked example > p
-    "Key = cathode (−); copper anode (+); CuSO<sub>4</sub>(aq). The copper anode gets thinner, the key gains a copper coating, and the solution stays the same colour.": "",
+    "Key = cathode (−); copper anode (+); CuSO<sub>4</sub>(aq). The copper anode gets thinner, the key gains a copper coating, and the solution stays the same colour.": "鑰匙 = 陰極 (−)；銅陽極 (+)；CuSO<sub>4</sub>(aq)。銅陽極變薄，鑰匙鍍上一層銅，溶液的顏色不變。",
 
     // Electroplating > common mistake > p
-    "Wrong idea: “the object to be plated is the anode.” At the anode the object would be oxidized and would corrode. Plating needs reduction, so the object is always the cathode.": "",
+    "Wrong idea: “the object to be plated is the anode.” At the anode the object would be oxidized and would corrode. Plating needs reduction, so the object is always the cathode.": "錯誤想法：「要電鍍的物件是陽極。」物件在陽極會被氧化而腐蝕。電鍍需要還原，所以物件永遠是陰極。",
 
     // Electroplating > exam tip (shown in English + translation) > p
-    "A full answer names three things: the object as the cathode (negative), the anode as the plating metal, and an electrolyte containing ions of the plating metal. Then give one half-equation for each electrode.": "",
+    "A full answer names three things: the object as the cathode (negative), the anode as the plating metal, and an electrolyte containing ions of the plating metal. Then give one half-equation for each electrode.": "完整的答案要說出三件事：物件是陰極（負極）、陽極是鍍層金屬，以及電解質含有鍍層金屬的離子。然後為每個電極各寫出一條半方程式。",
 
     // Electroplating > not needed for IB > p
-    "Calculations with Faraday’s laws (charge Q = It, mass of metal deposited, volume of gas evolved from the charge passed) are not in the current IB course. They were in the previous guide, so you may see them in older books and past papers.": "",
+    "Calculations with Faraday’s laws (charge Q = It, mass of metal deposited, volume of gas evolved from the charge passed) are not in the current IB course. They were in the previous guide, so you may see them in older books and past papers.": "利用法拉第定律的計算（電荷 Q = It、沉積金屬的質量、由通過的電荷求釋出氣體的體積）不在現行的 IB 課程內。它們在上一版指引中出現過，所以你可能會在舊的書本和歷屆試卷中見到。",
 
     // Electroplating > data-title attribute
-    "Electroplating: quick check": "",
+    "Electroplating: quick check": "電鍍：小測",
 
     // Linking it up > h2
-    "Linking it up": "",
+    "Linking it up": "連繫各部分",
 
     // Linking it up > p
-    "Questions that connect this topic to others, with short answers.": "",
+    "Questions that connect this topic to others, with short answers.": "把這個課題與其他課題連繫起來的問題，附有簡短答案。",
 
     // Linking it up > h3
-    "How do E<sup>⦵</sup> values relate to the activity series?": "",
+    "How do E<sup>⦵</sup> values relate to the activity series?": "E<sup>⦵</sup> 值與活動性序列有甚麼關係？",
 
     // Linking it up > p
-    "The activity series (Reactivity 3.2.3) ranks metals by how readily they are oxidized. E<sup>⦵</sup> values put numbers on the same order: the more negative E<sup>⦵</sup>(M<sup>n+</sup>/M), the more reactive the metal. A metal displaces another metal from solution when its E<sup>⦵</sup> is more negative, which is the same as saying E<sup>⦵</sup><sub>cell</sub> is positive.": "",
+    "The activity series (Reactivity 3.2.3) ranks metals by how readily they are oxidized. E<sup>⦵</sup> values put numbers on the same order: the more negative E<sup>⦵</sup>(M<sup>n+</sup>/M), the more reactive the metal. A metal displaces another metal from solution when its E<sup>⦵</sup> is more negative, which is the same as saying E<sup>⦵</sup><sub>cell</sub> is positive.": "活動性序列（Reactivity 3.2.3）按金屬被氧化的難易程度排列金屬。E<sup>⦵</sup> 值用數值表示同一個次序：E<sup>⦵</sup>(M<sup>n+</sup>/M) 越負，金屬越活潑。當一種金屬的 E<sup>⦵</sup> 較負，它就能把另一種金屬從溶液中置換出來，這等於說 E<sup>⦵</sup><sub>cell</sub> 為正。",
 
     // Linking it up > h3
-    "How does ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> fit with the other Gibbs energy equations?": "",
+    "How does ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> fit with the other Gibbs energy equations?": "ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> 與其他吉布斯自由能方程式有甚麼關係？",
 
     // Linking it up > p
-    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "",
+    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "三條方程式描述的是同一個量（Reactivity 1.4）。ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> 由焓和熵求得。ΔG<sup>⦵</sup> = −RT ln K 把它與平衡常數連繫起來。ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> 則由電壓求得。所以正的 E<sup>⦵</sup><sub>cell</sub> 表示 ΔG<sup>⦵</sup> 為負，K 大於 1：在平衡時，產物佔優勢。",
 
     // Linking it up > h3
-    "Why can a reaction with a positive E<sup>⦵</sup><sub>cell</sub> still be very slow?": "",
+    "Why can a reaction with a positive E<sup>⦵</sup><sub>cell</sub> still be very slow?": "為甚麼 E<sup>⦵</sup><sub>cell</sub> 為正的反應仍然可以非常慢？",
 
     // Linking it up > p
-    "E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are about energy, not rate. The rate depends on the activation energy (Reactivity 2.2). Magnesium and cold water have a large positive E<sup>⦵</sup><sub>cell</sub>, but the reaction is very slow, partly because an oxide layer protects the metal.": "",
+    "E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are about energy, not rate. The rate depends on the activation energy (Reactivity 2.2). Magnesium and cold water have a large positive E<sup>⦵</sup><sub>cell</sub>, but the reaction is very slow, partly because an oxide layer protects the metal.": "E<sup>⦵</sup><sub>cell</sub> 和 ΔG<sup>⦵</sup> 說的是能量，不是速率。速率取決於活化能（Reactivity 2.2）。鎂和冷水的 E<sup>⦵</sup><sub>cell</sub> 是很大的正數，但反應非常慢，部分原因是氧化物層保護着金屬。",
 
     // Linking it up > h3
-    "Why are reactive metals such as sodium and aluminium extracted from molten compounds, not from solutions?": "",
+    "Why are reactive metals such as sodium and aluminium extracted from molten compounds, not from solutions?": "為甚麼鈉和鋁這類活潑金屬要從熔融化合物而不是從溶液中提取？",
 
     // Linking it up > p
-    "Their ions have very negative E<sup>⦵</sup> values. In aqueous solution, water (−0.83 V) would always be reduced first, giving hydrogen instead of the metal. Without water, the metal ion is the only species that can be reduced (Reactivity 3.2.8).": "",
+    "Their ions have very negative E<sup>⦵</sup> values. In aqueous solution, water (−0.83 V) would always be reduced first, giving hydrogen instead of the metal. Without water, the metal ion is the only species that can be reduced (Reactivity 3.2.8).": "它們的離子 E<sup>⦵</sup> 值非常負。在水溶液中，水（−0.83 V）永遠會先被還原，生成氫而不是金屬。沒有水時，金屬離子是唯一可以被還原的物種（Reactivity 3.2.8）。",
 
     // Exam-style practice > h2
-    "Exam-style practice": "",
+    "Exam-style practice": "考試風格練習",
 
     // Exam-style practice > p
-    "Three sets, from first steps to stretch. Every question here is Additional HL. Questions give the E<sup>⦵</sup> values you need, as the data booklet would. You get feedback after each question, and questions you have not yet answered correctly come up first.": "",
+    "Three sets, from first steps to stretch. Every question here is Additional HL. Questions give the E<sup>⦵</sup> values you need, as the data booklet would. You get feedback after each question, and questions you have not yet answered correctly come up first.": "三組題目，由入門到進階。這裏每一題都是 HL 附加內容。題目會像數據手冊一樣，提供你需要的 E<sup>⦵</sup> 值。每題之後都有回饋，而你尚未答對的題目會先出現。",
 
     // Exam-style practice > data-title attribute
-    "3.2 HL Foundation: one idea at a time": "",
+    "3.2 HL Foundation: one idea at a time": "3.2 HL 基礎：一次一個概念",
 
     // Exam-style practice > data-title attribute
-    "3.2 HL Exam standard": "",
+    "3.2 HL Exam standard": "3.2 HL 考試水平",
 
     // Exam-style practice > data-title attribute
-    "3.2 HL Challenge": "",
+    "3.2 HL Challenge": "3.2 HL 挑戰",
 
     // Exam-style practice > p
-    "For oxidation states, half-equations, the activity series, voltaic cells and molten electrolysis, go back to <a href=\"r3-2.html\">3.2 Electron transfer reactions</a>.": "",
+    "For oxidation states, half-equations, the activity series, voltaic cells and molten electrolysis, go back to <a href=\"r3-2.html\">3.2 Electron transfer reactions</a>.": "有關氧化態、半方程式、活動性序列、伏打電池和熔融電解，請回到<a href=\"r3-2.html\">3.2 電子轉移反應</a>。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "e⁻ →": "",
+    "e⁻ →": "e⁻ →",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "← e⁻": "",
+    "← e⁻": "← e⁻",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "← anions": "",
+    "← anions": "← 陰離子",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "anions →": "",
+    "anions →": "陰離子 →",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "identical": "",
+    "identical": "相同",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "no reaction": "",
+    "no reaction": "不反應",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "equal E⦵": "",
+    "equal E⦵": "E⦵ 相等",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "SHE": "",
+    "SHE": "SHE",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Half-cell to measure": "",
+    "Half-cell to measure": "要量度的半電池",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "A standard hydrogen electrode joined by a salt bridge and a voltmeter to a second half-cell": "",
+    "A standard hydrogen electrode joined by a salt bridge and a voltmeter to a second half-cell": "標準氫電極通過鹽橋和伏特計連接到第二個半電池",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Voltmeter reading": "",
+    "Voltmeter reading": "伏特計讀數",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Sign of the measured electrode": "",
+    "Sign of the measured electrode": "被量度電極的正負號",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Standard electrode potential, E⦵": "",
+    "Standard electrode potential, E⦵": "標準電極電勢 E⦵",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "{el} electrode is positive": "",
+    "{el} electrode is positive": "{el} 電極是正極",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "{el} electrode is negative": "",
+    "{el} electrode is negative": "{el} 電極是負極",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The {el} electrode is positive, so reduction happens there. Its half-cell takes electrons from the hydrogen electrode more readily than H⁺ does.": "",
+    "The {el} electrode is positive, so reduction happens there. Its half-cell takes electrons from the hydrogen electrode more readily than H⁺ does.": "{el} 電極是正極，所以還原在那裏發生。它的半電池比 H⁺ 更容易從氫電極取得電子。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The {el} electrode is negative, so oxidation happens there. It gives electrons to the hydrogen electrode more readily than H₂ does.": "",
+    "The {el} electrode is negative, so oxidation happens there. It gives electrons to the hydrogen electrode more readily than H₂ does.": "{el} 電極是負極，所以氧化在那裏發生。它比 H₂ 更容易把電子給予氫電極。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵ is the reading, with the sign of the measured electrode. The hydrogen electrode is 0.00 V by convention.": "",
+    "E⦵ is the reading, with the sign of the measured electrode. The hydrogen electrode is 0.00 V by convention.": "E⦵ 就是讀數，正負號取被量度電極的正負號。按約定，氫電極是 0.00 V。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Standard hydrogen electrode: platinum electrode, H⁺(aq) at 1.00 mol dm⁻³, H₂(g) at 100 kPa, 298 K.": "",
+    "Standard hydrogen electrode: platinum electrode, H⁺(aq) at 1.00 mol dm⁻³, H₂(g) at 100 kPa, 298 K.": "標準氫電極：鉑電極、1.00 mol dm⁻³ 的 H⁺(aq)、100 kPa 的 H₂(g)、298 K。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Left half-cell": "",
+    "Left half-cell": "左邊的半電池",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Right half-cell": "",
+    "Right half-cell": "右邊的半電池",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Swap sides": "",
+    "Swap sides": "左右對調",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Voltaic cell: two half-cells, a salt bridge, a voltmeter and the direction of electron flow": "",
+    "Voltaic cell: two half-cells, a salt bridge, a voltmeter and the direction of electron flow": "伏打電池：兩個半電池、一條鹽橋、一個伏特計，以及電子流動的方向",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Positive electrode (cathode)": "",
+    "Positive electrode (cathode)": "正極（陰極）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Negative electrode (anode)": "",
+    "Negative electrode (anode)": "負極（陽極）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "ΔG⦵": "",
+    "ΔG⦵": "ΔG⦵",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Both half-cells are the same, so there is no potential difference and no reaction. Choose two different half-cells.": "",
+    "Both half-cells are the same, so there is no potential difference and no reaction. Choose two different half-cells.": "兩個半電池相同，所以沒有電勢差，也沒有反應。請選擇兩個不同的半電池。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "These two half-cells have the same E⦵, so E⦵cell = 0.00 V. Neither direction is favoured under standard conditions.": "",
+    "These two half-cells have the same E⦵, so E⦵cell = 0.00 V. Neither direction is favoured under standard conditions.": "這兩個半電池的 E⦵ 相同，所以 E⦵cell = 0.00 V。在標準條件下，兩個方向都沒有優勢。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cathode (+), reduction: the half-cell with the more positive E⦵.": "",
+    "Cathode (+), reduction: the half-cell with the more positive E⦵.": "陰極 (+)，還原：E⦵ 較正的半電池。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Anode (−), oxidation: the half-cell with the less positive E⦵. Its half-equation is reversed.": "",
+    "Anode (−), oxidation: the half-cell with the less positive E⦵. Its half-equation is reversed.": "陽極 (−)，氧化：E⦵ 較不正的半電池。它的半方程式要反轉。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Overall equation: multiply to make the electrons equal, then add. Here {n} electrons are transferred.": "",
+    "Overall equation: multiply to make the electrons equal, then add. Here {n} electrons are transferred.": "總方程式：先乘以適當倍數使電子數相等，再相加。這裏轉移了 {n} 個電子。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵ values are never multiplied by the coefficients in the equation.": "",
+    "E⦵ values are never multiplied by the coefficients in the equation.": "E⦵ 值永遠不要乘以方程式中的係數。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Oxidizing agent (left side)": "",
+    "Oxidizing agent (left side)": "氧化劑（左邊）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Reducing agent (right side)": "",
+    "Reducing agent (right side)": "還原劑（右邊）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Test me": "",
+    "Test me": "測試我",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Standard electrode potentials on a vertical scale from −3 V to +3 V, most positive at the top": "",
+    "Standard electrode potentials on a vertical scale from −3 V to +3 V, most positive at the top": "標準電極電勢的垂直刻度，由 −3 V 至 +3 V，最正的在頂部",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Oxidizing agent": "",
+    "Oxidizing agent": "氧化劑",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Reducing agent": "",
+    "Reducing agent": "還原劑",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Prediction": "",
+    "Prediction": "預測",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "↑ stronger oxidizing agents (left side)": "",
+    "↑ stronger oxidizing agents (left side)": "↑ 較強的氧化劑（左邊）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "↓ stronger reducing agents (right side)": "",
+    "↓ stronger reducing agents (right side)": "↓ 較強的還原劑（右邊）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵ / V": "",
+    "E⦵ / V": "E⦵ / V",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "both": "",
+    "both": "兩者皆是",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "oxidizing agent": "",
+    "oxidizing agent": "氧化劑",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "reducing agent": "",
+    "reducing agent": "還原劑",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "These are the two sides of the same half-equation. Choose species from two different half-equations.": "",
+    "These are the two sides of the same half-equation. Choose species from two different half-equations.": "這是同一條半方程式的兩邊。請從兩條不同的半方程式中選擇物種。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵cell is positive, so the reaction is spontaneous under standard conditions: {ox} oxidizes {red}.": "",
+    "E⦵cell is positive, so the reaction is spontaneous under standard conditions: {ox} oxidizes {red}.": "E⦵cell 為正，所以反應在標準條件下是自發的：{ox} 氧化 {red}。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵cell is negative, so there is no reaction under standard conditions. (The reverse reaction is the spontaneous one.)": "",
+    "E⦵cell is negative, so there is no reaction under standard conditions. (The reverse reaction is the spontaneous one.)": "E⦵cell 為負，所以在標準條件下不反應。（自發的是逆反應。）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵cell = 0.00 V, so neither direction is favoured under standard conditions.": "",
+    "E⦵cell = 0.00 V, so neither direction is favoured under standard conditions.": "E⦵cell = 0.00 V，所以在標準條件下，兩個方向都沒有優勢。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Make your prediction first.": "",
+    "Make your prediction first.": "請先作出預測。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Reduction (oxidizing agent):": "",
+    "Reduction (oxidizing agent):": "還原（氧化劑）：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Oxidation (reducing agent):": "",
+    "Oxidation (reducing agent):": "氧化（還原劑）：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Overall equation ({n} electrons transferred):": "",
+    "Overall equation ({n} electrons transferred):": "總方程式（轉移 {n} 個電子）：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Will {ox} react with {red} under standard conditions? Use the ladder, then choose.": "",
+    "Will {ox} react with {red} under standard conditions? Use the ladder, then choose.": "在標準條件下，{ox} 會與 {red} 反應嗎？先看階梯，再選擇。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "It reacts": "",
+    "It reacts": "會反應",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "No reaction": "",
+    "No reaction": "不反應",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Correct.": "",
+    "Correct.": "正確。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Not this time.": "",
+    "Not this time.": "仍未正確。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The oxidizing agent is higher on the ladder than the reducing agent, so E⦵cell is positive.": "",
+    "The oxidizing agent is higher on the ladder than the reducing agent, so E⦵cell is positive.": "氧化劑在階梯上比還原劑高，所以 E⦵cell 為正。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The oxidizing agent is lower on the ladder than the reducing agent, so E⦵cell is negative.": "",
+    "The oxidizing agent is lower on the ladder than the reducing agent, so E⦵cell is negative.": "氧化劑在階梯上比還原劑低，所以 E⦵cell 為負。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "water (acidified with dilute H₂SO₄)": "",
+    "water (acidified with dilute H₂SO₄)": "水（以稀 H₂SO₄ 酸化）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Solution": "",
+    "Solution": "溶液",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Concentration": "",
+    "Concentration": "濃度",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "concentrated": "",
+    "concentrated": "濃",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "dilute": "",
+    "dilute": "稀",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Electrodes": "",
+    "Electrodes": "電極",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "inert (graphite or platinum)": "",
+    "inert (graphite or platinum)": "惰性（石墨或鉑）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Electrolytic cell: a power supply, an anode on the left and a cathode on the right, dipping into the solution": "",
+    "Electrolytic cell: a power supply, an anode on the left and a cathode on the right, dipping into the solution": "電解池：一個電源，陽極在左、陰極在右，浸在溶液中",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cathode (−) product": "",
+    "Cathode (−) product": "陰極 (−) 產物",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Anode (+) product": "",
+    "Anode (+) product": "陽極 (+) 產物",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "What happens to the solution": "",
+    "What happens to the solution": "溶液的變化",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "copper": "",
+    "copper": "銅",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Dilute: E⦵ predicts oxygen (+1.23 V is less positive than +1.36 V), and mainly oxygen forms. Some chlorine may also form.": "",
+    "Dilute: E⦵ predicts oxygen (+1.23 V is less positive than +1.36 V), and mainly oxygen forms. Some chlorine may also form.": "稀溶液：E⦵ 預測生成氧（+1.23 V 比 +1.36 V 較不正），主要生成氧。也可能生成一些氯。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Concentrated: the two E⦵ values are close, and the high concentration of Cl⁻ makes chlorine the main product, even though E⦵ alone predicts oxygen.": "",
+    "Concentrated: the two E⦵ values are close, and the high concentration of Cl⁻ makes chlorine the main product, even though E⦵ alone predicts oxygen.": "濃溶液：兩個 E⦵ 值很接近，而 Cl⁻ 的濃度高，令氯成為主要產物，即使單憑 E⦵ 會預測生成氧。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The copper anode dissolves and copper is deposited on the cathode at the same rate. The Cu²⁺ concentration and the blue colour stay the same.": "",
+    "The copper anode dissolves and copper is deposited on the cathode at the same rate. The Cu²⁺ concentration and the blue colour stay the same.": "銅陽極溶解，銅同時以相同速率沉積在陰極上。Cu²⁺ 的濃度和藍色保持不變。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Only water is decomposed: 2H₂O → 2H₂ + O₂. The volume of hydrogen is twice the volume of oxygen, and the solution slowly becomes more concentrated.": "",
+    "Only water is decomposed: 2H₂O → 2H₂ + O₂. The volume of hydrogen is twice the volume of oxygen, and the solution slowly becomes more concentrated.": "只有水被分解：2H₂O → 2H₂ + O₂。氫的體積是氧的兩倍，溶液慢慢變得更濃。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Only water is decomposed: 2H₂O → 2H₂ + O₂. The volume of hydrogen is twice the volume of oxygen, and the acid slowly becomes more concentrated.": "",
+    "Only water is decomposed: 2H₂O → 2H₂ + O₂. The volume of hydrogen is twice the volume of oxygen, and the acid slowly becomes more concentrated.": "只有水被分解：2H₂O → 2H₂ + O₂。氫的體積是氧的兩倍，酸慢慢變得更濃。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "OH⁻ ions form at the cathode and the halide ions are used up, so the solution becomes alkaline ({base} forms).": "",
+    "OH⁻ ions form at the cathode and the halide ions are used up, so the solution becomes alkaline ({base} forms).": "OH⁻ 離子在陰極生成，鹵離子被用掉，所以溶液變成鹼性（生成 {base}）。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cu²⁺ ions are used up, so the blue colour fades. H⁺ ions form at the anode, so the solution becomes acidic.": "",
+    "Cu²⁺ ions are used up, so the blue colour fades. H⁺ ions form at the anode, so the solution becomes acidic.": "Cu²⁺ 離子被用掉，所以藍色逐漸褪去。H⁺ 離子在陽極生成，所以溶液變成酸性。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Ag⁺ ions are used up and H⁺ ions form at the anode, so the solution becomes acidic.": "",
+    "Ag⁺ ions are used up and H⁺ ions form at the anode, so the solution becomes acidic.": "Ag⁺ 離子被用掉，H⁺ 離子在陽極生成，所以溶液變成酸性。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Copper(II) chloride is used up, so the blue-green colour fades.": "",
+    "Copper(II) chloride is used up, so the blue-green colour fades.": "氯化銅(II)被用掉，所以藍綠色逐漸褪去。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "copper dissolves (Cu²⁺)": "",
+    "copper dissolves (Cu²⁺)": "銅溶解 (Cu²⁺)",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "water + dilute H₂SO₄": "",
+    "water + dilute H₂SO₄": "水 + 稀 H₂SO₄",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "anode (+)": "",
+    "anode (+)": "陽極 (+)",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "cathode (−)": "",
+    "cathode (−)": "陰極 (−)",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "(hydrogen gas)": "",
+    "(hydrogen gas)": "（氫氣）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "(metal deposited)": "",
+    "(metal deposited)": "（析出金屬）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cu dissolves as Cu²⁺": "",
+    "Cu dissolves as Cu²⁺": "Cu 溶解成 Cu²⁺",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "✓ happens:": "",
+    "✓ happens:": "✓ 會發生：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "(the anode itself)": "",
+    "(the anode itself)": "（陽極本身）",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Possible reaction": "",
+    "Possible reaction": "可能的反應",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "At the cathode (−): the most positive E⦵ is reduced.": "",
+    "At the cathode (−): the most positive E⦵ is reduced.": "在陰極 (−)：E⦵ 最正的被還原。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "At the anode (+): the least positive E⦵ is oxidized.": "",
+    "At the anode (+): the least positive E⦵ is oxidized.": "在陽極 (+)：E⦵ 最不正的被氧化。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "{ion} is very hard to oxidize, so it is not discharged at the anode.": "",
+    "{ion} is very hard to oxidize, so it is not discharged at the anode.": "{ion} 非常難氧化，所以不會在陽極放電。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Water is reduced instead of {ion}: its E⦵ (−0.83 V) is much more positive.": "",
+    "Water is reduced instead of {ion}: its E⦵ (−0.83 V) is much more positive.": "被還原的是水而不是 {ion}：水的 E⦵（−0.83 V）正得多。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Half-equations:": "",
+    "Half-equations:": "半方程式：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "cathode:": "",
+    "cathode:": "陰極：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "anode:": "",
+    "anode:": "陽極：",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "silver": "",
+    "silver": "銀",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "nickel": "",
+    "nickel": "鎳",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Plate the key with": "",
+    "Plate the key with": "鑰匙鍍上",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Connect the key to the": "",
+    "Connect the key to the": "把鑰匙連接到",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "negative terminal": "",
+    "negative terminal": "負極接線柱",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "positive terminal": "",
+    "positive terminal": "正極接線柱",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Other electrode": "",
+    "Other electrode": "另一個電極",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "a bar of the plating metal": "",
+    "a bar of the plating metal": "一條鍍層金屬棒",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "a graphite rod": "",
+    "a graphite rod": "一支石墨棒",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Electrolyte": "",
+    "Electrolyte": "電解質",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Time switched on": "",
+    "Time switched on": "通電時間",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Electroplating cell: a key and a second electrode in an electrolyte, joined to a power supply": "",
+    "Electroplating cell: a key and a second electrode in an electrolyte, joined to a power supply": "電鍍池：鑰匙和另一個電極放在電解質中，並連接到電源",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cathode (−) equation": "",
+    "Cathode (−) equation": "陰極 (−) 方程式",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Anode (+) equation": "",
+    "Anode (+) equation": "陽極 (+) 方程式",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Result": "",
+    "Result": "結果",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key is the cathode (negative), so metal ions are reduced onto it.": "",
+    "The key is the cathode (negative), so metal ions are reduced onto it.": "鑰匙是陰極（負極），所以金屬離子在它上面被還原。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key is the anode (positive), so it is oxidized: the iron in the steel key dissolves. The object must be the cathode.": "",
+    "The key is the anode (positive), so it is oxidized: the iron in the steel key dissolves. The object must be the cathode.": "鑰匙是陽極（正極），所以它被氧化：鋼鑰匙中的鐵溶解。物件必須是陰極。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The anode is a bar of {m}. It dissolves and replaces the ions that are deposited.": "",
+    "The anode is a bar of {m}. It dissolves and replaces the ions that are deposited.": "陽極是一條 {m} 棒。它溶解並補充被沉積的離子。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "A graphite anode works for a while, but water is oxidized to oxygen there, so the metal ions in the solution are used up.": "",
+    "A graphite anode works for a while, but water is oxidized to oxygen there, so the metal ions in the solution are used up.": "石墨陽極可以用一段時間，但水會在那裏被氧化成氧，所以溶液中的金屬離子會被用盡。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The electrolyte contains {ion} ions, the ions of the plating metal.": "",
+    "The electrolyte contains {ion} ions, the ions of the plating metal.": "電解質含有 {ion} 離子，即鍍層金屬的離子。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The electrolyte contains {ion} ions, so {dep} is deposited, not {m}. Use a solution of a {m} salt.": "",
+    "The electrolyte contains {ion} ions, so {dep} is deposited, not {m}. Use a solution of a {m} salt.": "電解質含有 {ion} 離子，所以沉積的是 {dep}，不是 {m}。請使用 {m} 鹽的溶液。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Na⁺ is not reduced in water: water is reduced to hydrogen instead (−0.83 V is more positive than −2.71 V). No metal is deposited.": "",
+    "Na⁺ is not reduced in water: water is reduced to hydrogen instead (−0.83 V is more positive than −2.71 V). No metal is deposited.": "Na⁺ 在水中不會被還原：被還原成氫的是水（−0.83 V 比 −2.71 V 更正）。沒有金屬沉積。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Good": "",
+    "Good": "良好",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Works, but": "",
+    "Works, but": "可行，但是",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Problem": "",
+    "Problem": "有問題",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key is coated evenly with {m}. The {m} bar gets thinner and the concentration of {ion} stays the same.": "",
+    "The key is coated evenly with {m}. The {m} bar gets thinner and the concentration of {ion} stays the same.": "鑰匙均勻地鍍上 {m}。{m} 棒變薄，{ion} 的濃度保持不變。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key is coated with {m}, but the concentration of {ion} falls as the ions are used up.": "",
+    "The key is coated with {m}, but the concentration of {ion} falls as the ions are used up.": "鑰匙鍍上 {m}，但隨着離子被用掉，{ion} 的濃度下降。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key corrodes instead of being plated.": "",
+    "The key corrodes instead of being plated.": "鑰匙反而被腐蝕，沒有被電鍍。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "The key is coated, but with the wrong metal.": "",
+    "The key is coated, but with the wrong metal.": "鑰匙有鍍層，但鍍的是錯誤的金屬。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Hydrogen bubbles form on the key. No plating.": "",
+    "Hydrogen bubbles form on the key. No plating.": "氫氣泡在鑰匙上生成。沒有電鍍。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "key": "",
+    "key": "鑰匙",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "{m} bar": "",
+    "{m} bar": "{m} 棒",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "graphite": "",
+    "graphite": "石墨",
 
   }
 });

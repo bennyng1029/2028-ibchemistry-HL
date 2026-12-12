@@ -157,13 +157,13 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Do the moles of gas": "氣體的摩爾數",
 
     // Entropy: how spread out matter and energy are > figure label
-    "change?": "有改變嗎？",
+    "change?": "改變？",
 
     // Entropy: how spread out matter and energy are > figure label
-    "yes": "有",
+    "yes": "是",
 
     // Entropy: how spread out matter and energy are > figure label
-    "no": "沒有",
+    "no": "否",
 
     // Entropy: how spread out matter and energy are > figure label
     "more gas on the right": "右邊氣體較多",
@@ -238,7 +238,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "standard entropy of each substance, multiplied by its coefficient <span class=\"unit\">J K-1 mol-1</span>": "各物質的標準熵，乘以它的係數 <span class=\"unit\">J K-1 mol-1</span>",
 
     // Calculating ΔS⦵ from standard entropies > common mistake > p
-    "Wrong idea: “elements have zero entropy, like their zero ΔH<sub>f</sub><sup>⦵</sup>”. They do not. <span class=\"chem\">H2(g)</span> has <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>. ΔH<sub>f</sub><sup>⦵</sup> is a <em>change</em> measured from the elements, so it is zero for them. <i>S</i><sup>⦵</sup> is an absolute value of the substance itself.": "錯誤想法：「元素的熵是零，就像它們的 ΔH<sub>f</sub><sup>⦵</sup> 是零一樣」。事實並非如此。<span class=\"chem\">H2(g)</span> 的 <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>。ΔH<sub>f</sub><sup>⦵</sup> 是由元素量度起的<em>變化</em>，所以元素的 ΔH<sub>f</sub><sup>⦵</sup> 為零。<i>S</i><sup>⦵</sup> 則是物質本身的絕對值。",
+    "Wrong idea: “elements have zero entropy, like their zero ΔH<sub>f</sub><sup>⦵</sup>”. They do not. <span class=\"chem\">H2(g)</span> has <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>. ΔH<sub>f</sub><sup>⦵</sup> is a <em>change</em> measured from the elements, so it is zero for them. <i>S</i><sup>⦵</sup> is an absolute value of the substance itself.": "錯誤想法：「元素的熵是零，就像它們的 ΔH<sub>f</sub><sup>⦵</sup> 是零一樣」。事實並非如此。<span class=\"chem\">H2(g)</span> 的 <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>。ΔH<sub>f</sub><sup>⦵</sup> 是由元素量度起的<em>變化</em>，所以元素的這個值為零。<i>S</i><sup>⦵</sup> 則是物質本身的絕對值。",
 
     // Calculating ΔS⦵ from standard entropies > data booklet note > p
     "Standard entropy values, <i>S</i><sup>⦵</sup>, are given in the data booklet with the other thermodynamic data for selected compounds. You do not need to memorize them. The equation for ΔS<sup>⦵</sup> above is not something to look up: learn it.": "標準熵值 <i>S</i><sup>⦵</sup> 連同部分化合物的其他熱力學數據，都列在數據手冊內。你不需要背誦。上面計算 ΔS<sup>⦵</sup> 的公式不會在手冊中找到，要自己學會。",
@@ -397,790 +397,790 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Find ΔS⦵ and convert to kJ": "求 ΔS⦵ 並換算成 kJ",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
-    "You found ΔS<sup>⦵</sup> in the last “Try it”. Divide by 1000 to match the kJ of ΔH.": "",
+    "You found ΔS<sup>⦵</sup> in the last “Try it”. Divide by 1000 to match the kJ of ΔH.": "你在上一個「試一試」中已求得 ΔS<sup>⦵</sup>。除以 1000，使單位與 ΔH 的 kJ 配合。",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > data-title attribute
-    "Substitute": "",
+    "Substitute": "代入數值",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
-    "Keep the brackets so the signs stay right.": "",
+    "Keep the brackets so the signs stay right.": "保留括號，正負號才不會出錯。",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > data-title attribute
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Interpret the sign": "",
+    "Interpret the sign": "解讀正負號",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
-    "A change is spontaneous only if ΔG is negative.": "",
+    "A change is spontaneous only if ΔG is negative.": "只有 ΔG 為負，變化才是自發的。",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > maths line
-    "Δ<i>G</i><sup>⦵</sup> = <b>+131 kJ mol<sup>−1</sup></b>: positive, so not spontaneous at 298 K": "",
+    "Δ<i>G</i><sup>⦵</sup> = <b>+131 kJ mol<sup>−1</sup></b>: positive, so not spontaneous at 298 K": "Δ<i>G</i><sup>⦵</sup> = <b>+131 kJ mol<sup>−1</sup></b>: positive, so not spontaneous at 298 K",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
-    "ΔG<sup>⦵</sup> = +131 kJ mol<sup>−1</sup> at 298 K. Limestone does not decompose at room temperature.": "",
+    "ΔG<sup>⦵</sup> = +131 kJ mol<sup>−1</sup> at 298 K. Limestone does not decompose at room temperature.": "ΔG<sup>⦵</sup> = +131 kJ mol<sup>−1</sup>（298 K）。石灰石在室溫下不會分解。",
 
     // Gibbs energy: combining ΔH and ΔS > common mistake > p
-    "The commonest error on this topic: 178.5 − (298 × 159.0) = −47 200. Mixing kJ and J gives a huge number with the wrong sign. If your ΔG is tens of thousands, check the units. Writing ΔH in J (178 500 J mol<sup>−1</sup>) also works, but then ΔG comes out in J mol<sup>−1</sup>.": "",
+    "The commonest error on this topic: 178.5 − (298 × 159.0) = −47 200. Mixing kJ and J gives a huge number with the wrong sign. If your ΔG is tens of thousands, check the units. Writing ΔH in J (178 500 J mol<sup>−1</sup>) also works, but then ΔG comes out in J mol<sup>−1</sup>.": "這個課題最常見的錯誤：178.5 − (298 × 159.0) = −47 200。把 kJ 和 J 混在一起，會得出一個很大、而且正負號錯誤的數字。如果你求得的 ΔG 有幾萬那麼大，就要檢查單位。把 ΔH 寫成 J（178 500 J mol<sup>−1</sup>）也可以，但這樣 ΔG 的單位就是 J mol<sup>−1</sup>。",
 
     // Gibbs energy: combining ΔH and ΔS > aria-label attribute
-    "Bar charts of delta H, minus T delta S and delta G for four changes. Calcium carbonate decomposition at 298 K: plus 178.5, minus 47.4, plus 131.1. Ammonia synthesis at 298 K: minus 91.8, plus 59.0, minus 32.8. Boiling water at 298 K: plus 44.0, minus 35.4, plus 8.6. Boiling water at 373 K: plus 44.0, minus 44.3, minus 0.3.": "",
+    "Bar charts of delta H, minus T delta S and delta G for four changes. Calcium carbonate decomposition at 298 K: plus 178.5, minus 47.4, plus 131.1. Ammonia synthesis at 298 K: minus 91.8, plus 59.0, minus 32.8. Boiling water at 298 K: plus 44.0, minus 35.4, plus 8.6. Boiling water at 373 K: plus 44.0, minus 44.3, minus 0.3.": "ΔH、−TΔS 和 ΔG 對四種變化的條形圖。碳酸鈣分解（298 K）：+178.5、−47.4、+131.1。合成氨（298 K）：−91.8、+59.0、−32.8。水沸騰（298 K）：+44.0、−35.4、+8.6。水沸騰（373 K）：+44.0、−44.3、−0.3。",
 
     // Gibbs energy: combining ΔH and ΔS > figure label
-    "kJ mol⁻¹ (left of 0: negative, right: positive)": "",
+    "kJ mol⁻¹ (left of 0: negative, right: positive)": "kJ mol⁻¹（0 的左邊為負，右邊為正）",
 
     // Gibbs energy: combining ΔH and ΔS > figcaption
-    "ΔG<sup></sup> is the sum of the first two bars (ΔH<sup></sup> and −TΔS<sup></sup>). The entropy term grows with temperature: for water, ΔG<sup></sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "",
+    "ΔG<sup></sup> is the sum of the first two bars (ΔH<sup></sup> and −TΔS<sup></sup>). The entropy term grows with temperature: for water, ΔG<sup></sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup></sup> 是前兩條條形（ΔH<sup></sup> 和 −TΔS<sup></sup>）的總和。熵的一項隨溫度增大：以水為例，298 K 時 ΔG<sup></sup> 是 +8.6 kJ mol<sup>−1</sup>，所以水不會沸騰；而 373 K（100 °C）時它幾乎是零，液體和蒸氣在此達至平衡。數據：本頁的數值。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > p
-    "For <span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.": "",
+    "For <span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.": "<span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span> 的 ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup>，ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>。計算 298 K 時的 ΔG<sup>⦵</sup>。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > li
-    "Convert ΔS<sup>⦵</sup> to kJ first: −198.1 ÷ 1000 = −0.1981 kJ K<sup>−1</sup> mol<sup>−1</sup>.": "",
+    "Convert ΔS<sup>⦵</sup> to kJ first: −198.1 ÷ 1000 = −0.1981 kJ K<sup>−1</sup> mol<sup>−1</sup>.": "先把 ΔS<sup>⦵</sup> 換算成 kJ：−198.1 ÷ 1000 = −0.1981 kJ K<sup>−1</sup> mol<sup>−1</sup>。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > li
-    "Δ<i>G</i><sup>⦵</sup> = −91.8 − (298 × (−0.1981)). Subtracting a negative number adds.": "",
+    "Δ<i>G</i><sup>⦵</sup> = −91.8 − (298 × (−0.1981)). Subtracting a negative number adds.": "Δ<i>G</i><sup>⦵</sup> = −91.8 − (298 × (−0.1981))。減去一個負數，等於加上它。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > p
-    "Negative, so the synthesis of ammonia is spontaneous at 298 K. The −TΔS term (+59.0) works against the reaction, but ΔH wins at this temperature.": "",
+    "Negative, so the synthesis of ammonia is spontaneous at 298 K. The −TΔS term (+59.0) works against the reaction, but ΔH wins at this temperature.": "為負，所以合成氨在 298 K 時是自發的。−TΔS 一項（+59.0）不利於反應，但在這個溫度下 ΔH 佔上風。",
 
     // Gibbs energy: combining ΔH and ΔS > not needed for IB > p
-    "You do not need to calculate ΔG<sup>⦵</sup> from tables of Gibbs energies of formation. The outcome is to use Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>. You also do not need any “ΔG of the universe” or entropy of the surroundings derivation.": "",
+    "You do not need to calculate ΔG<sup>⦵</sup> from tables of Gibbs energies of formation. The outcome is to use Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>. You also do not need any “ΔG of the universe” or entropy of the surroundings derivation.": "你不需要用吉布斯自由能生成表去計算 ΔG<sup>⦵</sup>。要求掌握的是使用 Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>。你也不需要任何「宇宙的 ΔG」或環境熵的推導。",
 
     // Gibbs energy: combining ΔH and ΔS > data-title attribute
-    "Gibbs energy: quick check": "",
+    "Gibbs energy: quick check": "吉布斯自由能：快速小測",
 
     // Spontaneity and the effect of temperature > data-toc attribute
-    "Spontaneity and temperature": "",
+    "Spontaneity and temperature": "自發性與溫度",
 
     // Spontaneity and the effect of temperature > h2
-    "Spontaneity and the effect of temperature": "",
+    "Spontaneity and the effect of temperature": "自發性與溫度的影響",
 
     // Spontaneity and the effect of temperature > p
-    "At constant pressure, a change is <dfn data-def=\"At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.\">spontaneous</dfn> if ΔG is negative. If ΔG is positive, the change does not happen by itself, but the reverse change is spontaneous.": "",
+    "At constant pressure, a change is <dfn data-def=\"At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.\">spontaneous</dfn> if ΔG is negative. If ΔG is positive, the change does not happen by itself, but the reverse change is spontaneous.": "在恆壓下，如果 ΔG 為負，變化就是<dfn data-def=\"在恆壓下，如果吉布斯自由能變 ΔG 為負，變化就是自發的。\">自發的 <span class=\"en-term\">(spontaneous)</span></dfn>。如果 ΔG 為正，變化不會自行發生，但逆向變化是自發的。",
 
     // Spontaneity and the effect of temperature > data-def attribute
-    "At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.": "",
+    "At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.": "在恆壓下，如果吉布斯自由能變 ΔG 為負，變化就是自發的。",
 
     // Spontaneity and the effect of temperature > p
-    "“Spontaneous” says nothing about speed. Methane and oxygen have a very negative ΔG<sup>⦵</sup>, yet a gas cooker does not light until you supply a spark. The reaction has a high activation energy (Reactivity 2.2), so at room temperature it is extremely slow.": "",
+    "“Spontaneous” says nothing about speed. Methane and oxygen have a very negative ΔG<sup>⦵</sup>, yet a gas cooker does not light until you supply a spark. The reaction has a high activation energy (Reactivity 2.2), so at room temperature it is extremely slow.": "「自發」並沒有說明速率。甲烷和氧的 ΔG<sup>⦵</sup> 是很大的負值，但燃氣爐要有火花才會點着。這個反應的活化能很高（Reactivity 2.2），所以在室溫下極其緩慢。",
 
     // Spontaneity and the effect of temperature > common mistake > p
-    "Wrong idea: “spontaneous means fast” or “exothermic means spontaneous”. ΔG decides whether a change can happen by itself. Activation energy decides how fast. And an endothermic change can be spontaneous if its entropy increase is large enough.": "",
+    "Wrong idea: “spontaneous means fast” or “exothermic means spontaneous”. ΔG decides whether a change can happen by itself. Activation energy decides how fast. And an endothermic change can be spontaneous if its entropy increase is large enough.": "錯誤想法：「自發就是快」，或「放熱就是自發」。ΔG 決定變化能否自行發生，活化能決定變化有多快。而且只要熵增加得夠大，吸熱變化也可以是自發的。",
 
     // Spontaneity and the effect of temperature > h3
-    "The four sign combinations": "",
+    "The four sign combinations": "四種正負號組合",
 
     // Spontaneity and the effect of temperature > p
-    "In Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i>, temperature multiplies only the entropy term. So the higher the temperature, the more ΔS matters.": "",
+    "In Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i>, temperature multiplies only the entropy term. So the higher the temperature, the more ΔS matters.": "在 Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i> 中，溫度只乘以熵的一項。所以溫度越高，ΔS 越重要。",
 
     // Spontaneity and the effect of temperature > table > caption
-    "When is a reaction spontaneous?": "",
+    "When is a reaction spontaneous?": "反應何時是自發的？",
 
     // Spontaneity and the effect of temperature > table > th
-    "Sign of −TΔS": "",
+    "Sign of −TΔS": "−TΔS 的正負號",
 
     // Spontaneity and the effect of temperature > table > th
-    "ΔG negative (spontaneous)…": "",
+    "ΔG negative (spontaneous)…": "ΔG 為負（自發）……",
 
     // Spontaneity and the effect of temperature > table > th
     // Spontaneity and the effect of temperature > table > td
     // Gibbs energy and equilibrium > table > th
     // Gibbs energy and equilibrium > table > td
-    "negative": "",
+    "negative": "為負",
 
     // Spontaneity and the effect of temperature > table > td
     // Spontaneity and the effect of temperature > table > th
     // Gibbs energy and equilibrium > table > td
     // Gibbs energy and equilibrium > table > th
-    "positive": "",
+    "positive": "為正",
 
     // Spontaneity and the effect of temperature > table > td
-    "at <strong>all</strong> temperatures": "",
+    "at <strong>all</strong> temperatures": "在<strong>所有</strong>溫度下",
 
     // Spontaneity and the effect of temperature > table > td
-    "at <strong>no</strong> temperature": "",
+    "at <strong>no</strong> temperature": "在<strong>任何</strong>溫度下都不是",
 
     // Spontaneity and the effect of temperature > table > td
-    "at <strong>low</strong> temperatures, below <i>T</i> = ΔH ÷ ΔS": "",
+    "at <strong>low</strong> temperatures, below <i>T</i> = ΔH ÷ ΔS": "在<strong>低</strong>溫下，即低於 <i>T</i> = ΔH ÷ ΔS",
 
     // Spontaneity and the effect of temperature > table > td
-    "at <strong>high</strong> temperatures, above <i>T</i> = ΔH ÷ ΔS": "",
+    "at <strong>high</strong> temperatures, above <i>T</i> = ΔH ÷ ΔS": "在<strong>高</strong>溫下，即高於 <i>T</i> = ΔH ÷ ΔS",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Four quadrant diagram. Horizontal axis: sign of delta H, negative on the left. Vertical axis: sign of delta S, positive at the top. Top left, delta H negative and delta S positive: spontaneous at all temperatures. Top right, both positive: spontaneous at high temperature. Bottom left, both negative: spontaneous at low temperature. Bottom right, delta H positive and delta S negative: never spontaneous.": "",
+    "Four quadrant diagram. Horizontal axis: sign of delta H, negative on the left. Vertical axis: sign of delta S, positive at the top. Top left, delta H negative and delta S positive: spontaneous at all temperatures. Top right, both positive: spontaneous at high temperature. Bottom left, both negative: spontaneous at low temperature. Bottom right, delta H positive and delta S negative: never spontaneous.": "四象限圖。橫軸：ΔH 的正負號，左邊為負。縱軸：ΔS 的正負號，上方為正。左上：ΔH 為負、ΔS 為正，在所有溫度下都是自發的。右上：兩者皆為正，在高溫下是自發的。左下：兩者皆為負，在低溫下是自發的。右下：ΔH 為正、ΔS 為負，永遠不是自發的。",
 
     // Spontaneity and the effect of temperature > figure label
-    "spontaneous at": "",
+    "spontaneous at": "自發於",
 
     // Spontaneity and the effect of temperature > figure label
-    "all temperatures": "",
+    "all temperatures": "所有溫度",
 
     // Spontaneity and the effect of temperature > figure label
-    "high T (above ΔH ÷ ΔS)": "",
+    "high T (above ΔH ÷ ΔS)": "高溫（高於 ΔH ÷ ΔS）",
 
     // Spontaneity and the effect of temperature > figure label
-    "low T (below ΔH ÷ ΔS)": "",
+    "low T (below ΔH ÷ ΔS)": "低溫（低於 ΔH ÷ ΔS）",
 
     // Spontaneity and the effect of temperature > figure label
-    "not spontaneous": "",
+    "not spontaneous": "非自發",
 
     // Spontaneity and the effect of temperature > figure label
-    "at any temperature": "",
+    "at any temperature": "任何溫度下",
 
     // Spontaneity and the effect of temperature > figure label
-    "ΔH negative": "",
+    "ΔH negative": "ΔH 為負",
 
     // Spontaneity and the effect of temperature > figure label
-    "ΔH positive": "",
+    "ΔH positive": "ΔH 為正",
 
     // Spontaneity and the effect of temperature > figure label
-    "exothermic": "",
+    "exothermic": "放熱",
 
     // Spontaneity and the effect of temperature > figure label
-    "endothermic": "",
+    "endothermic": "吸熱",
 
     // Spontaneity and the effect of temperature > figcaption
-    "The four sign cases of ΔG = ΔH − TΔS. Top row: ΔS positive (entropy increases). Bottom row: ΔS negative. In the two shaded boxes on the diagonal, temperature decides. The cross-over temperature is T = ΔH ÷ ΔS, with ΔH and ΔS in matching units.": "",
+    "The four sign cases of ΔG = ΔH − TΔS. Top row: ΔS positive (entropy increases). Bottom row: ΔS negative. In the two shaded boxes on the diagonal, temperature decides. The cross-over temperature is T = ΔH ÷ ΔS, with ΔH and ΔS in matching units.": "ΔG = ΔH − TΔS 的四種正負號情況。上列：ΔS 為正（熵增加）。下列：ΔS 為負。在對角線上兩個有陰影的格子中，由溫度決定。轉折溫度是 T = ΔH ÷ ΔS，其中 ΔH 和 ΔS 的單位要配合。",
 
     // Spontaneity and the effect of temperature > widget > data-title attribute
-    "ΔG against temperature": "",
+    "ΔG against temperature": "ΔG 對溫度",
 
     // Spontaneity and the effect of temperature > widget > figcaption
-    "Choose a reaction or one of the four sign cases, then move the sliders. The line meets the axis at ΔH when T = 0, and its slope is −ΔS. Where it crosses ΔG = 0, the reaction changes from spontaneous to non-spontaneous. The calculation assumes ΔH and ΔS do not change with temperature.": "",
+    "Choose a reaction or one of the four sign cases, then move the sliders. The line meets the axis at ΔH when T = 0, and its slope is −ΔS. Where it crosses ΔG = 0, the reaction changes from spontaneous to non-spontaneous. The calculation assumes ΔH and ΔS do not change with temperature.": "選擇一個反應或四種正負號情況之一，然後移動滑桿。T = 0 時，直線與縱軸相交於 ΔH，斜率是 −ΔS。直線與 ΔG = 0 相交之處，反應由自發轉為非自發。計算假設 ΔH 和 ΔS 不隨溫度改變。",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH −, ΔS +: always spontaneous. The line starts at delta H -100 at 0 K with gradient minus delta S.": "",
+    "Graph of delta G against temperature for ΔH −, ΔS +: always spontaneous. The line starts at delta H -100 at 0 K with gradient minus delta S.": "ΔG 對溫度的圖，ΔH −、ΔS +：永遠是自發的。直線在 0 K 時由 ΔH −100 開始，斜率為 −ΔS。",
 
     // Spontaneity and the effect of temperature > figure label
-    "always spontaneous": "",
+    "always spontaneous": "永遠自發",
 
     // Spontaneity and the effect of temperature > figure label
-    "temperature": "",
+    "temperature": "溫度",
 
     // Spontaneity and the effect of temperature > figure label
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG / kJ mol⁻¹": "",
+    "ΔG / kJ mol⁻¹": "ΔG / kJ mol⁻¹",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH +, ΔS −: never spontaneous. The line starts at delta H 100 at 0 K with gradient minus delta S.": "",
+    "Graph of delta G against temperature for ΔH +, ΔS −: never spontaneous. The line starts at delta H 100 at 0 K with gradient minus delta S.": "ΔG 對溫度的圖，ΔH +、ΔS −：永遠不是自發的。直線在 0 K 時由 ΔH 100 開始，斜率為 −ΔS。",
 
     // Spontaneity and the effect of temperature > figure label
-    "never spontaneous": "",
+    "never spontaneous": "永不自發",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH −, ΔS −: spontaneous below Tc. The line starts at delta H -100 at 0 K with gradient minus delta S.": "",
+    "Graph of delta G against temperature for ΔH −, ΔS −: spontaneous below Tc. The line starts at delta H -100 at 0 K with gradient minus delta S.": "ΔG 對溫度的圖，ΔH −、ΔS −：低於 Tc 時是自發的。直線在 0 K 時由 ΔH −100 開始，斜率為 −ΔS。",
 
     // Spontaneity and the effect of temperature > figure label
-    "spontaneous below Tc": "",
+    "spontaneous below Tc": "低於 Tc 自發",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH +, ΔS +: spontaneous above Tc. The line starts at delta H 100 at 0 K with gradient minus delta S.": "",
+    "Graph of delta G against temperature for ΔH +, ΔS +: spontaneous above Tc. The line starts at delta H 100 at 0 K with gradient minus delta S.": "ΔG 對溫度的圖，ΔH +、ΔS +：高於 Tc 時是自發的。直線在 0 K 時由 ΔH 100 開始，斜率為 −ΔS。",
 
     // Spontaneity and the effect of temperature > figure label
-    "spontaneous above Tc": "",
+    "spontaneous above Tc": "高於 Tc 自發",
 
     // Spontaneity and the effect of temperature > figcaption
-    "The four straight-line graphs of ΔG = ΔH − TΔS (ΔH = ±100 kJ mol<sup>−1</sup>, ΔS = ±100 or ±150 J K<sup>−1</sup> mol<sup>−1</sup>). The dot on the vertical axis is ΔH (T = 0); the gradient is −ΔS. Where the line is below the axis (shaded), ΔG is negative and the reaction is spontaneous. T<sub>c</sub> is the cross-over temperature ΔH ÷ ΔS.": "",
+    "The four straight-line graphs of ΔG = ΔH − TΔS (ΔH = ±100 kJ mol<sup>−1</sup>, ΔS = ±100 or ±150 J K<sup>−1</sup> mol<sup>−1</sup>). The dot on the vertical axis is ΔH (T = 0); the gradient is −ΔS. Where the line is below the axis (shaded), ΔG is negative and the reaction is spontaneous. T<sub>c</sub> is the cross-over temperature ΔH ÷ ΔS.": "ΔG = ΔH − TΔS 的四條直線圖（ΔH = ±100 kJ mol<sup>−1</sup>，ΔS = ±100 或 ±150 J K<sup>−1</sup> mol<sup>−1</sup>）。縱軸上的點是 ΔH（T = 0）；斜率是 −ΔS。直線在軸的下方（有陰影）之處，ΔG 為負，反應是自發的。T<sub>c</sub> 是轉折溫度 ΔH ÷ ΔS。",
 
     // Spontaneity and the effect of temperature > h3
-    "The temperature at which a reaction becomes spontaneous": "",
+    "The temperature at which a reaction becomes spontaneous": "反應變成自發的溫度",
 
     // Spontaneity and the effect of temperature > p
-    "For the two “it depends” cases, the change-over happens where ΔG = 0. Set Δ<i>H</i> − <i>T</i>Δ<i>S</i> = 0 and rearrange:": "",
+    "For the two “it depends” cases, the change-over happens where ΔG = 0. Set Δ<i>H</i> − <i>T</i>Δ<i>S</i> = 0 and rearrange:": "對於兩種「視乎情況」的組合，轉變發生在 ΔG = 0 之處。令 Δ<i>H</i> − <i>T</i>Δ<i>S</i> = 0 並整理：",
 
     // Spontaneity and the effect of temperature > equation > dd
-    "temperature at which ΔG = 0 <span class=\"unit\">K</span>": "",
+    "temperature at which ΔG = 0 <span class=\"unit\">K</span>": "ΔG = 0 時的溫度 <span class=\"unit\">K</span>",
 
     // Spontaneity and the effect of temperature > equation > dd
-    "enthalpy change, in J mol<sup>−1</sup> (or kJ mol<sup>−1</sup> with ΔS in kJ)": "",
+    "enthalpy change, in J mol<sup>−1</sup> (or kJ mol<sup>−1</sup> with ΔS in kJ)": "焓變，單位 J mol<sup>−1</sup>（如果 ΔS 用 kJ，就用 kJ mol<sup>−1</sup>）",
 
     // Spontaneity and the effect of temperature > equation > dd
-    "entropy change <span class=\"unit\">J K-1 mol-1</span>": "",
+    "entropy change <span class=\"unit\">J K-1 mol-1</span>": "熵變 <span class=\"unit\">J K-1 mol-1</span>",
 
     // Spontaneity and the effect of temperature > p
-    "This rearrangement is not in the data booklet. It assumes that ΔH and ΔS stay the same as the temperature changes. That is only approximately true, so the answer is an estimate.": "",
+    "This rearrangement is not in the data booklet. It assumes that ΔH and ΔS stay the same as the temperature changes. That is only approximately true, so the answer is an estimate.": "這個整理後的公式不在數據手冊內。它假設 ΔH 和 ΔS 不隨溫度改變，但這只是近似成立，所以答案只是估計值。",
 
     // Spontaneity and the effect of temperature > worked example > h3
-    "The minimum temperature to decompose limestone": "",
+    "The minimum temperature to decompose limestone": "分解石灰石所需的最低溫度",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "For <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>, ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature above which the reaction is spontaneous.": "",
+    "For <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>, ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature above which the reaction is spontaneous.": "<span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span> 的 ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup>，ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>。求反應在甚麼溫度以上是自發的。",
 
     // Spontaneity and the effect of temperature > worked example > data-title attribute
-    "Decide above or below": "",
+    "Decide above or below": "決定是高於還是低於",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "Both ΔH and ΔS are positive, so −TΔS becomes more negative as T rises.": "",
+    "Both ΔH and ΔS are positive, so −TΔS becomes more negative as T rises.": "ΔH 和 ΔS 都為正，所以 T 上升時，−TΔS 變得更負。",
 
     // Spontaneity and the effect of temperature > worked example > maths line
-    "(+, +): spontaneous <b>above</b> the change-over temperature": "",
+    "(+, +): spontaneous <b>above</b> the change-over temperature": "(+, +)：在轉折溫度<b>以上</b>是自發的",
 
     // Spontaneity and the effect of temperature > worked example > data-title attribute
-    "Set ΔG = 0": "",
+    "Set ΔG = 0": "令 ΔG = 0",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "At the change-over, ΔH = TΔS.": "",
+    "At the change-over, ΔH = TΔS.": "在轉折點，ΔH = TΔS。",
 
     // Spontaneity and the effect of temperature > worked example > maths line
-    "0 = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>, so <i>T</i> = Δ<i>H</i><sup>⦵</sup> ÷ Δ<i>S</i><sup>⦵</sup>": "",
+    "0 = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>, so <i>T</i> = Δ<i>H</i><sup>⦵</sup> ÷ Δ<i>S</i><sup>⦵</sup>": "0 = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>，所以 <i>T</i> = Δ<i>H</i><sup>⦵</sup> ÷ Δ<i>S</i><sup>⦵</sup>",
 
     // Spontaneity and the effect of temperature > worked example > data-title attribute
-    "Make the units match": "",
+    "Make the units match": "使單位配合",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "Convert ΔH to J, or ΔS to kJ. Either way the energy units cancel and leave K.": "",
+    "Convert ΔH to J, or ΔS to kJ. Either way the energy units cancel and leave K.": "把 ΔH 換算成 J，或把 ΔS 換算成 kJ。兩種做法都會令能量單位約去，剩下 K。",
 
     // Spontaneity and the effect of temperature > worked example > data-title attribute
-    "Round and state the answer": "",
+    "Round and state the answer": "湊整並寫出答案",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "The data have 4 significant figures; 3 or 4 are fine here.": "",
+    "The data have 4 significant figures; 3 or 4 are fine here.": "數據有 4 位有效數字；這裏取 3 位或 4 位都可以。",
 
     // Spontaneity and the effect of temperature > worked example > maths line
-    "spontaneous above <b>1123 K</b> (about 850 °C)": "",
+    "spontaneous above <b>1123 K</b> (about 850 °C)": "在 <b>1123 K</b> 以上是自發的（約 850 °C）",
 
     // Spontaneity and the effect of temperature > worked example > p
-    "Above about 1.12 × 10<sup>3</sup> K, assuming ΔH and ΔS do not change with temperature. This is why lime kilns run at around 900 °C or more.": "",
+    "Above about 1.12 × 10<sup>3</sup> K, assuming ΔH and ΔS do not change with temperature. This is why lime kilns run at around 900 °C or more.": "在約 1.12 × 10<sup>3</sup> K 以上是自發的，假設 ΔH 和 ΔS 不隨溫度改變。這就是石灰窰要在約 900 °C 或更高溫度下運作的原因。",
 
     // Spontaneity and the effect of temperature > exam tip (shown in English + translation) > p
-    "Markschemes reward three things here: ΔH and ΔS in matching units, the value of <i>T</i>, and the right direction (“above” for +/+, “below” for −/−). If you are asked for an assumption, write “ΔH and ΔS do not change with temperature”. To show spontaneity, always quote the <strong>sign of ΔG</strong>: “ΔG is negative, so the reaction is spontaneous”.": "",
+    "Markschemes reward three things here: ΔH and ΔS in matching units, the value of <i>T</i>, and the right direction (“above” for +/+, “below” for −/−). If you are asked for an assumption, write “ΔH and ΔS do not change with temperature”. To show spontaneity, always quote the <strong>sign of ΔG</strong>: “ΔG is negative, so the reaction is spontaneous”.": "評分準則在這裏獎勵三項：ΔH 和 ΔS 單位配合、<i>T</i> 的數值，以及方向正確（+/+ 為「以上」，−/− 為「以下」）。如果題目問你一項假設，就寫「ΔH 和 ΔS 不隨溫度改變」。要證明自發性，一定要寫出 <strong>ΔG 的正負號</strong>：「ΔG 為負，所以反應是自發的」。",
 
     // Spontaneity and the effect of temperature > try it > data-label attribute
-    "Temperature": "",
+    "Temperature": "溫度",
 
     // Spontaneity and the effect of temperature > try it > p
-    "For <span class=\"chem\">2SO2(g) + O2(g) -&gt; 2SO3(g)</span>, ΔH<sup>⦵</sup> = −197.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −188.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature at which ΔG<sup>⦵</sup> = 0. Is the reaction spontaneous above or below it?": "",
+    "For <span class=\"chem\">2SO2(g) + O2(g) -&gt; 2SO3(g)</span>, ΔH<sup>⦵</sup> = −197.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −188.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature at which ΔG<sup>⦵</sup> = 0. Is the reaction spontaneous above or below it?": "<span class=\"chem\">2SO2(g) + O2(g) -&gt; 2SO3(g)</span> 的 ΔH<sup>⦵</sup> = −197.8 kJ mol<sup>−1</sup>，ΔS<sup>⦵</sup> = −188.0 J K<sup>−1</sup> mol<sup>−1</sup>。求 ΔG<sup>⦵</sup> = 0 時的溫度。反應在這個溫度以上還是以下是自發的？",
 
     // Spontaneity and the effect of temperature > try it > li
-    "Both signs are negative. Which term gets bigger as T rises, and does it help or hinder?": "",
+    "Both signs are negative. Which term gets bigger as T rises, and does it help or hinder?": "兩個正負號都是負。T 上升時，哪一項會變大？它是有利還是不利？",
 
     // Spontaneity and the effect of temperature > try it > li
-    "<i>T</i> = 197 800 ÷ 188.0. The two minus signs cancel.": "",
+    "<i>T</i> = 197 800 ÷ 188.0. The two minus signs cancel.": "<i>T</i> = 197 800 ÷ 188.0。兩個負號互相抵消。",
 
     // Spontaneity and the effect of temperature > try it > p
-    "ΔH and ΔS are both negative, so the reaction is spontaneous <strong>below</strong> about 1052 K. Above it, the −TΔS term (positive) outweighs ΔH.": "",
+    "ΔH and ΔS are both negative, so the reaction is spontaneous <strong>below</strong> about 1052 K. Above it, the −TΔS term (positive) outweighs ΔH.": "ΔH 和 ΔS 都為負，所以反應在約 1052 K <strong>以下</strong>是自發的。高於這個溫度，−TΔS 一項（為正）大於 ΔH。",
 
     // Spontaneity and the effect of temperature > h3
-    "Endothermic but spontaneous": "",
+    "Endothermic but spontaneous": "吸熱但自發",
 
     // Spontaneity and the effect of temperature > p
-    "Ammonium nitrate dissolves in water at room temperature and the solution gets colder. ΔH is positive, so on enthalpy alone it should not happen. But dissolving spreads the ions through the water, so ΔS is large and positive. At 298 K, TΔS is bigger than ΔH, so ΔG is negative. The entropy term wins.": "",
+    "Ammonium nitrate dissolves in water at room temperature and the solution gets colder. ΔH is positive, so on enthalpy alone it should not happen. But dissolving spreads the ions through the water, so ΔS is large and positive. At 298 K, TΔS is bigger than ΔH, so ΔG is negative. The entropy term wins.": "硝酸銨在室溫下溶於水，溶液會變冷。ΔH 為正，單看焓的話，這個變化不應該發生。但溶解令離子散佈在水中，所以 ΔS 很大而且為正。在 298 K 時，TΔS 大於 ΔH，所以 ΔG 為負。熵的一項佔上風。",
 
     // Spontaneity and the effect of temperature > not needed for IB > p
-    "You do not need to know how ΔH and ΔS themselves change with temperature (Kirchhoff’s law). In every calculation, treat them as constant and say so if asked for an assumption.": "",
+    "You do not need to know how ΔH and ΔS themselves change with temperature (Kirchhoff’s law). In every calculation, treat them as constant and say so if asked for an assumption.": "你不需要知道 ΔH 和 ΔS 本身怎樣隨溫度改變（基爾霍夫定律）。在所有計算中，把它們當作常數，如果題目問你一項假設，就要說明這點。",
 
     // Spontaneity and the effect of temperature > data-title attribute
-    "Spontaneity: quick check": "",
+    "Spontaneity: quick check": "自發性：快速小測",
 
     // Gibbs energy and equilibrium > data-toc attribute
-    "ΔG, Q and K": "",
+    "ΔG, Q and K": "ΔG、Q 和 K",
 
     // Gibbs energy and equilibrium > h2
-    "Gibbs energy and equilibrium": "",
+    "Gibbs energy and equilibrium": "吉布斯自由能與平衡",
 
     // Gibbs energy and equilibrium > p
-    "ΔG<sup>⦵</sup> is for the standard state: every substance at 100 kPa or 1 mol dm<sup>−3</sup>. A real mixture is rarely like that. Its Gibbs energy change, ΔG, depends on how much of each substance is present. The reaction quotient, <i>Q</i>, measures that (you meet <i>Q</i> and <i>K</i> properly in <a href=\"r2-3.html\">Reactivity 2.3</a>).": "",
+    "ΔG<sup>⦵</sup> is for the standard state: every substance at 100 kPa or 1 mol dm<sup>−3</sup>. A real mixture is rarely like that. Its Gibbs energy change, ΔG, depends on how much of each substance is present. The reaction quotient, <i>Q</i>, measures that (you meet <i>Q</i> and <i>K</i> properly in <a href=\"r2-3.html\">Reactivity 2.3</a>).": "ΔG<sup>⦵</sup> 是針對標準狀態的：每種物質都處於 100 kPa 或 1 mol dm<sup>−3</sup>。真實的混合物很少是這樣的，它的吉布斯自由能變 ΔG，取決於每種物質有多少。反應商 <i>Q</i> 就是量度這一點（你會在 <a href=\"r2-3.html\">Reactivity 2.3</a> 正式學習 <i>Q</i> 和 <i>K</i>）。",
 
     // Gibbs energy and equilibrium > equation > maths line
-    "Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i>": "",
+    "Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i>": "Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "Gibbs energy change for the mixture as it is now <span class=\"unit\">J mol-1</span>": "",
+    "Gibbs energy change for the mixture as it is now <span class=\"unit\">J mol-1</span>": "混合物在目前組成下的吉布斯自由能變 <span class=\"unit\">J mol-1</span>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "standard Gibbs energy change <span class=\"unit\">J mol-1</span>": "",
+    "standard Gibbs energy change <span class=\"unit\">J mol-1</span>": "標準吉布斯自由能變 <span class=\"unit\">J mol-1</span>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "gas constant, 8.31 <span class=\"unit\">J K-1 mol-1</span>": "",
+    "gas constant, 8.31 <span class=\"unit\">J K-1 mol-1</span>": "氣體常數，8.31 <span class=\"unit\">J K-1 mol-1</span>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "temperature <span class=\"unit\">K</span>": "",
+    "temperature <span class=\"unit\">K</span>": "溫度 <span class=\"unit\">K</span>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "reaction quotient (no unit)": "",
+    "reaction quotient (no unit)": "反應商（沒有單位）",
 
     // Gibbs energy and equilibrium > h3
-    "As a reaction runs, ΔG heads to zero": "",
+    "As a reaction runs, ΔG heads to zero": "反應進行時，ΔG 趨向零",
 
     // Gibbs energy and equilibrium > p
-    "Start with only reactants. <i>Q</i> is tiny, ln <i>Q</i> is large and negative, so ΔG is negative and the forward reaction goes. As products form, <i>Q</i> rises and ΔG becomes less negative. When ΔG reaches zero there is no further net change: the system is at <strong>equilibrium</strong>, and <i>Q</i> = <i>K</i>. Put ΔG = 0 and <i>Q</i> = <i>K</i> into the equation:": "",
+    "Start with only reactants. <i>Q</i> is tiny, ln <i>Q</i> is large and negative, so ΔG is negative and the forward reaction goes. As products form, <i>Q</i> rises and ΔG becomes less negative. When ΔG reaches zero there is no further net change: the system is at <strong>equilibrium</strong>, and <i>Q</i> = <i>K</i>. Put ΔG = 0 and <i>Q</i> = <i>K</i> into the equation:": "一開始只有反應物。<i>Q</i> 很小，ln <i>Q</i> 是很大的負值，所以 ΔG 為負，正向反應進行。隨着產物形成，<i>Q</i> 上升，ΔG 的負值變小。ΔG 達到零時，不再有淨變化：系統處於<strong>平衡</strong>，而 <i>Q</i> = <i>K</i>。把 ΔG = 0 和 <i>Q</i> = <i>K</i> 代入公式：",
 
     // Gibbs energy and equilibrium > equation > maths line
-    "Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>": "",
+    "Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>": "Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>",
 
     // Gibbs energy and equilibrium > equation > dd
-    "standard Gibbs energy change <span class=\"unit\">J mol-1</span> (not kJ)": "",
+    "standard Gibbs energy change <span class=\"unit\">J mol-1</span> (not kJ)": "標準吉布斯自由能變 <span class=\"unit\">J mol-1</span>（不是 kJ）",
 
     // Gibbs energy and equilibrium > equation > dd
-    "equilibrium constant (no unit)": "",
+    "equilibrium constant (no unit)": "平衡常數（沒有單位）",
 
     // Gibbs energy and equilibrium > data booklet note > p
-    "Both Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i> and Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> are in the data booklet, with <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. Because <i>R</i> is in joules, put ΔG<sup>⦵</sup> in J mol<sup>−1</sup>.": "",
+    "Both Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i> and Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> are in the data booklet, with <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. Because <i>R</i> is in joules, put ΔG<sup>⦵</sup> in J mol<sup>−1</sup>.": "Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i> 和 Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> 兩條公式都列在數據手冊內，<i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>。因為 <i>R</i> 用焦耳，所以 ΔG<sup>⦵</sup> 要用 J mol<sup>−1</sup>。",
 
     // Gibbs energy and equilibrium > table > caption
-    "Sign of ΔG⦵ and size of K": "",
+    "Sign of ΔG⦵ and size of K": "ΔG⦵ 的正負號與 K 的大小",
 
     // Gibbs energy and equilibrium > table > th
-    "ln K": "",
+    "ln K": "ln K",
 
     // Gibbs energy and equilibrium > table > th
-    "Equilibrium mixture": "",
+    "Equilibrium mixture": "平衡混合物",
 
     // Gibbs energy and equilibrium > table > td
-    "mostly products": "",
+    "mostly products": "大部分是產物",
 
     // Gibbs energy and equilibrium > table > th
     // Gibbs energy and equilibrium > table > td
-    "zero": "",
+    "zero": "零",
 
     // Gibbs energy and equilibrium > table > td
-    "similar amounts of reactants and products": "",
+    "similar amounts of reactants and products": "反應物和產物的量相近",
 
     // Gibbs energy and equilibrium > table > td
-    "mostly reactants": "",
+    "mostly reactants": "大部分是反應物",
 
     // Gibbs energy and equilibrium > aria-label attribute
-    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "",
+    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "ΔG 標準值對 298 K 時 K 的數線。左邊的負值，K 大於 1，有利於產物。在 −40 時，K 約為 1.0 乘 10 的 7 次方；−20 時為 3.2 乘 10 的 3 次方；0 時為 1；+20 時為 3.1 乘 10 的 −4 次方；+40 時為 9.6 乘 10 的 −8 次方。",
 
     // Gibbs energy and equilibrium > figure label
-    "products favoured": "",
+    "products favoured": "有利於產物",
 
     // Gibbs energy and equilibrium > figure label
-    "reactants favoured": "",
+    "reactants favoured": "有利於反應物",
 
     // Gibbs energy and equilibrium > figure label
-    "ΔG / kJ mol⁻¹ at 298 K": "",
+    "ΔG / kJ mol⁻¹ at 298 K": "ΔG / kJ mol⁻¹（298 K）",
 
     // Gibbs energy and equilibrium > figure label
-    "each step of 5.7 kJ mol⁻¹ changes K by a factor of 10": "",
+    "each step of 5.7 kJ mol⁻¹ changes K by a factor of 10": "每增減 5.7 kJ mol⁻¹，K 就變為 10 倍或十分之一",
 
     // Gibbs energy and equilibrium > figcaption
-    "ΔG<sup></sup> and K at 298 K, from ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup></sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "",
+    "ΔG<sup></sup> and K at 298 K, from ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup></sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K 時的 ΔG<sup></sup> 和 K，由 ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> 求得，R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>。標尺是指數式的：每 5.7 kJ mol<sup>−1</sup> 會令 K 乘以或除以 10。ΔG<sup></sup> 只是 ±40 kJ mol<sup>−1</sup> 這個中等數值，平衡已經非常偏向一方。",
 
     // Gibbs energy and equilibrium > widget > data-title attribute
-    "ΔG⦵ and K converter": "",
+    "ΔG⦵ and K converter": "ΔG⦵ 和 K 換算器",
 
     // Gibbs energy and equilibrium > widget > figcaption
-    "Move ΔG<sup>⦵</sup> or the temperature, or type a value of K. The graph uses log<sub>10</sub> K, so a straight line means that equal steps in ΔG<sup>⦵</sup> multiply K by equal factors. A few kJ mol<sup>−1</sup> change K a lot.": "",
+    "Move ΔG<sup>⦵</sup> or the temperature, or type a value of K. The graph uses log<sub>10</sub> K, so a straight line means that equal steps in ΔG<sup>⦵</sup> multiply K by equal factors. A few kJ mol<sup>−1</sup> change K a lot.": "移動 ΔG<sup>⦵</sup> 或溫度，或者輸入 K 的數值。圖中使用 log<sub>10</sub> K，所以直線表示 ΔG<sup>⦵</sup> 每改變相同的量，K 就乘以相同的倍數。幾 kJ mol<sup>−1</sup> 的改變，已經令 K 大幅改變。",
 
     // Gibbs energy and equilibrium > key idea > p
-    "K depends exponentially on ΔG<sup>⦵</sup>. At 298 K, making ΔG<sup>⦵</sup> 5.7 kJ mol<sup>−1</sup> more negative makes K ten times bigger. A ΔG<sup>⦵</sup> of −40 kJ mol<sup>−1</sup> already means K ≈ 10<sup>7</sup>: the reaction goes almost to completion.": "",
+    "K depends exponentially on ΔG<sup>⦵</sup>. At 298 K, making ΔG<sup>⦵</sup> 5.7 kJ mol<sup>−1</sup> more negative makes K ten times bigger. A ΔG<sup>⦵</sup> of −40 kJ mol<sup>−1</sup> already means K ≈ 10<sup>7</sup>: the reaction goes almost to completion.": "K 隨 ΔG<sup>⦵</sup> 呈指數變化。在 298 K 時，ΔG<sup>⦵</sup> 每再負 5.7 kJ mol<sup>−1</sup>，K 就大 10 倍。ΔG<sup>⦵</sup> 為 −40 kJ mol<sup>−1</sup> 已表示 K ≈ 10<sup>7</sup>：反應差不多完全進行。",
 
     // Gibbs energy and equilibrium > worked example > h3
-    "K from ΔG<sup>⦵</sup>": "",
+    "K from ΔG<sup>⦵</sup>": "由 ΔG<sup>⦵</sup> 求 K",
 
     // Gibbs energy and equilibrium > worked example > p
-    "For <span class=\"chem\">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span> at 298 K, ΔG<sup>⦵</sup> = −32.77 kJ mol<sup>−1</sup>. Calculate K at 298 K.": "",
+    "For <span class=\"chem\">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span> at 298 K, ΔG<sup>⦵</sup> = −32.77 kJ mol<sup>−1</sup>. Calculate K at 298 K.": "<span class=\"chem\">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span> 在 298 K 時的 ΔG<sup>⦵</sup> = −32.77 kJ mol<sup>−1</sup>。計算 298 K 時的 K。",
 
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Convert ΔG⦵ to J": "",
+    "Convert ΔG⦵ to J": "把 ΔG⦵ 換算成 J",
 
     // Gibbs energy and equilibrium > worked example > p
-    "R is in J K<sup>−1</sup> mol<sup>−1</sup>.": "",
+    "R is in J K<sup>−1</sup> mol<sup>−1</sup>.": "R 的單位是 J K<sup>−1</sup> mol<sup>−1</sup>。",
 
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Rearrange for ln K": "",
+    "Rearrange for ln K": "整理出 ln K",
 
     // Gibbs energy and equilibrium > worked example > p
-    "Divide both sides by −RT.": "",
+    "Divide both sides by −RT.": "兩邊除以 −RT。",
 
     // Gibbs energy and equilibrium > worked example > maths line
-    "ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> ÷ <i>RT</i> = −(−32 770) ÷ (8.31 × 298) = +13.23": "",
+    "ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> ÷ <i>RT</i> = −(−32 770) ÷ (8.31 × 298) = +13.23": "ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> ÷ <i>RT</i> = −(−32 770) ÷ (8.31 × 298) = +13.23",
 
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Undo the natural log": "",
+    "Undo the natural log": "還原自然對數",
 
     // Gibbs energy and equilibrium > worked example > p
-    "Use the e<sup>x</sup> key, not 10<sup>x</sup>.": "",
+    "Use the e<sup>x</sup> key, not 10<sup>x</sup>.": "用 e<sup>x</sup> 鍵，不是 10<sup>x</sup>。",
 
     // Gibbs energy and equilibrium > worked example > p
-    "K ≈ 5.6 × 10<sup>5</sup>. ΔG<sup>⦵</sup> is negative and K is much bigger than 1: at equilibrium at 298 K, products are favoured. (In industry the reaction is still run hot, because at 298 K it is far too slow.)": "",
+    "K ≈ 5.6 × 10<sup>5</sup>. ΔG<sup>⦵</sup> is negative and K is much bigger than 1: at equilibrium at 298 K, products are favoured. (In industry the reaction is still run hot, because at 298 K it is far too slow.)": "K ≈ 5.6 × 10<sup>5</sup>。ΔG<sup>⦵</sup> 為負，K 遠大於 1：在 298 K 達至平衡時，有利於產物。（工業上這個反應仍然在高溫下進行，因為在 298 K 時反應太慢。）",
 
     // Gibbs energy and equilibrium > try it > p
-    "An equilibrium has K = 2.5 × 10<sup>3</sup> at 298 K. Calculate ΔG<sup>⦵</sup> in kJ mol<sup>−1</sup>.": "",
+    "An equilibrium has K = 2.5 × 10<sup>3</sup> at 298 K. Calculate ΔG<sup>⦵</sup> in kJ mol<sup>−1</sup>.": "某平衡在 298 K 時 K = 2.5 × 10<sup>3</sup>。計算 ΔG<sup>⦵</sup>，單位 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and equilibrium > try it > li
-    "K is bigger than 1, so what sign must ΔG<sup>⦵</sup> have?": "",
+    "K is bigger than 1, so what sign must ΔG<sup>⦵</sup> have?": "K 大於 1，所以 ΔG<sup>⦵</sup> 的正負號必須是甚麼？",
 
     // Gibbs energy and equilibrium > try it > li
-    "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2500) in J mol<sup>−1</sup>. Then divide by 1000.": "",
+    "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2500) in J mol<sup>−1</sup>. Then divide by 1000.": "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2500)，單位 J mol<sup>−1</sup>。然後除以 1000。",
 
     // Gibbs energy and equilibrium > try it > maths line
-    "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2.5 × 10<sup>3</sup>) = −8.31 × 298 × 7.824 = −19 375 J mol<sup>−1</sup>": "",
+    "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2.5 × 10<sup>3</sup>) = −8.31 × 298 × 7.824 = −19 375 J mol<sup>−1</sup>": "Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2.5 × 10<sup>3</sup>) = −8.31 × 298 × 7.824 = −19 375 J mol<sup>−1</sup>",
 
     // Gibbs energy and equilibrium > try it > p
-    "ΔG<sup>⦵</sup> = <strong>−19.4 kJ mol<sup>−1</sup></strong>. Negative, as expected for K &gt; 1.": "",
+    "ΔG<sup>⦵</sup> = <strong>−19.4 kJ mol<sup>−1</sup></strong>. Negative, as expected for K &gt; 1.": "ΔG<sup>⦵</sup> = <strong>−19.4 kJ mol<sup>−1</sup></strong>。為負，K &gt; 1 時正是如此。",
 
     // Gibbs energy and equilibrium > h3
-    "Which way will a mixture go?": "",
+    "Which way will a mixture go?": "混合物會朝哪個方向進行？",
 
     // Gibbs energy and equilibrium > p
-    "The sign of ΔG for the actual mixture tells you the direction of the net reaction. Negative: net forward reaction (Q &lt; K). Positive: net reverse reaction (Q &gt; K). Zero: equilibrium.": "",
+    "The sign of ΔG for the actual mixture tells you the direction of the net reaction. Negative: net forward reaction (Q &lt; K). Positive: net reverse reaction (Q &gt; K). Zero: equilibrium.": "實際混合物的 ΔG 的正負號，告訴你淨反應的方向。為負：淨正向反應（Q &lt; K）。為正：淨逆向反應（Q &gt; K）。為零：平衡。",
 
     // Gibbs energy and equilibrium > widget > data-title attribute
-    "Approaching equilibrium": "",
+    "Approaching equilibrium": "趨向平衡",
 
     // Gibbs energy and equilibrium > widget > figcaption
-    "Set ΔG<sup>⦵</sup> and a starting value of Q, then press “Let it react a little” several times. Each press moves the mixture part of the way towards equilibrium. Watch ΔG get closer to zero. It never changes sign by itself.": "",
+    "Set ΔG<sup>⦵</sup> and a starting value of Q, then press “Let it react a little” several times. Each press moves the mixture part of the way towards equilibrium. Watch ΔG get closer to zero. It never changes sign by itself.": "設定 ΔG<sup>⦵</sup> 和 Q 的起始值，然後多次按「讓它反應一點」。每按一次，混合物就向平衡走近一段。留意 ΔG 越來越接近零。它自己永遠不會改變正負號。",
 
     // Gibbs energy and equilibrium > worked example > h3
-    "Direction of change from ΔG": "",
+    "Direction of change from ΔG": "由 ΔG 判斷變化的方向",
 
     // Gibbs energy and equilibrium > worked example > p
-    "For <span class=\"chem\">N2O4(g) &lt;=&gt; 2NO2(g)</span> at 298 K, ΔG<sup>⦵</sup> = +4.78 kJ mol<sup>−1</sup>. A mixture has Q = 0.010. Calculate ΔG for this mixture and deduce which way the reaction goes.": "",
+    "For <span class=\"chem\">N2O4(g) &lt;=&gt; 2NO2(g)</span> at 298 K, ΔG<sup>⦵</sup> = +4.78 kJ mol<sup>−1</sup>. A mixture has Q = 0.010. Calculate ΔG for this mixture and deduce which way the reaction goes.": "<span class=\"chem\">N2O4(g) &lt;=&gt; 2NO2(g)</span> 在 298 K 時的 ΔG<sup>⦵</sup> = +4.78 kJ mol<sup>−1</sup>。某混合物的 Q = 0.010。計算這個混合物的 ΔG，並推斷反應朝哪個方向進行。",
 
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Work in J": "",
+    "Work in J": "用 J 計算",
 
     // Gibbs energy and equilibrium > worked example > p
-    "RT ln Q comes out in J mol<sup>−1</sup>.": "",
+    "RT ln Q comes out in J mol<sup>−1</sup>.": "RT ln Q 的單位是 J mol<sup>−1</sup>。",
 
     // Gibbs energy and equilibrium > worked example > maths line
-    "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × ln 0.010 = 8.31 × 298 × (−4.605) = −11 404 J mol<sup>−1</sup>": "",
+    "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × ln 0.010 = 8.31 × 298 × (−4.605) = −11 404 J mol<sup>−1</sup>": "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × ln 0.010 = 8.31 × 298 × (−4.605) = −11 404 J mol<sup>−1</sup>",
 
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Add ΔG⦵": "",
+    "Add ΔG⦵": "加上 ΔG⦵",
 
     // Gibbs energy and equilibrium > worked example > p
-    "Both terms must be in the same unit.": "",
+    "Both terms must be in the same unit.": "兩項必須使用相同的單位。",
 
     // Gibbs energy and equilibrium > worked example > p
-    "The sign of ΔG for the mixture gives the direction.": "",
+    "The sign of ΔG for the mixture gives the direction.": "混合物的 ΔG 的正負號，給出反應的方向。",
 
     // Gibbs energy and equilibrium > worked example > maths line
-    "Δ<i>G</i> &lt; 0: net forward reaction, more NO<sub>2</sub> forms": "",
+    "Δ<i>G</i> &lt; 0: net forward reaction, more NO<sub>2</sub> forms": "Δ<i>G</i> &lt; 0：淨正向反應，生成更多 NO<sub>2</sub>",
 
     // Gibbs energy and equilibrium > worked example > p
-    "ΔG = −6.6 kJ mol<sup>−1</sup>. Although ΔG<sup>⦵</sup> is positive, this mixture has so little NO<sub>2</sub> that the forward reaction is spontaneous until Q reaches K = 0.145.": "",
+    "ΔG = −6.6 kJ mol<sup>−1</sup>. Although ΔG<sup>⦵</sup> is positive, this mixture has so little NO<sub>2</sub> that the forward reaction is spontaneous until Q reaches K = 0.145.": "ΔG = −6.6 kJ mol<sup>−1</sup>。雖然 ΔG<sup>⦵</sup> 為正，但這個混合物中 NO<sub>2</sub> 太少，所以正向反應是自發的，直至 Q 達到 K = 0.145。",
 
     // Gibbs energy and equilibrium > try it > p
-    "A reaction has ΔG<sup>⦵</sup> = −10.0 kJ mol<sup>−1</sup> at 298 K. A mixture has Q = 50. Calculate ΔG for this mixture, in kJ mol<sup>−1</sup>.": "",
+    "A reaction has ΔG<sup>⦵</sup> = −10.0 kJ mol<sup>−1</sup> at 298 K. A mixture has Q = 50. Calculate ΔG for this mixture, in kJ mol<sup>−1</sup>.": "某反應在 298 K 時的 ΔG<sup>⦵</sup> = −10.0 kJ mol<sup>−1</sup>。某混合物的 Q = 50。計算這個混合物的 ΔG，單位 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and equilibrium > try it > li
-    "Work out <i>RT</i> ln <i>Q</i> in J mol<sup>−1</sup>, then convert to kJ.": "",
+    "Work out <i>RT</i> ln <i>Q</i> in J mol<sup>−1</sup>, then convert to kJ.": "先求出 <i>RT</i> ln <i>Q</i>（單位 J mol<sup>−1</sup>），再換算成 kJ。",
 
     // Gibbs energy and equilibrium > try it > li
-    "Δ<i>G</i> = −10.0 + (8.31 × 298 × ln 50) ÷ 1000.": "",
+    "Δ<i>G</i> = −10.0 + (8.31 × 298 × ln 50) ÷ 1000.": "Δ<i>G</i> = −10.0 + (8.31 × 298 × ln 50) ÷ 1000。",
 
     // Gibbs energy and equilibrium > try it > maths line
-    "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × 3.912 = 9688 J mol<sup>−1</sup> = 9.688 kJ mol<sup>−1</sup>": "",
+    "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × 3.912 = 9688 J mol<sup>−1</sup> = 9.688 kJ mol<sup>−1</sup>": "<i>RT</i> ln <i>Q</i> = 8.31 × 298 × 3.912 = 9688 J mol<sup>−1</sup> = 9.688 kJ mol<sup>−1</sup>",
 
     // Gibbs energy and equilibrium > try it > p
-    "Still negative, so a little more forward reaction happens. It is close to zero: this mixture is almost at equilibrium (K = 57 at 298 K).": "",
+    "Still negative, so a little more forward reaction happens. It is close to zero: this mixture is almost at equilibrium (K = 57 at 298 K).": "仍然為負，所以還有少量正向反應會發生。數值接近零：這個混合物幾乎已達平衡（298 K 時 K = 57）。",
 
     // Gibbs energy and equilibrium > common mistake > p
-    "Two slips cost most marks here. First, using ΔG<sup>⦵</sup> in kJ with R in J, which gives K ≈ 1 for every reaction. Second, using log<sub>10</sub> instead of ln. The equation uses the natural logarithm: the “ln” and “e<sup>x</sup>” keys.": "",
+    "Two slips cost most marks here. First, using ΔG<sup>⦵</sup> in kJ with R in J, which gives K ≈ 1 for every reaction. Second, using log<sub>10</sub> instead of ln. The equation uses the natural logarithm: the “ln” and “e<sup>x</sup>” keys.": "有兩個失誤最令人失分。第一，ΔG<sup>⦵</sup> 用 kJ 而 R 用 J，這會令每個反應的 K ≈ 1。第二，用了 log<sub>10</sub> 而不是 ln。公式使用的是自然對數：計算機上的「ln」和「e<sup>x</sup>」鍵。",
 
     // Gibbs energy and equilibrium > not needed for IB > p
-    "You do not need to derive these equations, use activities or partial-pressure equilibrium constants (K<sub>p</sub>), or work out how K changes with temperature from an equation. Write K expressions and use Q against K as in Reactivity 2.3. The link Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> belongs to Reactivity 3.2.": "",
+    "You do not need to derive these equations, use activities or partial-pressure equilibrium constants (K<sub>p</sub>), or work out how K changes with temperature from an equation. Write K expressions and use Q against K as in Reactivity 2.3. The link Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> belongs to Reactivity 3.2.": "你不需要推導這些公式，不需要使用活度或分壓平衡常數 (K<sub>p</sub>)，也不需要由公式求出 K 怎樣隨溫度改變。要寫出 K 的表示式，並像 Reactivity 2.3 那樣用 Q 與 K 比較。Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> 這個關係屬於 Reactivity 3.2。",
 
     // Gibbs energy and equilibrium > data-title attribute
-    "ΔG, Q and K: quick check": "",
+    "ΔG, Q and K: quick check": "ΔG、Q 和 K：快速小測",
 
     // Linking it up > h2
-    "Linking it up": "",
+    "Linking it up": "把知識連繫起來",
 
     // Linking it up > p
-    "The syllabus asks questions that connect this topic to others. Here are short answers.": "",
+    "The syllabus asks questions that connect this topic to others. Here are short answers.": "課程大綱有些問題，把這個課題和其他課題連繫起來。以下是簡短的回答。",
 
     // Linking it up > h3
-    "Why is the entropy of a perfect crystal at 0 K predicted to be zero? (Structure 1.1)": "",
+    "Why is the entropy of a perfect crystal at 0 K predicted to be zero? (Structure 1.1)": "為何預測絕對零度（0 K）下完美晶體的熵是零？（Structure 1.1）",
 
     // Linking it up > p
-    "At 0 K the particles have the lowest possible energy and no motion to share it out. In a perfect crystal every particle sits in its one place in the lattice. There is only one way to arrange the particles and their energy, so nothing is dispersed and the entropy is zero. Any real substance above 0 K has positive entropy, which is why every S<sup>⦵</sup> value at 298 K is positive.": "",
+    "At 0 K the particles have the lowest possible energy and no motion to share it out. In a perfect crystal every particle sits in its one place in the lattice. There is only one way to arrange the particles and their energy, so nothing is dispersed and the entropy is zero. Any real substance above 0 K has positive entropy, which is why every S<sup>⦵</sup> value at 298 K is positive.": "在 0 K 時，粒子的能量最低，也沒有運動可以分配能量。在完美晶體中，每個粒子都在晶格中唯一的位置。粒子及其能量只有一種排列方式，所以沒有任何分散，熵為零。0 K 以上的任何真實物質，熵都是正值，這就是 298 K 時每個 S<sup>⦵</sup> 值都是正數的原因。",
 
     // Linking it up > h3
-    "How can electrochemical data also be used to predict the spontaneity of a reaction? (Reactivity 3.2)": "",
+    "How can electrochemical data also be used to predict the spontaneity of a reaction? (Reactivity 3.2)": "電化學數據怎樣同樣可用來預測反應的自發性？（Reactivity 3.2）",
 
     // Linking it up > p
-    "In a voltaic cell, a reaction with a positive standard cell potential, E<sup>⦵</sup><sub>cell</sub>, is spontaneous. The two are linked by Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>: a positive E<sup>⦵</sup> gives a negative ΔG<sup>⦵</sup>. You will use this equation in Reactivity 3.2.": "",
+    "In a voltaic cell, a reaction with a positive standard cell potential, E<sup>⦵</sup><sub>cell</sub>, is spontaneous. The two are linked by Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>: a positive E<sup>⦵</sup> gives a negative ΔG<sup>⦵</sup>. You will use this equation in Reactivity 3.2.": "在伏打電池中，標準電池電勢 E<sup>⦵</sup><sub>cell</sub> 為正的反應是自發的。兩者由 Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> 連繫起來：E<sup>⦵</sup> 為正，ΔG<sup>⦵</sup> 就為負。你會在 Reactivity 3.2 使用這條公式。",
 
     // Linking it up > h3
-    "What is the equilibrium mixture likely to contain when ΔG is positive? (Reactivity 2.3)": "",
+    "What is the equilibrium mixture likely to contain when ΔG is positive? (Reactivity 2.3)": "ΔG 為正時，平衡混合物大概含有甚麼？（Reactivity 2.3）",
 
     // Linking it up > p
-    "If ΔG<sup>⦵</sup> is positive, ln K is negative and K &lt; 1. The equilibrium mixture contains mostly reactants, with only a small amount of products. It is never zero products: K is never exactly 0. The more positive ΔG<sup>⦵</sup>, the smaller K and the less product there is at equilibrium.": "",
+    "If ΔG<sup>⦵</sup> is positive, ln K is negative and K &lt; 1. The equilibrium mixture contains mostly reactants, with only a small amount of products. It is never zero products: K is never exactly 0. The more positive ΔG<sup>⦵</sup>, the smaller K and the less product there is at equilibrium.": "如果 ΔG<sup>⦵</sup> 為正，ln K 為負，K &lt; 1。平衡混合物大部分是反應物，只有少量產物。產物不會是零：K 永遠不會剛好是 0。ΔG<sup>⦵</sup> 越正，K 越小，平衡時的產物就越少。",
 
     // Linking it up > h3
-    "Why does a spontaneous reaction sometimes not happen? (Reactivity 2.2)": "",
+    "Why does a spontaneous reaction sometimes not happen? (Reactivity 2.2)": "為何自發反應有時不會發生？（Reactivity 2.2）",
 
     // Linking it up > p
-    "ΔG tells you whether products are favoured, not how fast they form. A reaction with a high activation energy can have a very negative ΔG<sup>⦵</sup> and still be too slow to notice, like paper burning in air or diamond turning into graphite. Heat or a catalyst can make it go at a useful rate.": "",
+    "ΔG tells you whether products are favoured, not how fast they form. A reaction with a high activation energy can have a very negative ΔG<sup>⦵</sup> and still be too slow to notice, like paper burning in air or diamond turning into graphite. Heat or a catalyst can make it go at a useful rate.": "ΔG 告訴你產物是否有利，而不是產物生成得多快。活化能很高的反應，ΔG<sup>⦵</sup> 可以是很大的負值，但仍然慢得察覺不到，例如紙在空氣中燃燒，或鑽石變成石墨。加熱或使用催化劑，可以令反應以有用的速率進行。",
 
     // Exam-style practice > h2
-    "Exam-style practice": "",
+    "Exam-style practice": "考試題型練習",
 
     // Exam-style practice > p
-    "Three sets, from first steps to stretch. Every question here is Additional HL. Unless a question says otherwise, use R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> and T = 298 K. You get feedback after each question, and questions you have not yet answered correctly come up first.": "",
+    "Three sets, from first steps to stretch. Every question here is Additional HL. Unless a question says otherwise, use R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> and T = 298 K. You get feedback after each question, and questions you have not yet answered correctly come up first.": "共三組題目，由入門到進階。這裏每一題都是 HL 附加內容。除非題目另有說明，否則使用 R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> 和 T = 298 K。每答完一題都有回饋，而你尚未答對的題目會先出現。",
 
     // Exam-style practice > data-title attribute
-    "1.4 Foundation: one idea at a time": "",
+    "1.4 Foundation: one idea at a time": "1.4 基礎：每次一個概念",
 
     // Exam-style practice > data-title attribute
-    "1.4 Exam standard": "",
+    "1.4 Exam standard": "1.4 考試程度",
 
     // Exam-style practice > data-title attribute
-    "1.4 Challenge": "",
+    "1.4 Challenge": "1.4 挑戰",
 
     // Exam-style practice > p
-    "For enthalpy changes from formation data, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a>. For equilibrium constants and Q, see <a href=\"r2-3.html\">2.3 How far? The extent of chemical change</a>.": "",
+    "For enthalpy changes from formation data, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a>. For equilibrium constants and Q, see <a href=\"r2-3.html\">2.3 How far? The extent of chemical change</a>.": "如果想複習由生成數據求焓變，請回到 <a href=\"r1-2.html\">1.2 反應中的能量循環</a>。平衡常數和 Q 見 <a href=\"r2-3.html\">2.3 反應進行到甚麼程度？化學變化的程度</a>。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "The graph needs chart.js. The readout below still gives every value.": "",
+    "The graph needs chart.js. The readout below still gives every value.": "繪圖需要 chart.js。下面的讀數仍然會給出每個數值。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "A liquid turns into a gas. Gas particles move freely through the whole container, so matter and energy are far more spread out.": "",
+    "A liquid turns into a gas. Gas particles move freely through the whole container, so matter and energy are far more spread out.": "液體變成氣體。氣體粒子可以在整個容器內自由移動，所以物質和能量分散得多。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "A gas turns into a solid (deposition). The particles are locked in fixed positions, so they are much less dispersed.": "",
+    "A gas turns into a solid (deposition). The particles are locked in fixed positions, so they are much less dispersed.": "氣體變成固體（凝華）。粒子被鎖在固定位置，分散程度低得多。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Sublimation: a solid becomes a gas. This is the biggest single jump in entropy for a substance.": "",
+    "Sublimation: a solid becomes a gas. This is the biggest single jump in entropy for a substance.": "昇華：固體變成氣體。這是一種物質熵增幅最大的單一變化。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Dissolving: ions leave a fixed lattice and spread through the solution. Most solids that dissolve show an increase in entropy. No gas is involved, so the change is smaller than for boiling.": "",
+    "Dissolving: ions leave a fixed lattice and spread through the solution. Most solids that dissolve show an increase in entropy. No gas is involved, so the change is smaller than for boiling.": "溶解：離子離開固定的晶格，散佈在溶液中。大部分溶解的固體，熵都會增加。這裏沒有氣體，所以變化比沸騰的小。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Precipitation is the reverse of dissolving. Ions that were spread through the solution come together into a solid lattice.": "",
+    "Precipitation is the reverse of dissolving. Ions that were spread through the solution come together into a solid lattice.": "沉澱是溶解的逆過程。原本散佈在溶液中的離子，聚集成固體晶格。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "4 mol of gas become 2 mol of gas. Fewer gas particles means fewer ways to spread the energy, so entropy decreases.": "",
+    "4 mol of gas become 2 mol of gas. Fewer gas particles means fewer ways to spread the energy, so entropy decreases.": "4 mol 氣體變成 2 mol 氣體。氣體粒子減少，分配能量的方式也就減少，所以熵減少。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "A solid gives a gas. Moles of gas go from 0 to 1, and that outweighs everything else.": "",
+    "A solid gives a gas. Moles of gas go from 0 to 1, and that outweighs everything else.": "固體生成氣體。氣體的摩爾數由 0 增至 1，這個影響蓋過其他一切。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "A gas is made from liquids, and there are more particles on the right (3 mol against 2 mol).": "",
+    "A gas is made from liquids, and there are more particles on the right (3 mol against 2 mol).": "由液體生成氣體，而且右邊的粒子較多（3 mol 對 2 mol）。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "3 mol of gas become 2 mol of gas, so entropy decreases.": "",
+    "3 mol of gas become 2 mol of gas, so entropy decreases.": "3 mol 氣體變成 2 mol 氣體，所以熵減少。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Hydrogen gas is produced from a solid and a solution. Moles of gas go from 0 to 1.": "",
+    "Hydrogen gas is produced from a solid and a solution. Moles of gas go from 0 to 1.": "氫氣由固體和溶液生成。氣體的摩爾數由 0 增至 1。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "2 mol of gas on each side. Every species is a gas and the number of gas particles does not change, so ΔS is small. Data give ΔS⦵ = +20 J K⁻¹ mol⁻¹, but you could not predict that sign with confidence.": "",
+    "2 mol of gas on each side. Every species is a gas and the number of gas particles does not change, so ΔS is small. Data give ΔS⦵ = +20 J K⁻¹ mol⁻¹, but you could not predict that sign with confidence.": "兩邊各有 2 mol 氣體。每種物質都是氣體，氣體粒子的數目不變，所以 ΔS 很小。數據給出 ΔS⦵ = +20 J K⁻¹ mol⁻¹，但你無法有把握地預測這個正負號。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "1 mol of gas becomes 1 mol of gas. The solid carbon hardly changes the total, so ΔS is close to zero. Data give ΔS⦵ = +2.9 J K⁻¹ mol⁻¹.": "",
+    "1 mol of gas becomes 1 mol of gas. The solid carbon hardly changes the total, so ΔS is close to zero. Data give ΔS⦵ = +2.9 J K⁻¹ mol⁻¹.": "1 mol 氣體變成 1 mol 氣體。固體碳對總數幾乎沒有影響，所以 ΔS 接近零。數據給出 ΔS⦵ = +2.9 J K⁻¹ mol⁻¹。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Watch the state of the water. 3 mol of gas become 1 mol of gas plus a liquid, so entropy decreases.": "",
+    "Watch the state of the water. 3 mol of gas become 1 mol of gas plus a liquid, so entropy decreases.": "留意水的狀態。3 mol 氣體變成 1 mol 氣體加一種液體，所以熵減少。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "One solid gives 2 mol of gas. A large increase in entropy.": "",
+    "One solid gives 2 mol of gas. A large increase in entropy.": "一種固體生成 2 mol 氣體。熵大幅增加。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔS positive: entropy increases": "",
+    "ΔS positive: entropy increases": "ΔS 為正：熵增加",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔS negative: entropy decreases": "",
+    "ΔS negative: entropy decreases": "ΔS 為負：熵減少",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Hard to predict: no change in moles of gas": "",
+    "Hard to predict: no change in moles of gas": "難以預測：氣體的摩爾數沒有改變",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Your prediction": "",
+    "Your prediction": "你的預測",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Next change": "",
+    "Next change": "下一個變化",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Start again": "",
+    "Start again": "重新開始",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Change {n} of {total}": "",
+    "Change {n} of {total}": "第 {n} 個變化，共 {total} 個",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "{s} of {n}": "",
+    "{s} of {n}": "{s} / {n}",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Correct": "",
+    "Correct": "正確",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Not quite. Count the moles of gas on each side first: the side with more gas has more entropy.": "",
+    "Not quite. Count the moles of gas on each side first: the side with more gas has more entropy.": "仍未正確。先數兩邊氣體的摩爾數：氣體較多的一邊熵較高。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Not quite. No gas is involved here, so look at the states: is matter becoming more spread out (solid → solution) or less (solution → solid)?": "",
+    "Not quite. No gas is involved here, so look at the states: is matter becoming more spread out (solid → solution) or less (solution → solid)?": "仍未正確。這裏沒有氣體，所以要看物態：物質是變得更分散（固體 → 溶液），還是更不分散（溶液 → 固體）？",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Not quite. Count the moles of gas on each side. When they are equal, the change in entropy is small and its sign cannot be predicted reliably.": "",
+    "Not quite. Count the moles of gas on each side. When they are equal, the change in entropy is small and its sign cannot be predicted reliably.": "仍未正確。數一數兩邊氣體的摩爾數。兩邊相等時，熵變很小，正負號無法可靠地預測。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Try again": "",
+    "Try again": "再試一次",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "All {total} changes done.": "",
+    "All {total} changes done.": "全部 {total} 個變化已完成。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "You got {s} of {n} right first time.": "",
+    "You got {s} of {n} right first time.": "你首次就答對了 {s} 個，共 {n} 個。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "The rule that does most of the work: count the moles of gas. If they are equal, look at the states. Press Start again to have another go.": "",
+    "The rule that does most of the work: count the moles of gas. If they are equal, look at the states. Press Start again to have another go.": "最管用的規則：數氣體的摩爾數。如果相等，就看物態。按「重新開始」再試一次。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Case: ΔH negative, ΔS positive": "",
+    "Case: ΔH negative, ΔS positive": "情況：ΔH 為負，ΔS 為正",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Case: ΔH positive, ΔS negative": "",
+    "Case: ΔH positive, ΔS negative": "情況：ΔH 為正，ΔS 為負",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Case: ΔH negative, ΔS negative": "",
+    "Case: ΔH negative, ΔS negative": "情況：ΔH 為負，ΔS 為負",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Case: ΔH positive, ΔS positive": "",
+    "Case: ΔH positive, ΔS positive": "情況：ΔH 為正，ΔS 為正",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "CaCO₃(s) → CaO(s) + CO₂(g)": "",
+    "CaCO₃(s) → CaO(s) + CO₂(g)": "CaCO₃(s) → CaO(s) + CO₂(g)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "N₂(g) + 3H₂(g) → 2NH₃(g)": "",
+    "N₂(g) + 3H₂(g) → 2NH₃(g)": "N₂(g) + 3H₂(g) → 2NH₃(g)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "N₂O₄(g) → 2NO₂(g)": "",
+    "N₂O₄(g) → 2NO₂(g)": "N₂O₄(g) → 2NO₂(g)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "H₂O(l) → H₂O(g)": "",
+    "H₂O(l) → H₂O(g)": "H₂O(l) → H₂O(g)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "2SO₂(g) + O₂(g) → 2SO₃(g)": "",
+    "2SO₂(g) + O₂(g) → 2SO₃(g)": "2SO₂(g) + O₂(g) → 2SO₃(g)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH negative, ΔS positive: spontaneous at all temperatures.": "",
+    "ΔH negative, ΔS positive: spontaneous at all temperatures.": "ΔH 為負，ΔS 為正：在所有溫度下都是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH positive, ΔS negative: not spontaneous at any temperature.": "",
+    "ΔH positive, ΔS negative: not spontaneous at any temperature.": "ΔH 為正，ΔS 為負：在任何溫度下都不是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH negative, ΔS negative: spontaneous only below {T} K.": "",
+    "ΔH negative, ΔS negative: spontaneous only below {T} K.": "ΔH 為負，ΔS 為負：只在 {T} K 以下是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH positive, ΔS positive: spontaneous only above {T} K.": "",
+    "ΔH positive, ΔS positive: spontaneous only above {T} K.": "ΔH 為正，ΔS 為正：只在 {T} K 以上是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔS is zero, so ΔG = ΔH at every temperature: spontaneous.": "",
+    "ΔS is zero, so ΔG = ΔH at every temperature: spontaneous.": "ΔS 為零，所以在每個溫度下 ΔG = ΔH：是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔS is zero, so ΔG = ΔH at every temperature: not spontaneous.": "",
+    "ΔS is zero, so ΔG = ΔH at every temperature: not spontaneous.": "ΔS 為零，所以在每個溫度下 ΔG = ΔH：不是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH and ΔS are both zero: the system is at equilibrium at every temperature.": "",
+    "ΔH and ΔS are both zero: the system is at equilibrium at every temperature.": "ΔH 和 ΔS 都是零：系統在每個溫度下都處於平衡。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH is zero, so the sign of ΔG is the sign of −TΔS: spontaneous at every temperature above 0 K.": "",
+    "ΔH is zero, so the sign of ΔG is the sign of −TΔS: spontaneous at every temperature above 0 K.": "ΔH 為零，所以 ΔG 的正負號就是 −TΔS 的正負號：在 0 K 以上的每個溫度下都是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH is zero and ΔS is negative: not spontaneous at any temperature above 0 K.": "",
+    "ΔH is zero and ΔS is negative: not spontaneous at any temperature above 0 K.": "ΔH 為零，ΔS 為負：在 0 K 以上的任何溫度下都不是自發的。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Start from": "",
+    "Start from": "起始反應",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔH⦵": "",
+    "ΔH⦵": "ΔH⦵",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔS⦵": "",
+    "ΔS⦵": "ΔS⦵",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Temperature, T": "",
+    "Temperature, T": "溫度，T",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "At equilibrium (ΔG = 0)": "",
+    "At equilibrium (ΔG = 0)": "平衡時 (ΔG = 0)",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Yes: ΔG is negative": "",
+    "Yes: ΔG is negative": "是：ΔG 為負",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "No: ΔG is positive": "",
+    "No: ΔG is positive": "否：ΔG 為正",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "no temperature above 0 K": "",
+    "no temperature above 0 K": "0 K 以上沒有任何溫度",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG⦵": "",
+    "ΔG⦵": "ΔG⦵",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "{T} K": "",
+    "{T} K": "{T} K",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG < 0: spontaneous": "",
+    "ΔG < 0: spontaneous": "ΔG < 0：自發",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG > 0: not spontaneous": "",
+    "ΔG > 0: not spontaneous": "ΔG > 0：非自發",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Graph of ΔG⦵ against temperature for the chosen ΔH⦵ and ΔS⦵. The line crosses ΔG = 0 at the temperature where the reaction changes from spontaneous to non-spontaneous.": "",
+    "Graph of ΔG⦵ against temperature for the chosen ΔH⦵ and ΔS⦵. The line crosses ΔG = 0 at the temperature where the reaction changes from spontaneous to non-spontaneous.": "在所選 ΔH⦵ 和 ΔS⦵ 下，ΔG⦵ 對溫度的圖。直線與 ΔG = 0 相交之處，是反應由自發轉為非自發的溫度。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Temperature / K": "",
+    "Temperature / K": "溫度 / K",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG⦵ / kJ mol⁻¹": "",
+    "ΔG⦵ / kJ mol⁻¹": "ΔG⦵ / kJ mol⁻¹",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Or type a value of K": "",
+    "Or type a value of K": "或輸入 K 的數值",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Find ΔG⦵ from K": "",
+    "Find ΔG⦵ from K": "由 K 求 ΔG⦵",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Type a positive number for K, for example 2.5e3 or 4.0 × 10^-5. K is never zero or negative.": "",
+    "Type a positive number for K, for example 2.5e3 or 4.0 × 10^-5. K is never zero or negative.": "輸入 K 的正數，例如 2.5e3 或 4.0 × 10^-5。K 永遠不是零或負數。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "For K = {K} at {T} K, ΔG⦵ = {G} kJ mol⁻¹. That is off the scale of this slider (±{max} kJ mol⁻¹), so the graph shows the nearest end.": "",
+    "For K = {K} at {T} K, ΔG⦵ = {G} kJ mol⁻¹. That is off the scale of this slider (±{max} kJ mol⁻¹), so the graph shows the nearest end.": "K = {K}（{T} K）時，ΔG⦵ = {G} kJ mol⁻¹。這超出了這個滑桿的範圍（±{max} kJ mol⁻¹），所以圖中顯示最接近的一端。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K = 1: about equal amounts of reactants and products": "",
+    "K = 1: about equal amounts of reactants and products": "K = 1：反應物和產物的量大致相等",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K > 1: products favoured": "",
+    "K > 1: products favoured": "K > 1：有利於產物",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K < 1: reactants favoured": "",
+    "K < 1: reactants favoured": "K < 1：有利於反應物",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Graph of log10 K against ΔG⦵ at the chosen temperature. It is a straight line: each step of the same size in ΔG⦵ multiplies K by the same factor.": "",
+    "Graph of log10 K against ΔG⦵ at the chosen temperature. It is a straight line: each step of the same size in ΔG⦵ multiplies K by the same factor.": "在所選溫度下，log10 K 對 ΔG⦵ 的圖。這是一條直線：ΔG⦵ 每改變相同的量，K 就乘以相同的倍數。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "log₁₀ K": "",
+    "log₁₀ K": "log₁₀ K",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K = {K}": "",
+    "K = {K}": "K = {K}",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K > 1: products": "",
+    "K > 1: products": "K > 1：產物",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K < 1: reactants": "",
+    "K < 1: reactants": "K < 1：反應物",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "log₁₀ Q (starting mixture)": "",
+    "log₁₀ Q (starting mixture)": "log₁₀ Q（起始混合物）",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Let it react a little": "",
+    "Let it react a little": "讓它反應一點",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Q = K and ΔG = 0: the mixture is at equilibrium. No further net change.": "",
+    "Q = K and ΔG = 0: the mixture is at equilibrium. No further net change.": "Q = K 而且 ΔG = 0：混合物處於平衡，不再有淨變化。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG is negative (Q < K): net forward reaction. Products form, Q rises and ΔG becomes less negative.": "",
+    "ΔG is negative (Q < K): net forward reaction. Products form, Q rises and ΔG becomes less negative.": "ΔG 為負 (Q < K)：淨正向反應。產物形成，Q 上升，ΔG 的負值變小。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG is positive (Q > K): net reverse reaction. Reactants form, Q falls and ΔG becomes less positive.": "",
+    "ΔG is positive (Q > K): net reverse reaction. Reactants form, Q falls and ΔG becomes less positive.": "ΔG 為正 (Q > K)：淨逆向反應。反應物形成，Q 下降，ΔG 的正值變小。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Q = K": "",
+    "Q = K": "Q = K",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "Graph of ΔG against log10 Q. ΔG rises in a straight line as Q increases and is zero where Q equals K.": "",
+    "Graph of ΔG against log10 Q. ΔG rises in a straight line as Q increases and is zero where Q equals K.": "ΔG 對 log10 Q 的圖。Q 增大時，ΔG 呈直線上升，在 Q 等於 K 時為零。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "log₁₀ Q": "",
+    "log₁₀ Q": "log₁₀ Q",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG < 0: forward": "",
+    "ΔG < 0: forward": "ΔG < 0：正向",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG > 0: reverse": "",
+    "ΔG > 0: reverse": "ΔG > 0：逆向",
 
   }
 });
