@@ -42,7 +42,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Draw the SN2 mechanism for a primary halogenoalkane, with curly arrows, the transition state and inversion of configuration.": "1차 할로젠화 알케인의 SN2 메커니즘을 곡선 화살표, 전이 상태, 배치의 반전과 함께 그리기.",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Draw the SN1 mechanism for a tertiary halogenoalkane, with heterolytic fission and the carbocation intermediate.": "3차 할로젠화 알케인의 SN1 메커니즘을 이종 분해와 탄소 양이온 중간체와 함께 그리기.",
+    "Draw the SN1 mechanism for a tertiary halogenoalkane, with heterolytic fission and the carbocation intermediate.": "3차 할로젠화 알케인의 SN1 메커니즘을 불균등 분해와 탄소 양이온 중간체와 함께 그리기.",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Explain why primary halogenoalkanes react by SN2 and tertiary ones by SN1, and write the rate equation for each.": "1차 할로젠화 알케인은 SN2로, 3차 할로젠화 알케인은 SN1로 반응하는 까닭을 설명하고, 각각의 속도식 쓰기.",
@@ -73,7 +73,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Recognize a nucleophile (an electron-pair donor, neutral or negative) and an electrophile (an electron-pair acceptor).": "친핵체(전자쌍 주개이고, 중성이거나 음전하를 띰)와 친전자체(전자쌍 받개)를 알아보기.",
 
     // Before you start > li
-    "Explain heterolytic fission: a bond breaks and both electrons go to one fragment, so ions form.": "이종 분해 설명하기: 결합이 끊어지면서 두 전자가 모두 한 조각으로 가므로 이온이 생겨요.",
+    "Explain heterolytic fission: a bond breaks and both electrons go to one fragment, so ions form.": "불균등 분해 설명하기: 결합이 끊어지면서 두 전자가 모두 한 조각으로 가므로 이온이 생겨요.",
 
     // Before you start > li
     "Use a curly arrow to show a pair of electrons moving.": "곡선 화살표로 전자쌍의 이동 나타내기.",
@@ -483,7 +483,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "SN1: two steps, one species in the slow step": "SN1: 두 단계, 느린 단계에는 화학종 하나",
 
     // SN1 and SN2 mechanisms > p
-    "In SN1 the C–Br bond breaks first, on its own. This is heterolytic fission: both electrons go to Br. A bromide ion and a <dfn>carbocation</dfn> form. This step is slow: it is the rate-determining step.": "SN1에서는 C–Br 결합이 먼저, 혼자서 끊어져요. 이것이 이종 분해예요. 두 전자가 모두 Br로 가요. 브로민화 이온과 <dfn>탄소 양이온 <span class=\"en-term\">(carbocation)</span></dfn>이 생겨요. 이 단계는 느려요. 속도 결정 단계예요.",
+    "In SN1 the C–Br bond breaks first, on its own. This is heterolytic fission: both electrons go to Br. A bromide ion and a <dfn>carbocation</dfn> form. This step is slow: it is the rate-determining step.": "SN1에서는 C–Br 결합이 먼저, 혼자서 끊어져요. 이것이 불균등 분해예요. 두 전자가 모두 Br로 가요. 브로민화 이온과 <dfn>탄소 양이온 <span class=\"en-term\">(carbocation)</span></dfn>이 생겨요. 이 단계는 느려요. 속도 결정 단계예요.",
 
     // SN1 and SN2 mechanisms > p
     "Then the nucleophile attacks the carbocation in a fast second step. The carbocation is an <dfn>intermediate</dfn>: it sits in a dip between the two steps.": "그다음 빠른 둘째 단계에서 친핵체가 탄소 양이온을 공격해요. 탄소 양이온은 <dfn>중간체 <span class=\"en-term\">(intermediate)</span></dfn>예요. 두 단계 사이의 움푹한 곳에 놓여 있어요.",
@@ -802,7 +802,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "With a hydrogen halide": "할로젠화 수소와 반응할 때",
 
     // Electrophilic addition mechanisms > p
-    "<span class=\"chem\">HBr</span> is polar: H is δ+. The C=C electrons attack the H, and the H–Br bond breaks heterolytically, giving <span class=\"chem\">Br-</span>. Then <span class=\"chem\">Br-</span> attacks the carbocation.": "<span class=\"chem\">HBr</span>은 극성 분자예요. H는 δ+예요. C=C의 전자가 H를 공격하고, H–Br 결합이 이종 분해되어 <span class=\"chem\">Br-</span> 이온이 생겨요. 그다음 <span class=\"chem\">Br-</span> 이온이 탄소 양이온을 공격해요.",
+    "<span class=\"chem\">HBr</span> is polar: H is δ+. The C=C electrons attack the H, and the H–Br bond breaks heterolytically, giving <span class=\"chem\">Br-</span>. Then <span class=\"chem\">Br-</span> attacks the carbocation.": "<span class=\"chem\">HBr</span>은 극성 분자예요. H는 δ+예요. C=C의 전자가 H를 공격하고, H–Br 결합이 불균등 분해되어 <span class=\"chem\">Br-</span> 이온이 생겨요. 그다음 <span class=\"chem\">Br-</span> 이온이 탄소 양이온을 공격해요.",
 
     // Electrophilic addition mechanisms > h3
     "With a halogen": "할로젠과 반응할 때",
@@ -1150,7 +1150,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "3.4 HL Mechanisms in words": "3.4 HL 말로 풀어 쓰는 메커니즘",
 
     // Exam-style practice > p
-    "For nucleophiles, electrophiles, heterolytic fission and the equations for alkene additions, go back to <a href=\"r3-4.html\">3.4 Electron-pair sharing reactions</a>.": "친핵체, 친전자체, 이종 분해, 알켄 첨가 반응식은 <a href=\"r3-4.html\">3.4 전자쌍 공유 반응</a>에서 다시 확인하세요.",
+    "For nucleophiles, electrophiles, heterolytic fission and the equations for alkene additions, go back to <a href=\"r3-4.html\">3.4 Electron-pair sharing reactions</a>.": "친핵체, 친전자체, 불균등 분해, 알켄 첨가 반응식은 <a href=\"r3-4.html\">3.4 전자쌍 공유 반응</a>에서 다시 확인하세요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "induced dipole": "유발 쌍극자",
@@ -1186,7 +1186,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "2-bromo-2-methylpropane is a tertiary halogenoalkane: the carbon bonded to Br is also bonded to three alkyl groups. The C–Br bond is polar.": "2-bromo-2-methylpropane은 3차 할로젠화 알케인이에요. Br과 결합한 탄소에는 알킬기 세 개도 결합해 있어요. C–Br 결합은 극성이에요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Step 1 (slow, rate-determining): heterolytic fission. The C–Br bond pair moves onto Br. OH⁻ takes no part in this step.": "1단계(느림, 속도 결정): 이종 분해. C–Br 결합 전자쌍이 Br로 이동해요. OH⁻는 이 단계에 참여하지 않아요.",
+    "Step 1 (slow, rate-determining): heterolytic fission. The C–Br bond pair moves onto Br. OH⁻ takes no part in this step.": "1단계(느림, 속도 결정): 불균등 분해. C–Br 결합 전자쌍이 Br로 이동해요. OH⁻는 이 단계에 참여하지 않아요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "A tertiary carbocation and a bromide ion form. The carbocation is trigonal planar (120°). Three alkyl groups push electron density towards C⁺, which makes it relatively stable.": "3차 탄소 양이온과 브로민화 이온이 생겨요. 탄소 양이온은 평면 삼각형(120°)이에요. 알킬기 세 개가 C⁺ 쪽으로 전자 밀도를 밀어 주므로 비교적 안정해요.",
@@ -1210,7 +1210,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Arrow 1 starts at the C=C bond (the π electrons) and ends at the δ+ H atom.": "화살표 1은 C=C 결합(π 전자)에서 출발해 δ+ H 원자에서 끝나요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Arrow 2: the H–Br bond breaks heterolytically. Its electron pair moves onto Br, which becomes Br⁻.": "화살표 2: H–Br 결합이 이종 분해돼요. 그 전자쌍이 Br로 이동해 Br이 Br⁻가 돼요.",
+    "Arrow 2: the H–Br bond breaks heterolytically. Its electron pair moves onto Br, which becomes Br⁻.": "화살표 2: H–Br 결합이 불균등 분해돼요. 그 전자쌍이 Br로 이동해 Br이 Br⁻ 이온이 돼요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Intermediate: a carbocation (C⁺ has only three bonds) and a bromide ion.": "중간체: 탄소 양이온(C⁺에는 결합이 세 개뿐이에요)과 브로민화 이온.",
@@ -1231,7 +1231,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Br₂ is not polar on its own. As it nears the electron-rich C=C, the π electrons repel the electrons in Br–Br. This induces a dipole: the nearer Br becomes δ+.": "Br₂ 자체는 극성이 없어요. 전자가 풍부한 C=C에 다가가면 π 전자가 Br–Br의 전자를 밀어내요. 그러면 쌍극자가 유발돼요. 가까운 쪽 Br이 δ+가 돼요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Arrow 1: from the C=C bond to the δ+ Br. Arrow 2: the Br–Br bond pair moves onto the far Br atom, forming Br⁻.": "화살표 1: C=C 결합에서 δ+ Br로. 화살표 2: Br–Br 결합 전자쌍이 먼 쪽 Br 원자로 이동해 Br⁻가 만들어져요.",
+    "Arrow 1: from the C=C bond to the δ+ Br. Arrow 2: the Br–Br bond pair moves onto the far Br atom, forming Br⁻.": "화살표 1: C=C 결합에서 δ+ Br로. 화살표 2: Br–Br 결합 전자쌍이 먼 쪽 Br 원자로 이동해 Br⁻ 이온이 만들어져요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Intermediate: a carbocation with Br on the other carbon, and a bromide ion.": "중간체: 다른 탄소에 Br이 붙은 탄소 양이온과 브로민화 이온.",
@@ -1279,7 +1279,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "This is a secondary carbocation: C⁺ carries two alkyl groups. Alkyl groups push electron density towards C⁺ (positive inductive effect), so it is more stable than the primary carbocation that would form if H added to C2.": "이것은 2차 탄소 양이온이에요. C⁺에 알킬기가 두 개 붙어 있어요. 알킬기는 C⁺ 쪽으로 전자 밀도를 밀어 주므로(양의 유도 효과), H가 C2에 붙었을 때 만들어질 1차 탄소 양이온보다 더 안정해요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Br⁻ attacks the secondary carbocation.": "Br⁻가 2차 탄소 양이온을 공격해요.",
+    "Br⁻ attacks the secondary carbocation.": "Br⁻ 이온이 2차 탄소 양이온을 공격해요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Major product: 2-bromopropane. The minor product, 1-bromopropane, comes from the less stable primary carbocation.": "주 생성물: 2-bromopropane. 부 생성물인 1-bromopropane은 덜 안정한 1차 탄소 양이온에서 생겨요.",
@@ -1513,7 +1513,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Arrow 1: lone pair on O → C. Arrow 2: C–Br bond → Br. Both happen in one step, through a transition state.": "화살표 1: O의 비공유 전자쌍 → C. 화살표 2: C–Br 결합 → Br. 둘은 전이 상태를 거치며 한 단계에서 함께 일어나요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "SN1 step 1: heterolytic fission": "SN1 1단계: 이종 분해",
+    "SN1 step 1: heterolytic fission": "SN1 1단계: 불균등 분해",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Draw the curly arrow for the slow first step of the SN1 mechanism of 2-bromo-2-methylpropane.": "2-bromo-2-methylpropane의 SN1 메커니즘에서 느린 첫 단계의 곡선 화살표를 그리세요.",
@@ -1534,7 +1534,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Br is more electronegative, so it takes both electrons. The arrow points to Br.": "Br은 전기 음성도가 더 커서 두 전자를 모두 가져가요. 화살표는 Br을 향해요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Both bonding electrons go to Br: heterolytic fission gives Br⁻ and a tertiary carbocation. This is the rate-determining step.": "두 결합 전자가 모두 Br로 가요. 이종 분해로 Br⁻와 3차 탄소 양이온이 생겨요. 이것이 속도 결정 단계예요.",
+    "Both bonding electrons go to Br: heterolytic fission gives Br⁻ and a tertiary carbocation. This is the rate-determining step.": "두 결합 전자가 모두 Br로 가요. 불균등 분해로 Br⁻와 3차 탄소 양이온이 생겨요. 이것이 속도 결정 단계예요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Ethene + HBr: first step": "에텐 + HBr: 첫 단계",
@@ -1588,7 +1588,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "The H–Br pair moves onto Br.": "H–Br 전자쌍이 Br로 이동해요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Arrow 1: C=C → H. Arrow 2: H–Br bond → Br. A carbocation and Br⁻ form.": "화살표 1: C=C → H. 화살표 2: H–Br 결합 → Br. 탄소 양이온과 Br⁻가 생겨요.",
+    "Arrow 1: C=C → H. Arrow 2: H–Br bond → Br. A carbocation and Br⁻ form.": "화살표 1: C=C → H. 화살표 2: H–Br 결합 → Br. 탄소 양이온과 Br⁻ 이온이 생겨요.",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Carbocation + Br⁻": "탄소 양이온 + Br⁻",
@@ -1786,7 +1786,7 @@ S1.i18n.register('ko', 'r3-4h', {
     "Working": "계산",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "0 (a neutral complex)": "0 (중성 착물)",
+    "0 (a neutral complex)": "0 (중성 착이온)",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Add at least one ligand.": "리간드를 하나 이상 넣으세요.",
