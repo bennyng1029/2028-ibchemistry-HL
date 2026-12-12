@@ -31,14 +31,14 @@
       stem: P('Which statement defines a Brønsted–Lowry acid?'),
       options: [
         'A species that accepts a pair of electrons.',
-        'A species that donates a proton.',
         'A species that produces hydroxide ions in water.',
+        'A species that donates a proton.',
         'Any species that contains hydrogen.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'An electron-pair acceptor is a <em>Lewis</em> acid (Additional HL). The Brønsted–Lowry model is about protons.',
-        2: 'Producing hydroxide ions describes an alkali, which is a base, not an acid.',
+        1: 'Producing hydroxide ions describes an alkali, which is a base, not an acid.',
         3: 'Methane contains hydrogen but does not donate protons. What matters is whether the species gives away H<sup>+</sup> in the reaction.'
       },
       hints: ['In the Brønsted–Lowry model, the particle that moves from the acid to the base is H<sup>+</sup>.'],
@@ -48,10 +48,10 @@
       id: 'r3-1-q002', topic: 'r3-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: T + '1',
       stem: P('Which species acts as a Brønsted–Lowry acid in the forward reaction?') + P(C('NH3 + H2O <=> NH4+ + OH-')),
-      options: [C('NH3'), C('H2O'), C('NH4+'), C('OH-')],
-      answer: 1,
+      options: [C('H2O'), C('NH3'), C('NH4+'), C('OH-')],
+      answer: 0,
       misconception: {
-        0: C('NH3') + ' gains a proton and becomes ' + C('NH4+') + '. Gaining a proton makes it the base.',
+        1: C('NH3') + ' gains a proton and becomes ' + C('NH4+') + '. Gaining a proton makes it the base.',
         2: C('NH4+') + ' is a product. It is the conjugate acid, and acts as an acid only in the <em>reverse</em> reaction.',
         3: C('OH-') + ' is a product, and it is a base (the conjugate base of water).'
       },
@@ -111,11 +111,11 @@
       id: 'r3-1-q006', topic: 'r3-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: T + '2',
       stem: P('What is the conjugate base of the hydrogensulfate ion, ' + C('HSO4-') + '?'),
-      options: [C('H2SO4'), C('SO4^2-'), C('SO4-'), C('HSO3-')],
-      answer: 1,
+      options: [C('H2SO4'), C('SO4-'), C('SO4^2-'), C('HSO3-')],
+      answer: 2,
       misconception: {
         0: C('H2SO4') + ' has one H<sup>+</sup> <em>more</em>. It is the conjugate acid of ' + C('HSO4-') + '.',
-        2: 'You removed a hydrogen atom but kept the charge. Removing H<sup>+</sup> takes away a positive charge, so the ion becomes one more negative: 2−.',
+        1: 'You removed a hydrogen atom but kept the charge. Removing H<sup>+</sup> takes away a positive charge, so the ion becomes one more negative: 2−.',
         3: 'A conjugate pair differs by one H<sup>+</sup>, not by an oxygen atom.'
       },
       hints: ['A conjugate base is what is left after the acid loses one H<sup>+</sup>. Change the hydrogen count <em>and</em> the charge.'],
@@ -140,15 +140,15 @@
       syllabus: T + '2',
       stem: P('Which is a conjugate acid–base pair in this reaction?') + P(C('HCO3- + OH- <=> CO3^2- + H2O')),
       options: [
+        C('HCO3-') + ' and ' + C('CO3^2-'),
         C('HCO3-') + ' and ' + C('OH-'),
         C('HCO3-') + ' and ' + C('H2O'),
-        C('HCO3-') + ' and ' + C('CO3^2-'),
         C('OH-') + ' and ' + C('CO3^2-')
       ],
-      answer: 2,
+      answer: 0,
       misconception: {
-        0: 'These are the two reactants: the acid and the base. A conjugate pair has one member on each side of the equation.',
-        1: 'These are both acids: ' + C('HCO3-') + ' in the forward reaction and ' + C('H2O') + ' in the reverse. A pair is one acid and one base.',
+        1: 'These are the two reactants: the acid and the base. A conjugate pair has one member on each side of the equation.',
+        2: 'These are both acids: ' + C('HCO3-') + ' in the forward reaction and ' + C('H2O') + ' in the reverse. A pair is one acid and one base.',
         3: 'These are both bases. Also, they do not differ by a single proton: they contain different atoms.'
       },
       hints: ['Look for two species, one on each side, that differ by exactly one H<sup>+</sup>.'],
@@ -197,12 +197,12 @@
       id: 'r3-1-q011', topic: 'r3-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: T + '3',
       stem: P('Which species is amphiprotic?'),
-      options: [C('CO3^2-'), C('HCO3-'), C('NH4+'), C('Cl-')],
-      answer: 1,
+      options: [C('CO3^2-'), C('NH4+'), C('Cl-'), C('HCO3-')],
+      answer: 3,
       misconception: {
         0: 'The carbonate ion can accept a proton, but it has no hydrogen to donate. It can only act as a base.',
-        2: C('NH4+') + ' can donate a proton, but nitrogen has no lone pair left to accept another one. It can only act as an acid.',
-        3: 'The chloride ion has no hydrogen to donate, so it cannot act as an acid.'
+        1: C('NH4+') + ' can donate a proton, but nitrogen has no lone pair left to accept another one. It can only act as an acid.',
+        2: 'The chloride ion has no hydrogen to donate, so it cannot act as an acid.'
       },
       hints: ['An amphiprotic species must be able both to donate H<sup>+</sup> (it needs an H) and to accept H<sup>+</sup> (it needs a lone pair).'],
       solution: P(C('HCO3-') + ' can donate a proton (to form ' + C('CO3^2-') + ') and accept a proton (to form ' + C('H2CO3') + '). It is <strong>amphiprotic</strong>.')
@@ -241,11 +241,11 @@
         '<tr><th scope="row">C</th><td>' + C('PO4^2-') + '</td><td>' + C('H2PO4^2-') + '</td></tr>' +
         '<tr><th scope="row">D</th><td>' + C('PO4^3-') + '</td><td>' + C('H3PO4') + '</td></tr>' +
         '</tbody></table></div>',
-      options: ['A', 'B', 'C', 'D'],
-      answer: 0,
+      options: ['B', 'C', 'A', 'D'],
+      answer: 2,
       misconception: {
-        1: 'The columns are swapped. An acid <em>loses</em> H<sup>+</sup>, so it ends up with fewer hydrogens; a base gains H<sup>+</sup>.',
-        2: 'The hydrogen counts are right but the charges are not. Losing H<sup>+</sup> makes the charge one more negative; gaining H<sup>+</sup> makes it one less negative.',
+        0: 'The columns are swapped. An acid <em>loses</em> H<sup>+</sup>, so it ends up with fewer hydrogens; a base gains H<sup>+</sup>.',
+        1: 'The hydrogen counts are right but the charges are not. Losing H<sup>+</sup> makes the charge one more negative; gaining H<sup>+</sup> makes it one less negative.',
         3: C('H3PO4') + ' is two protons away from ' + C('HPO4^2-') + '. Acting as a base, it gains only one.'
       },
       hints: ['Change the hydrogen count by one and the charge by one, in the matching direction.'],
@@ -277,14 +277,14 @@
       stem: P('Solution X has a pH of 3. Solution Y has a pH of 5. How does ' + H + ' in X compare with ' + H + ' in Y?'),
       options: [
         H + ' in X is 2 times greater.',
-        H + ' in X is 100 times greater.',
         H + ' in X is 100 times smaller.',
+        H + ' in X is 100 times greater.',
         H + ' in X is 5/3 times greater.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'pH is a logarithmic scale. A difference of 2 pH units is not a factor of 2.',
-        2: 'A <em>lower</em> pH means a <em>higher</em> ' + H + '. X has the lower pH.',
+        1: 'A <em>lower</em> pH means a <em>higher</em> ' + H + '. X has the lower pH.',
         3: 'You cannot divide pH values to compare concentrations. Each pH unit is a factor of 10.'
       },
       hints: ['Each pH unit is a tenfold change in ' + H + '.'],
@@ -296,15 +296,15 @@
       stem: P('A student wants to measure the pH of a colourless solution to 2 decimal places. What should the student use?'),
       options: [
         'Universal indicator paper and a colour chart.',
-        'A calibrated pH meter.',
         'Red and blue litmus paper.',
-        'A thermometer, because neutralization is exothermic.'
+        'A thermometer, because neutralization is exothermic.',
+        'A calibrated pH meter.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Universal indicator gives the pH only to about the nearest whole number, by comparing colours.',
-        2: 'Litmus shows only whether a solution is acidic or alkaline. It gives no pH value.',
-        3: 'A thermometer measures temperature, not pH. A temperature change does not tell you the pH of a solution.'
+        1: 'Litmus shows only whether a solution is acidic or alkaline. It gives no pH value.',
+        2: 'A thermometer measures temperature, not pH. A temperature change does not tell you the pH of a solution.'
       },
       hints: ['Which instrument gives a numerical reading?'],
       solution: P('A <strong>pH meter</strong>, calibrated with buffer solutions of known pH, reads pH to 1 or 2 decimal places. Universal indicator is quicker but only gives an approximate value.')
@@ -351,12 +351,12 @@
       id: 'r3-1-q022', topic: 'r3-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: T + '5',
       stem: P('A solution at 298 K has ' + H + ' = ' + E('1.0', -3) + ' ' + MD + '. What is ' + OH + '?'),
-      options: [E('1.0', -3) + ' ' + MD, E('1.0', -11) + ' ' + MD, E('1.0', -17) + ' ' + MD, E('1.0', 11) + ' ' + MD],
-      answer: 1,
+      options: [E('1.0', -3) + ' ' + MD, E('1.0', -17) + ' ' + MD, E('1.0', 11) + ' ' + MD, E('1.0', -11) + ' ' + MD],
+      answer: 3,
       misconception: {
         0: H + ' and ' + OH + ' are equal only in a neutral solution. This solution is acidic.',
-        2: 'You multiplied ' + KW + ' by ' + H + '. Rearrange ' + KW + ' = ' + H + OH + ' and divide.',
-        3: 'You divided the wrong way round. A concentration of 10<sup>11</sup> ' + MD + ' is impossible.'
+        1: 'You multiplied ' + KW + ' by ' + H + '. Rearrange ' + KW + ' = ' + H + OH + ' and divide.',
+        2: 'You divided the wrong way round. A concentration of 10<sup>11</sup> ' + MD + ' is impossible.'
       },
       hints: [KW + ' = ' + H + OH + ' = ' + KWV + ' at 298 K.'],
       solution: M(OH + ' = ' + KW + ' / ' + H + ' = ' + KWV + ' / ' + E('1.0', -3) + ' = <strong>' + E('1.0', -11) + ' ' + MD + '</strong>')
@@ -400,11 +400,11 @@
         '<tr><th scope="row">C</th><td>decreases</td><td>decreases</td></tr>' +
         '<tr><th scope="row">D</th><td>falls to zero</td><td>stays the same</td></tr>' +
         '</tbody></table></div>',
-      options: ['A', 'B', 'C', 'D'],
-      answer: 0,
+      options: ['B', 'C', 'A', 'D'],
+      answer: 2,
       misconception: {
-        1: 'Adding OH<sup>−</sup> cannot leave ' + H + ' unchanged, because the product ' + H + OH + ' must stay equal to ' + KW + '.',
-        2: KW + ' depends only on temperature. At 298 K it stays 1.00 × 10<sup>−14</sup>.',
+        0: 'Adding OH<sup>−</sup> cannot leave ' + H + ' unchanged, because the product ' + H + OH + ' must stay equal to ' + KW + '.',
+        1: KW + ' depends only on temperature. At 298 K it stays 1.00 × 10<sup>−14</sup>.',
         3: 'Every aqueous solution contains some H<sup>+</sup>. ' + H + ' becomes very small, but never zero.'
       },
       hints: [KW + ' is a constant at a given temperature. If ' + OH + ' goes up, what must happen to ' + H + '?'],
@@ -448,12 +448,12 @@
       id: 'r3-1-q029', topic: 'r3-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: T + '6',
       stem: P('Which of these is a weak acid?'),
-      options: [C('HNO3'), C('HBr'), C('CH3COOH'), C('H2SO4')],
-      answer: 2,
+      options: [C('HNO3'), C('HBr'), C('H2SO4'), C('CH3COOH')],
+      answer: 3,
       misconception: {
         0: 'Nitric acid is one of the strong acids: it is completely ionized in water.',
         1: 'Hydrobromic acid is a strong acid, like HCl and HI.',
-        3: 'Sulfuric acid is a strong acid: its first proton is completely ionized.'
+        2: 'Sulfuric acid is a strong acid: its first proton is completely ionized.'
       },
       hints: ['The strong acids to know are HCl, HBr, HI, ' + C('HNO3') + ' and ' + C('H2SO4') + '.'],
       solution: P('Ethanoic acid, ' + C('CH3COOH') + ', is a weak acid: only a small fraction of its molecules ionize in water. The others are strong acids.')
@@ -495,11 +495,11 @@
       id: 'r3-1-q032', topic: 'r3-1', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: T + '6',
       stem: P('Separate 50.0 ' + U('cm3') + ' samples of 0.10 ' + MD + ' hydrochloric acid and 0.10 ' + MD + ' ethanoic acid each react with an excess of magnesium ribbon. Which is the <strong>same</strong> for both acids?'),
-      options: ['The initial rate of reaction.', 'The pH before the magnesium is added.', 'The total volume of hydrogen produced.', 'The electrical conductivity of the acid.'],
-      answer: 2,
+      options: ['The total volume of hydrogen produced.', 'The initial rate of reaction.', 'The pH before the magnesium is added.', 'The electrical conductivity of the acid.'],
+      answer: 0,
       misconception: {
-        0: 'The rate depends on ' + H + ', which is much higher in the strong acid. HCl reacts faster.',
-        1: 'At the same concentration the strong acid has the higher ' + H + ', so the lower pH.',
+        1: 'The rate depends on ' + H + ', which is much higher in the strong acid. HCl reacts faster.',
+        2: 'At the same concentration the strong acid has the higher ' + H + ', so the lower pH.',
         3: 'The strong acid has many more ions in solution, so it conducts better.'
       },
       hints: ['The two samples contain the same amount (in mol) of acid. What happens to the weak acid equilibrium as H<sup>+</sup> is used up?'],
@@ -539,15 +539,15 @@
       stem: P('Which statement about acid strength and concentration is correct?'),
       options: [
         'A strong acid always has a lower pH than a weak acid.',
-        'A dilute solution of a strong acid can have a higher pH than a concentrated solution of a weak acid.',
         'Diluting a weak acid turns it into a strong acid.',
-        'A concentrated acid is always a strong acid.'
+        'A concentrated acid is always a strong acid.',
+        'A dilute solution of a strong acid can have a higher pH than a concentrated solution of a weak acid.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'The pH depends on both strength and concentration. A very dilute strong acid has only a small ' + H + '.',
-        2: 'Strength is a property of the acid (its extent of ionization). Dilution changes the concentration, not whether the acid is strong or weak.',
-        3: 'Glacial ethanoic acid is very concentrated, but ethanoic acid is still a weak acid.'
+        1: 'Strength is a property of the acid (its extent of ionization). Dilution changes the concentration, not whether the acid is strong or weak.',
+        2: 'Glacial ethanoic acid is very concentrated, but ethanoic acid is still a weak acid.'
       },
       hints: ['Strength and concentration are separate ideas. pH depends on ' + H + ', which depends on both.'],
       solution: P('For example, 0.0010 ' + MD + ' HCl has pH 3.00, while 1.0 ' + MD + ' ethanoic acid has a pH of about 2.4. A dilute strong acid can have the <strong>higher pH</strong>.')
@@ -557,15 +557,15 @@
       syllabus: T + '6',
       stem: P('In aqueous ethanoic acid the equilibrium below lies well to the left.') + P(C('CH3COOH + H2O <=> CH3COO- + H3O+')) + P('Which statement explains this?'),
       options: [
-        C('H3O+') + ' is a stronger acid than ' + C('CH3COOH') + '.',
         C('H2O') + ' is a stronger base than ' + C('CH3COO-') + '.',
         C('CH3COOH') + ' is a stronger acid than ' + C('H3O+') + '.',
+        C('H3O+') + ' is a stronger acid than ' + C('CH3COOH') + '.',
         'There is more water than ethanoic acid in the solution.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'If water were the stronger base, it would win the proton and the equilibrium would lie to the right. In fact ' + C('CH3COO-') + ' is the stronger base.',
-        2: 'If ethanoic acid were the stronger acid, it would give its proton away and the equilibrium would lie to the right.',
+        0: 'If water were the stronger base, it would win the proton and the equilibrium would lie to the right. In fact ' + C('CH3COO-') + ' is the stronger base.',
+        1: 'If ethanoic acid were the stronger acid, it would give its proton away and the equilibrium would lie to the right.',
         3: 'A large amount of water would push the equilibrium to the right, not the left. The position is set by the relative strengths of the acids and bases.'
       },
       hints: ['Two acids compete to donate a proton: ' + C('CH3COOH') + ' on the left and ' + C('H3O+') + ' on the right. The equilibrium lies on the side of the <em>weaker</em> acid.'],
@@ -599,16 +599,16 @@
       syllabus: T + '7',
       stem: P('What is the ionic equation for the neutralization of any strong acid by any strong base in aqueous solution?'),
       options: [
-        C('H+(aq) + OH-(aq) -> H2O(l)'),
         C('Na+(aq) + Cl-(aq) -> NaCl(s)'),
         C('H2(g) + O2(g) -> H2O(l)'),
-        C('HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)')
+        C('HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)'),
+        C('H+(aq) + OH-(aq) -> H2O(l)')
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: C('Na+') + ' and ' + C('Cl-') + ' are spectator ions. They stay in solution and are left out of the ionic equation.',
-        2: 'Water is not formed from the elements in neutralization. It comes from H<sup>+</sup> and OH<sup>−</sup> ions.',
-        3: 'This is a full equation for one particular acid and base, not the ionic equation that applies to all of them.'
+        0: C('Na+') + ' and ' + C('Cl-') + ' are spectator ions. They stay in solution and are left out of the ionic equation.',
+        1: 'Water is not formed from the elements in neutralization. It comes from H<sup>+</sup> and OH<sup>−</sup> ions.',
+        2: 'This is a full equation for one particular acid and base, not the ionic equation that applies to all of them.'
       },
       hints: ['Remove the spectator ions: the metal ion and the anion of the acid.'],
       solution: P('With the spectator ions removed, every strong acid–strong base neutralization is ' + C('H+(aq) + OH-(aq) -> H2O(l)') + '.')
@@ -639,15 +639,15 @@
       stem: P('Which is the correctly balanced equation for the reaction of sulfuric acid with potassium hydroxide?'),
       options: [
         C('H2SO4 + KOH -> KSO4 + H2O'),
-        C('H2SO4 + 2KOH -> K2SO4 + 2H2O'),
         C('H2SO4 + 2KOH -> K2SO4 + H2O'),
-        C('H2SO4 + 2KOH -> K2SO4 + H2 + O2')
+        C('H2SO4 + 2KOH -> K2SO4 + H2 + O2'),
+        C('H2SO4 + 2KOH -> K2SO4 + 2H2O')
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'The sulfate ion is ' + C('SO4^2-') + ' and the potassium ion is ' + C('K+') + ', so potassium sulfate is ' + C('K2SO4') + '.',
-        2: 'Count the hydrogens: 4 H on the left (2 from the acid, 2 from the hydroxide) need 2 ' + C('H2O') + ' on the right.',
-        3: 'Neutralization forms water, not hydrogen and oxygen gases.'
+        1: 'Count the hydrogens: 4 H on the left (2 from the acid, 2 from the hydroxide) need 2 ' + C('H2O') + ' on the right.',
+        2: 'Neutralization forms water, not hydrogen and oxygen gases.'
       },
       hints: ['Write the salt formula from the charges first: ' + C('K+') + ' and ' + C('SO4^2-') + '.'],
       solution: P(C('K2SO4') + ' needs two ' + C('KOH') + '. Two H<sup>+</sup> from the acid and two OH<sup>−</sup> from the base form two ' + C('H2O') + ': ' + C('H2SO4 + 2KOH -> K2SO4 + 2H2O') + '.')
@@ -761,16 +761,16 @@
       syllabus: T + '8',
       stem: P('Titration 1: 25.00 ' + U('cm3') + ' of 0.100 ' + MD + ' HCl with 0.100 ' + MD + ' NaOH. Titration 2: 25.00 ' + U('cm3') + ' of 0.0100 ' + MD + ' HCl with 0.0100 ' + MD + ' NaOH. How does the pH curve for titration 2 compare with the curve for titration 1?'),
       options: [
-        'It starts 1 pH unit higher, has the same equivalence volume, and a shorter steep section.',
         'It starts 1 pH unit higher, and its equivalence volume is 10 times smaller.',
         'It starts at the same pH, and has its equivalence point at a lower pH.',
-        'It starts 1 pH unit lower, has the same equivalence volume, and a longer steep section.'
+        'It starts 1 pH unit lower, has the same equivalence volume, and a longer steep section.',
+        'It starts 1 pH unit higher, has the same equivalence volume, and a shorter steep section.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Both acid and base were diluted tenfold, so the mole ratio is unchanged: the same 25.00 ' + U('cm3') + ' of base is needed.',
-        2: 'A tenfold lower ' + H + ' means the starting pH is 1 unit higher. The equivalence point of a strong–strong titration is pH 7 at any concentration.',
-        3: 'Lower concentration of H<sup>+</sup> gives a <em>higher</em> pH, not lower.'
+        0: 'Both acid and base were diluted tenfold, so the mole ratio is unchanged: the same 25.00 ' + U('cm3') + ' of base is needed.',
+        1: 'A tenfold lower ' + H + ' means the starting pH is 1 unit higher. The equivalence point of a strong–strong titration is pH 7 at any concentration.',
+        2: 'Lower concentration of H<sup>+</sup> gives a <em>higher</em> pH, not lower.'
       },
       hints: ['Starting pH: −log<sub>10</sub>(0.0100) compared with −log<sub>10</sub>(0.100).', 'The final pH is also closer to 7, because the base is more dilute. What does that do to the vertical section?'],
       solution: P('Titration 2 starts at pH 2.00 instead of 1.00. The equivalence volume is still 25.00 ' + U('cm3') + ' (the ratio of concentrations is the same), and the equivalence point is still pH 7.00. After the equivalence point it levels off about 1 pH unit lower too, because the base is more dilute. So the steep section is <strong>shorter</strong> at both ends.')

@@ -32,14 +32,14 @@
       options: [
         'The concentrations of the reactants and the products are equal.',
         'The forward and backward reactions have both stopped.',
-        'The rate of the forward reaction equals the rate of the backward reaction.',
-        'The rate of the forward reaction is greater than the rate of the backward reaction.'
+        'The rate of the forward reaction is greater than the rate of the backward reaction.',
+        'The rate of the forward reaction equals the rate of the backward reaction.'
       ],
-      answer: 2,
+      answer: 3,
       misconception: {
         0: 'At equilibrium the concentrations are <em>constant</em>, not equal. A mixture can be 95 % products and still be at equilibrium.',
         1: 'Both reactions continue. That is what “dynamic” means. They go at the same rate, so there is no overall change.',
-        3: 'If the forward rate were greater, products would keep building up and the concentrations would still be changing.'
+        2: 'If the forward rate were greater, products would keep building up and the concentrations would still be changing.'
       },
       hints: ['“Dynamic” tells you that something is still happening.', 'Ask what has to be true for the concentrations to stop changing while both reactions continue.'],
       solution: P('At dynamic equilibrium both reactions continue at the same rate. Every product particle that forms is balanced by one that turns back, so the concentrations stay constant. They are usually not equal.')
@@ -69,14 +69,14 @@
       stem: '<p>Some water is sealed in a flask and kept at 30 °C. After a while the pressure of water vapour in the flask stops changing. Which statement explains this?</p>',
       options: [
         'Evaporation has stopped because the air in the flask is saturated.',
-        'The rate of evaporation equals the rate of condensation.',
         'All the liquid water has evaporated.',
+        'The rate of evaporation equals the rate of condensation.',
         'The rate of condensation is greater than the rate of evaporation.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'Molecules at the surface keep escaping. Evaporation never stops while there is liquid present.',
-        2: 'Liquid is still present: the vapour pressure is constant because a balance has been reached, not because the liquid has gone.',
+        1: 'Liquid is still present: the vapour pressure is constant because a balance has been reached, not because the liquid has gone.',
         3: 'If condensation were faster, the amount of vapour would fall and the pressure would keep dropping.'
       },
       hints: ['This is a physical equilibrium: <span class="chem">H2O(l) <=> H2O(g)</span>.', 'What two processes are happening at the surface of the liquid?'],
@@ -148,14 +148,14 @@
       stem: '<p>What is the equilibrium constant expression for <span class="chem">N2(g) + 3H2(g) <=> 2NH3(g)</span>?</p>',
       options: [
         '<i>K</i> = ' + FR(B('N<sub>2</sub>') + B('H<sub>2</sub>') + '<sup>3</sup>', B('NH<sub>3</sub>') + '<sup>2</sup>'),
-        '<i>K</i> = ' + FR(B('NH<sub>3</sub>') + '<sup>2</sup>', B('N<sub>2</sub>') + B('H<sub>2</sub>') + '<sup>3</sup>'),
         '<i>K</i> = ' + FR('2' + B('NH<sub>3</sub>'), B('N<sub>2</sub>') + ' × 3' + B('H<sub>2</sub>')),
+        '<i>K</i> = ' + FR(B('NH<sub>3</sub>') + '<sup>2</sup>', B('N<sub>2</sub>') + B('H<sub>2</sub>') + '<sup>3</sup>'),
         '<i>K</i> = ' + FR(B('NH<sub>3</sub>') + '<sup>2</sup>', B('N<sub>2</sub>') + ' + ' + B('H<sub>2</sub>') + '<sup>3</sup>')
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'This is upside down. Products go on top and reactants underneath.',
-        2: 'The coefficients become <em>powers</em>, not multipliers.',
+        1: 'The coefficients become <em>powers</em>, not multipliers.',
         3: 'The concentration terms are multiplied together, not added.'
       },
       hints: ['Products over reactants.', 'Each coefficient in the equation becomes a power.'],
@@ -166,14 +166,14 @@
       syllabus: 'Reactivity 2.3.2',
       stem: '<p>What is the equilibrium constant expression for <span class="chem">2SO2(g) + O2(g) <=> 2SO3(g)</span>?</p>',
       options: [
-        '<i>K</i> = ' + FR(B('SO<sub>3</sub>') + '<sup>2</sup>', B('SO<sub>2</sub>') + '<sup>2</sup>' + B('O<sub>2</sub>')),
         '<i>K</i> = ' + FR(B('SO<sub>3</sub>'), B('SO<sub>2</sub>') + B('O<sub>2</sub>')),
+        '<i>K</i> = ' + FR(B('SO<sub>3</sub>') + '<sup>2</sup>', B('SO<sub>2</sub>') + '<sup>2</sup>' + B('O<sub>2</sub>')),
         '<i>K</i> = ' + FR(B('SO<sub>2</sub>') + '<sup>2</sup>' + B('O<sub>2</sub>'), B('SO<sub>3</sub>') + '<sup>2</sup>'),
         '<i>K</i> = ' + FR(B('2SO<sub>3</sub>'), B('2SO<sub>2</sub>') + B('O<sub>2</sub>'))
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'The coefficients are missing. The 2s in the equation must appear as powers.',
+        0: 'The coefficients are missing. The 2s in the equation must appear as powers.',
         2: 'This is the expression for the reverse reaction. For the equation as written, SO<sub>3</sub> is the product and goes on top.',
         3: 'A coefficient is not written inside the bracket. It becomes a power outside it.'
       },
@@ -255,14 +255,14 @@
       syllabus: 'Reactivity 2.3.3',
       stem: '<p>At 298 K, an equilibrium has <i>K</i> = ' + E('2', -9) + '. What does this tell you about the equilibrium mixture?</p>',
       options: [
-        'It contains mostly products.',
         'It contains mostly reactants.',
+        'It contains mostly products.',
         'It contains equal amounts of reactants and products.',
         'The reaction reaches equilibrium very slowly.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'Products are on top of the K expression. A very small K means the top is tiny compared with the bottom: very little product.',
+        1: 'Products are on top of the K expression. A very small K means the top is tiny compared with the bottom: very little product.',
         2: 'Similar amounts of both would give K close to 1, not ' + E('2', -9) + '.',
         3: 'K tells you how far a reaction goes, not how fast. A tiny K says nothing about the rate.'
       },
@@ -314,12 +314,12 @@
       id: 'r2-3-q019', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.3.3',
       stem: '<p>For which value of <i>K</i> would the equilibrium mixture contain significant amounts of both reactants and products?</p>',
-      options: [E('5', -12), '0.8', E('3', 15), E('1', -6)],
-      answer: 1,
+      options: [E('5', -12), E('3', 15), E('1', -6), '0.8'],
+      answer: 3,
       misconception: {
         0: 'This K is extremely small. The mixture is almost all reactants.',
-        2: 'This K is extremely large. The reaction goes almost to completion and very little reactant is left.',
-        3: 'K ≪ 1 here. The mixture is mostly reactants.'
+        1: 'This K is extremely large. The reaction goes almost to completion and very little reactant is left.',
+        2: 'K ≪ 1 here. The mixture is mostly reactants.'
       },
       hints: ['Products ÷ reactants ≈ 1 when there is a similar amount of each.'],
       solution: P('A value of K near 1 means the top and the bottom of the expression are of similar size, so there are significant amounts of both. Very small K: mostly reactants. Very large K: mostly products.')
@@ -353,15 +353,15 @@
       stem: '<p>The equilibrium constant for a reaction is ' + E('1.6', 3) + ' at 300 K and 2.5 at 500 K. What can be deduced?</p>',
       options: [
         'The forward reaction is endothermic.',
-        'The forward reaction is exothermic.',
         'The forward reaction is faster at 300 K than at 500 K.',
-        'Nothing can be deduced about ΔH, because K depends only on concentrations.'
+        'Nothing can be deduced about ΔH, because K depends only on concentrations.',
+        'The forward reaction is exothermic.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'If the forward reaction were endothermic, heating would favour it and K would get bigger. Here K gets smaller as T rises.',
-        2: 'K says how far a reaction goes, not how fast. Rates almost always increase with temperature.',
-        3: 'K does change with temperature, and the direction of that change tells you the sign of ΔH.'
+        1: 'K says how far a reaction goes, not how fast. Rates almost always increase with temperature.',
+        2: 'K does change with temperature, and the direction of that change tells you the sign of ΔH.'
       },
       hints: ['Heating favours the endothermic direction.', 'K falls as T rises. Which direction is being favoured by heating?'],
       solution: P('K falls when the temperature rises, so heating favours the backward reaction. Heating favours the endothermic direction, so the backward reaction is endothermic and the forward reaction is <strong>exothermic</strong>.')
@@ -373,14 +373,14 @@
       options: [
         'It shifts to the left, because the forward reaction is exothermic.',
         'It does not change, because only temperature affects an equilibrium.',
-        'It shifts to the right, because there are fewer gas molecules on the right.',
-        'It shifts to the left, because there are more gas molecules on the left.'
+        'It shifts to the left, because there are more gas molecules on the left.',
+        'It shifts to the right, because there are fewer gas molecules on the right.'
       ],
-      answer: 2,
+      answer: 3,
       misconception: {
         0: 'The sign of ΔH tells you about a temperature change, not a pressure change.',
         1: 'Only temperature changes <em>K</em>. Pressure can still change the position of equilibrium when the numbers of gas molecules differ.',
-        3: 'Higher pressure favours the side with <em>fewer</em> gas molecules, because moving that way reduces the pressure.'
+        2: 'Higher pressure favours the side with <em>fewer</em> gas molecules, because moving that way reduces the pressure.'
       },
       hints: ['Count the moles of gas on each side.', 'The system responds by reducing the pressure. Which direction makes fewer gas molecules?'],
       solution: P('4 mol of gas on the left, 2 mol on the right. Increasing the pressure favours the side with fewer gas molecules, so the position shifts to the right and more ammonia forms. K does not change.')
@@ -391,14 +391,14 @@
       stem: '<p>What is the effect of adding a catalyst to a reversible reaction?</p>',
       options: [
         'The position of equilibrium shifts to the right and the yield increases.',
-        'The value of K increases.',
         'Equilibrium is reached more quickly, with the same composition.',
+        'The value of K increases.',
         'Only the rate of the forward reaction increases.'
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
         0: 'A catalyst does not change how much product there is at equilibrium. It only gets you there sooner.',
-        1: 'Only temperature changes K.',
+        2: 'Only temperature changes K.',
         3: 'The catalyst provides an alternative pathway for both directions, so both rates increase by the same factor.'
       },
       hints: ['A catalyst lowers the activation energy for both directions by the same amount.'],
@@ -410,14 +410,14 @@
       stem: '<p>' + C('H2(g) + I2(g) <=> 2HI(g)') + ' &nbsp; Δ<i>H</i> &lt; 0</p><p>The volume of the container is halved at constant temperature. What happens?</p>',
       options: [
         'The position shifts to the right; K is unchanged.',
-        'The position does not change; K is unchanged.',
         'The position does not change; K increases.',
+        'The position does not change; K is unchanged.',
         'The position shifts to the left; K decreases.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'There are 2 mol of gas on each side, so neither direction lowers the pressure. There is nothing for the system to oppose.',
-        2: 'Only a change of temperature changes K. Halving the volume does not.',
+        1: 'Only a change of temperature changes K. Halving the volume does not.',
         3: 'The negative ΔH matters only for a temperature change. Here the temperature is constant.'
       },
       hints: ['Count the gas moles on each side.', 'Does a change of volume alter K?'],
@@ -447,14 +447,14 @@
       syllabus: 'Reactivity 2.3.4',
       stem: '<p>' + C('N2O4(g) <=> 2NO2(g)') + ' &nbsp; Δ<i>H</i> = +57 ' + KJ + '</p><p>N<sub>2</sub>O<sub>4</sub> is colourless and NO<sub>2</sub> is brown. A sealed syringe of the equilibrium mixture is put into ice-cold water. What is observed, and what happens to K?</p>',
       options: [
-        'The mixture becomes darker brown; K increases.',
         'The mixture becomes paler; K decreases.',
+        'The mixture becomes darker brown; K increases.',
         'The mixture becomes paler; K is unchanged.',
         'The colour does not change; K decreases.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'Cooling favours the exothermic direction, which here is the backward reaction. Less NO<sub>2</sub> means a paler colour.',
+        1: 'Cooling favours the exothermic direction, which here is the backward reaction. Less NO<sub>2</sub> means a paler colour.',
         2: 'This is a temperature change, so K does change. With less NO<sub>2</sub> on top of the expression, K is smaller.',
         3: 'A temperature change shifts the position, so the amount of brown NO<sub>2</sub>, and the colour, must change.'
       },
@@ -497,16 +497,16 @@
       syllabus: 'Reactivity 2.3.4',
       stem: '<p>In aqueous solution:</p><div class="worked__math">' + C('[Co(H2O)6]^2+(aq) + 4Cl-(aq) <=> [CoCl4]^2-(aq) + 6H2O(l)') + '</div><p>[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> is pink and [CoCl<sub>4</sub>]<sup>2−</sup> is blue. Concentrated hydrochloric acid, a source of Cl<sup>−</sup> ions, is added to a violet equilibrium mixture. What is seen?</p>',
       options: [
-        'The solution becomes more blue.',
         'The solution becomes more pink.',
         'There is no change, because K is unchanged.',
-        'The solution becomes colourless.'
+        'The solution becomes colourless.',
+        'The solution becomes more blue.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Adding a reactant moves the position towards the products, to use up some of the added Cl<sup>−</sup>. The product is blue.',
-        2: 'K is unchanged, but the position still moves. The new mixture has a different composition that fits the same K.',
-        3: 'Both cobalt complexes are coloured, so the solution cannot become colourless.'
+        0: 'Adding a reactant moves the position towards the products, to use up some of the added Cl<sup>−</sup>. The product is blue.',
+        1: 'K is unchanged, but the position still moves. The new mixture has a different composition that fits the same K.',
+        2: 'Both cobalt complexes are coloured, so the solution cannot become colourless.'
       },
       hints: ['Cl<sup>−</sup> is a reactant. Which way will the system shift to remove some of it?'],
       solution: P('Adding Cl<sup>−</sup> increases the concentration of a reactant. The position shifts right to use some of it up, making more blue [CoCl<sub>4</sub>]<sup>2−</sup>, so the solution becomes more blue.')
@@ -518,14 +518,14 @@
       options: [
         'More nitrogen was added.',
         'The temperature was lowered.',
-        'The volume of the container was halved.',
-        'A catalyst was added.'
+        'A catalyst was added.',
+        'The volume of the container was halved.'
       ],
-      answer: 2,
+      answer: 3,
       misconception: {
         0: 'Adding nitrogen makes only [N<sub>2</sub>] jump. The other two concentrations would not change at that moment.',
         1: 'A temperature change causes no sudden jump: the concentrations start changing gradually from the moment the temperature changes.',
-        3: 'A catalyst changes no concentration at all once the system is at equilibrium.'
+        2: 'A catalyst changes no concentration at all once the system is at equilibrium.'
       },
       hints: ['Which single change makes every gas concentration jump by the same factor at the same moment?'],
       solution: P('Halving the volume doubles every concentration instantly (the pressure doubles). The system then shifts right, towards fewer gas molecules: [NH<sub>3</sub>] rises while [N<sub>2</sub>] and [H<sub>2</sub>] fall, until the mixture fits K again.')
@@ -568,14 +568,14 @@
       stem: '<p>' + C('CO2(g) + H2(g) <=> CO(g) + H2O(g)') + ' &nbsp; Δ<i>H</i> = +41 ' + KJ + '</p><p>Which change increases the amount of CO in the equilibrium mixture?</p>',
       options: [
         'Increasing the pressure',
-        'Adding a catalyst',
         'Raising the temperature',
+        'Adding a catalyst',
         'Removing some of the hydrogen'
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
         0: 'There are 2 mol of gas on each side, so pressure does not move this equilibrium.',
-        1: 'A catalyst does not change the equilibrium amounts.',
+        2: 'A catalyst does not change the equilibrium amounts.',
         3: 'Removing a reactant shifts the position to the left, which <em>reduces</em> the amount of CO.'
       },
       hints: ['Check the gas moles first, then the sign of ΔH.'],
@@ -590,14 +590,14 @@
       syllabus: 'Reactivity 2.3.5',
       stem: '<p>For a reaction mixture at constant temperature, the reaction quotient <i>Q</i> is smaller than <i>K</i>. What happens next?</p>',
       options: [
-        'There is a net backward reaction until Q = K.',
         'There is a net forward reaction until Q = K.',
+        'There is a net backward reaction until Q = K.',
         'Nothing: the mixture is at equilibrium.',
         'K decreases until it equals Q.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'This is the comparison reversed. With Q &lt; K there are too few products, so more must form.',
+        1: 'This is the comparison reversed. With Q &lt; K there are too few products, so more must form.',
         2: 'The mixture is at equilibrium only when Q = K.',
         3: 'K is fixed at a given temperature. It is Q that changes as the mixture reacts.'
       },
@@ -618,15 +618,15 @@
       stem: '<p>For ' + C('2SO2(g) + O2(g) <=> 2SO3(g)') + ', <i>K</i> = 85 at a certain temperature. A mixture has [SO<sub>2</sub>] = 0.40 ' + MOLDM + ', [O<sub>2</sub>] = 0.10 ' + MOLDM + ' and [SO<sub>3</sub>] = 1.20 ' + MOLDM + '. Which statement is correct?</p>',
       options: [
         'Q = 90; there is a net forward reaction.',
-        'Q = 90; there is a net backward reaction.',
         'Q = 30; there is a net forward reaction.',
-        'Q = 0.011; there is a net forward reaction.'
+        'Q = 0.011; there is a net forward reaction.',
+        'Q = 90; there is a net backward reaction.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Q is right, but the comparison is reversed. Q &gt; K means there is too much product, so the backward reaction is favoured.',
-        2: 'You did not square the concentrations. Both [SO<sub>3</sub>] and [SO<sub>2</sub>] have a power of 2.',
-        3: 'This is 1/Q: the expression has been written upside down.'
+        1: 'You did not square the concentrations. Both [SO<sub>3</sub>] and [SO<sub>2</sub>] have a power of 2.',
+        2: 'This is 1/Q: the expression has been written upside down.'
       },
       hints: ['<i>Q</i> = [SO<sub>3</sub>]<sup>2</sup> ÷ ([SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]).', 'Compare Q with K. Which is bigger?'],
       solution: M('<i>Q</i> = ' + FR('(1.20)<sup>2</sup>', '(0.40)<sup>2</sup> × 0.10') + ' = ' + FR('1.44', '0.016') + ' = 90') + P('Q = 90 &gt; K = 85, so the mixture has slightly too much product. There is a net backward reaction until Q falls to 85.')
@@ -649,10 +649,10 @@
       id: 'r2-3-q038', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.3.6',
       stem: '<p>In an ICE table for ' + C('H2(g) + I2(g) <=> 2HI(g)') + ', <i>x</i> mol of H<sub>2</sub> reacts on the way to equilibrium. What is the change in the amount of HI?</p>',
-      options: ['+<i>x</i>', '+2<i>x</i>', '−2<i>x</i>', '+<i>x</i><sup>2</sup>'],
-      answer: 1,
+      options: ['+2<i>x</i>', '+<i>x</i>', '−2<i>x</i>', '+<i>x</i><sup>2</sup>'],
+      answer: 0,
       misconception: {
-        0: 'The mole ratio H<sub>2</sub> : HI is 1 : 2, so twice as much HI forms as H<sub>2</sub> reacts.',
+        1: 'The mole ratio H<sub>2</sub> : HI is 1 : 2, so twice as much HI forms as H<sub>2</sub> reacts.',
         2: 'HI is a product, so its amount increases.',
         3: 'The change follows the coefficient, as a multiplier. Powers belong only in the K expression.'
       },
@@ -752,12 +752,12 @@
       id: 'r2-3-q046', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.3.7',
       stem: '<p>For a reaction at 298 K, Δ<i>G</i>° is negative. What can be deduced about <i>K</i> at 298 K?</p>',
-      options: ['K &lt; 0', 'K = 0', '0 &lt; K &lt; 1', 'K &gt; 1'],
-      answer: 3,
+      options: ['K &gt; 1', 'K &lt; 0', 'K = 0', '0 &lt; K &lt; 1'],
+      answer: 0,
       misconception: {
-        0: 'K is a ratio of concentrations, so it can never be negative. The sign of ΔG° decides whether K is bigger or smaller than 1.',
-        1: 'K = 0 would mean no product at all. In ΔG° = −RT ln K, K = 1 corresponds to ΔG° = 0.',
-        2: 'This is the case for a positive ΔG°: then ln K is negative.'
+        1: 'K is a ratio of concentrations, so it can never be negative. The sign of ΔG° decides whether K is bigger or smaller than 1.',
+        2: 'K = 0 would mean no product at all. In ΔG° = −RT ln K, K = 1 corresponds to ΔG° = 0.',
+        3: 'This is the case for a positive ΔG°: then ln K is negative.'
       },
       hints: ['Rearrange: ln K = −ΔG° ÷ RT. If ΔG° is negative, what is the sign of ln K?'],
       solution: M('ln <i>K</i> = ' + FR('−Δ<i>G</i>°', '<i>RT</i>')) + P('With ΔG° negative, ln K is positive, so K &gt; 1: products are favoured at equilibrium.')
@@ -798,12 +798,12 @@
       id: 'r2-3-q050', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.3.7',
       stem: '<p>For a reaction at 298 K, Δ<i>G</i>° = +10.0 ' + KJ + '. What is the value of <i>K</i>?</p>',
-      options: ['0.0176', '0.996', E('9.16', -5), '56.7'],
-      answer: 0,
+      options: ['0.996', E('9.16', -5), '56.7', '0.0176'],
+      answer: 3,
       misconception: {
-        1: 'You used ΔG° in kJ with R in J. Convert +10.0 kJ mol<sup>−1</sup> to +10 000 J mol<sup>−1</sup> first.',
-        2: 'You used 10<sup><i>x</i></sup> instead of e<sup><i>x</i></sup>. The equation uses the natural logarithm, ln.',
-        3: 'This is the value for ΔG° = −10.0 kJ mol<sup>−1</sup>. A positive ΔG° must give K &lt; 1.'
+        0: 'You used ΔG° in kJ with R in J. Convert +10.0 kJ mol<sup>−1</sup> to +10 000 J mol<sup>−1</sup> first.',
+        1: 'You used 10<sup><i>x</i></sup> instead of e<sup><i>x</i></sup>. The equation uses the natural logarithm, ln.',
+        2: 'This is the value for ΔG° = −10.0 kJ mol<sup>−1</sup>. A positive ΔG° must give K &lt; 1.'
       },
       hints: ['ln K = −ΔG° ÷ RT, with ΔG° in J mol<sup>−1</sup>.', 'ln K = −10 000 ÷ (8.31 × 298) = −4.04.'],
       solution: M('ln <i>K</i> = ' + FR('−10 000', '8.31 × 298') + ' = −4.038') + M('<i>K</i> = e<sup>−4.038</sup> = <strong>0.0176</strong>')

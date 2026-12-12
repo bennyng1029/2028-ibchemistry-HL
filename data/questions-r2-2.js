@@ -41,10 +41,10 @@
       id: 'r2-2-q002', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.1',
       stem: '<p>Concentration is measured in ' + U('mol dm-3') + ' and time in ' + U('s') + '. What is the unit of rate of reaction?</p>',
-      options: [U('mol dm-3'), RATE, U('mol-1 dm3 s'), U('mol dm-3 s')],
-      answer: 1,
+      options: [RATE, U('mol dm-3'), U('mol-1 dm3 s'), U('mol dm-3 s')],
+      answer: 0,
       misconception: {
-        0: 'This is the unit of concentration. A rate is a concentration divided by a time, so it needs s<sup>−1</sup>.',
+        1: 'This is the unit of concentration. A rate is a concentration divided by a time, so it needs s<sup>−1</sup>.',
         2: 'This is the unit of time ÷ concentration: the ratio is upside down.',
         3: 'This is concentration × time. Rate divides by time, so the power of s is −1.'
       },
@@ -92,14 +92,14 @@
       syllabus: 'Reactivity 2.2.1',
       stem: '<p>A graph shows the mass lost from a flask against time during a reaction. How is the <strong>initial rate</strong> found from the graph?</p>',
       options: [
-        'Total mass lost ÷ total time for the reaction.',
         'The gradient of a tangent drawn to the curve at <i>t</i> = 0.',
+        'Total mass lost ÷ total time for the reaction.',
         'The mass lost when the curve becomes horizontal.',
         'The mass lost at the first reading ÷ the time of the first reading.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'This is the average rate over the whole reaction. The reaction slows down, so the average is much lower than the starting rate.',
+        1: 'This is the average rate over the whole reaction. The reaction slows down, so the average is much lower than the starting rate.',
         2: 'This is the final reading. It tells you how much product formed (set by the limiting reactant), not how fast.',
         3: 'This is an average over the first interval. The rate is already falling during that time, so it underestimates the initial rate; the tangent at t = 0 does not.'
       },
@@ -150,16 +150,16 @@
       syllabus: 'Reactivity 2.2.2',
       stem: '<p>According to collision theory, which collisions between reactant particles lead to a reaction?</p>',
       options: [
+        'Collisions with energy equal to or greater than the activation energy and the correct orientation.',
         'Every collision.',
         'Collisions with energy equal to or greater than the activation energy.',
-        'Collisions with the correct orientation.',
-        'Collisions with energy equal to or greater than the activation energy and the correct orientation.'
+        'Collisions with the correct orientation.'
       ],
-      answer: 3,
+      answer: 0,
       misconception: {
-        0: 'In a gas at room temperature there are billions of collisions per second for each particle. If all of them worked, every reaction would be over almost at once.',
-        1: 'Energy is needed, but a fast collision at the wrong end of a molecule still does not break and make the right bonds.',
-        2: 'Orientation is needed, but a gentle collision with the right geometry does not have enough energy to break bonds.'
+        1: 'In a gas at room temperature there are billions of collisions per second for each particle. If all of them worked, every reaction would be over almost at once.',
+        2: 'Energy is needed, but a fast collision at the wrong end of a molecule still does not break and make the right bonds.',
+        3: 'Orientation is needed, but a gentle collision with the right geometry does not have enough energy to break bonds.'
       },
       hints: ['There are two conditions.'],
       solution: '<p>A successful collision has <b>both</b> energy ≥ Ea <b>and</b> the proper orientation (collision geometry).</p>'
@@ -170,14 +170,14 @@
       stem: '<p>Which change doubles the average kinetic energy of the particles in a sample of gas?</p>',
       options: [
         'Heating it from 20 °C to 40 °C.',
-        'Heating it from 200 K to 400 K.',
         'Doubling the pressure at constant temperature.',
+        'Heating it from 200 K to 400 K.',
         'Heating it from 100 °C to 200 °C.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'Average kinetic energy is proportional to the temperature in kelvin. 20 °C to 40 °C is 293 K to 313 K, an increase of only about 7 %.',
-        2: 'At constant temperature the average kinetic energy is unchanged. More pressure means the particles are closer together, not faster.',
+        1: 'At constant temperature the average kinetic energy is unchanged. More pressure means the particles are closer together, not faster.',
         3: 'In kelvin this is 373 K to 473 K, about 27 % more, not double. Always convert to kelvin.'
       },
       hints: ['Kinetic energy is proportional to absolute temperature.', 'Convert each option to kelvin.'],
@@ -232,15 +232,15 @@
       syllabus: 'Reactivity 2.2.3',
       stem: '<p>Why does powdered calcium carbonate react faster with dilute acid than the same mass of large lumps?</p>',
       options: [
+        'The powder has a larger surface area, so collisions with acid particles are more frequent.',
         'The particles in the powder have more kinetic energy.',
         'The powder has a lower activation energy.',
-        'The powder has a larger surface area, so collisions with acid particles are more frequent.',
         'The powder contains more moles of calcium carbonate.'
       ],
-      answer: 2,
+      answer: 0,
       misconception: {
-        0: 'The temperature is the same, so the average kinetic energy is the same.',
-        1: 'Ea depends on the reaction pathway. Grinding does not change the pathway; only a catalyst does.',
+        1: 'The temperature is the same, so the average kinetic energy is the same.',
+        2: 'Ea depends on the reaction pathway. Grinding does not change the pathway; only a catalyst does.',
         3: 'Same mass of the same substance means the same amount in moles.'
       },
       hints: ['Only particles at the surface of a solid can be hit by acid particles.'],
@@ -289,15 +289,15 @@
       syllabus: 'Reactivity 2.2.3',
       stem: '<p>Excess marble chips react with dilute hydrochloric acid and the gas is collected. The experiment is repeated with the same mass of marble as a powder and the same acid. How does the second volume–time curve compare with the first?</p>',
       options: [
-        'Steeper at the start; same final volume.',
         'Steeper at the start; larger final volume.',
         'Same gradient at the start; larger final volume.',
+        'Steeper at the start; same final volume.',
         'Less steep at the start; same final volume.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'The final volume is fixed by the limiting reactant. The acid is limiting and its amount is unchanged, so the same amount of gas forms.',
-        2: 'A larger surface area makes the reaction faster, so the initial gradient must change.',
+        0: 'The final volume is fixed by the limiting reactant. The acid is limiting and its amount is unchanged, so the same amount of gas forms.',
+        1: 'A larger surface area makes the reaction faster, so the initial gradient must change.',
         3: 'Powder has a larger surface area, so the rate increases, not decreases.'
       },
       hints: ['What sets the initial gradient? What sets the final volume?', 'Which reactant is limiting?'],
@@ -309,15 +309,15 @@
       stem: '<p>Excess zinc reacts with 50.0 ' + U('cm3') + ' of 1.00 ' + U('mol dm-3') + ' sulfuric acid and the hydrogen is collected. The experiment is repeated with 50.0 ' + U('cm3') + ' of 0.500 ' + U('mol dm-3') + ' sulfuric acid. How does the second curve compare with the first?</p>',
       options: [
         'Less steep at the start; same final volume.',
-        'Less steep at the start; half the final volume.',
         'Same gradient at the start; half the final volume.',
-        'Steeper at the start; half the final volume.'
+        'Steeper at the start; half the final volume.',
+        'Less steep at the start; half the final volume.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'The acid is limiting, and there is now half as much acid in moles (same volume, half the concentration). So half as much hydrogen forms.',
-        2: 'Lower concentration means less frequent collisions, so the initial gradient falls too.',
-        3: 'Lower concentration slows the reaction; it cannot make it steeper.'
+        1: 'Lower concentration means less frequent collisions, so the initial gradient falls too.',
+        2: 'Lower concentration slows the reaction; it cannot make it steeper.'
       },
       hints: ['Work out the amount of acid in each run with n = CV.', 'Concentration also controls the collision frequency.'],
       solution: '<p>Half the concentration → fewer collisions per unit time → shallower start. Half the amount of the limiting acid → half the final volume.</p>'
@@ -399,14 +399,14 @@
       syllabus: 'Reactivity 2.2.4',
       stem: '<p>A sample of gas is heated. How does its Maxwell–Boltzmann distribution curve change?</p>',
       options: [
-        'The peak becomes higher and moves to a higher energy.',
         'The peak becomes lower and moves to a higher energy; the area under the curve is unchanged.',
+        'The peak becomes higher and moves to a higher energy.',
         'The peak stays the same height and moves to a higher energy.',
         'The peak becomes lower and moves to a higher energy; the area under the curve increases.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'The curve spreads out over a wider range of energies. With the same number of particles, a wider curve must be lower.',
+        1: 'The curve spreads out over a wider range of energies. With the same number of particles, a wider curve must be lower.',
         2: 'If the curve spreads out and the height stayed the same, the area would grow. It cannot.',
         3: 'The area represents the total number of particles. Heating does not add particles.'
       },
@@ -437,14 +437,14 @@
       syllabus: 'Reactivity 2.2.4',
       stem: '<p>On a Maxwell–Boltzmann distribution, the area under the curve to the right of the activation energy is shaded. What does the shaded area represent?</p>',
       options: [
-        'The number of collisions per second.',
         'The number of particles with energy equal to or greater than Ea.',
+        'The number of collisions per second.',
         'The activation energy of the reaction.',
         'The enthalpy change of the reaction.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'The graph shows particles and their energies, not how often they collide.',
+        1: 'The graph shows particles and their energies, not how often they collide.',
         2: 'Ea is a position on the energy axis, not an area.',
         3: 'ΔH does not appear on a Maxwell–Boltzmann curve.'
       },
@@ -470,15 +470,15 @@
       stem: '<p>A rise of 10 K near room temperature increases the collision frequency in a gas by less than 2 %, yet the rate of many reactions roughly doubles. Which explanation is correct?</p>',
       options: [
         'The activation energy decreases as the temperature rises.',
-        'The number of particles with E ≥ Ea increases by a much larger proportion than the collision frequency.',
         'The collision frequency doubles for every 10 K rise.',
-        'The orientation of collisions improves at higher temperature.'
+        'The orientation of collisions improves at higher temperature.',
+        'The number of particles with E ≥ Ea increases by a much larger proportion than the collision frequency.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Ea is a property of the reaction pathway. Temperature changes how many particles can get over the barrier, not the height of the barrier.',
-        2: 'The stem says the collision frequency rises by less than 2 %.',
-        3: 'Orientation depends on how the particles meet, not on their speed.'
+        1: 'The stem says the collision frequency rises by less than 2 %.',
+        2: 'Orientation depends on how the particles meet, not on their speed.'
       },
       hints: ['Look at the tail of the Maxwell–Boltzmann curve beyond Ea.'],
       solution: '<p>Ea is far out in the tail of the distribution. A small shift of the curve to higher energy makes the small area beyond Ea much larger in proportion, so the number of successful collisions per unit time rises sharply.</p>'
@@ -510,11 +510,11 @@
       id: 'r2-2-q031', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.5',
       stem: '<p>A catalyst is added to an exothermic reaction. What happens to ΔH?</p>',
-      options: ['It becomes more negative.', 'It becomes less negative.', 'It does not change.', 'It becomes zero.'],
-      answer: 2,
+      options: ['It does not change.', 'It becomes more negative.', 'It becomes less negative.', 'It becomes zero.'],
+      answer: 0,
       misconception: {
-        0: 'A catalyst does not release energy. The energies of the reactants and products do not change.',
-        1: 'A catalyst lowers the barrier, not the energy difference between reactants and products.',
+        1: 'A catalyst does not release energy. The energies of the reactants and products do not change.',
+        2: 'A catalyst lowers the barrier, not the energy difference between reactants and products.',
         3: 'The reactants and products are still the same, so the energy difference between them is the same.'
       },
       hints: ['ΔH is the energy of the products minus the energy of the reactants.'],
@@ -524,10 +524,10 @@
       id: 'r2-2-q032', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.5',
       stem: '<p>What is an <strong>enzyme</strong>?</p>',
-      options: ['A biological catalyst.', 'A reactant that is used up in cells.', 'A product of respiration.', 'A substance that raises the activation energy of a reaction.'],
-      answer: 0,
+      options: ['A reactant that is used up in cells.', 'A biological catalyst.', 'A product of respiration.', 'A substance that raises the activation energy of a reaction.'],
+      answer: 1,
       misconception: {
-        1: 'An enzyme is not used up; like any catalyst it is still there at the end.',
+        0: 'An enzyme is not used up; like any catalyst it is still there at the end.',
         2: 'Enzymes are proteins that speed up reactions; they are not waste products.',
         3: 'A catalyst lowers Ea by providing an alternative pathway.'
       },
@@ -548,14 +548,14 @@
       stem: '<p>A catalyst is added to a reaction at constant temperature. How does the Maxwell–Boltzmann diagram change?</p>',
       options: [
         'The curve moves to higher energy.',
-        'The curve becomes taller and narrower.',
         'The curve is unchanged; the Ea line moves to a lower energy, so the area beyond it is larger.',
+        'The curve becomes taller and narrower.',
         'A second curve is drawn for the catalysed reaction.'
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
         0: 'That is the effect of raising the temperature, not of a catalyst.',
-        1: 'The curve shape depends only on temperature, which is constant.',
+        2: 'The curve shape depends only on temperature, which is constant.',
         3: 'There is one sample at one temperature, so there is one curve. Only the Ea markers differ.'
       },
       hints: ['The temperature is the same, so the particles have the same energies.'],
@@ -578,10 +578,10 @@
       id: 'r2-2-q036', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.5',
       stem: '<p>A catalyst lowers the activation energy of the forward reaction of an exothermic reaction by 40 ' + U('kJ mol-1') + '. By how much does it lower the activation energy of the reverse reaction?</p>',
-      options: ['By 40 ' + U('kJ mol-1') + '.', 'Not at all.', 'By more than 40 ' + U('kJ mol-1') + '.', 'By an amount that depends on ΔH.'],
-      answer: 0,
+      options: ['Not at all.', 'By 40 ' + U('kJ mol-1') + '.', 'By more than 40 ' + U('kJ mol-1') + '.', 'By an amount that depends on ΔH.'],
+      answer: 1,
       misconception: {
-        1: 'Both directions pass over the same barrier. Lowering the barrier lowers it for both.',
+        0: 'Both directions pass over the same barrier. Lowering the barrier lowers it for both.',
         2: 'The reactant and product levels do not move, so both climbs shrink by exactly the drop in the top of the barrier.',
         3: 'ΔH is the same with and without the catalyst, so it cancels out.'
       },

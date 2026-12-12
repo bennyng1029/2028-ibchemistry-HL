@@ -29,11 +29,11 @@
     id: 'r3-3-q001', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.1',
     stem: '<p>Which species is a radical?</p>',
-    options: [c('Cl-'), c('Cl•'), c('Cl2'), c('HCl')],
-    answer: 1,
+    options: [c('Cl-'), c('Cl2'), c('Cl•'), c('HCl')],
+    answer: 2,
     misconception: {
       0: 'The chloride ion has a charge, but it has 8 valence electrons in four pairs. A charge does not make a radical.',
-      2: 'In Cl<sub>2</sub> all 14 valence electrons are paired: one bonding pair and six lone pairs.',
+      1: 'In Cl<sub>2</sub> all 14 valence electrons are paired: one bonding pair and six lone pairs.',
       3: 'HCl has 8 valence electrons, all in pairs. It is a stable molecule, not a radical.'
     },
     solution: '<p>A radical has an unpaired electron. A chlorine atom has 7 valence electrons, an odd number, so one is unpaired: ' + c('Cl•') + '.</p>'
@@ -42,10 +42,10 @@
     id: 'r3-3-q002', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.1',
     stem: '<p>Which statement describes every radical?</p>',
-    options: ['It has a positive or a negative charge.', 'It has an unpaired electron.', 'It contains a halogen atom.', 'It has at least one lone pair of electrons.'],
-    answer: 1,
+    options: ['It has an unpaired electron.', 'It has a positive or a negative charge.', 'It contains a halogen atom.', 'It has at least one lone pair of electrons.'],
+    answer: 0,
     misconception: {
-      0: 'Charge is what defines an ion. Most radicals, such as Cl• and •CH<sub>3</sub>, have no charge.',
+      1: 'Charge is what defines an ion. Most radicals, such as Cl• and •CH<sub>3</sub>, have no charge.',
       2: 'Halogen radicals are common examples, but •CH<sub>3</sub> and •OH are radicals with no halogen.',
       3: 'A lone pair is a pair of electrons. The methyl radical has no lone pair at all; what it has is one unpaired electron.'
     },
@@ -75,12 +75,12 @@
     id: 'r3-3-q005', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.2',
     stem: '<p>What forms when a bromine molecule undergoes homolytic fission?</p>',
-    options: [c('2Br•'), c('Br+ + Br-'), c('2Br-'), c('Br2+ + e-')],
-    answer: 0,
+    options: [c('Br+ + Br-'), c('2Br-'), c('Br2+ + e-'), c('2Br•')],
+    answer: 3,
     misconception: {
-      1: 'That is heterolytic fission: one atom takes both bonding electrons, so ions form.',
-      2: 'Two negative ions would need two extra electrons from somewhere. Breaking a bond does not create electrons.',
-      3: 'Removing an electron is ionization, not breaking the Br–Br bond.'
+      0: 'That is heterolytic fission: one atom takes both bonding electrons, so ions form.',
+      1: 'Two negative ions would need two extra electrons from somewhere. Breaking a bond does not create electrons.',
+      2: 'Removing an electron is ionization, not breaking the Br–Br bond.'
     },
     solution: '<p>In homolytic fission each atom takes one of the two bonding electrons: ' + c('Br2 -> 2Br•') + '. Two radicals form.</p>'
   },
@@ -88,10 +88,10 @@
     id: 'r3-3-q006', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.2',
     stem: '<p>Which condition is needed to start the reaction between methane and chlorine?</p>',
-    options: ['ultraviolet light', 'darkness at room temperature', 'a nickel catalyst', 'aqueous sodium hydroxide'],
-    answer: 0,
+    options: ['darkness at room temperature', 'ultraviolet light', 'a nickel catalyst', 'aqueous sodium hydroxide'],
+    answer: 1,
     misconception: {
-      1: 'In the dark at room temperature there is not enough energy to break Cl–Cl bonds, so no radicals form and nothing happens.',
+      0: 'In the dark at room temperature there is not enough energy to break Cl–Cl bonds, so no radicals form and nothing happens.',
       2: 'A nickel catalyst is used to add hydrogen to alkenes (Reactivity 3.2). It does not make radicals here.',
       3: 'Aqueous hydroxide ions react with halogenoalkanes, not with alkanes. Alkanes have no polar bond for OH<sup>−</sup> to attack.'
     },
@@ -101,10 +101,10 @@
     id: 'r3-3-q007', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.2',
     stem: '<p>What does a fishhook (single-barbed) arrow show in a reaction diagram?</p>',
-    options: ['the movement of one electron', 'the movement of a pair of electrons', 'the movement of a proton', 'the direction in which a molecule moves'],
-    answer: 0,
+    options: ['the movement of a pair of electrons', 'the movement of one electron', 'the movement of a proton', 'the direction in which a molecule moves'],
+    answer: 1,
     misconception: {
-      1: 'A pair of electrons is shown by a full curly arrow with a complete arrowhead. A fishhook has only half a head.',
+      0: 'A pair of electrons is shown by a full curly arrow with a complete arrowhead. A fishhook has only half a head.',
       2: 'Curly arrows show electrons, never protons or atoms.',
       3: 'Curly arrows show electrons, not the motion of whole molecules.'
     },
@@ -114,11 +114,11 @@
     id: 'r3-3-q008', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>Which type of step is ' + c('Cl• + Cl• -> Cl2') + '?</p>',
-    options: ['initiation', 'propagation', 'termination', 'heterolytic fission'],
-    answer: 2,
+    options: ['initiation', 'termination', 'propagation', 'heterolytic fission'],
+    answer: 1,
     misconception: {
       0: 'Initiation makes radicals from a molecule. This step uses up two radicals.',
-      1: 'Propagation uses one radical and makes one. Here two radicals go in and none come out.',
+      2: 'Propagation uses one radical and makes one. Here two radicals go in and none come out.',
       3: 'No bond breaks here. A bond forms when two radicals pair their electrons.'
     },
     solution: '<p>Two radicals combine and no radical is left, so the chain stops: termination.</p>'
@@ -127,11 +127,11 @@
     id: 'r3-3-q009', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>Which equation is a propagation step in the reaction of methane with chlorine?</p>',
-    options: [c('Cl2 -> 2Cl•'), c('CH4 + Cl• -> •CH3 + HCl'), c('•CH3 + Cl• -> CH3Cl'), c('•CH3 + •CH3 -> C2H6')],
-    answer: 1,
+    options: [c('Cl2 -> 2Cl•'), c('•CH3 + Cl• -> CH3Cl'), c('CH4 + Cl• -> •CH3 + HCl'), c('•CH3 + •CH3 -> C2H6')],
+    answer: 2,
     misconception: {
       0: 'No radicals go in and two come out: this is initiation.',
-      2: 'Two radicals go in and none come out: this is a termination step, even though it makes the product.',
+      1: 'Two radicals go in and none come out: this is a termination step, even though it makes the product.',
       3: 'Two radicals combine and none are left: termination.'
     },
     solution: '<p>A propagation step uses one radical and makes one radical. ' + c('CH4 + Cl• -> •CH3 + HCl') + ' has one on each side.</p>'
@@ -148,11 +148,11 @@
     id: 'r3-3-q011', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>What type of reaction happens between ethane and bromine in UV light?</p>',
-    options: ['radical substitution', 'electrophilic addition', 'nucleophilic substitution', 'radical addition'],
-    answer: 0,
+    options: ['electrophilic addition', 'nucleophilic substitution', 'radical substitution', 'radical addition'],
+    answer: 2,
     misconception: {
-      1: 'Addition needs a double bond to add across. Ethane is saturated.',
-      2: 'Nucleophilic substitution happens to halogenoalkanes, which have a polar C–X bond. Ethane has no such bond.',
+      0: 'Addition needs a double bond to add across. Ethane is saturated.',
+      1: 'Nucleophilic substitution happens to halogenoalkanes, which have a polar C–X bond. Ethane has no such bond.',
       3: 'Nothing adds: an H atom is replaced by a Br atom, so it is substitution.'
     },
     solution: '<p>A hydrogen atom of ethane is replaced (substituted) by a bromine atom, and the reaction goes by radicals: radical substitution. ' + c('C2H6 + Br2 -> C2H5Br + HBr') + '.</p>'
@@ -220,12 +220,12 @@
     id: 'r3-3-q018', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>A small amount of ethane is found after methane reacts with chlorine in UV light. How does it form?</p>',
-    options: ['Two methyl radicals combine in a termination step.', 'Two methane molecules join in a propagation step.', 'A chlorine radical removes a carbon atom from methane.', 'C–H bonds break heterolytically and the ions then combine.'],
-    answer: 0,
+    options: ['Two methane molecules join in a propagation step.', 'A chlorine radical removes a carbon atom from methane.', 'C–H bonds break heterolytically and the ions then combine.', 'Two methyl radicals combine in a termination step.'],
+    answer: 3,
     misconception: {
-      1: 'Propagation steps use one radical and make one; two stable methane molecules do not react with each other.',
-      2: 'Chlorine radicals remove H atoms, not C atoms. No C–C bond is made in propagation.',
-      3: 'UV light breaks Cl–Cl homolytically. No ions form in this mechanism.'
+      0: 'Propagation steps use one radical and make one; two stable methane molecules do not react with each other.',
+      1: 'Chlorine radicals remove H atoms, not C atoms. No C–C bond is made in propagation.',
+      2: 'UV light breaks Cl–Cl homolytically. No ions form in this mechanism.'
     },
     solution: '<p>' + c('•CH3 + •CH3 -> C2H6') + '. The two unpaired electrons pair up to form a C–C bond. This termination step is one reason the reaction gives a mixture of products.</p>'
   },
@@ -249,11 +249,11 @@
     id: 'r3-3-q021', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.2',
     stem: '<p>Which statement describes homolytic fission?</p>',
-    options: ['A covalent bond breaks and each atom takes one of the bonding electrons, forming radicals.', 'A covalent bond breaks and one atom takes both bonding electrons, forming ions.', 'Two radicals combine to form a covalent bond.', 'An ionic bond breaks when a solid dissolves in water.'],
-    answer: 0,
+    options: ['A covalent bond breaks and one atom takes both bonding electrons, forming ions.', 'Two radicals combine to form a covalent bond.', 'A covalent bond breaks and each atom takes one of the bonding electrons, forming radicals.', 'An ionic bond breaks when a solid dissolves in water.'],
+    answer: 2,
     misconception: {
-      1: 'That is heterolytic fission, the other way a bond can break (Reactivity 3.4).',
-      2: 'That is bond formation (a termination step), the reverse of homolytic fission.',
+      0: 'That is heterolytic fission, the other way a bond can break (Reactivity 3.4).',
+      1: 'That is bond formation (a termination step), the reverse of homolytic fission.',
       3: 'Fission here means breaking a covalent bond, not separating ions in a lattice.'
     },
     solution: '<p>"Homo" means the same: the two fragments get the same share, one electron each, so both become radicals.</p>'
@@ -262,10 +262,10 @@
     id: 'r3-3-q022', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>Which equation does <strong>not</strong> describe a step in the reaction of methane with chlorine in UV light?</p>',
-    options: [c('CH4 + Cl• -> CH3Cl + H•'), c('Cl2 -> 2Cl•'), c('•CH3 + Cl2 -> CH3Cl + Cl•'), c('CH3Cl + Cl• -> •CH2Cl + HCl')],
-    answer: 0,
+    options: [c('Cl2 -> 2Cl•'), c('CH4 + Cl• -> CH3Cl + H•'), c('•CH3 + Cl2 -> CH3Cl + Cl•'), c('CH3Cl + Cl• -> •CH2Cl + HCl')],
+    answer: 1,
     misconception: {
-      1: 'This is the initiation step: UV light breaks Cl–Cl homolytically.',
+      0: 'This is the initiation step: UV light breaks Cl–Cl homolytically.',
       2: 'This is the second propagation step, which makes the product and regenerates Cl•.',
       3: 'This is a real propagation step. It leads to further substitution, giving CH<sub>2</sub>Cl<sub>2</sub>.'
     },
@@ -291,12 +291,12 @@
     id: 'r3-3-q025', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.1',
     stem: '<p>Which species has an unpaired electron?</p>',
-    options: [c('NO2'), c('CO2'), c('NO2-'), c('N2')],
-    answer: 0,
+    options: [c('CO2'), c('NO2-'), c('N2'), c('NO2')],
+    answer: 3,
     misconception: {
-      1: 'CO<sub>2</sub> has 4 + 2 × 6 = 16 valence electrons, an even number, all paired.',
-      2: 'The extra electron of the nitrite ion makes 18, an even number. Gaining an electron here pairs up the odd one.',
-      3: 'N<sub>2</sub> has 10 valence electrons: a triple bond and two lone pairs.'
+      0: 'CO<sub>2</sub> has 4 + 2 × 6 = 16 valence electrons, an even number, all paired.',
+      1: 'The extra electron of the nitrite ion makes 18, an even number. Gaining an electron here pairs up the odd one.',
+      2: 'N<sub>2</sub> has 10 valence electrons: a triple bond and two lone pairs.'
     },
     solution: '<p>' + c('NO2') + ' has 5 + 2 × 6 = 17 valence electrons. An odd total means one must be unpaired, so nitrogen dioxide is a radical.</p>'
   },
@@ -312,12 +312,12 @@
     id: 'r3-3-q027', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>Why is the reaction between methane and chlorine described as a chain reaction?</p>',
-    options: ['Each propagation step makes a radical that can take part in the next propagation step.', 'The carbon atoms join into long chains.', 'Every step needs UV light.', 'The termination steps make new radicals.'],
-    answer: 0,
+    options: ['The carbon atoms join into long chains.', 'Every step needs UV light.', 'The termination steps make new radicals.', 'Each propagation step makes a radical that can take part in the next propagation step.'],
+    answer: 3,
     misconception: {
-      1: 'The "chain" is a chain of steps, not a chain of carbon atoms. The main product, CH<sub>3</sub>Cl, has one carbon.',
-      2: 'Only initiation needs UV light. After that, the propagation steps keep going without it.',
-      3: 'Termination steps remove radicals; they make none.'
+      0: 'The "chain" is a chain of steps, not a chain of carbon atoms. The main product, CH<sub>3</sub>Cl, has one carbon.',
+      1: 'Only initiation needs UV light. After that, the propagation steps keep going without it.',
+      2: 'Termination steps remove radicals; they make none.'
     },
     solution: '<p>Cl• is used in the first propagation step and made again in the second, so one radical from initiation can go round the cycle thousands of times.</p>'
   },
@@ -359,11 +359,11 @@
     id: 'r3-3-q032', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.3',
     stem: '<p>A chemist wants to make mostly chloromethane, with little dichloromethane. Which change helps most?</p>',
-    options: ['Use a large excess of methane.', 'Use a large excess of chlorine.', 'Carry out the reaction in the dark.', 'Use bromine instead of chlorine.'],
-    answer: 0,
+    options: ['Use a large excess of chlorine.', 'Carry out the reaction in the dark.', 'Use a large excess of methane.', 'Use bromine instead of chlorine.'],
+    answer: 2,
     misconception: {
-      1: 'Excess chlorine makes further substitution more likely, giving more CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub> and CCl<sub>4</sub>.',
-      2: 'In the dark no Cl• radicals form, so no reaction happens at all.',
+      0: 'Excess chlorine makes further substitution more likely, giving more CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub> and CCl<sub>4</sub>.',
+      1: 'In the dark no Cl• radicals form, so no reaction happens at all.',
       3: 'Bromine would give bromomethane, not chloromethane.'
     },
     solution: '<p>With much more CH<sub>4</sub> than CH<sub>3</sub>Cl in the mixture, a Cl• radical is far more likely to collide with a methane molecule than with a chloromethane molecule, so little further substitution happens.</p>'
@@ -372,12 +372,12 @@
     id: 'r3-3-q033', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.3.2',
     stem: '<p>In a mixture of methane and chlorine, UV light breaks Cl–Cl bonds rather than C–H bonds. Bond enthalpies: Cl–Cl 242 ' + KJ + ', C–H 414 ' + KJ + '. Which explanation is correct?</p>',
-    options: ['The Cl–Cl bond is weaker, so less energy is needed to break it.', 'The Cl–Cl bond is polar, so it breaks more easily.', 'C–H bonds can only break heterolytically.', 'Chlorine molecules have unpaired electrons that absorb the light.'],
-    answer: 0,
+    options: ['The Cl–Cl bond is polar, so it breaks more easily.', 'C–H bonds can only break heterolytically.', 'Chlorine molecules have unpaired electrons that absorb the light.', 'The Cl–Cl bond is weaker, so less energy is needed to break it.'],
+    answer: 3,
     misconception: {
-      1: 'Cl–Cl is a bond between identical atoms, so it is non-polar.',
-      2: 'C–H bonds can break homolytically. A chlorine radical breaks one in the first propagation step.',
-      3: 'All the electrons in Cl<sub>2</sub> are paired. The radicals only form after the bond breaks.'
+      0: 'Cl–Cl is a bond between identical atoms, so it is non-polar.',
+      1: 'C–H bonds can break homolytically. A chlorine radical breaks one in the first propagation step.',
+      2: 'All the electrons in Cl<sub>2</sub> are paired. The radicals only form after the bond breaks.'
     },
     solution: '<p>Breaking Cl–Cl needs 242 ' + KJ + ', much less than the 414 ' + KJ + ' for C–H. So the energy from UV light breaks the weaker Cl–Cl bond and makes Cl• radicals.</p>'
   }

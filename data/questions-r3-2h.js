@@ -40,12 +40,12 @@
     {
       id: 'r3-2h-q001', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.12',
       stem: '<p>What is the standard electrode potential of the standard hydrogen electrode?</p>',
-      options: ['0.00 V, by convention', '+1.00 V, because the H<sup>+</sup> concentration is 1.00 ' + u('mol dm-3'), '+1.23 V', 'It depends on the half-cell it is connected to.'],
-      answer: 0,
+      options: ['+1.00 V, because the H<sup>+</sup> concentration is 1.00 ' + u('mol dm-3'), '+1.23 V', 'It depends on the half-cell it is connected to.', '0.00 V, by convention'],
+      answer: 3,
       misconception: {
-        1: 'The 1.00 ' + u('mol dm-3') + ' is a standard condition, not a voltage. The value of the reference is chosen, not measured.',
-        2: '+1.23 V is the value for the oxygen half-cell, O<sub>2</sub> / H<sub>2</sub>O. It is a different half-equation.',
-        3: 'The voltmeter reading depends on the other half-cell. The value given to the hydrogen electrode itself is fixed.'
+        0: 'The 1.00 ' + u('mol dm-3') + ' is a standard condition, not a voltage. The value of the reference is chosen, not measured.',
+        1: '+1.23 V is the value for the oxygen half-cell, O<sub>2</sub> / H<sub>2</sub>O. It is a different half-equation.',
+        2: 'The voltmeter reading depends on the other half-cell. The value given to the hydrogen electrode itself is fixed.'
       },
       hints: ['The potential of a single half-cell cannot be measured, so one half-cell is chosen as the reference.'],
       solution: '<p>The standard hydrogen electrode is the reference half-cell. Its potential is set at 0.00 V by convention. Every other ' + E0 + ' value is measured relative to it.</p>'
@@ -55,15 +55,15 @@
       stem: '<p>Which conditions are used for measuring standard electrode potentials?</p>',
       options: [
         '273 K, 100 kPa, solutions of 1.00 ' + u('mol dm-3'),
-        '298 K, 100 kPa, solutions of 1.00 ' + u('mol dm-3'),
         '298 K, 100 kPa, solutions of 0.100 ' + u('mol dm-3'),
-        '298 K, any pressure, any concentration'
+        '298 K, any pressure, any concentration',
+        '298 K, 100 kPa, solutions of 1.00 ' + u('mol dm-3')
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: '273 K is the temperature used for STP in gas calculations. Standard thermodynamic conditions use 298 K.',
-        2: 'Standard concentration is 1.00 ' + u('mol dm-3') + ' for every ion in solution.',
-        3: 'Electrode potentials change with concentration and gas pressure, so these must be fixed for the values to be comparable.'
+        1: 'Standard concentration is 1.00 ' + u('mol dm-3') + ' for every ion in solution.',
+        2: 'Electrode potentials change with concentration and gas pressure, so these must be fixed for the values to be comparable.'
       },
       hints: ['They are the same standard conditions as for ΔH<sup>⦵</sup> and Δ<i>G</i><sup>⦵</sup>, plus a fixed concentration.'],
       solution: '<p>Standard conditions: 298 K, 100 kPa (for any gas, such as H<sub>2</sub>) and 1.00 ' + u('mol dm-3') + ' for the ions in solution.</p>'
@@ -71,12 +71,12 @@
     {
       id: 'r3-2h-q003', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.12',
       stem: '<p>Use these data booklet values.</p>' + T('zn', 'cu', 'ag', 'br2') + '<p>Which species is the strongest oxidizing agent?</p>',
-      options: [c('Zn^2+'), c('Cu^2+'), c('Ag'), c('Br2')],
-      answer: 3,
+      options: [c('Zn^2+'), c('Br2'), c('Cu^2+'), c('Ag')],
+      answer: 1,
       misconception: {
         0: c('Zn^2+') + ' has the most negative value, so it is the <em>weakest</em> oxidizing agent here. A negative ' + E0 + ' means the oxidized form is hard to reduce.',
-        1: c('Cu^2+') + ' is an oxidizing agent, but its ' + E0 + ' is less positive than that of bromine.',
-        2: c('Ag') + ' is on the right-hand side of its half-equation. It is a reducing agent, not an oxidizing agent.'
+        2: c('Cu^2+') + ' is an oxidizing agent, but its ' + E0 + ' is less positive than that of bromine.',
+        3: c('Ag') + ' is on the right-hand side of its half-equation. It is a reducing agent, not an oxidizing agent.'
       },
       hints: ['Oxidizing agents are on the left of the half-equations.', 'The more positive ' + E0 + ', the more readily the left-hand species is reduced.'],
       solution: '<p>Oxidizing agents are on the left. The most positive ' + E0 + ' is +1.07 V, so ' + c('Br2') + ' is the most easily reduced: it is the strongest oxidizing agent.</p>'
@@ -84,12 +84,12 @@
     {
       id: 'r3-2h-q004', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.12',
       stem: '<p>Use these data booklet values.</p>' + T('mg', 'fe', 'ag') + '<p>Which species is the strongest reducing agent?</p>',
-      options: [c('Mg^2+'), c('Mg'), c('Ag'), c('Ag^+')],
-      answer: 1,
+      options: [c('Mg^2+'), c('Ag'), c('Ag^+'), c('Mg')],
+      answer: 3,
       misconception: {
         0: c('Mg^2+') + ' is on the left of its half-equation. It can only gain electrons, so it is an (extremely weak) oxidizing agent.',
-        2: 'Silver is the reduced form with the most positive ' + E0 + ', so it is the weakest reducing agent of the three metals.',
-        3: c('Ag^+') + ' is the strongest oxidizing agent here, not a reducing agent.'
+        1: 'Silver is the reduced form with the most positive ' + E0 + ', so it is the weakest reducing agent of the three metals.',
+        2: c('Ag^+') + ' is the strongest oxidizing agent here, not a reducing agent.'
       },
       hints: ['Reducing agents are on the right of the half-equations.', 'The more negative ' + E0 + ', the more readily the right-hand species gives away electrons.'],
       solution: '<p>Reducing agents are on the right. The most negative ' + E0 + ' is −2.37 V, so ' + c('Mg') + ' loses electrons most readily: it is the strongest reducing agent.</p>'
@@ -170,14 +170,14 @@
       id: 'r3-2h-q011', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.13',
       stem: '<p>In a voltaic cell made from a lead half-cell (' + E0 + ' = −0.13 V) and a silver half-cell (' + E0 + ' = +0.80 V), how do electrons move?</p>',
       options: [
-        'From lead to silver, through the external wire',
         'From silver to lead, through the external wire',
+        'From lead to silver, through the external wire',
         'From lead to silver, through the salt bridge',
         'From silver to lead, through the salt bridge'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'Electrons leave the anode, where oxidation happens. Lead has the more negative ' + E0 + ', so lead is the anode.',
+        0: 'Electrons leave the anode, where oxidation happens. Lead has the more negative ' + E0 + ', so lead is the anode.',
         2: 'Electrons never travel through the salt bridge. Ions move in the salt bridge; electrons move in the wire.',
         3: 'Electrons do not move through the salt bridge, and they flow from the anode (lead), not from silver.'
       },
@@ -201,15 +201,15 @@
       id: 'r3-2h-q013', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.13',
       stem: '<p>Use the data booklet values below. Which reaction is spontaneous under standard conditions?</p>' + T('cu', 'h', 'i2', 'br2', 'cl2'),
       options: [
+        c('Br2 + 2I^- -> 2Br^- + I2'),
         c('I2 + 2Cl^- -> 2I^- + Cl2'),
         c('Cu + 2H^+ -> Cu^2+ + H2'),
-        c('Br2 + 2I^- -> 2Br^- + I2'),
         c('I2 + 2Br^- -> 2I^- + Br2')
       ],
-      answer: 2,
+      answer: 0,
       misconception: {
-        0: 'Here ' + c('I2') + ' would oxidize ' + c('Cl^-') + '. ' + EC + ' = +0.54 − (+1.36) = −0.82 V, so it does not happen. The reverse is spontaneous.',
-        1: 'Here ' + c('H^+') + ' would oxidize copper. ' + EC + ' = 0.00 − (+0.34) = −0.34 V. Copper does not react with dilute acids.',
+        1: 'Here ' + c('I2') + ' would oxidize ' + c('Cl^-') + '. ' + EC + ' = +0.54 − (+1.36) = −0.82 V, so it does not happen. The reverse is spontaneous.',
+        2: 'Here ' + c('H^+') + ' would oxidize copper. ' + EC + ' = 0.00 − (+0.34) = −0.34 V. Copper does not react with dilute acids.',
         3: 'Here ' + c('I2') + ' would oxidize ' + c('Br^-') + '. ' + EC + ' = +0.54 − (+1.07) = −0.53 V, so it is not spontaneous.'
       },
       hints: ['For each equation, find the species that is reduced and the species that is oxidized.', EC + ' = ' + E0 + '(species reduced) − ' + E0 + '(species oxidized). Spontaneous if positive.'],
@@ -272,10 +272,10 @@
     {
       id: 'r3-2h-q019', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.14',
       stem: '<p>A redox reaction has a positive ' + EC + '. What can be deduced about ' + DG + ' for the reaction?</p>',
-      options: [DG + ' is negative, so the reaction is spontaneous.', DG + ' is positive, so the reaction is spontaneous.', DG + ' is positive, so the reaction is not spontaneous.', DG + ' is zero.'],
-      answer: 0,
+      options: [DG + ' is positive, so the reaction is spontaneous.', DG + ' is negative, so the reaction is spontaneous.', DG + ' is positive, so the reaction is not spontaneous.', DG + ' is zero.'],
+      answer: 1,
       misconception: {
-        1: 'A spontaneous reaction has a negative ' + DG + ' (Reactivity 1.4). The two signs are linked by the minus sign in ' + DG + ' = −<i>nFE</i><sup>⦵</sup>.',
+        0: 'A spontaneous reaction has a negative ' + DG + ' (Reactivity 1.4). The two signs are linked by the minus sign in ' + DG + ' = −<i>nFE</i><sup>⦵</sup>.',
         2: 'Because of the minus sign in ' + DG + ' = −<i>nFE</i><sup>⦵</sup>, a positive ' + EC + ' gives a negative ' + DG + '.',
         3: DG + ' is zero only when ' + EC + ' is zero.'
       },
@@ -379,11 +379,11 @@
     {
       id: 'r3-2h-q029', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.15',
       stem: '<p>Aqueous copper(II) sulfate is electrolysed with inert electrodes. What is formed at the anode?</p>',
-      options: ['copper', 'oxygen', 'sulfur dioxide', 'hydrogen'],
-      answer: 1,
+      options: ['copper', 'sulfur dioxide', 'oxygen', 'hydrogen'],
+      answer: 2,
       misconception: {
         0: 'Copper forms by reduction of ' + c('Cu^2+') + ', at the cathode.',
-        2: 'Sulfate ions are very hard to oxidize, so they are not discharged. Water is oxidized instead.',
+        1: 'Sulfate ions are very hard to oxidize, so they are not discharged. Water is oxidized instead.',
         3: 'Hydrogen would come from reduction, at the cathode. Here ' + c('Cu^2+') + ' is reduced there instead.'
       },
       hints: ['Which species can be oxidized at the anode: sulfate ions or water?'],
@@ -394,15 +394,15 @@
       stem: '<p>Aqueous sodium chloride is electrolysed with inert electrodes, first as a concentrated solution and then as a very dilute solution. What is the main product at the anode in each case?</p>',
       options: [
         'concentrated: chlorine; dilute: chlorine',
-        'concentrated: chlorine; dilute: oxygen',
         'concentrated: oxygen; dilute: chlorine',
-        'concentrated: sodium; dilute: hydrogen'
+        'concentrated: sodium; dilute: hydrogen',
+        'concentrated: chlorine; dilute: oxygen'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'In a very dilute solution there are few chloride ions, and ' + E0 + ' favours water (+1.23 V against +1.36 V). Mainly oxygen forms.',
-        2: 'This is the wrong way round. A high chloride concentration makes chlorine the main product.',
-        3: 'Sodium and hydrogen would both come from reduction, which happens at the cathode, not the anode.'
+        1: 'This is the wrong way round. A high chloride concentration makes chlorine the main product.',
+        2: 'Sodium and hydrogen would both come from reduction, which happens at the cathode, not the anode.'
       },
       hints: ['The ' + E0 + ' values for water (+1.23 V) and chloride (+1.36 V) are close.', 'Which ion is present in large amounts in the concentrated solution?'],
       solution: '<p>' + E0 + ' values favour oxidation of water slightly. In concentrated solution, the high ' + c('Cl^-') + ' concentration makes chlorine the main product. In dilute solution, mainly oxygen forms.</p>'
@@ -461,15 +461,15 @@
       id: 'r3-2h-q035', level: 'ahl', tier: 'challenge', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.15',
       stem: '<p>Aqueous copper(II) sulfate is electrolysed with inert electrodes for a long time. What happens to the solution?</p>',
       options: [
-        'The blue colour fades and the pH falls.',
         'The blue colour fades and the pH rises.',
         'The blue colour stays the same and the pH stays the same.',
+        'The blue colour fades and the pH falls.',
         'The blue colour stays the same and the pH falls.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'The anode makes ' + c('H^+') + ', not ' + c('OH^-') + ': ' + c('2H2O -> O2 + 4H^+ + 4e-') + '. ' + c('OH^-') + ' would form only if water were reduced at the cathode.',
-        2: 'That is what happens with <em>copper</em> electrodes. With inert electrodes, copper ions are removed and not replaced.',
+        0: 'The anode makes ' + c('H^+') + ', not ' + c('OH^-') + ': ' + c('2H2O -> O2 + 4H^+ + 4e-') + '. ' + c('OH^-') + ' would form only if water were reduced at the cathode.',
+        1: 'That is what happens with <em>copper</em> electrodes. With inert electrodes, copper ions are removed and not replaced.',
         3: 'Copper ions are deposited on the cathode and not replaced, so the blue colour must fade.'
       },
       hints: ['What happens to ' + c('Cu^2+') + ' at the cathode? Is it replaced?', 'Write the anode half-equation. What ion does it produce?'],
@@ -489,12 +489,12 @@
     {
       id: 'r3-2h-q037', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.16',
       stem: '<p>A steel spoon is to be electroplated with silver. Which electrode should the spoon be?</p>',
-      options: ['The cathode, connected to the negative terminal', 'The anode, connected to the positive terminal', 'The cathode, connected to the positive terminal', 'Either electrode: it makes no difference'],
-      answer: 0,
+      options: ['The anode, connected to the positive terminal', 'The cathode, connected to the positive terminal', 'Either electrode: it makes no difference', 'The cathode, connected to the negative terminal'],
+      answer: 3,
       misconception: {
-        1: 'Metal ions gain electrons to form metal. That is reduction, which happens at the cathode. As the anode, the spoon would be oxidized and would corrode.',
-        2: 'In an electrolytic cell the cathode is the <em>negative</em> electrode.',
-        3: 'Only the cathode receives the deposit, because only there are metal ions reduced.'
+        0: 'Metal ions gain electrons to form metal. That is reduction, which happens at the cathode. As the anode, the spoon would be oxidized and would corrode.',
+        1: 'In an electrolytic cell the cathode is the <em>negative</em> electrode.',
+        2: 'Only the cathode receives the deposit, because only there are metal ions reduced.'
       },
       hints: [c('Ag^+ + e- -> Ag') + ' is a reduction.'],
       solution: '<p>The silver must be deposited by reduction, ' + c('Ag^+ + e- -> Ag') + ', which happens at the cathode. In electrolysis the cathode is connected to the negative terminal.</p>'
@@ -532,11 +532,11 @@
     {
       id: 'r3-2h-q040', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.16',
       stem: '<p>An iron nail is copper-plated, with a copper anode in aqueous copper(II) sulfate. Which half-equation shows the reaction at the anode?</p>',
-      options: [c('Cu -> Cu^2+ + 2e-'), c('Cu^2+ + 2e- -> Cu'), c('2H2O -> O2 + 4H^+ + 4e-'), c('Fe -> Fe^2+ + 2e-')],
-      answer: 0,
+      options: [c('Cu^2+ + 2e- -> Cu'), c('2H2O -> O2 + 4H^+ + 4e-'), c('Cu -> Cu^2+ + 2e-'), c('Fe -> Fe^2+ + 2e-')],
+      answer: 2,
       misconception: {
-        1: 'This is reduction, the reaction on the nail at the cathode.',
-        2: 'Water is oxidized only when the anode is inert. Copper (+0.34 V) is oxidized more readily than water (+1.23 V).',
+        0: 'This is reduction, the reaction on the nail at the cathode.',
+        1: 'Water is oxidized only when the anode is inert. Copper (+0.34 V) is oxidized more readily than water (+1.23 V).',
         3: 'The iron nail is the cathode, so it is not oxidized. This would happen only if it were wrongly connected as the anode.'
       },
       hints: ['The anode is made of copper. Oxidation happens at the anode.'],
@@ -546,14 +546,14 @@
       id: 'r3-2h-q041', level: 'ahl', tier: 'challenge', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.2.16',
       stem: '<p>A student copper-plates a key in aqueous copper(II) sulfate, but uses a graphite rod as the anode instead of a copper bar. How does this change the process?</p>',
       options: [
-        'Oxygen forms at the anode and the concentration of ' + c('Cu^2+') + ' falls, so the plating slows down.',
         'Nothing changes: copper is still deposited and the ' + c('Cu^2+') + ' concentration stays constant.',
+        'Oxygen forms at the anode and the concentration of ' + c('Cu^2+') + ' falls, so the plating slows down.',
         'No copper is deposited, because there is no copper anode to supply it.',
         'The graphite anode dissolves and carbon is deposited on the key.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'A copper anode replaces the copper ions that are deposited. Graphite cannot do this, so the solution is gradually used up.',
+        0: 'A copper anode replaces the copper ions that are deposited. Graphite cannot do this, so the solution is gradually used up.',
         2: 'The copper ions already in the solution are deposited on the key at first. The anode is not the direct source of the deposit.',
         3: 'Graphite is inert in this cell. Water is oxidized at its surface instead.'
       },

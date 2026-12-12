@@ -43,16 +43,16 @@
       syllabus: 'Reactivity 2.1.1',
       stem: '<p>A student is asked to balance ' + C('H2(g) + O2(g) -> H2O(l)') + ' and writes ' + C('H2(g) + O2(g) -> H2O2(l)') + '. Why is this wrong?</p>',
       options: [
-        'Changing a subscript changes the substance: ' + C('H2O2') + ' is hydrogen peroxide, not water.',
         'The atoms are still not balanced.',
         'Oxygen should be written as O, not ' + C('O2') + '.',
-        'The state symbol of the product should be (g).'
+        'The state symbol of the product should be (g).',
+        'Changing a subscript changes the substance: ' + C('H2O2') + ' is hydrogen peroxide, not water.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Count again: 2 H and 2 O on each side. The atoms do balance, which is why the trick is tempting. The problem is the product.',
-        2: 'Oxygen gas is made of ' + C('O2') + ' molecules. The formula of a reactant must not be changed.',
-        3: 'The state symbol is not the issue. Water at room temperature is a liquid.'
+        0: 'Count again: 2 H and 2 O on each side. The atoms do balance, which is why the trick is tempting. The problem is the product.',
+        1: 'Oxygen gas is made of ' + C('O2') + ' molecules. The formula of a reactant must not be changed.',
+        2: 'The state symbol is not the issue. Water at room temperature is a liquid.'
       },
       hints: ['Only coefficients may be changed when balancing.', 'What substance has the formula ' + C('H2O2') + '?'],
       solution: P('Subscripts are fixed by the identity of each substance. To balance, change coefficients: ' + C('2H2(g) + O2(g) -> 2H2O(l)') + '.')
@@ -117,16 +117,16 @@
       syllabus: 'Reactivity 2.1.1',
       stem: '<p>Which equation correctly represents the reaction of magnesium with dilute hydrochloric acid?</p>',
       options: [
-        C('Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)'),
         C('Mg(s) + HCl(aq) -> MgCl(aq) + H(g)'),
         C('Mg(s) + 2HCl(aq) -> MgCl2(aq) + 2H(g)'),
-        C('Mg(s) + HCl(aq) -> MgCl2(aq) + H2(g)')
+        C('Mg(s) + HCl(aq) -> MgCl2(aq) + H2(g)'),
+        C('Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)')
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Magnesium forms Mg<sup>2+</sup>, so its chloride is ' + C('MgCl2') + '. Hydrogen gas is made of ' + C('H2') + ' molecules, not single atoms.',
-        2: 'The atoms balance, but hydrogen gas is diatomic: write ' + C('H2(g)') + ', not 2H(g).',
-        3: 'The formulas are right, but there is 1 Cl on the left and 2 on the right. It needs 2HCl.'
+        0: 'Magnesium forms Mg<sup>2+</sup>, so its chloride is ' + C('MgCl2') + '. Hydrogen gas is made of ' + C('H2') + ' molecules, not single atoms.',
+        1: 'The atoms balance, but hydrogen gas is diatomic: write ' + C('H2(g)') + ', not 2H(g).',
+        2: 'The formulas are right, but there is 1 Cl on the left and 2 on the right. It needs 2HCl.'
       },
       hints: ['Magnesium ions are Mg<sup>2+</sup> and chloride ions are Cl<sup>−</sup>.', 'Hydrogen gas is diatomic.'],
       solution: P('Magnesium chloride is ' + C('MgCl2') + ' and hydrogen gas is ' + C('H2') + '. Two HCl provide the 2 Cl and 2 H: ' + C('Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)') + '.')
@@ -251,11 +251,11 @@
       id: 'r2-1-q019', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.1.2',
       stem: '<p>What volume of 0.200 mol dm<sup>−3</sup> sodium hydroxide exactly neutralizes 20.0 cm<sup>3</sup> of 0.150 mol dm<sup>−3</sup> sulfuric acid?</p><p>' + C('H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)') + '</p>',
-      options: ['7.50 ' + U('cm3'), '15.0 ' + U('cm3'), '30.0 ' + U('cm3'), '0.0300 ' + U('cm3')],
-      answer: 2,
+      options: ['7.50 ' + U('cm3'), '30.0 ' + U('cm3'), '15.0 ' + U('cm3'), '0.0300 ' + U('cm3')],
+      answer: 1,
       misconception: {
         0: 'The ratio is inverted: you halved the amount of acid. Two NaOH are needed for every H<sub>2</sub>SO<sub>4</sub>, so double it.',
-        1: 'This assumes a 1 : 1 ratio. Sulfuric acid is diprotic and reacts with 2 NaOH.',
+        2: 'This assumes a 1 : 1 ratio. Sulfuric acid is diprotic and reacts with 2 NaOH.',
         3: '0.0300 is the volume in dm<sup>3</sup>. Convert to cm<sup>3</sup> by multiplying by 1000.'
       },
       hints: ['<i>n</i>(H<sub>2</sub>SO<sub>4</sub>) = 0.150 × 0.0200. Then use the 1 : 2 ratio.', '<i>V</i> = <i>n</i> ÷ <i>C</i> gives dm<sup>3</sup>.'],
@@ -319,15 +319,15 @@
       syllabus: 'Reactivity 2.1.3',
       stem: '<p>Which statement describes the <strong>limiting reactant</strong>?</p>',
       options: [
-        'The reactant that is completely used up first, so it fixes the maximum amount of product.',
         'The reactant with the smallest mass at the start.',
         'The reactant with the smallest number of moles at the start.',
+        'The reactant that is completely used up first, so it fixes the maximum amount of product.',
         'The reactant that is left over when the reaction stops.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'Mass does not decide it. 2 g of hydrogen is more than 16 g of oxygen in moles, and in some reactions it is in excess.',
-        2: 'The number of moles must be compared using the coefficients. A reactant with fewer moles can still be in excess if the equation needs less of it.',
+        0: 'Mass does not decide it. 2 g of hydrogen is more than 16 g of oxygen in moles, and in some reactions it is in excess.',
+        1: 'The number of moles must be compared using the coefficients. A reactant with fewer moles can still be in excess if the equation needs less of it.',
         3: 'That is the excess reactant.'
       },
       hints: ['When the limiting reactant runs out, the reaction stops.'],
@@ -338,16 +338,16 @@
       syllabus: 'Reactivity 2.1.3',
       stem: '<p>3.0 mol of hydrogen is mixed with 2.0 mol of oxygen and ignited: ' + C('2H2(g) + O2(g) -> 2H2O(l)') + '.</p><p>Which is the limiting reactant, and why?</p>',
       options: [
-        C('H2') + ', because 3.0 ÷ 2 = 1.5 is smaller than 2.0 ÷ 1 = 2.0.',
         C('O2') + ', because there are fewer moles of oxygen.',
         C('H2') + ', because there are more moles of hydrogen, so it reacts faster.',
-        C('O2') + ', because oxygen has the larger molar mass.'
+        C('O2') + ', because oxygen has the larger molar mass.',
+        C('H2') + ', because 3.0 ÷ 2 = 1.5 is smaller than 2.0 ÷ 1 = 2.0.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Comparing moles without the coefficients is the classic error. Each O<sub>2</sub> needs two H<sub>2</sub>, so 2.0 mol of O<sub>2</sub> would need 4.0 mol of H<sub>2</sub>.',
-        2: 'The answer is right but the reason is wrong. The limiting reactant is about amounts and the mole ratio, not about speed.',
-        3: 'Molar mass does not decide which reactant runs out. Compare amounts in moles divided by the coefficients.'
+        0: 'Comparing moles without the coefficients is the classic error. Each O<sub>2</sub> needs two H<sub>2</sub>, so 2.0 mol of O<sub>2</sub> would need 4.0 mol of H<sub>2</sub>.',
+        1: 'The answer is right but the reason is wrong. The limiting reactant is about amounts and the mole ratio, not about speed.',
+        2: 'Molar mass does not decide which reactant runs out. Compare amounts in moles divided by the coefficients.'
       },
       hints: ['Divide each amount by its coefficient.'],
       solution: M('H<sub>2</sub>: 3.0 ÷ 2 = 1.5; O<sub>2</sub>: 2.0 ÷ 1 = 2.0') + P('1.5 is smaller, so <strong>H<sub>2</sub> is limiting</strong>. 1.5 mol of O<sub>2</sub> reacts and 0.5 mol is left over.')
@@ -417,16 +417,16 @@
       syllabus: 'Reactivity 2.1.3',
       stem: '<p>Which statement about the <strong>theoretical yield</strong> of a reaction is correct?</p>',
       options: [
-        'It is calculated from the amount of the limiting reactant using the balanced equation.',
         'It is the mass of product weighed at the end of the experiment.',
         'It is calculated from the amount of the reactant that is in excess.',
-        'It is the total mass of all the reactants.'
+        'It is the total mass of all the reactants.',
+        'It is calculated from the amount of the limiting reactant using the balanced equation.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'That is the experimental (actual) yield.',
-        2: 'The excess reactant is not all used, so it cannot set the maximum amount of product.',
-        3: 'The total mass of reactants equals the total mass of <em>all</em> products, not the yield of one product.'
+        0: 'That is the experimental (actual) yield.',
+        1: 'The excess reactant is not all used, so it cannot set the maximum amount of product.',
+        2: 'The total mass of reactants equals the total mass of <em>all</em> products, not the yield of one product.'
       },
       hints: ['Theoretical means calculated, not measured.'],
       solution: P('The theoretical yield is the maximum amount of product, calculated from the limiting reactant with the mole ratio, assuming complete reaction and no losses. The experimental yield is what is actually obtained.')
@@ -570,15 +570,15 @@
       syllabus: 'Reactivity 2.1.5',
       stem: '<p>Which reaction has an atom economy of 100 % for the product shown first on the right?</p>',
       options: [
-        C('C2H4 + Br2 -> C2H4Br2'),
         C('CH4 + Cl2 -> CH3Cl + HCl'),
         C('C2H5OH -> C2H4 + H2O'),
+        C('C2H4 + Br2 -> C2H4Br2'),
         C('NaOH + HCl -> NaCl + H2O')
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'Substitution always makes a second product (here HCl), so some reactant mass is wasted.',
-        2: 'Elimination forms water as well as ethene, so the atom economy is below 100 %.',
+        0: 'Substitution always makes a second product (here HCl), so some reactant mass is wasted.',
+        1: 'Elimination forms water as well as ethene, so the atom economy is below 100 %.',
         3: 'Neutralization forms water as well as the salt.'
       },
       hints: ['100 % means every reactant atom ends up in one product.'],

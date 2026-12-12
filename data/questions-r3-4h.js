@@ -37,12 +37,12 @@
     id: 'r3-4h-q001', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.6',
     stem: '<p>Which statement defines a Lewis acid?</p>',
-    options: ['An electron-pair acceptor', 'A proton donor', 'An electron-pair donor', 'A species that loses electrons'],
-    answer: 0,
+    options: ['A proton donor', 'An electron-pair donor', 'A species that loses electrons', 'An electron-pair acceptor'],
+    answer: 3,
     misconception: {
-      1: 'That is the Brønsted–Lowry definition of an acid. The Lewis theory is about electron pairs, not protons.',
-      2: 'An electron-pair donor is a Lewis <em>base</em>. The acid is the species that takes the pair.',
-      3: 'Losing electrons is oxidation (Reactivity 3.2). In a Lewis reaction no electrons are transferred completely; a pair becomes shared.'
+      0: 'That is the Brønsted–Lowry definition of an acid. The Lewis theory is about electron pairs, not protons.',
+      1: 'An electron-pair donor is a Lewis <em>base</em>. The acid is the species that takes the pair.',
+      2: 'Losing electrons is oxidation (Reactivity 3.2). In a Lewis reaction no electrons are transferred completely; a pair becomes shared.'
     },
     hints: ['The Lewis theory is about electron pairs.', 'The acid is the partner that receives the pair.'],
     solution: '<p>A Lewis acid is an <strong>electron-pair acceptor</strong>. A Lewis base is an electron-pair donor.</p>'
@@ -51,12 +51,12 @@
     id: 'r3-4h-q002', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.6',
     stem: '<p>Which species can act as a Lewis base?</p>',
-    options: [f('NH3'), f('BF3'), f('CH4'), f('Fe^3+')],
-    answer: 0,
+    options: [f('BF3'), f('CH4'), f('Fe^3+'), f('NH3')],
+    answer: 3,
     misconception: {
-      1: 'B in ' + f('BF3') + ' has only six outer electrons and no lone pair. It accepts a pair, so it is a Lewis acid.',
-      2: 'Every outer electron of C in ' + f('CH4') + ' is in a C–H bond. With no lone pair, methane cannot donate a pair.',
-      3: 'A positive metal ion accepts electron pairs from ligands. It is a Lewis acid.'
+      0: 'B in ' + f('BF3') + ' has only six outer electrons and no lone pair. It accepts a pair, so it is a Lewis acid.',
+      1: 'Every outer electron of C in ' + f('CH4') + ' is in a C–H bond. With no lone pair, methane cannot donate a pair.',
+      2: 'A positive metal ion accepts electron pairs from ligands. It is a Lewis acid.'
     },
     hints: ['A Lewis base must have a pair of electrons it can give away.', 'Look for a lone pair.'],
     solution: '<p>' + f('NH3') + ' has a lone pair on N, which it can donate. It is a Lewis base. ' + f('BF3') + ' and ' + f('Fe^3+') + ' are Lewis acids; ' + f('CH4') + ' is neither.</p>'
@@ -132,16 +132,16 @@
     syllabus: 'Reactivity 3.4.7',
     stem: '<p>Ammonia reacts with boron trifluoride to form <span class="chem">H3NBF3</span>. Which statement about the new N–B bond is correct?</p>',
     options: [
-      'Both shared electrons came from the N atom.',
       'Both shared electrons came from the B atom.',
       'One shared electron came from N and one from B.',
-      'Electrons were transferred from N to B, so the bond is ionic.'
+      'Electrons were transferred from N to B, so the bond is ionic.',
+      'Both shared electrons came from the N atom.'
     ],
-    answer: 0,
+    answer: 3,
     misconception: {
-      1: 'B in ' + f('BF3') + ' has no lone pair to give. It is the acceptor.',
-      2: 'That describes an ordinary covalent bond. Here N gives its lone pair, so both electrons come from N.',
-      3: 'The pair is shared between N and B, not transferred. The bond is covalent.'
+      0: 'B in ' + f('BF3') + ' has no lone pair to give. It is the acceptor.',
+      1: 'That describes an ordinary covalent bond. Here N gives its lone pair, so both electrons come from N.',
+      2: 'The pair is shared between N and B, not transferred. The bond is covalent.'
     },
     hints: ['Which atom has a lone pair before the reaction?'],
     solution: '<p>N donates its lone pair to B. Both electrons in the N–B bond come from N, so it is a <strong>coordination bond</strong>. NH<sub>3</sub> is the Lewis base and BF<sub>3</sub> the Lewis acid.</p>'
@@ -201,16 +201,16 @@
     syllabus: 'Reactivity 3.4.8',
     stem: '<p>Which statement about the ligands in a complex ion is correct?</p>',
     options: [
-      'Each ligand donates an electron pair to the metal ion.',
       'Each ligand accepts an electron pair from the metal ion.',
       'Each ligand must be a negative ion.',
-      'Each ligand transfers one electron to the metal ion.'
+      'Each ligand transfers one electron to the metal ion.',
+      'Each ligand donates an electron pair to the metal ion.'
     ],
-    answer: 0,
+    answer: 3,
     misconception: {
-      1: 'The direction is reversed. The metal ion is the Lewis acid (acceptor); the ligand is the Lewis base (donor).',
-      2: 'Neutral molecules with a lone pair, such as ' + f('H2O') + ' and ' + f('NH3') + ', are common ligands.',
-      3: 'No electron is transferred. A whole pair is donated and then shared, forming a coordination bond.'
+      0: 'The direction is reversed. The metal ion is the Lewis acid (acceptor); the ligand is the Lewis base (donor).',
+      1: 'Neutral molecules with a lone pair, such as ' + f('H2O') + ' and ' + f('NH3') + ', are common ligands.',
+      2: 'No electron is transferred. A whole pair is donated and then shared, forming a coordination bond.'
     },
     hints: ['A ligand is a Lewis base.'],
     solution: '<p>A ligand donates a lone pair to the transition element ion, forming a coordination bond. Ligands can be neutral or negative.</p>'
@@ -236,16 +236,16 @@
     syllabus: 'Reactivity 3.4.8',
     stem: '<p>A complex ion contains one <span class="chem">Co^3+</span> ion, five <span class="chem">NH3</span> ligands and one <span class="chem">Cl-</span> ligand. What is its formula?</p>',
     options: [
-      '<span class="chem">[Co(NH3)5Cl]^2+</span>',
       '<span class="chem">[Co(NH3)5Cl]^3+</span>',
       '<span class="chem">[Co(NH3)5Cl]^6+</span>',
-      '<span class="chem">[Co(NH3)5Cl]^4+</span>'
+      '<span class="chem">[Co(NH3)5Cl]^4+</span>',
+      '<span class="chem">[Co(NH3)5Cl]^2+</span>'
     ],
-    answer: 0,
+    answer: 3,
     misconception: {
-      1: 'That is the charge of the metal ion alone. The chloride ligand brings a charge of −1.',
-      2: 'The charge is not the number of ligands. Add the charges: +3 + 0 + (−1).',
-      3: 'The chloride charge has been added as +1 instead of −1.'
+      0: 'That is the charge of the metal ion alone. The chloride ligand brings a charge of −1.',
+      1: 'The charge is not the number of ligands. Add the charges: +3 + 0 + (−1).',
+      2: 'The chloride charge has been added as +1 instead of −1.'
     },
     hints: ['Add the charges of all the parts.', '+3 + 5(0) + (−1) = ?'],
     solution: math(['+3 + 5(0) + (−1) = +2']) + '<p>The formula is [Co(NH<sub>3</sub>)<sub>5</sub>Cl]<sup>2+</sup>.</p>'
@@ -292,12 +292,12 @@
     id: 'r3-4h-q019', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.9',
     stem: '<p>Which halogenoalkane reacts with aqueous hydroxide ions mainly by an SN2 mechanism?</p>',
-    options: [f('CH3CH2CH2CH2Br'), f('(CH3)3CBr'), f('(CH3)2C(Cl)CH2CH3'), f('(CH3)3CI')],
-    answer: 0,
+    options: [f('(CH3)3CBr'), f('(CH3)2C(Cl)CH2CH3'), f('(CH3)3CI'), f('CH3CH2CH2CH2Br')],
+    answer: 3,
     misconception: {
-      1: 'This is a tertiary halogenoalkane. It forms a stable tertiary carbocation and its crowded carbon blocks back attack, so it reacts by SN1.',
-      2: 'The carbon bonded to Cl carries three alkyl groups, so this is tertiary and reacts by SN1.',
-      3: 'Changing the halogen does not change the class. This is still tertiary, so SN1.'
+      0: 'This is a tertiary halogenoalkane. It forms a stable tertiary carbocation and its crowded carbon blocks back attack, so it reacts by SN1.',
+      1: 'The carbon bonded to Cl carries three alkyl groups, so this is tertiary and reacts by SN1.',
+      2: 'Changing the halogen does not change the class. This is still tertiary, so SN1.'
     },
     hints: ['Count the alkyl groups on the carbon bonded to the halogen.', 'SN2 is the route for primary halogenoalkanes.'],
     solution: '<p>1-bromobutane is <strong>primary</strong>: the carbon bonded to Br has one alkyl group. Primary halogenoalkanes react by SN2. The other three are tertiary and react by SN1.</p>'
@@ -306,10 +306,10 @@
     id: 'r3-4h-q020', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.9',
     stem: '<p>2-bromo-2-methylpropane, <span class="chem">(CH3)3CBr</span>, reacts with <span class="chem">OH-</span>(aq). What is the rate equation?</p>',
-    options: ['rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr]', 'rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr][OH<sup>−</sup>]', 'rate = <i>k</i>[OH<sup>−</sup>]', 'rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr]<sup>2</sup>'],
-    answer: 0,
+    options: ['rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr][OH<sup>−</sup>]', 'rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr]', 'rate = <i>k</i>[OH<sup>−</sup>]', 'rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr]<sup>2</sup>'],
+    answer: 1,
     misconception: {
-      1: 'That is the SN2 rate equation. A tertiary halogenoalkane reacts by SN1, and OH<sup>−</sup> is not in the slow step.',
+      0: 'That is the SN2 rate equation. A tertiary halogenoalkane reacts by SN1, and OH<sup>−</sup> is not in the slow step.',
       2: 'The slow step is the breaking of the C–Br bond. OH<sup>−</sup> only takes part in the fast second step.',
       3: 'Only one molecule of halogenoalkane is in the slow step: SN1 is unimolecular, so the order is 1.'
     },
@@ -321,16 +321,16 @@
     syllabus: 'Reactivity 3.4.9',
     stem: '<p>What happens in the rate-determining step of an SN1 reaction?</p>',
     options: [
-      'The C–X bond breaks heterolytically, forming a carbocation and a halide ion.',
       'The nucleophile bonds to the carbocation.',
       'The C–X bond breaks homolytically, forming two radicals.',
-      'The nucleophile and the halogenoalkane collide and react in one step.'
+      'The nucleophile and the halogenoalkane collide and react in one step.',
+      'The C–X bond breaks heterolytically, forming a carbocation and a halide ion.'
     ],
-    answer: 0,
+    answer: 3,
     misconception: {
-      1: 'That is the second step, which is fast.',
-      2: 'Homolytic fission gives radicals (Reactivity 3.3). In SN1 both electrons go to the halogen.',
-      3: 'That describes SN2, where everything happens in one step.'
+      0: 'That is the second step, which is fast.',
+      1: 'Homolytic fission gives radicals (Reactivity 3.3). In SN1 both electrons go to the halogen.',
+      2: 'That describes SN2, where everything happens in one step.'
     },
     hints: ['SN1 has two steps. Which one is slow?'],
     solution: '<p>Step 1 (slow): heterolytic fission of C–X: both bonding electrons go to X, giving X<sup>−</sup> and a carbocation. Step 2 (fast): the nucleophile bonds to the carbocation.</p>'
@@ -416,15 +416,15 @@
     syllabus: 'Reactivity 3.4.9',
     stem: '<p>In an SN2 reaction, the nucleophile approaches the carbon atom from the side opposite the leaving group. Which statement describes the product?</p>',
     options: [
-      'The nucleophile ends up on the opposite side from where the leaving group was, and the other three groups have flipped over: the configuration is inverted.',
       'The nucleophile takes the exact place of the leaving group, so the configuration is unchanged.',
       'A racemic mixture forms, because the nucleophile attacks from either side.',
+      'The nucleophile ends up on the opposite side from where the leaving group was, and the other three groups have flipped over: the configuration is inverted.',
       'The three other groups end up in one plane with the carbon atom.'
     ],
-    answer: 0,
+    answer: 2,
     misconception: {
-      1: 'Attack is from the back, not from the front where the leaving group sits. So the arrangement cannot be retained.',
-      2: 'Attack from either side happens when there is a planar carbocation, in SN1. SN2 has no carbocation.',
+      0: 'Attack is from the back, not from the front where the leaving group sits. So the arrangement cannot be retained.',
+      1: 'Attack from either side happens when there is a planar carbocation, in SN1. SN2 has no carbocation.',
       3: 'The three groups are planar only in the transition state. In the product they point the other way, like an umbrella turned inside out.'
     },
     hints: ['Picture an umbrella in a strong wind.'],
@@ -448,16 +448,16 @@
     syllabus: 'Reactivity 3.4.9',
     stem: '<p>Two energy profiles are sketched for substitution reactions. Profile P has one maximum. Profile Q has two maxima with a dip between them, and the first maximum is higher. Which row is correct?</p>',
     options: [
-      'P: SN2, primary; Q: SN1, tertiary, with the carbocation in the dip',
       'P: SN1, tertiary; Q: SN2, primary, with the transition state in the dip',
       'P: SN2, tertiary; Q: SN1, primary, with the carbocation in the dip',
-      'P: SN1, primary; Q: SN2, tertiary, with the carbocation at the higher maximum'
+      'P: SN1, primary; Q: SN2, tertiary, with the carbocation at the higher maximum',
+      'P: SN2, primary; Q: SN1, tertiary, with the carbocation in the dip'
     ],
-    answer: 0,
+    answer: 3,
     misconception: {
-      1: 'SN1 has two steps, so two maxima. A transition state is always at a maximum, never in a dip.',
-      2: 'The mechanisms match the profiles, but the halogenoalkane classes are swapped: SN2 is for primary, SN1 for tertiary.',
-      3: 'An intermediate sits in a dip; transition states sit at maxima. And SN2 is the one-step route.'
+      0: 'SN1 has two steps, so two maxima. A transition state is always at a maximum, never in a dip.',
+      1: 'The mechanisms match the profiles, but the halogenoalkane classes are swapped: SN2 is for primary, SN1 for tertiary.',
+      2: 'An intermediate sits in a dip; transition states sit at maxima. And SN2 is the one-step route.'
     },
     hints: ['Each step has its own maximum.', 'Intermediates sit in dips; transition states sit at maxima.'],
     solution: '<p>SN2 is one step: one maximum (the transition state). SN1 is two steps: two maxima with the carbocation intermediate in the dip. The first maximum is higher because step 1 is the slow, rate-determining step.</p>'
@@ -468,12 +468,12 @@
     id: 'r3-4h-q031', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.10',
     stem: '<p>Which halogenoalkane reacts fastest with aqueous hydroxide ions under the same conditions?</p>',
-    options: ['1-iodobutane', '1-chlorobutane', '1-fluorobutane', '1-bromobutane'],
-    answer: 0,
+    options: ['1-chlorobutane', '1-fluorobutane', '1-bromobutane', '1-iodobutane'],
+    answer: 3,
     misconception: {
-      1: 'The C–Cl bond is stronger than C–Br and C–I, so it breaks more slowly.',
-      2: 'C–F is the most polar bond, but it is also by far the strongest. Fluoroalkanes hardly react.',
-      3: 'C–Br is weaker than C–Cl, but C–I is weaker still.'
+      0: 'The C–Cl bond is stronger than C–Br and C–I, so it breaks more slowly.',
+      1: 'C–F is the most polar bond, but it is also by far the strongest. Fluoroalkanes hardly react.',
+      2: 'C–Br is weaker than C–Cl, but C–I is weaker still.'
     },
     hints: ['The C–X bond breaks in the mechanism.', 'Which C–X bond is the weakest?'],
     solution: '<p>The C–I bond is the weakest of the four, so it breaks most easily and 1-iodobutane reacts fastest.</p>'
@@ -503,15 +503,15 @@
     syllabus: 'Reactivity 3.4.10',
     stem: '<p>A student says: “Fluorine is the most electronegative halogen, so the carbon in a C–F bond is the most δ+. Fluoroalkanes must therefore be attacked fastest by nucleophiles.” Which statement best evaluates this claim?</p>' + CX,
     options: [
-      'The polarity argument is reasonable, but bond strength matters more: C–F is much the strongest bond, so fluoroalkanes react slowest.',
       'The claim is correct: polarity decides the rate, so fluoroalkanes react fastest.',
       'The claim is wrong because C–F is the least polar C–X bond.',
+      'The polarity argument is reasonable, but bond strength matters more: C–F is much the strongest bond, so fluoroalkanes react slowest.',
       'The claim is wrong because fluoride ions cannot exist in water.'
     ],
-    answer: 0,
+    answer: 2,
     misconception: {
-      1: 'Experiments show the opposite order (iodo fastest). Polarity alone does not explain the data.',
-      2: 'C–F is the <em>most</em> polar C–X bond. The student is right about polarity.',
+      0: 'Experiments show the opposite order (iodo fastest). Polarity alone does not explain the data.',
+      1: 'C–F is the <em>most</em> polar C–X bond. The student is right about polarity.',
       3: 'Fluoride ions are stable in water. The problem is that the C–F bond is hard to break.'
     },
     hints: ['Which order do the experiments give?', 'Which factor matches the bond enthalpy data?'],
@@ -543,15 +543,15 @@
     syllabus: 'Reactivity 3.4.11',
     stem: '<p>In the first step of the reaction between ethene and hydrogen bromide, where does the first curly arrow start and end?</p>',
     options: [
-      'From the C=C double bond to the H atom of HBr',
       'From the H atom of HBr to the C=C double bond',
       'From the Br atom of HBr to a carbon atom',
+      'From the C=C double bond to the H atom of HBr',
       'From the C=C double bond to the Br atom of HBr'
     ],
-    answer: 0,
+    answer: 2,
     misconception: {
-      1: 'This reverses the electron flow. The electrons are in the C=C π bond, and they move towards the electrophile.',
-      2: 'Br<sup>−</sup> only attacks in the second step, after the carbocation has formed.',
+      0: 'This reverses the electron flow. The electrons are in the C=C π bond, and they move towards the electrophile.',
+      1: 'Br<sup>−</sup> only attacks in the second step, after the carbocation has formed.',
       3: 'The π electrons attack the δ+ end of H–Br, which is H, not Br.'
     },
     hints: ['Arrows start where electrons are.', 'Which end of HBr is δ+?'],
@@ -562,14 +562,14 @@
     syllabus: 'Reactivity 3.4.11',
     stem: '<p>The Br–Br bond is non-polar. Why can bromine act as an electrophile towards ethene?</p>',
     options: [
-      'The π electrons of the C=C bond repel the electrons in Br–Br, inducing a dipole; the nearer Br becomes δ+.',
       'Bromine molecules are permanently polar.',
+      'The π electrons of the C=C bond repel the electrons in Br–Br, inducing a dipole; the nearer Br becomes δ+.',
       'Bromine molecules split into Br<sup>+</sup> and Br<sup>−</sup> ions in the bottle before they reach the alkene.',
       'Ethene is electron-poor, so it attracts the electrons of bromine.'
     ],
-    answer: 0,
+    answer: 1,
     misconception: {
-      1: 'Two identical atoms share the electrons equally, so Br<sub>2</sub> has no permanent dipole.',
+      0: 'Two identical atoms share the electrons equally, so Br<sub>2</sub> has no permanent dipole.',
       2: 'The bond only breaks during the reaction, as the π electrons attack. Br<sub>2</sub> is not ionized on its own.',
       3: 'The C=C bond is a region of high electron density. That is why the alkene is attacked by electrophiles.'
     },
@@ -668,10 +668,10 @@
     id: 'r3-4h-q044', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.12',
     stem: '<p>What is the major product when propene reacts with hydrogen bromide?</p>',
-    options: ['2-bromopropane', '1-bromopropane', '1,2-dibromopropane', 'propan-2-ol'],
-    answer: 0,
+    options: ['1-bromopropane', '2-bromopropane', '1,2-dibromopropane', 'propan-2-ol'],
+    answer: 1,
     misconception: {
-      1: '1-bromopropane forms through the primary carbocation, which is less stable. It is only the minor product.',
+      0: '1-bromopropane forms through the primary carbocation, which is less stable. It is only the minor product.',
       2: 'Two Br atoms add when the reagent is Br<sub>2</sub>. HBr adds one H and one Br.',
       3: 'An alcohol forms with water and an acid catalyst, not with HBr.'
     },
@@ -683,14 +683,14 @@
     syllabus: 'Reactivity 3.4.12',
     stem: '<p>Why is a tertiary carbocation more stable than a primary carbocation?</p>',
     options: [
-      'Its three alkyl groups release electron density towards the positive carbon, spreading the charge.',
       'Its three alkyl groups withdraw electron density from the positive carbon.',
+      'Its three alkyl groups release electron density towards the positive carbon, spreading the charge.',
       'It has more hydrogen atoms on the positive carbon to share the charge.',
       'It has a larger positive charge, so it attracts nucleophiles more strongly.'
     ],
-    answer: 0,
+    answer: 1,
     misconception: {
-      1: 'The direction is reversed. Alkyl groups are electron-releasing (positive inductive effect).',
+      0: 'The direction is reversed. Alkyl groups are electron-releasing (positive inductive effect).',
       2: 'A tertiary carbocation has no H atoms on the positive carbon. It is the alkyl groups that stabilize it.',
       3: 'Every carbocation here carries a charge of +1. Stability comes from how well the charge is spread.'
     },
@@ -714,11 +714,11 @@
     id: 'r3-4h-q047', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.12',
     stem: '<p>2-methylbut-2-ene, <span class="chem">(CH3)2C=CHCH3</span>, reacts with steam in the presence of an acid catalyst. What is the major product?</p>',
-    options: ['2-methylbutan-2-ol', '3-methylbutan-2-ol', '2-methylbutan-1-ol', '2-methylbutane'],
-    answer: 0,
+    options: ['3-methylbutan-2-ol', '2-methylbutan-1-ol', '2-methylbutan-2-ol', '2-methylbutane'],
+    answer: 2,
     misconception: {
-      1: 'This forms through the secondary carbocation (H added to the C(CH<sub>3</sub>)<sub>2</sub> carbon). The tertiary carbocation is more stable.',
-      2: 'Neither carbon of the C=C is C1, so no primary alcohol can form here.',
+      0: 'This forms through the secondary carbocation (H added to the C(CH<sub>3</sub>)<sub>2</sub> carbon). The tertiary carbocation is more stable.',
+      1: 'Neither carbon of the C=C is C1, so no primary alcohol can form here.',
       3: 'Adding H<sub>2</sub> (hydrogenation) would give the alkane. Water adds H and OH.'
     },
     hints: ['Which carbon of the C=C carries two methyl groups?', 'Put the + on that carbon. What type of carbocation is it?'],
@@ -778,14 +778,14 @@
     syllabus: 'Reactivity 3.4.13',
     stem: '<p>Why does benzene undergo substitution rather than addition?</p>',
     options: [
-      'Substitution keeps the delocalized π system, which makes benzene especially stable.',
       'Benzene has no π electrons, so it cannot add.',
+      'Substitution keeps the delocalized π system, which makes benzene especially stable.',
       'Addition would need a nucleophile, which benzene cannot provide.',
       'Benzene contains three separate C=C bonds that are too strong to break.'
     ],
-    answer: 0,
+    answer: 1,
     misconception: {
-      1: 'Benzene has six delocalized π electrons. They are what the electrophile is attracted to.',
+      0: 'Benzene has six delocalized π electrons. They are what the electrophile is attracted to.',
       2: 'The ring itself provides the electron pair. The problem with addition is losing delocalization.',
       3: 'Benzene does not contain separate C=C bonds; its π electrons are delocalized over the whole ring.'
     },
@@ -797,15 +797,15 @@
     syllabus: 'Reactivity 3.4.13',
     stem: '<p>Which statement describes the intermediate in the reaction of benzene with E<sup>+</sup>?</p>',
     options: [
-      'One carbon is bonded to both H and E; the positive charge is delocalized over the other five carbons.',
       'The ring of six delocalized π electrons is intact and E carries the positive charge.',
       'It is a negative ion, because benzene has gained a pair of electrons.',
+      'One carbon is bonded to both H and E; the positive charge is delocalized over the other five carbons.',
       'It is a radical, because one electron from the ring moved to E.'
     ],
-    answer: 0,
+    answer: 2,
     misconception: {
-      1: 'Two π electrons formed the C–E bond, so the full delocalized ring cannot be intact. Draw a horseshoe, not a full circle.',
-      2: 'Benzene gave a pair of electrons to E<sup>+</sup>, so the intermediate carries the + charge.',
+      0: 'Two π electrons formed the C–E bond, so the full delocalized ring cannot be intact. Draw a horseshoe, not a full circle.',
+      1: 'Benzene gave a pair of electrons to E<sup>+</sup>, so the intermediate carries the + charge.',
       3: 'A pair of electrons moved (a full curly arrow), so no unpaired electron is formed.'
     },
     hints: ['Two of the six π electrons are now in the C–E bond.'],

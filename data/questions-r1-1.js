@@ -35,15 +35,15 @@
       stem: '<p>Which statement about heat and temperature is correct?</p>',
       options: [
         'Heat and temperature are both measured in joules.',
-        'Heat is energy transferred because of a temperature difference; temperature is a measure of the average kinetic energy of the particles.',
         'A large mass of water at 30 °C has a higher temperature than a small mass of water at 30 °C, because it holds more energy.',
-        'Temperature is the total kinetic energy of all the particles in a sample.'
+        'Temperature is the total kinetic energy of all the particles in a sample.',
+        'Heat is energy transferred because of a temperature difference; temperature is a measure of the average kinetic energy of the particles.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Heat is energy, so it is in joules. Temperature is measured in kelvin or degrees Celsius.',
-        2: 'Both samples are at 30 °C, so they have the same temperature. The large one holds more energy in total, but temperature depends on the <em>average</em> kinetic energy, not the total.',
-        3: 'If temperature were the total, a bath would be “hotter” than a cup of boiling water. Temperature measures the <em>average</em> kinetic energy per particle.'
+        1: 'Both samples are at 30 °C, so they have the same temperature. The large one holds more energy in total, but temperature depends on the <em>average</em> kinetic energy, not the total.',
+        2: 'If temperature were the total, a bath would be “hotter” than a cup of boiling water. Temperature measures the <em>average</em> kinetic energy per particle.'
       },
       hints: ['One of the two quantities depends on how much substance there is. The other does not.', 'Which one does a thermometer read?'],
       solution: '<p>Heat is energy that flows because of a temperature difference (unit J). Temperature measures the average kinetic energy of the particles (unit K or °C) and does not depend on the amount of substance.</p>'
@@ -90,14 +90,14 @@
       stem: '<p>Which statement is true for <strong>any</strong> chemical reaction carried out in an insulated, closed container?</p>',
       options: [
         'Energy is created when bonds form.',
-        'The energy lost by the system equals the energy gained by the surroundings.',
         'The total energy of the system and surroundings decreases in an exothermic reaction.',
+        'The energy lost by the system equals the energy gained by the surroundings.',
         'Energy can only move from the surroundings to the system.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'Energy is never created or destroyed. Forming bonds releases energy that was already stored in the system.',
-        2: 'The system loses energy in an exothermic reaction, but the surroundings gain exactly that amount. The total stays the same.',
+        1: 'The system loses energy in an exothermic reaction, but the surroundings gain exactly that amount. The total stays the same.',
         3: 'That describes only endothermic reactions. In exothermic reactions energy moves the other way.'
       },
       hints: ['Think about the law of conservation of energy.'],
@@ -124,15 +124,15 @@
       syllabus: 'Reactivity 1.1.2',
       stem: '<p>When solid ammonium chloride dissolves in water, the temperature of the water falls.</p><p>Which row describes this process?</p>',
       options: [
-        'endothermic; Δ<i>H</i> positive',
         'exothermic; Δ<i>H</i> negative, because the water loses heat',
         'endothermic; Δ<i>H</i> negative',
+        'endothermic; Δ<i>H</i> positive',
         'exothermic; Δ<i>H</i> positive'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'The water (the surroundings) loses heat, but it loses it <em>to</em> the system. The system gains energy, so the process is endothermic.',
-        2: 'Endothermic is right, but the system gains energy, so its enthalpy change is positive.',
+        0: 'The water (the surroundings) loses heat, but it loses it <em>to</em> the system. The system gains energy, so the process is endothermic.',
+        1: 'Endothermic is right, but the system gains energy, so its enthalpy change is positive.',
         3: 'A fall in temperature of the surroundings means energy went into the system: endothermic. And exothermic changes always have a negative ΔH.'
       },
       hints: ['The thermometer is in the surroundings. If they get colder, which way did energy move?'],
@@ -163,15 +163,15 @@
       stem: '<p>Magnesium ribbon is added to dilute hydrochloric acid in a test tube. The tube feels warm.</p><p>Which statement is correct?</p>',
       options: [
         'Energy is transferred from the surroundings to the system, and Δ<i>H</i> is positive.',
-        'Energy is transferred from the system to the surroundings, and Δ<i>H</i> is negative.',
         'Energy is transferred from the system to the surroundings, and Δ<i>H</i> is positive.',
-        'No energy is transferred; the tube is warm because gas is produced.'
+        'No energy is transferred; the tube is warm because gas is produced.',
+        'Energy is transferred from the system to the surroundings, and Δ<i>H</i> is negative.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'That would make the tube feel cold. A warm tube means the surroundings gained energy.',
-        2: 'The direction is right, but the system lost energy, so its enthalpy change is negative.',
-        3: 'Making a gas does not warm anything by itself. The warmth is energy released by the reaction.'
+        1: 'The direction is right, but the system lost energy, so its enthalpy change is negative.',
+        2: 'Making a gas does not warm anything by itself. The warmth is energy released by the reaction.'
       },
       hints: ['The tube and your hand are the surroundings. They gained energy.'],
       solution: '<p>The surroundings warm up, so energy moved from the system to the surroundings. The reaction is exothermic and Δ<i>H</i> is negative.</p>'
@@ -194,14 +194,14 @@
       stem: '<p>Barium hydroxide crystals are mixed with solid ammonium chloride in a beaker standing on a wet wooden block. After a minute, the water under the beaker freezes.</p><p>Which statement explains this observation?</p>',
       options: [
         'The reaction releases energy, which turns the water into ice.',
-        'The reaction absorbs energy from its surroundings, including the water, so the water cools until it freezes.',
         'The products are more stable than the reactants, so the surroundings cool.',
+        'The reaction absorbs energy from its surroundings, including the water, so the water cools until it freezes.',
         'The reaction gives out cold, which passes through the glass into the water.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'Water freezes when it <em>loses</em> energy. A reaction that released energy would warm the water.',
-        2: 'If the products were more stable (lower in energy), energy would be released and the surroundings would warm.',
+        1: 'If the products were more stable (lower in energy), energy would be released and the surroundings would warm.',
         3: 'Cold is not a form of energy that moves. Energy moves from the warmer water into the reaction.'
       },
       hints: ['For water to freeze, it must lose energy. Where does that energy go?'],
@@ -235,14 +235,14 @@
       syllabus: 'Reactivity 1.1.3',
       stem: '<p>Which pair of axis labels is correct for an energy profile?</p>',
       options: [
-        'y-axis: potential energy; x-axis: reaction coordinate',
         'y-axis: temperature; x-axis: time',
+        'y-axis: potential energy; x-axis: reaction coordinate',
         'y-axis: potential energy; x-axis: time',
         'y-axis: Δ<i>H</i>; x-axis: temperature'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'Those are the axes of a temperature–time graph from a calorimetry experiment, not an energy profile.',
+        0: 'Those are the axes of a temperature–time graph from a calorimetry experiment, not an energy profile.',
         2: 'The x-axis shows the progress from reactants to products, not time. A reaction does not move along the profile at a steady pace.',
         3: 'Δ<i>H</i> is shown as an arrow <em>on</em> the profile, not as an axis.'
       },
@@ -274,15 +274,15 @@
       stem: '<p>For C(graphite) → C(diamond), Δ<i>H</i> = +1.9 ' + KJ + '.</p><p>Which statement is correct?</p>',
       options: [
         'Diamond is more stable than graphite, because diamond is harder.',
-        'Graphite is more stable than diamond, because graphite has lower enthalpy.',
         'The conversion of graphite into diamond is exothermic.',
-        'Diamond turns into graphite quickly at room temperature, because graphite is more stable.'
+        'Diamond turns into graphite quickly at room temperature, because graphite is more stable.',
+        'Graphite is more stable than diamond, because graphite has lower enthalpy.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Hardness is a physical property of the structure. Energetic stability is about enthalpy, and diamond is higher in enthalpy.',
-        2: 'Δ<i>H</i> is positive, so the change is endothermic.',
-        3: 'Graphite is more stable, but stability says nothing about rate. The change is extremely slow, so diamonds last.'
+        1: 'Δ<i>H</i> is positive, so the change is endothermic.',
+        2: 'Graphite is more stable, but stability says nothing about rate. The change is extremely slow, so diamonds last.'
       },
       hints: ['Use the sign of Δ<i>H</i> to place the two forms on an energy profile.'],
       solution: '<p>Δ<i>H</i> is positive, so diamond is higher in energy than graphite. Graphite, the lower-energy form, is more stable. The reverse change is exothermic but very slow, which is a question of rate (Reactivity 2.2), not stability.</p>'
@@ -335,11 +335,11 @@
       id: 'r1-1-q018', topic: 'r1-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>Which conditions are used for standard enthalpy changes, Δ<i>H</i><sup>⦵</sup>, in the IB data booklet?</p>',
-      options: ['100 kPa and 298 K', '101.3 kPa and 273 K', '100 kPa and 273 K', '101.3 kPa and 298 K'],
-      answer: 0,
+      options: ['101.3 kPa and 273 K', '100 kPa and 273 K', '100 kPa and 298 K', '101.3 kPa and 298 K'],
+      answer: 2,
       misconception: {
-        1: 'Both values are wrong for enthalpy data: 101.3 kPa is the older standard pressure, and 273 K is the temperature for STP gas volumes.',
-        2: '100 kPa and 273 K are the STP conditions used for molar gas volumes. Enthalpy changes are quoted at 298 K.',
+        0: 'Both values are wrong for enthalpy data: 101.3 kPa is the older standard pressure, and 273 K is the temperature for STP gas volumes.',
+        1: '100 kPa and 273 K are the STP conditions used for molar gas volumes. Enthalpy changes are quoted at 298 K.',
         3: '298 K is right, but 101.3 kPa (1 atm) is the older standard pressure. The IB data booklet uses 100 kPa.'
       },
       hints: ['Standard temperature for thermochemistry is room temperature, 25 °C.'],
@@ -349,10 +349,10 @@
       id: 'r1-1-q019', topic: 'r1-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>What is the unit of the standard enthalpy change of a reaction, Δ<i>H</i><sup>⦵</sup>?</p>',
-      options: [U('kJ'), U('kJ mol-1'), U('J g-1 K-1'), U('kJ K-1')],
-      answer: 1,
+      options: [U('kJ mol-1'), U('kJ'), U('J g-1 K-1'), U('kJ K-1')],
+      answer: 0,
       misconception: {
-        0: 'kJ is the unit of an amount of heat, <i>Q</i>, in one experiment. Δ<i>H</i> is per mole of reaction.',
+        1: 'kJ is the unit of an amount of heat, <i>Q</i>, in one experiment. Δ<i>H</i> is per mole of reaction.',
         2: 'This is the unit of specific heat capacity, <i>c</i>.',
         3: 'Energy per kelvin is a heat capacity, not an enthalpy change.'
       },
@@ -379,11 +379,11 @@
       id: 'r1-1-q022', topic: 'r1-1', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>A spirit burner containing propan-1-ol heats 200.0 g of water in a copper can. The burner loses 0.512 g.</p><p>In <i>Q</i> = <i>mc</i>Δ<i>T</i>, what is <i>m</i>?</p>',
-      options: ['0.512 g', '200.0 g', '200.512 g', 'the mass of the copper can'],
-      answer: 1,
+      options: ['0.512 g', '200.512 g', '200.0 g', 'the mass of the copper can'],
+      answer: 2,
       misconception: {
         0: '0.512 g is the mass of fuel burned. You need it to find <i>n</i>, but <i>Q</i> is the heat taken in by the water.',
-        2: 'The fuel is not heated by the flame in the can; only the water is. Do not add the two masses.',
+        1: 'The fuel is not heated by the flame in the can; only the water is. Do not add the two masses.',
         3: 'In this topic the heat absorbed by the can is ignored. <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water and c for water.'
       },
       hints: ['Which substance does the thermometer measure, and which has <i>c</i> = 4.18 J g<sup>−1</sup> K<sup>−1</sup>?'],
@@ -488,12 +488,12 @@
       id: 'r1-1-q031', topic: 'r1-1', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>Mixing 25 ' + U('cm3') + ' of 1.0 ' + U('mol dm-3') + ' acid with 25 ' + U('cm3') + ' of 1.0 ' + U('mol dm-3') + ' alkali gives a temperature rise of Δ<i>T</i>.</p><p>What is the temperature rise when 50 ' + U('cm3') + ' of each solution, at the same concentrations, are mixed?</p>',
-      options: ['Δ<i>T</i>', '2Δ<i>T</i>', '½Δ<i>T</i>', '4Δ<i>T</i>'],
-      answer: 0,
+      options: ['2Δ<i>T</i>', '½Δ<i>T</i>', '4Δ<i>T</i>', 'Δ<i>T</i>'],
+      answer: 3,
       misconception: {
-        1: 'Twice as much heat is released, but it is shared by twice the mass of solution, so the temperature rise is the same.',
-        2: 'The larger volume does not dilute the heat: the heat released doubles as well.',
-        3: 'Only the amounts double, not anything else. The heat doubles and the mass doubles.'
+        0: 'Twice as much heat is released, but it is shared by twice the mass of solution, so the temperature rise is the same.',
+        1: 'The larger volume does not dilute the heat: the heat released doubles as well.',
+        2: 'Only the amounts double, not anything else. The heat doubles and the mass doubles.'
       },
       hints: ['What happens to <i>n</i>, and to <i>m</i> in <i>Q</i> = <i>mc</i>Δ<i>T</i>?'],
       solution: '<p>Doubling both volumes doubles the amount reacting (so the heat released doubles) and doubles the mass of solution. Δ<i>T</i> = <i>Q</i>/(<i>mc</i>) stays the same.</p>'
@@ -541,10 +541,10 @@
       id: 'r1-1-q035', topic: 'r1-1', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>A thermometer is read to ±0.1 °C. The initial temperature is 21.3 °C and the final temperature is 29.8 °C.</p><p>What is the absolute uncertainty in Δ<i>T</i>?</p>',
-      options: ['±0.1 °C', '±0.2 °C', '±0.05 °C', '±2.4 °C'],
-      answer: 1,
+      options: ['±0.2 °C', '±0.1 °C', '±0.05 °C', '±2.4 °C'],
+      answer: 0,
       misconception: {
-        0: 'Δ<i>T</i> comes from two readings, each with its own uncertainty. When you subtract, the absolute uncertainties add.',
+        1: 'Δ<i>T</i> comes from two readings, each with its own uncertainty. When you subtract, the absolute uncertainties add.',
         2: 'Halving the uncertainty is not a rule for differences. The absolute uncertainties of the two readings add.',
         3: '2.4 is the <em>percentage</em> uncertainty (0.2 ÷ 8.5 × 100), not the absolute uncertainty.'
       },
@@ -594,10 +594,10 @@
       id: 'r1-1-q039', topic: 'r1-1', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.1.4',
       stem: '<p>Experiment 1: 50 ' + U('cm3') + ' of 1.0 ' + U('mol dm-3') + ' acid + 50 ' + U('cm3') + ' of 1.0 ' + U('mol dm-3') + ' alkali (reacting 1 : 1) gives a temperature rise Δ<i>T</i>.</p><p>Experiment 2: 100 ' + U('cm3') + ' of the same acid + 50 ' + U('cm3') + ' of the same alkali.</p><p>What is the temperature rise in experiment 2?</p>',
-      options: ['⅔Δ<i>T</i>', 'Δ<i>T</i>', '1½Δ<i>T</i>', '2Δ<i>T</i>'],
-      answer: 0,
+      options: ['Δ<i>T</i>', '⅔Δ<i>T</i>', '1½Δ<i>T</i>', '2Δ<i>T</i>'],
+      answer: 1,
       misconception: {
-        1: 'The amount reacting is the same, so the heat released is the same, but it now warms 150 g instead of 100 g.',
+        0: 'The amount reacting is the same, so the heat released is the same, but it now warms 150 g instead of 100 g.',
         2: 'The extra acid has nothing to react with: the alkali is limiting in both experiments. More acid does not release more heat.',
         3: 'Doubling the acid does not double the reaction, because the alkali runs out. It only adds mass to warm.'
       },

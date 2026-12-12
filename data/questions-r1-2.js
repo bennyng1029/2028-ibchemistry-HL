@@ -47,14 +47,14 @@
       syllabus: 'Reactivity 1.2.1',
       stem: '<p>Which statement about the energy changes when bonds break and form is correct?</p>',
       options: [
-        'Breaking a bond absorbs energy, and forming a bond releases energy.',
         'Breaking a bond releases energy, and forming a bond absorbs energy.',
+        'Breaking a bond absorbs energy, and forming a bond releases energy.',
         'Breaking and forming bonds both release energy.',
         'Breaking a bond releases energy only if the reaction is exothermic.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'This is the reverse. Atoms held by a bond attract each other, so you must put energy in to pull them apart. The idea that "breaking bonds releases energy" comes from food and fuel releasing energy overall, which is the net result of breaking and forming.',
+        0: 'This is the reverse. Atoms held by a bond attract each other, so you must put energy in to pull them apart. The idea that "breaking bonds releases energy" comes from food and fuel releasing energy overall, which is the net result of breaking and forming.',
         2: 'Pulling bonded atoms apart works against their attraction, so it always needs energy. Only forming bonds releases energy.',
         3: 'Breaking any bond is always endothermic. Whether the whole reaction is exothermic depends on the balance between energy absorbed in breaking and released in forming.'
       },
@@ -234,14 +234,14 @@
       syllabus: 'Reactivity 1.2.1',
       stem: '<p>The combustion of propane is exothermic. Which statement explains this in terms of bonds?</p>',
       options: [
-        'More energy is released when the bonds in the products form than is absorbed when the bonds in the reactants break.',
         'More energy is absorbed when the bonds in the reactants break than is released when the bonds in the products form.',
+        'More energy is released when the bonds in the products form than is absorbed when the bonds in the reactants break.',
         'Energy is released when the bonds in propane break.',
         'The products have more bonds than the reactants.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'That describes an endothermic reaction: overall energy would be taken in.',
+        0: 'That describes an endothermic reaction: overall energy would be taken in.',
         2: 'Bond breaking always absorbs energy. The energy comes from forming the strong C=O and O–H bonds.',
         3: 'Counting bonds is not enough. It is the total bond <em>enthalpy</em> that matters, and some bonds are much stronger than others.'
       },
@@ -257,14 +257,14 @@
       syllabus: 'Reactivity 1.2.2',
       stem: '<p>Which statement is Hess’s law?</p>',
       options: [
-        'The enthalpy change for a reaction is independent of the pathway between the initial and final states.',
         'The enthalpy change for a reaction depends on the number of steps it takes.',
+        'The enthalpy change for a reaction is independent of the pathway between the initial and final states.',
         'The enthalpy change of a reaction equals the activation energy of the slowest step.',
         'Energy is released when bonds break and absorbed when bonds form.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'This is the opposite of Hess’s law. However many steps you take, the total enthalpy change between the same start and finish is the same.',
+        0: 'This is the opposite of Hess’s law. However many steps you take, the total enthalpy change between the same start and finish is the same.',
         2: 'Activation energy is about rate (Reactivity 2.2), not about the overall enthalpy change.',
         3: 'This statement is wrong in itself (breaking absorbs, forming releases), and it is not Hess’s law.'
       },
@@ -275,12 +275,12 @@
       id: 'r1-2-q016', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.2.2',
       stem: '<p>For the reaction ' + C('A -> 2B') + ', Δ<i>H</i> = −120 ' + KJ + '.</p><p>What is Δ<i>H</i> for ' + C('4B -> 2A') + '?</p>',
-      options: ['+240 ' + KJ, '−240 ' + KJ, '+120 ' + KJ, '+60 ' + KJ],
-      answer: 0,
+      options: ['−240 ' + KJ, '+120 ' + KJ, '+60 ' + KJ, '+240 ' + KJ],
+      answer: 3,
       misconception: {
-        1: 'You doubled the equation but did not change the sign. Reversing a reaction changes the sign of Δ<i>H</i>.',
-        2: 'You reversed the equation but did not double it. The new equation uses twice as much of everything.',
-        3: 'You halved instead of doubling. 4B is twice 2B.'
+        0: 'You doubled the equation but did not change the sign. Reversing a reaction changes the sign of Δ<i>H</i>.',
+        1: 'You reversed the equation but did not double it. The new equation uses twice as much of everything.',
+        2: 'You halved instead of doubling. 4B is twice 2B.'
       },
       hints: ['The new equation is the old one reversed, and also multiplied by 2.'],
       solution: M('Reverse: ' + C('2B -> A') + ', Δ<i>H</i> = +120 ' + KJ) +
@@ -408,14 +408,14 @@
       syllabus: 'Reactivity 1.2.3',
       stem: '<p>Which equation represents the standard enthalpy of formation of ethanol?</p>',
       options: [
-        C('2C(s) + 3H2(g) + ½O2(g) -> C2H5OH(l)'),
         C('4C(s) + 6H2(g) + O2(g) -> 2C2H5OH(l)'),
+        C('2C(s) + 3H2(g) + ½O2(g) -> C2H5OH(l)'),
         C('2C(g) + 6H(g) + O(g) -> C2H5OH(l)'),
         C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)')
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'This makes 2 mol of ethanol. ΔH<sub>f</sub> is for <em>one</em> mole of the compound, so fractions such as ½O<sub>2</sub> are allowed.',
+        0: 'This makes 2 mol of ethanol. ΔH<sub>f</sub> is for <em>one</em> mole of the compound, so fractions such as ½O<sub>2</sub> are allowed.',
         2: 'The elements must be in their standard states: carbon as solid graphite, hydrogen and oxygen as diatomic gases, not as gaseous atoms.',
         3: 'This is the standard enthalpy of <em>combustion</em> of ethanol.'
       },
@@ -426,10 +426,10 @@
       id: 'r1-2-q026', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.2.3',
       stem: '<p>Which species has a standard enthalpy of formation of zero?</p>',
-      options: [C('O2(g)'), C('O3(g)'), C('O(g)'), C('H2O(l)')],
-      answer: 0,
+      options: [C('O3(g)'), C('O2(g)'), C('O(g)'), C('H2O(l)')],
+      answer: 1,
       misconception: {
-        1: 'Ozone is an element, but not in its standard state. The standard state of oxygen is O<sub>2</sub>(g), so forming O<sub>3</sub> from O<sub>2</sub> has an enthalpy change.',
+        0: 'Ozone is an element, but not in its standard state. The standard state of oxygen is O<sub>2</sub>(g), so forming O<sub>3</sub> from O<sub>2</sub> has an enthalpy change.',
         2: 'Gaseous oxygen atoms are not the standard state. Making them from O<sub>2</sub> needs energy to break the O=O bond.',
         3: 'Water is a compound, and forming it from hydrogen and oxygen releases a lot of energy.'
       },
@@ -441,15 +441,15 @@
       syllabus: 'Reactivity 1.2.3',
       stem: '<p>Which equation represents the standard enthalpy of combustion of methanol?</p>',
       options: [
-        C('CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)'),
         C('2CH3OH(l) + 3O2(g) -> 2CO2(g) + 4H2O(l)'),
         C('CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(g)'),
+        C('CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)'),
         C('CH3OH(l) + O2(g) -> CO(g) + 2H2O(l)')
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'This is correct chemistry but for 2 mol of methanol. ΔH<sub>c</sub> is per mole of the substance burned.',
-        2: 'Under standard conditions (298 K) water is a liquid. Using H<sub>2</sub>O(g) gives a different, less exothermic value.',
+        0: 'This is correct chemistry but for 2 mol of methanol. ΔH<sub>c</sub> is per mole of the substance burned.',
+        1: 'Under standard conditions (298 K) water is a liquid. Using H<sub>2</sub>O(g) gives a different, less exothermic value.',
         3: 'This is incomplete combustion. ΔH<sub>c</sub> is for complete combustion, with carbon ending as CO<sub>2</sub>.'
       },
       hints: ['One mole of fuel, complete combustion, standard states at 298 K.'],
@@ -519,11 +519,11 @@
       syllabus: 'Reactivity 1.2.4',
       stem: '<p>Use the given data to find the standard enthalpy change for ' + C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + '.</p>' +
         T('Given standard enthalpies of formation', ['Substance', HF + ' / ' + KJ], [[C('C2H5OH(l)'), '−278'], [C('CO2(g)'), '−394'], [C('H2O(l)'), '−286']]),
-      options: ['−1368 ' + KJ, '+1368 ' + KJ, '−796 ' + KJ, '−1646 ' + KJ],
-      answer: 0,
+      options: ['+1368 ' + KJ, '−796 ' + KJ, '−1368 ' + KJ, '−1646 ' + KJ],
+      answer: 2,
       misconception: {
-        1: 'You used reactants − products. With formation data it is products − reactants.',
-        2: 'You used the ΔH<sub>f</sub> of water once. The equation has 3H<sub>2</sub>O, so multiply by 3.',
+        0: 'You used reactants − products. With formation data it is products − reactants.',
+        1: 'You used the ΔH<sub>f</sub> of water once. The equation has 3H<sub>2</sub>O, so multiply by 3.',
         3: 'You left out the ethanol term. ΔH<sub>f</sub>(ethanol) is not zero; only elements in their standard states, such as O<sub>2</sub>, are zero.'
       },
       hints: ['ΔH<sub>f</sub> of O<sub>2</sub>(g) is zero. Multiply each value by its coefficient.'],
@@ -561,15 +561,15 @@
       syllabus: 'Reactivity 1.2.4',
       stem: '<p>Which expression gives the standard enthalpy change of a reaction from standard enthalpies of <strong>combustion</strong>?</p>',
       options: [
-        'ΣΔH<sub>c</sub><sup>⦵</sup>(reactants) − ΣΔH<sub>c</sub><sup>⦵</sup>(products)',
         'ΣΔH<sub>c</sub><sup>⦵</sup>(products) − ΣΔH<sub>c</sub><sup>⦵</sup>(reactants)',
         'ΣΔH<sub>c</sub><sup>⦵</sup>(reactants) + ΣΔH<sub>c</sub><sup>⦵</sup>(products)',
+        'ΣΔH<sub>c</sub><sup>⦵</sup>(reactants) − ΣΔH<sub>c</sub><sup>⦵</sup>(products)',
         'ΣΔH<sub>c</sub><sup>⦵</sup>(products) only, because the reactants are burned'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'That is the order for formation data. Combustion arrows point <em>down</em> from the reactants and products, so the order is reversed.',
-        2: 'In a cycle one arrow is followed forwards and the other backwards, so one sum is subtracted.',
+        0: 'That is the order for formation data. Combustion arrows point <em>down</em> from the reactants and products, so the order is reversed.',
+        1: 'In a cycle one arrow is followed forwards and the other backwards, so one sum is subtracted.',
         3: 'Both reactants and products can be burned to the same combustion products; both sums are needed.'
       },
       hints: ['Picture the cycle: reactants → combustion products → back up to products.'],
@@ -668,15 +668,15 @@
       syllabus: 'Reactivity 1.2.5',
       stem: '<p>The first electron affinity of oxygen is −141 ' + KJ + '. Which statement about the second electron affinity of oxygen, ' + C('O-(g) + e- -> O^2-(g)') + ', is correct?</p>',
       options: [
-        'It is positive, because the electron is added to a negative ion, which repels it.',
         'It is negative, because oxygen is very electronegative.',
         'It is negative and about twice the first electron affinity.',
+        'It is positive, because the electron is added to a negative ion, which repels it.',
         'It is zero, because O<sup>−</sup> already has a stable octet.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.',
-        2: 'Successive electron affinities do not simply double. The second one has the opposite sign: +753 ' + KJ + ' in the booklet.',
+        0: 'Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.',
+        1: 'Successive electron affinities do not simply double. The second one has the opposite sign: +753 ' + KJ + ' in the booklet.',
         3: 'O<sup>−</sup> has 7 outer electrons, not 8. The O<sup>2−</sup> ion is stable in a lattice only because the lattice enthalpy repays the energy.'
       },
       hints: ['What is the charge on the species receiving the electron?'],

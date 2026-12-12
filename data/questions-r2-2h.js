@@ -38,15 +38,15 @@
       stem: P('Why can the rate equation for a reaction <strong>not</strong> be written from its balanced equation?'),
       options: [
         'The balanced equation does not show the states of the reactants.',
-        'The rate equation depends on the mechanism, which the balanced equation does not show.',
         'The coefficients in the balanced equation change with temperature.',
-        'Only reactants that are gases appear in a rate equation.'
+        'Only reactants that are gases appear in a rate equation.',
+        'The rate equation depends on the mechanism, which the balanced equation does not show.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'State symbols do not decide the orders. Two reactions with the same states can have very different rate equations.',
-        2: 'Coefficients are fixed by conservation of atoms. They do not change with temperature.',
-        3: 'Reactants in solution appear in rate equations too, for example [H<sup>+</sup>] in the iodination of propanone.'
+        1: 'Coefficients are fixed by conservation of atoms. They do not change with temperature.',
+        2: 'Reactants in solution appear in rate equations too, for example [H<sup>+</sup>] in the iodination of propanone.'
       },
       hints: ['Think about what the orders tell you: which particles take part in the slow step.', 'Does the overall equation tell you the steps by which the reaction happens?'],
       solution: P('The orders in a rate equation depend on the mechanism: the series of elementary steps, and in particular the slow step. The balanced equation shows only the overall change, not the steps, so the rate equation must be found by experiment.')
@@ -85,15 +85,15 @@
         ]) + P('What is the rate equation?'),
       options: [
         RATE + '[X][Y][Z]',
-        RATE + '[X]<sup>2</sup>[Z]',
         RATE + '[X]<sup>2</sup>[Y][Z]',
-        RATE + '[X][Z]<sup>2</sup>'
+        RATE + '[X][Z]<sup>2</sup>',
+        RATE + '[X]<sup>2</sup>[Z]'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'This assumes every reactant is first order, as if the rate equation could be read from the equation. Compare the experiments.',
-        2: 'In experiments 1 and 3, [Y] triples but the rate does not change, so Y is zero order and does not appear.',
-        3: 'The orders are swapped. Doubling [X] makes the rate 4 times bigger (second order); doubling [Z] doubles it (first order).'
+        1: 'In experiments 1 and 3, [Y] triples but the rate does not change, so Y is zero order and does not appear.',
+        2: 'The orders are swapped. Doubling [X] makes the rate 4 times bigger (second order); doubling [Z] doubles it (first order).'
       },
       hints: ['Compare experiment 1 with each of the others in turn. Only one concentration changes each time.', 'A factor of 4 for a doubling means second order. No change means zero order.'],
       solution: M('1 → 2: [X] × 2, rate × 4: second order in X') +
@@ -178,10 +178,10 @@
       id: 'r2-2h-q009', topic: 'r2-2h', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.10',
       stem: P('A graph of rate against [A] is a horizontal straight line. What is the order with respect to A?'),
-      options: ['0', '1', '2', 'It cannot be found from this graph.'],
-      answer: 0,
+      options: ['1', '0', '2', 'It cannot be found from this graph.'],
+      answer: 1,
       misconception: {
-        1: 'First order gives a straight line on this graph, but it slopes up from the origin: rate ∝ [A].',
+        0: 'First order gives a straight line on this graph, but it slopes up from the origin: rate ∝ [A].',
         2: 'Second order gives an upward curve through the origin.',
         3: 'The rate–[A] graph is the most direct way to see the order. A horizontal line means the rate does not change with [A].'
       },
@@ -192,10 +192,10 @@
       id: 'r2-2h-q010', topic: 'r2-2h', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.10',
       stem: P('A graph of [A] against time is a straight line with a negative gradient, until A is used up. What is the order with respect to A?'),
-      options: ['0', '1', '2', 'It depends on the starting concentration.'],
-      answer: 0,
+      options: ['1', '0', '2', 'It depends on the starting concentration.'],
+      answer: 1,
       misconception: {
-        1: 'This confuses the two graphs. A <em>rate–[A]</em> straight line through the origin means first order. On a concentration–time graph, first order gives a curve.',
+        0: 'This confuses the two graphs. A <em>rate–[A]</em> straight line through the origin means first order. On a concentration–time graph, first order gives a curve.',
         2: 'Second order gives a curve that is steep at first and then levels off.',
         3: 'The shape tells you the order, whatever the starting concentration.'
       },
@@ -235,14 +235,14 @@
       stem: P('In the reaction A + B → C, tripling [B] while [A] stays the same does not change the initial rate. Which statement is correct?'),
       options: [
         'B does not take part in the reaction.',
-        'B does not take part in the rate-determining step or in any step before it.',
         'B must be a catalyst.',
+        'B does not take part in the rate-determining step or in any step before it.',
         'The reaction is zero order overall.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'B is in the equation, so it is used up. It just reacts in a fast step after the slow step.',
-        2: 'A catalyst is not used up, but B appears in the overall equation as a reactant.',
+        1: 'A catalyst is not used up, but B appears in the overall equation as a reactant.',
         3: 'Only B is zero order. The rate may still depend on [A].'
       },
       hints: ['Zero order means [B] does not affect the rate.', 'Which steps of a mechanism control the rate?'],
@@ -266,15 +266,15 @@
           ['1', '0.10', E('1.2', -4)], ['2', '0.20', E('4.8', -4)], ['3', '0.30', E('1.08', -3)]
         ]) + P('Which pair of graph shapes fits this reaction?'),
       options: [
+        '[A]–time: curve. Rate–[A]: curve through the origin that gets steeper.',
         '[A]–time: straight line sloping down. Rate–[A]: horizontal line.',
         '[A]–time: curve. Rate–[A]: straight line through the origin.',
-        '[A]–time: curve. Rate–[A]: curve through the origin that gets steeper.',
         '[A]–time: straight line sloping down. Rate–[A]: curve through the origin that gets steeper.'
       ],
-      answer: 2,
+      answer: 0,
       misconception: {
-        0: 'These are the zero-order shapes, but the rate clearly changes with [A].',
-        1: 'For first order the rate would double from run 1 to run 2. Here it rises 4 times.',
+        1: 'These are the zero-order shapes, but the rate clearly changes with [A].',
+        2: 'For first order the rate would double from run 1 to run 2. Here it rises 4 times.',
         3: 'A straight [A]–time line means a constant rate, which cannot happen if the rate depends on [A].'
       },
       hints: ['Compare runs 1 and 2, then 1 and 3: [A] × 2 and × 3. What happens to the rate?', 'A rate that depends on [A] falls as A is used up, so the [A]–time graph cannot be straight.'],
@@ -289,11 +289,11 @@
       id: 'r2-2h-q016', topic: 'r2-2h', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.11',
       stem: P('What are the units of the rate constant for a reaction that is first order overall? Time is measured in seconds.'),
-      options: [U('mol dm-3 s-1'), U('s-1'), U('dm3 mol-1 s-1'), U('mol dm-3 s')],
-      answer: 1,
+      options: [U('mol dm-3 s-1'), U('dm3 mol-1 s-1'), U('s-1'), U('mol dm-3 s')],
+      answer: 2,
       misconception: {
         0: 'These are the units of rate itself, which is also the unit of k for a zero-order reaction.',
-        2: 'These are the units for a second-order reaction.',
+        1: 'These are the units for a second-order reaction.',
         3: 'This turns s<sup>−1</sup> upside down. Rate is per second, so k must contain s<sup>−1</sup>.'
       },
       hints: [k + ' = rate ÷ [A].', 'Cancel ' + MOLDM + ' from the top and bottom.'],
@@ -305,15 +305,15 @@
       stem: P('Which change alters the value of the rate constant, ' + k + ', for a reaction?'),
       options: [
         'Increasing the concentration of a reactant',
-        'Increasing the temperature',
         'Using smaller volumes of the same solutions',
-        'Measuring the rate after a longer time'
+        'Measuring the rate after a longer time',
+        'Increasing the temperature'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'Concentration changes the rate, but k is the constant that links rate to concentration. It does not depend on concentration.',
-        2: 'The volume of solution used does not change the concentrations or the temperature, so k is unchanged.',
-        3: 'The rate falls as reactants are used up, but k stays the same at a fixed temperature.'
+        1: 'The volume of solution used does not change the concentrations or the temperature, so k is unchanged.',
+        2: 'The rate falls as reactants are used up, but k stays the same at a fixed temperature.'
       },
       hints: ['k is called a constant because it stays the same when concentrations change.'],
       solution: P(k + ' depends on temperature (and on the activation energy, so a catalyst changes it too). It does not depend on concentration. A higher temperature gives a larger ' + k + '.')
@@ -331,11 +331,11 @@
       id: 'r2-2h-q019', topic: 'r2-2h', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.11',
       stem: P('The rate equation for a reaction is ' + RATE + '[NO]<sup>2</sup>[' + C('O2') + ']. What are the units of ' + k + '?'),
-      options: [U('dm3 mol-1 s-1'), U('dm6 mol-2 s-1'), U('mol2 dm-6 s-1'), U('dm9 mol-3 s-1')],
-      answer: 1,
+      options: [U('dm3 mol-1 s-1'), U('mol2 dm-6 s-1'), U('dm6 mol-2 s-1'), U('dm9 mol-3 s-1')],
+      answer: 2,
       misconception: {
         0: 'These are the units for second order overall. This reaction is 2 + 1 = 3rd order overall.',
-        2: 'This is upside down. Dividing by (mol dm<sup>−3</sup>)<sup>3</sup> gives mol<sup>−2</sup> and dm<sup>+6</sup>.',
+        1: 'This is upside down. Dividing by (mol dm<sup>−3</sup>)<sup>3</sup> gives mol<sup>−2</sup> and dm<sup>+6</sup>.',
         3: 'These are the units for a reaction that is fourth order overall. This reaction is 2 + 1 = 3rd order: divide by (mol dm<sup>−3</sup>)<sup>3</sup>, not by the fourth power.'
       },
       hints: ['Overall order = 2 + 1 = 3.', k + ' = (mol dm<sup>−3</sup> s<sup>−1</sup>) ÷ (mol dm<sup>−3</sup>)<sup>3</sup>.'],
@@ -412,11 +412,11 @@
       stem: P('A proposed mechanism for ' + C('2NO2Cl -> 2NO2 + Cl2') + ' is:') +
         '<ul><li>Step 1: ' + C('NO2Cl -> NO2 + Cl') + '</li><li>Step 2: ' + C('NO2Cl + Cl -> NO2 + Cl2') + '</li></ul>' +
         P('Which species is an intermediate?'),
-      options: [C('NO2Cl'), C('NO2'), C('Cl'), C('Cl2')],
-      answer: 2,
+      options: [C('Cl'), C('NO2Cl'), C('NO2'), C('Cl2')],
+      answer: 0,
       misconception: {
-        0: 'NO<sub>2</sub>Cl is the reactant. It is in the overall equation.',
-        1: 'NO<sub>2</sub> is a product. It is formed in both steps and is not used up.',
+        1: 'NO<sub>2</sub>Cl is the reactant. It is in the overall equation.',
+        2: 'NO<sub>2</sub> is a product. It is formed in both steps and is not used up.',
         3: 'Cl<sub>2</sub> is a product in the overall equation. An intermediate never appears in the overall equation.'
       },
       hints: ['An intermediate is made in one step and used up in a later step.', 'Which species is not in the overall equation?'],
@@ -445,14 +445,14 @@
       syllabus: 'Reactivity 2.2.6',
       stem: P('For ' + C('2NO2Cl -> 2NO2 + Cl2') + ', the experimental rate equation is ' + RATE + '[' + C('NO2Cl') + ']. Which mechanism is consistent with this?'),
       options: [
-        'Step 1 (slow): ' + C('NO2Cl + NO2Cl -> 2NO2 + Cl2'),
         'Step 1 (slow): ' + C('NO2Cl -> NO2 + Cl') + '; Step 2 (fast): ' + C('NO2Cl + Cl -> NO2 + Cl2'),
+        'Step 1 (slow): ' + C('NO2Cl + NO2Cl -> 2NO2 + Cl2'),
         'Step 1 (fast): ' + C('NO2Cl -> NO2 + Cl') + '; Step 2 (slow): ' + C('NO2Cl + Cl -> NO2 + Cl2'),
         'Step 1 (fast): ' + C('NO2Cl -> NO2 + Cl') + ' (twice); Step 2 (slow): ' + C('Cl + Cl -> Cl2')
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'This single bimolecular step would give rate = k[NO<sub>2</sub>Cl]<sup>2</sup>, second order, not first.',
+        1: 'This single bimolecular step would give rate = k[NO<sub>2</sub>Cl]<sup>2</sup>, second order, not first.',
         2: 'With step 2 slow, the RDS contains NO<sub>2</sub>Cl and the intermediate Cl (made from NO<sub>2</sub>Cl), so the rate equation would be second order in NO<sub>2</sub>Cl.',
         3: 'The steps do add up, but the slow step uses two Cl atoms, and each one was made from one NO<sub>2</sub>Cl in a fast step before it. This predicts rate = k[NO<sub>2</sub>Cl]<sup>2</sup>.'
       },
@@ -467,14 +467,14 @@
         P('Which row is correct?'),
       options: [
         'Catalyst: ' + C('ClO') + '. Intermediate: ' + C('Cl'),
-        'Catalyst: ' + C('Cl') + '. Intermediate: ' + C('ClO'),
         'Catalyst: ' + C('O2') + '. Intermediate: ' + C('ClO'),
+        'Catalyst: ' + C('Cl') + '. Intermediate: ' + C('ClO'),
         'Catalyst: ' + C('Cl') + '. Intermediate: ' + C('O2')
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'Swapped. ClO is made first and then used: an intermediate. Cl is used first and then made again: a catalyst.',
-        2: 'O<sub>2</sub> is formed in both steps and never used. It is a product of the overall reaction O<sub>3</sub> + O → 2O<sub>2</sub>.',
+        1: 'O<sub>2</sub> is formed in both steps and never used. It is a product of the overall reaction O<sub>3</sub> + O → 2O<sub>2</sub>.',
         3: 'O<sub>2</sub> is a product, not an intermediate: it is not used up in a later step.'
       },
       hints: ['Add the steps to get the overall equation first. Then look for what cancels.', 'Which cancelling species is used before it is made, and which is made before it is used?'],
@@ -541,10 +541,10 @@
       id: 'r2-2h-q031', topic: 'r2-2h', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.7',
       stem: P('On the energy profile of a multistep reaction, where are the intermediates?'),
-      options: ['At the peaks', 'In the troughs between the peaks', 'At the level of the reactants', 'At the level of the products'],
-      answer: 1,
+      options: ['In the troughs between the peaks', 'At the peaks', 'At the level of the reactants', 'At the level of the products'],
+      answer: 0,
       misconception: {
-        0: 'The peaks are transition states: unstable arrangements with bonds partly broken and partly made.',
+        1: 'The peaks are transition states: unstable arrangements with bonds partly broken and partly made.',
         2: 'The reactants are on the left. An intermediate forms only after the first step.',
         3: 'The products are on the right, after the last step.'
       },
@@ -574,16 +574,16 @@
       syllabus: 'Reactivity 2.2.7',
       stem: P('An energy profile has three peaks between the reactants and the products. Which statement is correct?'),
       options: [
-        'The reaction has three steps and two intermediates.',
         'The reaction has three steps and three intermediates.',
         'The reaction has two steps and three transition states.',
-        'The reaction has three intermediates and two transition states.'
+        'The reaction has three intermediates and two transition states.',
+        'The reaction has three steps and two intermediates.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'Intermediates are in the troughs between peaks. Three peaks have only two troughs between them.',
-        2: 'Each peak is the transition state of one step, so three peaks means three steps.',
-        3: 'Swapped. The peaks are the transition states (three), and the troughs between them are intermediates (two).'
+        0: 'Intermediates are in the troughs between peaks. Three peaks have only two troughs between them.',
+        1: 'Each peak is the transition state of one step, so three peaks means three steps.',
+        2: 'Swapped. The peaks are the transition states (three), and the troughs between them are intermediates (two).'
       },
       hints: ['One step = one hump = one transition state.'],
       solution: P('Three peaks → three transition states → three elementary steps. There are two troughs between three peaks, so two intermediates.')
@@ -626,15 +626,15 @@
       stem: P('Why are termolecular steps rare in reaction mechanisms?'),
       options: [
         'Three particles cannot all have energy greater than E<sub>a</sub>.',
-        'A collision of three particles at the same moment, with enough energy and the right orientation, is very unlikely.',
         'Termolecular steps are always endothermic.',
-        'The rate equation of a termolecular step would be third order, which is not allowed.'
+        'The rate equation of a termolecular step would be third order, which is not allowed.',
+        'A collision of three particles at the same moment, with enough energy and the right orientation, is very unlikely.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'The energy is shared in the collision. The problem is getting three particles to meet at once in the right way.',
-        2: 'The number of particles does not decide whether a step is exothermic or endothermic.',
-        3: 'A third-order overall rate equation is possible, for example rate = k[NO]<sup>2</sup>[O<sub>2</sub>].'
+        1: 'The number of particles does not decide whether a step is exothermic or endothermic.',
+        2: 'A third-order overall rate equation is possible, for example rate = k[NO]<sup>2</sup>[O<sub>2</sub>].'
       },
       hints: ['Think about the chance of three particles arriving at the same point at the same instant.'],
       solution: P('Three particles must collide simultaneously, with enough energy and with the correct orientation. That is far less likely than a collision between two particles, so termolecular steps are rare.')
@@ -686,14 +686,14 @@
       syllabus: 'Reactivity 2.2.12',
       stem: P('The temperature of a reaction mixture is raised. What happens to the rate constant, ' + k + ', and the activation energy, E<sub>a</sub>?'),
       options: [
-        k + ' increases; E<sub>a</sub> decreases',
         k + ' increases; E<sub>a</sub> stays the same',
+        k + ' increases; E<sub>a</sub> decreases',
         k + ' stays the same; E<sub>a</sub> stays the same',
         k + ' stays the same; E<sub>a</sub> decreases'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'Temperature does not change E<sub>a</sub>. It changes the fraction of particles with energy ≥ E<sub>a</sub>. Lowering E<sub>a</sub> is what a catalyst does.',
+        1: 'Temperature does not change E<sub>a</sub>. It changes the fraction of particles with energy ≥ E<sub>a</sub>. Lowering E<sub>a</sub> is what a catalyst does.',
         2: 'The rate constant is temperature dependent: that is what the Arrhenius equation describes.',
         3: 'Both parts are wrong: k rises with temperature and E<sub>a</sub> is unchanged.'
       },
@@ -704,10 +704,10 @@
       id: 'r2-2h-q041', topic: 'r2-2h', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.12',
       stem: P('A graph of ln ' + k + ' (y-axis) against 1/<i>T</i> (x-axis) is a straight line. What is its gradient equal to?'),
-      options: ['−E<sub>a</sub>/<i>R</i>', 'E<sub>a</sub>/<i>R</i>', 'ln <i>A</i>', '−E<sub>a</sub>/<i>RT</i>'],
-      answer: 0,
+      options: ['E<sub>a</sub>/<i>R</i>', '−E<sub>a</sub>/<i>R</i>', 'ln <i>A</i>', '−E<sub>a</sub>/<i>RT</i>'],
+      answer: 1,
       misconception: {
-        1: 'The sign matters: ln k falls as 1/T rises, so the gradient is negative.',
+        0: 'The sign matters: ln k falls as 1/T rises, so the gradient is negative.',
         2: 'ln A is the intercept on the y-axis, not the gradient.',
         3: 'T is part of the x variable (1/T). The gradient is a constant and contains no T.'
       },
@@ -802,15 +802,15 @@
       stem: P('What does the Arrhenius factor, <i>A</i>, in ' + k + ' = <i>A</i>e<sup>−Ea/RT</sup> take into account?'),
       options: [
         'The fraction of collisions with energy equal to or greater than E<sub>a</sub>',
-        'The frequency of collisions with the proper orientation',
         'The concentrations of the reactants',
-        'The enthalpy change of the reaction'
+        'The enthalpy change of the reaction',
+        'The frequency of collisions with the proper orientation'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'That is the job of the exponential term e<sup>−Ea/RT</sup>.',
-        2: 'Concentrations appear in the rate equation, not in k.',
-        3: 'ΔH does not appear in the Arrhenius equation. Rate depends on E<sub>a</sub>, not on ΔH.'
+        1: 'Concentrations appear in the rate equation, not in k.',
+        2: 'ΔH does not appear in the Arrhenius equation. Rate depends on E<sub>a</sub>, not on ΔH.'
       },
       hints: ['Collision theory needs two things: enough energy and the right orientation. Which part of the equation handles each?'],
       solution: P('<i>A</i> takes into account the <strong>frequency of collisions with the proper orientation</strong>. The term e<sup>−Ea/RT</sup> takes into account the energy.')

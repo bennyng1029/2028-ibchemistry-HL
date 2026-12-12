@@ -31,11 +31,11 @@
     id: 'r3-4-q001', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.1',
     stem: '<p>Which species can act as a nucleophile?</p>',
-    options: [c('NH3'), c('H+'), c('CH4'), c('NO2+')],
-    answer: 0,
+    options: [c('H+'), c('CH4'), c('NH3'), c('NO2+')],
+    answer: 2,
     misconception: {
-      1: 'H<sup>+</sup> has no electrons to donate. It can only accept a pair, so it is an electrophile.',
-      2: 'Methane has no lone pair. All its electrons are in C–H bonds, so it cannot donate a pair.',
+      0: 'H<sup>+</sup> has no electrons to donate. It can only accept a pair, so it is an electrophile.',
+      1: 'Methane has no lone pair. All its electrons are in C–H bonds, so it cannot donate a pair.',
       3: 'A positive ion attracts electrons. NO<sub>2</sub><sup>+</sup> is an electrophile.'
     },
     solution: '<p>A nucleophile donates a pair of electrons. Ammonia has a lone pair on nitrogen, so it is a nucleophile even though it is neutral.</p>'
@@ -83,10 +83,10 @@
     id: 'r3-4-q005', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.3',
     stem: '<p>In a reaction mechanism, what does a full curly arrow (with a complete arrowhead) show?</p>',
-    options: ['the movement of a pair of electrons', 'the movement of one electron', 'the movement of an atom', 'the direction of the reaction'],
-    answer: 0,
+    options: ['the movement of one electron', 'the movement of a pair of electrons', 'the movement of an atom', 'the direction of the reaction'],
+    answer: 1,
     misconception: {
-      1: 'One electron is shown by a fishhook arrow with half a head.',
+      0: 'One electron is shown by a fishhook arrow with half a head.',
       2: 'Curly arrows show electrons, not atoms. Atoms follow the electrons.',
       3: 'The reaction arrow (→) between reactants and products shows direction. Curly arrows show electron pairs.'
     },
@@ -96,12 +96,12 @@
     id: 'r3-4-q006', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.2',
     stem: '<p>What is the organic product when bromoethane is warmed with aqueous sodium hydroxide?</p>',
-    options: ['ethanol', 'ethane', 'ethanoic acid', 'bromoethanol'],
-    answer: 0,
+    options: ['ethane', 'ethanoic acid', 'bromoethanol', 'ethanol'],
+    answer: 3,
     misconception: {
-      1: 'The bromine is replaced by the OH group of the nucleophile, not by a hydrogen atom.',
-      2: 'Ethanoic acid would need oxidation (Reactivity 3.2). Substitution only swaps Br for OH.',
-      3: 'In substitution the Br leaves; it is not kept alongside the new OH group.'
+      0: 'The bromine is replaced by the OH group of the nucleophile, not by a hydrogen atom.',
+      1: 'Ethanoic acid would need oxidation (Reactivity 3.2). Substitution only swaps Br for OH.',
+      2: 'In substitution the Br leaves; it is not kept alongside the new OH group.'
     },
     solution: '<p>' + c('CH3CH2Br + OH- -> CH3CH2OH + Br-') + '. The hydroxide ion substitutes the bromine, giving ethanol.</p>'
   },
@@ -109,11 +109,11 @@
     id: 'r3-4-q007', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.5',
     stem: '<p>What is the product when ethene reacts with bromine?</p>',
-    options: ['1,2-dibromoethane', 'bromoethane', '1,1-dibromoethane', 'bromoethene'],
-    answer: 0,
+    options: ['bromoethane', '1,1-dibromoethane', '1,2-dibromoethane', 'bromoethene'],
+    answer: 2,
     misconception: {
-      1: 'Bromoethane has only one Br. Br<sub>2</sub> adds two Br atoms, one to each carbon.',
-      2: 'In addition, one atom adds to each carbon of the double bond, so the two Br atoms end up on different carbons.',
+      0: 'Bromoethane has only one Br. Br<sub>2</sub> adds two Br atoms, one to each carbon.',
+      1: 'In addition, one atom adds to each carbon of the double bond, so the two Br atoms end up on different carbons.',
       3: 'Bromoethene still has a C=C. Addition removes the double bond.'
     },
     solution: '<p>' + c('CH2=CH2 + Br2 -> CH2BrCH2Br') + '. One Br adds to each carbon: 1,2-dibromoethane.</p>'
@@ -160,11 +160,11 @@
     id: 'r3-4-q011', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.2',
     stem: '<p>Iodomethane reacts with hydroxide ions: ' + c('CH3I + OH- -> CH3OH + I-') + '. What is the leaving group?</p>',
-    options: [c('I-'), c('OH-'), c('CH3+'), c('H+')],
-    answer: 0,
+    options: [c('OH-'), c('CH3+'), c('I-'), c('H+')],
+    answer: 2,
     misconception: {
-      1: 'OH<sup>−</sup> is the nucleophile: it arrives and forms the new bond.',
-      2: 'The carbon stays in the organic product. The leaving group is what is pushed off the carbon.',
+      0: 'OH<sup>−</sup> is the nucleophile: it arrives and forms the new bond.',
+      1: 'The carbon stays in the organic product. The leaving group is what is pushed off the carbon.',
       3: 'No H<sup>+</sup> is lost in this reaction.'
     },
     solution: '<p>The C–I bond breaks heterolytically and both electrons go with the iodine, which leaves as I<sup>−</sup>: the leaving group.</p>'
@@ -181,10 +181,10 @@
     id: 'r3-4-q013', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.5',
     stem: '<p>Why are alkenes attacked by electrophiles?</p>',
-    options: ['The C=C double bond is a region of high electron density.', 'The carbon atoms of a C=C bond are δ+.', 'Alkenes have lone pairs on their carbon atoms.', 'The C=C bond is weaker than a C–C single bond.'],
-    answer: 0,
+    options: ['The carbon atoms of a C=C bond are δ+.', 'The C=C double bond is a region of high electron density.', 'Alkenes have lone pairs on their carbon atoms.', 'The C=C bond is weaker than a C–C single bond.'],
+    answer: 1,
     misconception: {
-      1: 'The two carbons of C=C have the same electronegativity, so the bond is not polar. It is electron-rich, not electron-poor.',
+      0: 'The two carbons of C=C have the same electronegativity, so the bond is not polar. It is electron-rich, not electron-poor.',
       2: 'Carbon in an alkene has no lone pairs. The electrons that attract electrophiles are the bonding pairs of the double bond.',
       3: 'A C=C bond is stronger than a C–C single bond (though less than twice as strong). Electron density, not weakness, attracts electrophiles.'
     },
@@ -274,11 +274,11 @@
     id: 'r3-4-q022', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.5',
     stem: '<p>What is formed when but-2-ene reacts with hydrogen chloride?</p>',
-    options: ['2-chlorobutane only', '1-chlorobutane only', 'a mixture of 1-chlorobutane and 2-chlorobutane', '2,3-dichlorobutane'],
-    answer: 0,
+    options: ['1-chlorobutane only', 'a mixture of 1-chlorobutane and 2-chlorobutane', '2-chlorobutane only', '2,3-dichlorobutane'],
+    answer: 2,
     misconception: {
-      1: 'The new atoms add to the two carbons of the double bond, carbons 2 and 3. Carbon 1 is not involved.',
-      2: 'But-2-ene is symmetrical, so adding H and Cl either way round gives the same compound.',
+      0: 'The new atoms add to the two carbons of the double bond, carbons 2 and 3. Carbon 1 is not involved.',
+      1: 'But-2-ene is symmetrical, so adding H and Cl either way round gives the same compound.',
       3: 'A dichloro product needs Cl<sub>2</sub>. HCl adds one H and one Cl.'
     },
     solution: '<p>' + c('CH3CH=CHCH3 + HCl -> CH3CHClCH2CH3') + '. Because the molecule is symmetrical, there is only one product, 2-chlorobutane.</p>'
@@ -287,10 +287,10 @@
     id: 'r3-4-q023', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.4',
     stem: '<p>Bromine is non-polar, yet Br<sub>2</sub> acts as an electrophile towards ethene. Which statement explains this?</p>',
-    options: ['The electron-rich C=C bond repels the electrons of Br–Br, so the nearer Br atom becomes δ+ and can accept a pair.', 'Br<sub>2</sub> splits into Br• radicals, which accept electrons.', 'Bromine has lone pairs, which it donates to the carbon atoms.', 'Ethene donates a proton to bromine.'],
-    answer: 0,
+    options: ['Br<sub>2</sub> splits into Br• radicals, which accept electrons.', 'The electron-rich C=C bond repels the electrons of Br–Br, so the nearer Br atom becomes δ+ and can accept a pair.', 'Bromine has lone pairs, which it donates to the carbon atoms.', 'Ethene donates a proton to bromine.'],
+    answer: 1,
     misconception: {
-      1: 'Radicals need UV light and they do not accept pairs. Addition of bromine happens in the dark.',
+      0: 'Radicals need UV light and they do not accept pairs. Addition of bromine happens in the dark.',
       2: 'Donating lone pairs is what a nucleophile does. The electrophile accepts a pair.',
       3: 'Ethene is not acting as an acid here. The C=C electrons are what react.'
     },
@@ -308,10 +308,10 @@
     id: 'r3-4-q025', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.1',
     stem: '<p>Consider the reaction ' + c('CH3Br + NH3 -> CH3NH2 + HBr') + '. Which row identifies the nucleophile and the electrophile?</p>',
-    options: ['nucleophile: NH<sub>3</sub>; electrophile: CH<sub>3</sub>Br', 'nucleophile: CH<sub>3</sub>Br; electrophile: NH<sub>3</sub>', 'nucleophile: HBr; electrophile: CH<sub>3</sub>NH<sub>2</sub>', 'nucleophile: NH<sub>3</sub>; electrophile: HBr'],
-    answer: 0,
+    options: ['nucleophile: CH<sub>3</sub>Br; electrophile: NH<sub>3</sub>', 'nucleophile: NH<sub>3</sub>; electrophile: CH<sub>3</sub>Br', 'nucleophile: HBr; electrophile: CH<sub>3</sub>NH<sub>2</sub>', 'nucleophile: NH<sub>3</sub>; electrophile: HBr'],
+    answer: 1,
     misconception: {
-      1: 'The species with the lone pair is the donor. NH<sub>3</sub> has the lone pair; the δ+ carbon of CH<sub>3</sub>Br accepts it.',
+      0: 'The species with the lone pair is the donor. NH<sub>3</sub> has the lone pair; the δ+ carbon of CH<sub>3</sub>Br accepts it.',
       2: 'Nucleophile and electrophile are reactants. HBr and CH<sub>3</sub>NH<sub>2</sub> are products.',
       3: 'HBr is a product here. The electrophile is the reactant that accepts the pair: the δ+ C of CH<sub>3</sub>Br.'
     },
@@ -321,10 +321,10 @@
     id: 'r3-4-q026', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.5',
     stem: '<p>Which test distinguishes hex-1-ene from hexane?</p>',
-    options: ['Add bromine water in the dark: only hex-1-ene decolourizes it.', 'Add water: only hexane dissolves.', 'Add aqueous sodium hydroxide: only hex-1-ene reacts.', 'Burn them: only hexane gives carbon dioxide.'],
-    answer: 0,
+    options: ['Add water: only hexane dissolves.', 'Add bromine water in the dark: only hex-1-ene decolourizes it.', 'Add aqueous sodium hydroxide: only hex-1-ene reacts.', 'Burn them: only hexane gives carbon dioxide.'],
+    answer: 1,
     misconception: {
-      1: 'Both are non-polar hydrocarbons and neither dissolves in water.',
+      0: 'Both are non-polar hydrocarbons and neither dissolves in water.',
       2: 'Hydroxide ions are nucleophiles. They attack δ+ carbons, which neither compound has.',
       3: 'Both are hydrocarbons, and both burn to give carbon dioxide and water.'
     },
@@ -364,10 +364,10 @@
     id: 'r3-4-q030', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.5',
     stem: '<p>An alkene X has four carbon atoms in a straight chain. X reacts with HBr to give only one product, and with Br<sub>2</sub> to give 2,3-dibromobutane. What is X?</p>',
-    options: ['but-2-ene', 'but-1-ene', 'butane', 'buta-1,3-diene'],
-    answer: 0,
+    options: ['but-1-ene', 'but-2-ene', 'butane', 'buta-1,3-diene'],
+    answer: 1,
     misconception: {
-      1: 'But-1-ene would give 1,2-dibromobutane, and two possible products with HBr.',
+      0: 'But-1-ene would give 1,2-dibromobutane, and two possible products with HBr.',
       2: 'Butane is an alkane. It has no C=C bond for bromine or HBr to add across.',
       3: 'With two C=C bonds, enough bromine would add four Br atoms, not two.'
     },
@@ -397,12 +397,12 @@
     id: 'r3-4-q033', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
     syllabus: 'Reactivity 3.4.1',
     stem: '<p>Bromoethane reacts much faster with hydroxide ions than with water, although both are nucleophiles. Which explanation is best?</p>',
-    options: ['OH<sup>−</sup> is negatively charged, so it is more strongly attracted to the δ+ carbon.', 'Water has no lone pairs on its oxygen atom.', 'OH<sup>−</sup> is an electrophile and water is a nucleophile.', 'Water reacts by radical substitution, which is slower.'],
-    answer: 0,
+    options: ['Water has no lone pairs on its oxygen atom.', 'OH<sup>−</sup> is an electrophile and water is a nucleophile.', 'Water reacts by radical substitution, which is slower.', 'OH<sup>−</sup> is negatively charged, so it is more strongly attracted to the δ+ carbon.'],
+    answer: 3,
     misconception: {
-      1: 'The oxygen in water has two lone pairs. That is why water can be a nucleophile at all.',
-      2: 'Both donate a lone pair to carbon, so both act as nucleophiles here.',
-      3: 'Radical substitution needs radicals, made by UV light. Water reacts by nucleophilic substitution.'
+      0: 'The oxygen in water has two lone pairs. That is why water can be a nucleophile at all.',
+      1: 'Both donate a lone pair to carbon, so both act as nucleophiles here.',
+      2: 'Radical substitution needs radicals, made by UV light. Water reacts by nucleophilic substitution.'
     },
     solution: '<p>Both donate an O lone pair to the δ+ carbon. The full negative charge of OH<sup>−</sup> makes it more strongly attracted to that carbon than a neutral water molecule, so it reacts faster.</p>'
   },
