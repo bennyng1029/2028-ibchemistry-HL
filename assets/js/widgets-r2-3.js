@@ -323,7 +323,7 @@
   function lcRun(sys, c0, K, speed, dur, npts, t0) {
     var p = 1, sum = 0;
     sys.sp.forEach(function (s, i) { if (s.solvent) return; if (s.nu < 0) p *= Math.pow(c0[i], -s.nu); sum += s.nu * s.nu / c0[i]; });
-    var kf = 0.45 * speed / (p * sum), kb = kf / K, c = c0.slice(), tt = 0, out = [[t0, c.slice()]], step = dur / npts, next = step, guard = 0;
+    var kf = 0.7 * speed / (p * sum), kb = kf / K, c = c0.slice(), tt = 0, out = [[t0, c.slice()]], step = dur / npts, next = step, guard = 0;
     while (tt < dur - 1e-9 && guard++ < 200000) {
       var net = lcRates(sys, c, kf, kb), dt = step;
       sys.sp.forEach(function (s, i) { if (s.solvent) return; var d = Math.abs(s.nu * net); if (d > 0) dt = Math.min(dt, 0.004 * c[i] / d); });
@@ -419,7 +419,7 @@
         catalyst = true; speed = 3; change = t('Catalyst added');
         catBtn.disabled = true; catBtn.innerHTML = t('Catalyst present');
       }
-      var Q = prodQ(S.sp, cNew), rel = Q / K, dir = Math.abs(rel - 1) < 1e-6 ? 0 : rel < 1 ? 1 : -1;
+      var Q = prodQ(S.sp, cNew), rel = Q / K, dir = Math.abs(rel - 1) < 0.005 ? 0 : rel < 1 ? 1 : -1;
       // explanation
       if (kind === 'add') why = t('Adding a reactant: the system uses up some of it by making more products, so the position shifts to the right. K does not change.');
       if (kind === 'remove') why = t('Removing a product: the system makes more of it to replace some of what was removed, so the position shifts to the right. K does not change.');

@@ -406,7 +406,7 @@
     var sol = w.select({ label: t('Solution'), options: SOLS.map(function (s) { return { value: s.id, label: solLabel(s) }; }), value: w.options.start || 'nacl', onChange: onSol });
     var conc = w.select({ label: t('Concentration'), options: [{ value: 'conc', label: t('concentrated') }, { value: 'dil', label: t('dilute') }], value: 'conc', onChange: update });
     var elec = w.select({ label: t('Electrodes'), options: [{ value: 'inert', label: t('inert (graphite or platinum)') }], value: 'inert', onChange: update });
-    var svg = w.svg('0 0 380 300', { label: t('Electrolytic cell: a power supply, an anode on the left and a cathode on the right, dipping into the solution') });
+    var svg = w.svg('0 0 320 300', { label: t('Electrolytic cell: a power supply, an anode on the left and a cathode on the right, dipping into the solution') });
     svg.setAttribute('class', 'r32h-svg');
     var setC = w.readoutItem(t('Cathode (−) product'));
     var setA = w.readoutItem(t('Anode (+) product'));
@@ -455,25 +455,25 @@
     function prodName(x) { return x.electrode ? t('copper dissolves (Cu²⁺)') : uni(x.prod); }
     function drawSetup(d) {
       clear(svg);
-      var XL = 125, XR = 255, g = sv('g', {}, svg);
+      var XL = 100, XR = 220, g = sv('g', {}, svg);
       // power supply
-      sv('path', { d: 'M' + XL + ' 74 V34 H178 M202 34 H' + XR + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
-      sv('line', { x1: 180, y1: 20, x2: 180, y2: 48, stroke: 'var(--ink)', 'stroke-width': 2 }, g);
-      sv('line', { x1: 200, y1: 26, x2: 200, y2: 42, stroke: 'var(--ink)', 'stroke-width': 5 }, g);
-      txt(g, 168, 20, '+', { bold: true, size: 16, off: true });
-      txt(g, 214, 20, MINUS, { bold: true, size: 16, off: true });
+      sv('path', { d: 'M' + XL + ' 74 V34 H148 M172 34 H' + XR + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
+      sv('line', { x1: 150, y1: 20, x2: 150, y2: 48, stroke: 'var(--ink)', 'stroke-width': 2 }, g);
+      sv('line', { x1: 170, y1: 26, x2: 170, y2: 42, stroke: 'var(--ink)', 'stroke-width': 5 }, g);
+      txt(g, 138, 20, '+', { bold: true, size: 18, off: true });
+      txt(g, 184, 20, MINUS, { bold: true, size: 18, off: true });
       // beaker and solution
-      sv('rect', { x: 50, y: 130, width: 280, height: 120, fill: 'var(--surface-2)' }, g);
-      sv('path', { d: 'M50 100 V250 H330 V100', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 2 }, g);
-      sv('line', { x1: 50, y1: 130, x2: 330, y2: 130, stroke: 'var(--line-strong)', 'stroke-dasharray': '4 3' }, g);
-      txt(g, 190, 215, solLabel(d.s), { size: 12.5, off: !d.s.water });
-      if (d.s.an === 'cl') txt(g, 190, 233, d.dilute ? t('dilute') : t('concentrated'), { size: 12, fill: 'var(--ink-2)' });
+      sv('rect', { x: 30, y: 130, width: 260, height: 120, fill: 'var(--surface-2)' }, g);
+      sv('path', { d: 'M30 100 V250 H290 V100', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 2 }, g);
+      sv('line', { x1: 30, y1: 130, x2: 290, y2: 130, stroke: 'var(--line-strong)', 'stroke-dasharray': '4 3' }, g);
+      txt(g, 160, 212, d.s.water ? t('water + dilute H₂SO₄') : uni(d.s.f) + '(aq)', { size: 14, off: !d.s.water });
+      if (d.s.an === 'cl' && !d.cu) txt(g, 160, 232, d.dilute ? t('dilute') : t('concentrated'), { size: 14, fill: 'var(--ink-2)' });
       // electrodes
       [XL, XR].forEach(function (x, i) {
         var copper = d.cu, isAnode = i === 0;
         var wdt = copper && isAnode ? 12 : 16;
         sv('rect', { x: x - wdt / 2, y: 74, width: wdt, height: 150, fill: copper ? 'var(--ink-2)' : 'var(--ink-3)', stroke: 'var(--ink-2)' }, g);
-        txt(g, x + (i ? 12 : -12), 92, copper ? 'Cu' : 'C', { anchor: i ? 'start' : 'end', bold: true, size: 13, off: true });
+        txt(g, x + (i ? 13 : -13), 92, copper ? 'Cu' : 'C', { anchor: i ? 'start' : 'end', bold: true, size: 15, off: true });
       });
       // products
       function bubbles(x) { [[-15, 205], [13, 190], [-12, 172], [15, 156], [-14, 142]].forEach(function (b) { sv('circle', { cx: x + b[0], cy: b[1], r: 4, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.3 }, g); }); }
@@ -482,10 +482,10 @@
       if (d.an.prod === 'O2' || d.an.prod === 'Cl2') bubbles(XL);
       else if (d.an.electrode) sv('path', { d: 'M' + (XL - 6) + ' 140 l-3 12 l3 12 l-3 12 l3 12 l-3 12 l3 12 l-3 12', fill: 'none', stroke: 'var(--surface-2)', 'stroke-width': 3 }, g);
       else sv('path', { d: 'M' + (XL + 10) + ' 140 q8 20 -2 40 q-8 20 4 40', fill: 'none', stroke: 'var(--accent)', 'stroke-width': 3, 'stroke-dasharray': '3 3' }, g);
-      txt(g, XL, 272, t('anode (+)'), { bold: true });
-      txt(g, XR, 272, t('cathode (−)'), { bold: true });
-      txt(g, XL, 291, prodName(d.an), { size: 13, fill: 'var(--accent-ink)', bold: true });
-      txt(g, XR, 291, d.cat.prod === 'H2' ? uni('H2') : d.cat.prod, { size: 13, fill: 'var(--accent-ink)', bold: true, off: true });
+      txt(g, XL, 273, t('anode (+)'), { bold: true, size: 16 });
+      txt(g, XR, 273, t('cathode (−)'), { bold: true, size: 16 });
+      txt(g, XL, 293, prodName(d.an), { size: 15, fill: 'var(--accent-ink)', bold: true });
+      txt(g, XR, 293, d.cat.prod === 'H2' ? uni('H2') : d.cat.prod, { size: 15, fill: 'var(--accent-ink)', bold: true, off: true });
     }
     function update() {
       var d = decide(), s = d.s;
@@ -498,16 +498,17 @@
       // comparison table
       function row(x, chosen, side) {
         var eq = side === 'c' ? (x.water ? redArrow(BY.h2o) : redArrow(x.c)) : x.eq;
-        return '<tr' + (chosen ? ' class="r32h-chosen"' : '') + '><td>' + F(x.sp) + (x.electrode ? ' ' + t('(the anode)') : '') + '</td><td>' + eq +
-          '</td><td class="num">' + eVu(x.c.E) + '</td><td>' + (chosen ? '<b>' + t('✓ wins') + '</b>' : '') + '</td></tr>';
+        return '<tr' + (chosen ? ' class="r32h-chosen"' : '') + '><td>' + eq + (x.electrode ? ' ' + t('(the anode itself)') : '') +
+          '</td><td class="num">' + eVu(x.c.E) + '</td><td>' + (chosen ? '<b>' + t('✓ happens') + '</b>' : '') + '</td></tr>';
       }
-      var head = '<thead><tr><th scope="col">' + t('Species') + '</th><th scope="col">' + t('Half-equation') + '</th><th scope="col" class="num">E⦵</th><th scope="col">' + t('Result') + '</th></tr></thead>';
-      var html = '<div class="table-scroll"><table class="data r32h-table"><caption>' + t('At the cathode (−): the most positive E⦵ is reduced') + '</caption>' + head + '<tbody>' +
+      var head = '<thead><tr><th scope="col">' + t('Possible reaction') + '</th><th scope="col" class="num">E⦵</th><th scope="col"><span class="sr-only">' + t('Result') + '</span></th></tr></thead>';
+      var html = '<p class="r32h-cap">' + t('At the cathode (−): the most positive E⦵ is reduced.') + '</p><div class="table-scroll"><table class="data r32h-table">' + head + '<tbody>' +
         d.catC.map(function (x) { return row(x, x === d.cat, 'c'); }).join('') + '</tbody></table></div>';
+      html += '<p class="r32h-cap">' + t('At the anode (+): the least positive E⦵ is oxidized.') + '</p>';
       if (s.an === 'so4' || s.an === 'no3') {
         html += '<p class="r32h-note">' + t('{ion} is very hard to oxidize, so it is not discharged at the anode.', { ion: F(ANION[s.an].sp) }) + '</p>';
       }
-      html += '<div class="table-scroll"><table class="data r32h-table"><caption>' + t('At the anode (+): the least positive E⦵ is oxidized') + '</caption>' + head + '<tbody>' +
+      html += '<div class="table-scroll"><table class="data r32h-table">' + head + '<tbody>' +
         d.anC.map(function (x) { return row(x, x === d.an, 'a'); }).join('') + '</tbody></table></div>';
       if (d.concNote) html += '<p class="r32h-note">' + d.concNote + '</p>';
       if (s.cat !== 'h' && d.cat.water && !s.water) html += '<p class="r32h-note">' + t('Water is reduced instead of {ion}: its E⦵ (−0.83 V) is much more positive.', { ion: F(BY[s.cat].ox[0][1]) }) + '</p>';
@@ -529,7 +530,7 @@
     var other = w.select({ label: t('Other electrode'), options: [{ value: 'bar', label: t('a bar of the plating metal') }, { value: 'c', label: t('a graphite rod') }], value: 'bar', onChange: update });
     var elyte = w.select({ label: t('Electrolyte'), options: ELYTES.map(function (e) { return { value: e.id, label: uni(e.f) + '(aq)' }; }), value: w.options.elyte || 'cuso4', onChange: update });
     var time = w.slider({ label: t('Time switched on'), min: 0, max: 10, step: 1, value: 4, unit: 'min', onInput: update });
-    var svg = w.svg('0 0 380 300', { label: t('Electroplating cell: a key and a second electrode in an electrolyte, joined to a power supply') });
+    var svg = w.svg('0 0 320 300', { label: t('Electroplating cell: a key and a second electrode in an electrolyte, joined to a power supply') });
     svg.setAttribute('class', 'r32h-svg');
     var setCat = w.readoutItem(t('Cathode (−) equation'));
     var setAn = w.readoutItem(t('Anode (+) equation'));
@@ -579,15 +580,15 @@
       setRes(res);
       // drawing
       clear(svg);
-      var XL = 125, XR = 255, g = sv('g', {}, svg);
-      sv('path', { d: 'M' + XL + ' 74 V34 H178 M202 34 H' + XR + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
-      sv('line', { x1: 180, y1: 20, x2: 180, y2: 48, stroke: 'var(--ink)', 'stroke-width': 2 }, g);
-      sv('line', { x1: 200, y1: 26, x2: 200, y2: 42, stroke: 'var(--ink)', 'stroke-width': 5 }, g);
-      txt(g, 168, 20, '+', { bold: true, size: 16, off: true });
-      txt(g, 214, 20, MINUS, { bold: true, size: 16, off: true });
-      sv('rect', { x: 50, y: 120, width: 280, height: 130, fill: 'var(--surface-2)' }, g);
-      sv('path', { d: 'M50 96 V250 H330 V96', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 2 }, g);
-      txt(g, 190, 244, uni(e.f) + '(aq)', { size: 12.5, off: true });
+      var XL = 100, XR = 220, g = sv('g', {}, svg);
+      sv('path', { d: 'M' + XL + ' 74 V34 H148 M172 34 H' + XR + ' V74', fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 2 }, g);
+      sv('line', { x1: 150, y1: 20, x2: 150, y2: 48, stroke: 'var(--ink)', 'stroke-width': 2 }, g);
+      sv('line', { x1: 170, y1: 26, x2: 170, y2: 42, stroke: 'var(--ink)', 'stroke-width': 5 }, g);
+      txt(g, 138, 20, '+', { bold: true, size: 18, off: true });
+      txt(g, 184, 20, MINUS, { bold: true, size: 18, off: true });
+      sv('rect', { x: 30, y: 120, width: 260, height: 130, fill: 'var(--surface-2)' }, g);
+      sv('path', { d: 'M30 96 V250 H290 V96', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 2 }, g);
+      txt(g, 160, 242, uni(e.f) + '(aq)', { size: 14, off: true });
       var keyX = keyNeg ? XR : XL, barX = keyNeg ? XL : XR;
       var coat = keyNeg && deposit ? Math.min(5, min * 0.5) : 0;
       drawKey(g, keyX, coat, anodeIsKey && min > 0);
@@ -598,11 +599,11 @@
       sv('rect', { x: barX - bw / 2, y: 74, width: bw, height: 150, fill: bar ? 'var(--ink-2)' : 'var(--ink-3)', stroke: 'var(--ink-2)' }, g);
       if (!bar && keyNeg && min > 0) [[-15, 205], [13, 190], [-12, 172], [15, 156]].forEach(function (b) { sv('circle', { cx: barX + b[0], cy: b[1], r: 4, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.3 }, g); });
       if (keyNeg && !deposit && min > 0) [[-24, 205], [22, 190], [-20, 172], [24, 160]].forEach(function (b) { sv('circle', { cx: keyX + b[0], cy: b[1], r: 4, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.3 }, g); });
-      txt(g, barX + (barX === XL ? -14 : 14), 92, bar ? m.sym : 'C', { anchor: barX === XL ? 'end' : 'start', bold: true, size: 13, off: true });
-      txt(g, XL, 272, t('anode (+)'), { bold: true });
-      txt(g, XR, 272, t('cathode (−)'), { bold: true });
-      txt(g, keyX, 291, t('key'), { size: 13, fill: 'var(--ink-2)' });
-      txt(g, barX, 291, bar ? t('{m} bar', { m: m.name }) : t('graphite'), { size: 13, fill: 'var(--ink-2)' });
+      txt(g, barX + (barX === XL ? -14 : 14), 92, bar ? m.sym : 'C', { anchor: barX === XL ? 'end' : 'start', bold: true, size: 15, off: true });
+      txt(g, XL, 273, t('anode (+)'), { bold: true, size: 16 });
+      txt(g, XR, 273, t('cathode (−)'), { bold: true, size: 16 });
+      txt(g, keyX, 293, t('key'), { size: 15, fill: 'var(--ink-2)' });
+      txt(g, barX, 293, bar ? t('{m} bar', { m: m.name }) : t('graphite'), { size: 15, fill: 'var(--ink-2)' });
     }
     update();
   });
