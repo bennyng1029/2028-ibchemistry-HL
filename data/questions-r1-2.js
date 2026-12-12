@@ -676,7 +676,7 @@
       answer: 2,
       misconception: {
         0: 'Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.',
-        1: 'Successive electron affinities do not simply double. The second one has the opposite sign: +753 ' + KJ + ' in the booklet.',
+        1: 'Successive electron affinities do not simply double. The second one has the opposite sign: +753 ' + KJ + ' (a typical textbook value).',
         3: 'O<sup>−</sup> has 7 outer electrons, not 8. The O<sup>2−</sup> ion is stable in a lattice only because the lattice enthalpy repays the energy.'
       },
       hints: ['What is the charge on the species receiving the electron?'],
@@ -789,7 +789,7 @@
       solution: M('−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401') +
         M('−635 = <i>x</i> − 1380') +
         M('<i>x</i> = <strong>+745 ' + KJ + '</strong>') +
-        P('Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. The booklet value is +753 ' + KJ + '; data from different sources do not close a cycle exactly.')
+        P('Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. A typical textbook value is +753 ' + KJ + '; data from different sources do not close a cycle exactly.')
     },
     {
       id: 'r1-2-q051', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
