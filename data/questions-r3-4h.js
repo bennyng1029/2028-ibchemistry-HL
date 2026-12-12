@@ -657,9 +657,9 @@
     syllabus: 'Reactivity 3.4.12',
     stem: '<p>Put these carbocations in order of stability, <strong>least stable first</strong>.</p>',
     options: [
-      '<span class="chem">CH3CH2CH2<span></span></span><sup>+</sup> (positive charge on the end carbon)',
-      '<span class="chem">CH3CHCH3<span></span></span> with the positive charge on the middle carbon',
-      '<span class="chem">(CH3)3C<span></span></span><sup>+</sup>'
+      f('CH3CH2CH2^+') + ' (positive charge on the end carbon)',
+      '<span class="chem">CH<sub>3</sub>C<sup>+</sup>HCH<sub>3</sub><span></span></span> (positive charge on the middle carbon)',
+      f('(CH3)3C^+')
     ],
     hints: ['Count the alkyl groups on the positive carbon.', 'More alkyl groups, more stable.'],
     solution: '<p>Primary (1 alkyl group) &lt; secondary (2) &lt; tertiary (3). Alkyl groups push electron density towards C<sup>+</sup> and spread the charge.</p>'

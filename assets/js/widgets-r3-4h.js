@@ -191,7 +191,7 @@
       bond(g, C.x, C.y, r.x, r.y, 1, 12, 14); txt(g, r.x + 10, r.y + 5, 'CH3');
     } else {
       bond(g, C.x, C.y, C.x, C.y - 50, 1, 12, 12); txt(g, C.x, C.y - 58, 'CH3');
-      bond(g, C.x, C.y, C.x - 52, C.y, 1, 12, 20); txt(g, C.x - 76, C.y, 'H3C');
+      bond(g, C.x, C.y, C.x - 46, C.y, 1, 12, 2); txt(g, C.x - 48, C.y, 'H3C', { anchor: 'end' });
       bond(g, C.x, C.y, C.x, C.y + 50, 1, 12, 12); txt(g, C.x, C.y + 60, 'CH3');
     }
     if (withPlus) txt(g, C.x + 15, C.y - 17, '+', { size: 20 });
@@ -206,21 +206,21 @@
   };
   FR.sn1Cation = function (svg, g) {
     tBuC(g, { x: 180, y: 125 }, true, true);
-    halide(g, 360, 125, 'Br');
+    halide(g, 320, 125, 'Br');
   };
   FR.sn1Attack = function (svg, g, a) {
     txt(g, 18, 120, 'H'); bond(g, 18, 120, 52, 120, 1, 9, 11); txt(g, 52, 120, 'O'); lp(g, 52, 101, 90); lp(g, 52, 139, 270); lp(g, 70, 120, 0);
     txt(g, 68, 100, '−', { size: 18 });
     tBuC(g, { x: 230, y: 125 }, true, true);
     if (a[0]) curly(svg, g, 76, 113, 216, 116, 34);
-    txt(g, 410, 125, '+ Br^−', { anchor: 'middle' });
+    txt(g, 350, 125, '+ Br^−', { anchor: 'middle' });
     return { lpO: [72, 120], O: [52, 120], C: [230, 125], plus: [245, 108], Me: [230, 67] };
   };
   FR.sn1Prod = function (svg, g) {
     tBuC(g, { x: 190, y: 120 }, false, false);
-    bond(g, 190, 120, 290, 120, 1, 12, 18); txt(g, 306, 120, 'OH');
-    txt(g, 355, 120, '+', { cls: 'r34h-ink' });
-    halide(g, 410, 120, 'Br');
+    bond(g, 190, 120, 262, 120, 1, 12, 4); txt(g, 258, 120, 'OH', { anchor: 'start' });
+    txt(g, 318, 120, '+', { cls: 'r34h-ink' });
+    halide(g, 370, 120, 'Br');
   };
 
   /* --- Electrophilic addition to ethene / propene ----------------------------- */

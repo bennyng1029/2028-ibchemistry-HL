@@ -195,7 +195,7 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
         </div>
 
         <h3>Why bond-enthalpy answers are only estimates</h3>
-        <p>An accurate measured value for burning liquid ethanol to liquid water is about −1368 kJ mol<sup>−1</sup>, but bond enthalpies give −1263 kJ mol<sup>−1</sup>. There are two reasons, and you need both.</p>
+        <p>An accurate measured value for burning liquid ethanol to liquid water is about −1367 kJ mol<sup>−1</sup>, but bond enthalpies give −1263 kJ mol<sup>−1</sup>. There are two reasons, and you need both.</p>
         <ol>
           <li><b>They are averages.</b> The real strength of a bond depends a little on the rest of the molecule, so the average is never exactly right for one particular compound.</li>
           <li><b>They apply to gases.</b> Under standard conditions ethanol and water are liquids. When water vapour condenses, extra energy is released, and a bond-enthalpy calculation leaves it out.</li>
@@ -381,7 +381,7 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
         <p>Why are they opposite ways round? In the formation cycle the arrows point <em>up</em> from the elements to both reactants and products. In the combustion cycle the arrows point <em>down</em> from both reactants and products to CO<sub>2</sub> and H<sub>2</sub>O. Going against an arrow changes its sign, so the order flips.</p>
 
         <figure data-s1-widget="r1-2.route" data-title="Formation or combustion: which way round?">
-          <p class="widget__fallback">Formation data: ΔH = ΣΔHf(products) − ΣΔHf(reactants), elements count as zero. Combustion data: ΔH = ΣΔHc(reactants) − ΣΔHc(products), CO₂ and H₂O count as zero. For C₂H₄ + H₂ → C₂H₆ both give −136 kJ mol⁻¹.</p>
+          <p class="widget__fallback">Formation data: ΔH = ΣΔHf(products) − ΣΔHf(reactants), elements count as zero. Combustion data: ΔH = ΣΔHc(reactants) − ΣΔHc(products), CO₂ and H₂O count as zero. For C₂H₄ + H₂ → C₂H₆ they give −136 and −137 kJ mol⁻¹: the same within the rounding of the data.</p>
           <figcaption>Choose a reaction and the kind of data. The cycle shows which way the arrows point. Then try “Swapped order” to see the most common slip: the sign flips.</figcaption>
         </figure>
 
@@ -405,7 +405,7 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
               <div class="worked__math">Δ<i>H</i><sup>⦵</sup> = −1646 − (−278) = <b>−1368 kJ mol<sup>−1</sup></b></div>
             </li>
           </ol>
-          <div class="worked__answer"><p>Δ<i>H</i><sup>⦵</sup> = −1368 kJ mol<sup>−1</sup>, which is the enthalpy of combustion of ethanol.</p></div>
+          <div class="worked__answer"><p>Δ<i>H</i><sup>⦵</sup> = −1368 kJ mol<sup>−1</sup>. This is the enthalpy of combustion of ethanol; tables give −1367, the same within rounding.</p></div>
         </div>
 
         <div class="worked" data-s1-worked>
@@ -440,6 +440,7 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
           <div class="tryit__solution">
             <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup></div>
             <div class="worked__math">Δ<i>H</i><sup>⦵</sup> = −2326 − (−104) = −2222 kJ mol<sup>−1</sup></div>
+            <p>Tables of combustion data give −2219 kJ mol<sup>−1</sup>; the small difference is rounding in the data.</p>
           </div>
         </div>
 
@@ -474,8 +475,8 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
               <tr><th scope="row">Enthalpy of atomization of Cl: ½ × Cl–Cl bond enthalpy (given 242)</th><td><span class="chem">½Cl2(g) -> Cl(g)</span></td><td class="num">+121</td></tr>
               <tr><th scope="row">First ionization energy of Na</th><td><span class="chem">Na(g) -> Na+(g) + e-</span></td><td class="num">+496</td></tr>
               <tr><th scope="row">First electron affinity of Cl</th><td><span class="chem">Cl(g) + e- -> Cl-(g)</span></td><td class="num">−349</td></tr>
-              <tr><th scope="row">Lattice enthalpy of NaCl</th><td><span class="chem">NaCl(s) -> Na+(g) + Cl-(g)</span></td><td class="num">+790</td></tr>
-              <tr><th scope="row">Enthalpy of formation of NaCl (given)</th><td><span class="chem">Na(s) + ½Cl2(g) -> NaCl(s)</span></td><td class="num">−415</td></tr>
+              <tr><th scope="row">Enthalpy of formation of NaCl (given)</th><td><span class="chem">Na(s) + ½Cl2(g) -> NaCl(s)</span></td><td class="num">−411</td></tr>
+              <tr><th scope="row">Lattice enthalpy of NaCl (data booklet)</th><td><span class="chem">NaCl(s) -> Na+(g) + Cl-(g)</span></td><td class="num">+790</td></tr>
             </tbody>
           </table>
         </div>
@@ -504,14 +505,14 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
         <p>The lattice enthalpy is subtracted because its arrow points up from the solid to the ions, against the direction of travel from elements to compound.</p>
 
         <figure data-s1-widget="r1-2.bornhaber" data-title="Born–Haber cycle explorer">
-          <p class="widget__fallback">NaCl: +107 (atomize Na) + 121 (atomize Cl) + 496 (IE of Na) − 349 (EA of Cl) = +375 kJ mol⁻¹ to reach Na⁺(g) + Cl⁻(g). The lattice enthalpy is +790, so ΔHf = 375 − 790 = −415 kJ mol⁻¹.</p>
+          <p class="widget__fallback">NaCl: +107 (atomize Na) + 121 (atomize Cl) + 496 (IE of Na) − 349 (EA of Cl) = +375 kJ mol⁻¹ to reach Na⁺(g) + Cl⁻(g). With ΔHf = −411 kJ mol⁻¹, the lattice enthalpy from this cycle is 375 + 411 = +786 kJ mol⁻¹ (booklet value +790).</p>
           <figcaption>Build a cycle one step at a time, or switch to “Find the unknown”: one value is hidden and you work it out from the rest. Compare NaCl with MgCl<sub>2</sub> and MgO to see the extra steps for 2+ and 2− ions.</figcaption>
         </figure>
 
         <div class="worked" data-s1-worked>
           <h3 class="worked__title">Lattice enthalpy of sodium chloride</h3>
           <div class="worked__problem">
-            <p>Use the values in the table above, without the lattice enthalpy, to determine the lattice enthalpy of NaCl.</p>
+            <p>Use the values in the table above, without the booklet lattice enthalpy, to determine the lattice enthalpy of NaCl.</p>
           </div>
           <ol class="worked__steps">
             <li data-title="Add the steps from elements to gaseous ions">
@@ -520,14 +521,14 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
             </li>
             <li data-title="Use the cycle equation">
               <p class="worked__why">The two routes from the elements to NaCl(s) must have the same total.</p>
-              <div class="worked__math">−415 = 375 − Δ<i>H</i><sub>latt</sub></div>
+              <div class="worked__math">−411 = 375 − Δ<i>H</i><sub>latt</sub></div>
             </li>
             <li data-title="Solve, and check the sign">
               <p class="worked__why">A lattice enthalpy in the booklet convention must be positive.</p>
-              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 375 + 415 = <b>+790 kJ mol<sup>−1</sup></b></div>
+              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 375 + 411 = <b>+786 kJ mol<sup>−1</sup></b></div>
             </li>
           </ol>
-          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(NaCl) = +790 kJ mol<sup>−1</sup>, the booklet value.</p></div>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(NaCl) = +786 kJ mol<sup>−1</sup>. The booklet gives +790: the values in a cycle come from different measurements, so they rarely close exactly.</p></div>
         </div>
 
         <h3>Divalent ions: count every step</h3>
@@ -536,7 +537,7 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
         <div class="worked" data-s1-worked>
           <h3 class="worked__title">Lattice enthalpy of magnesium oxide</h3>
           <div class="worked__problem">
-            <p>Values in kJ mol<sup>−1</sup>: atomization of Mg +148 (given); ½ × O=O bond enthalpy +249; first and second ionization energies of Mg +738 and +1451 (second given); first and second electron affinities of O −141 and +753; Δ<i>H</i><sub>f</sub>(MgO) −593 (given). Determine the lattice enthalpy of MgO.</p>
+            <p>Values in kJ mol<sup>−1</sup>: atomization of Mg +148 (given); ½ × O=O bond enthalpy +249; first and second ionization energies of Mg +738 and +1451 (second given); first and second electron affinities of O −141 and +753; Δ<i>H</i><sub>f</sub>(MgO) −602 (given). Determine the lattice enthalpy of MgO.</p>
           </div>
           <ol class="worked__steps">
             <li data-title="Make the gaseous atoms">
@@ -550,21 +551,22 @@ table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
             </li>
             <li data-title="Close the cycle">
               <p class="worked__why">Δ<i>H</i><sub>f</sub> = (sum of steps) − Δ<i>H</i><sub>latt</sub>.</p>
-              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 3198 − (−593) = <b>+3791 kJ mol<sup>−1</sup></b></div>
+              <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 3198 − (−602) = <b>+3800 kJ mol<sup>−1</sup></b></div>
             </li>
           </ol>
-          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(MgO) = +3791 kJ mol<sup>−1</sup>, almost five times that of NaCl.</p></div>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>latt</sub>(MgO) = +3800 kJ mol<sup>−1</sup> (booklet: +3791), almost five times that of NaCl.</p></div>
         </div>
 
-        <div data-s1-numeric data-answer="2271" data-tolerance="0.5" data-unit="kJ mol-1">
-          <div class="tryit__q"><p>Determine the lattice enthalpy of calcium chloride, CaCl<sub>2</sub>. Values in kJ mol<sup>−1</sup>: atomization of Ca +178 (given); Cl–Cl bond enthalpy 242 (given); first and second ionization energies of Ca +590 and +1145 (second given); first electron affinity of Cl −349; Δ<i>H</i><sub>f</sub>(CaCl<sub>2</sub>) −814 (given).</p></div>
+        <div data-s1-numeric data-answer="2253" data-tolerance="0.5" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Determine the lattice enthalpy of calcium chloride, CaCl<sub>2</sub>. Values in kJ mol<sup>−1</sup>: atomization of Ca +178 (given); Cl–Cl bond enthalpy 242 (given); first and second ionization energies of Ca +590 and +1145 (second given); first electron affinity of Cl −349; Δ<i>H</i><sub>f</sub>(CaCl<sub>2</sub>) −796 (given).</p></div>
           <ol class="tryit__hints">
             <li>Two chloride ions: atomize two Cl atoms (2 × ½ × 242) and add two electron affinities (2 × −349).</li>
             <li>Sum of steps = 178 + 242 + 590 + 1145 − 698. Then Δ<i>H</i><sub>latt</sub> = sum − Δ<i>H</i><sub>f</sub>.</li>
           </ol>
           <div class="tryit__solution">
             <div class="worked__math">sum = 178 + 2(121) + 590 + 1145 + 2(−349) = +1457 kJ mol<sup>−1</sup></div>
-            <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 1457 − (−814) = +2271 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>H</i><sub>latt</sub> = 1457 − (−796) = +2253 kJ mol<sup>−1</sup></div>
+            <p>The booklet lists +2271 kJ mol<sup>−1</sup>; the difference comes from combining data from different sources.</p>
           </div>
         </div>
 

@@ -711,20 +711,21 @@
     {
       id: 'r1-2-q045', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2,
       syllabus: 'Reactivity 1.2.5',
-      stem: '<p>Use the data to determine the standard enthalpy of formation of calcium oxide, in ' + KJ + '.</p>' +
+      stem: '<p>Use the data to determine the lattice enthalpy of calcium oxide, in ' + KJ + '.</p>' +
         T('Data', ['Enthalpy change', 'Value / ' + KJ], [
           ['Atomization of Ca (given)', '+178'], ['½ × O=O bond enthalpy', '+249'], ['First ionization energy of Ca', '+590'], ['Second ionization energy of Ca (given)', '+1145'],
-          ['First electron affinity of O', '−141'], ['Second electron affinity of O', '+753'], ['Lattice enthalpy of CaO', '+3401']]),
-      answer: -627, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
-      hints: ['ΔH<sub>f</sub> = (sum of the steps to gaseous ions) − ΔH<sub>latt</sub>.'],
+          ['First electron affinity of O', '−141'], ['Second electron affinity of O', '+753'], ['Enthalpy of formation of CaO(s) (given)', '−635']]),
+      answer: 3409, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      hints: ['ΔH<sub>latt</sub> = (sum of the steps to gaseous ions) − ΔH<sub>f</sub>.'],
       solution: M('Sum = 178 + 249 + 590 + 1145 + (−141) + 753 = +2774 ' + KJ) +
-        M(HF + ' = 2774 − 3401 = <strong>−627 ' + KJ + '</strong>')
+        M(HL + ' = 2774 − (−635) = <strong>+3409 ' + KJ + '</strong>') +
+        P('The booklet lists +3401 ' + KJ + '; the small difference comes from combining data from different sources.')
     },
     {
       id: 'r1-2-q046', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.2.5',
-      stem: '<p>Values in ' + KJ + ': atomization of Mg +148 (given); first and second ionization energies of Mg +738 and +1451 (second given); Cl–Cl bond enthalpy 242 (given); first electron affinity of Cl −349; enthalpy of formation of MgCl<sub>2</sub>(s) −659 (given).</p><p>What is the lattice enthalpy of MgCl<sub>2</sub>, in ' + KJ + '?</p>',
-      options: ['+2540', '+2768', '+1089', '+1222'],
+      stem: '<p>Values in ' + KJ + ': atomization of Mg +148 (given); first and second ionization energies of Mg +738 and +1451 (second given); Cl–Cl bond enthalpy 242 (given); first electron affinity of Cl −349; enthalpy of formation of MgCl<sub>2</sub>(s) −641 (given).</p><p>What is the lattice enthalpy of MgCl<sub>2</sub>, in ' + KJ + '?</p>',
+      options: ['+2522', '+2750', '+1071', '+1240'],
       answer: 0,
       misconception: {
         1: 'You formed only one Cl<sup>−</sup> ion. MgCl<sub>2</sub> needs 2 × ½(242) for atomization and 2 × (−349) for electron affinity.',
@@ -733,7 +734,8 @@
       },
       hints: ['Two chloride ions: two atomizations of chlorine (each ½ × 242) and two electron affinities.'],
       solution: M('Sum = 148 + 738 + 1451 + 2(121) + 2(−349) = +1881 ' + KJ) +
-        M(HL + ' = 1881 − (−659) = <strong>+2540 ' + KJ + '</strong>')
+        M(HL + ' = 1881 − (−641) = <strong>+2522 ' + KJ + '</strong>') +
+        P('The booklet value is +2540 ' + KJ + '. A cycle built from data of different sources rarely closes to better than a few tens of kJ mol<sup>−1</sup> for a large lattice enthalpy.')
     },
     {
       id: 'r1-2-q047', level: 'ahl', tier: 'exam', type: 'order', marks: 2,
@@ -781,13 +783,13 @@
     {
       id: 'r1-2-q050', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
       syllabus: 'Reactivity 1.2.5',
-      stem: '<p>Use these values (' + KJ + ') to determine the second electron affinity of oxygen: atomization of Ca +178 (given); ½ × O=O bond enthalpy +249; first and second ionization energies of Ca +590 and +1145 (second given); first electron affinity of O −141; lattice enthalpy of CaO +3401; enthalpy of formation of CaO(s) −627 (given).</p>',
-      answer: 753, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
-      hints: ['Write the cycle equation with the second electron affinity as <i>x</i>: −627 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.'],
-      solution: M('−627 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401') +
-        M('−627 = <i>x</i> − 1380') +
-        M('<i>x</i> = <strong>+753 ' + KJ + '</strong>') +
-        P('Positive, as expected: the electron is added to O<sup>−</sup>, which repels it.')
+      stem: '<p>Use these values (' + KJ + ') to determine the second electron affinity of oxygen: atomization of Ca +178 (given); ½ × O=O bond enthalpy +249; first and second ionization energies of Ca +590 and +1145 (second given); first electron affinity of O −141; lattice enthalpy of CaO +3401; enthalpy of formation of CaO(s) −635 (given).</p>',
+      answer: 745, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      hints: ['Write the cycle equation with the second electron affinity as <i>x</i>: −635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.'],
+      solution: M('−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401') +
+        M('−635 = <i>x</i> − 1380') +
+        M('<i>x</i> = <strong>+745 ' + KJ + '</strong>') +
+        P('Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. The booklet value is +753 ' + KJ + '; data from different sources do not close a cycle exactly.')
     },
     {
       id: 'r1-2-q051', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
@@ -802,13 +804,13 @@
     {
       id: 'r1-2-q052', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
       syllabus: 'Reactivity 1.2.5',
-      stem: '<p>Use these values (' + KJ + ') to determine the second ionization energy of calcium: atomization of Ca +178 (given); first ionization energy of Ca +590; Cl–Cl bond enthalpy 242 (given); first electron affinity of Cl −349; lattice enthalpy of CaCl<sub>2</sub> +2271; enthalpy of formation of CaCl<sub>2</sub>(s) −814 (given).</p>',
-      answer: 1145, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
-      hints: ['CaCl<sub>2</sub>: the chlorine steps are 2 × ½(242) and 2 × (−349).', '−814 = 178 + 590 + <i>x</i> + 242 − 698 − 2271.'],
-      solution: M('−814 = 178 + 590 + <i>x</i> + 2(121) + 2(−349) − 2271') +
-        M('−814 = <i>x</i> − 1959') +
-        M('<i>x</i> = <strong>+1145 ' + KJ + '</strong>') +
-        P('The second ionization energy is about twice the first: the electron is removed from a positive ion, closer to the nucleus.')
+      stem: '<p>Use these values (' + KJ + ') to determine the first electron affinity of chlorine: atomization of Mg +148 (given); first and second ionization energies of Mg +738 and +1451 (second given); Cl–Cl bond enthalpy 242 (given); lattice enthalpy of MgCl<sub>2</sub> +2540; enthalpy of formation of MgCl<sub>2</sub>(s) −641 (given).</p>',
+      answer: -340, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      hints: ['MgCl<sub>2</sub>: two Cl atoms are made (2 × ½ × 242) and two electrons are added, so the electron affinity appears as 2<i>x</i>.', '−641 = 148 + 738 + 1451 + 242 + 2<i>x</i> − 2540.'],
+      solution: M('−641 = 148 + 738 + 1451 + 2(121) + 2<i>x</i> − 2540') +
+        M('−641 = 2<i>x</i> + 39') +
+        M('2<i>x</i> = −680, so <i>x</i> = <strong>−340 ' + KJ + '</strong>') +
+        P('Forgetting to halve gives −680. The booklet value is −349 ' + KJ + '; the difference comes from combining data from different sources.')
     },
     {
       id: 'r1-2-q053', level: 'ahl', tier: 'challenge', type: 'short', marks: 2,

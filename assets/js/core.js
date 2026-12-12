@@ -66,7 +66,7 @@
     { id: 'r3-2h', group: 'r3', ready: true, level: 'ahl', num: '3.2', sym: 'Rx', short: 'Electron transfer: HL', title: 'Electron transfer reactions: Additional HL', blurb: 'Standard electrode potentials, cell potentials, ΔG°, electrolysis of solutions and electroplating.', href: 'topics/r3-2h.html' },
     { id: 'r3-3', group: 'r3', ready: true, num: '3.3', sym: 'Rd', short: 'Electron sharing', title: 'Electron sharing reactions', blurb: 'Radicals, homolytic fission and the radical substitution of alkanes.', href: 'topics/r3-3.html' },
     { id: 'r3-4', group: 'r3', ready: true, num: '3.4', sym: 'Ep', short: 'Electron-pair sharing', title: 'Electron-pair sharing reactions', blurb: 'Nucleophiles and electrophiles, nucleophilic substitution and electrophilic addition.', href: 'topics/r3-4.html' },
-    { id: 'r3-4h', group: 'r3', ready: false, level: 'ahl', num: '3.4', sym: 'Ep', short: 'Electron-pair sharing: HL', title: 'Electron-pair sharing reactions: Additional HL', blurb: 'Lewis acids and bases, complex ions, SN1 and SN2, addition mechanisms, carbocation stability and electrophilic substitution of benzene.', href: 'topics/r3-4h.html' }
+    { id: 'r3-4h', group: 'r3', ready: true, level: 'ahl', num: '3.4', sym: 'Ep', short: 'Electron-pair sharing: HL', title: 'Electron-pair sharing reactions: Additional HL', blurb: 'Lewis acids and bases, complex ions, SN1 and SN2, addition mechanisms, carbocation stability and electrophilic substitution of benzene.', href: 'topics/r3-4h.html' }
   ];
   S1.topic = function (id) {
     for (var i = 0; i < S1.topics.length; i++) if (S1.topics[i].id === id) return S1.topics[i];

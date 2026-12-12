@@ -19,12 +19,13 @@
    from S1.periodic when periodic-data.js is loaded (booklet section 9), with
    the same numbers written in below as a fallback.  Lattice enthalpies are
    the booklet values recorded in syllabus-structure2.md (positive, lattice →
-   gaseous ions).  Enthalpies of atomization of the metals, second ionization
-   energies and ΔHf values of the ionic compounds are "given" data; each ΔHf
-   is chosen so that the cycle closes exactly with the booklet values (the
-   widget says so).
-   ΔHf / ΔHc values in the route widget are "given" data, rounded to whole
-   kJ mol-1 and made self-consistent (ΔHc derived from the ΔHf set).
+   gaseous ions); they are shown for comparison.  Enthalpies of atomization
+   of the metals, second ionization energies and ΔHf values of the ionic
+   compounds are "given" data (standard literature values).  Each cycle closes
+   on the lattice enthalpy calculated from its own values ("lattice enthalpy
+   from this cycle"), so "find the unknown" is always self-consistent.
+   ΔHf / ΔHc values in the Hess and route widgets are "given" standard values,
+   rounded to whole kJ mol-1; the two routes may differ by 1–3 kJ mol-1.
 
    Every user-visible English string goes through t("…", {vars}).
    ========================================================================== */
@@ -223,8 +224,8 @@
         sol: [[1, false], [2, false], [1, true]] },
       { name: t('Hydrogenation of ethene'),
         target: E([[1, 'C2H4(g)'], [1, 'H2(g)']], [[1, 'C2H6(g)']]),
-        given: [E([[1, 'C2H4(g)'], [3, 'O2(g)']], [[2, 'CO2(g)'], [2, 'H2O(l)']], -1412), E([[1, 'H2(g)'], [0.5, 'O2(g)']], [[1, 'H2O(l)']], -286),
-          E([[1, 'C2H6(g)'], [3.5, 'O2(g)']], [[2, 'CO2(g)'], [3, 'H2O(l)']], -1562)],
+        given: [E([[1, 'C2H4(g)'], [3, 'O2(g)']], [[2, 'CO2(g)'], [2, 'H2O(l)']], -1411), E([[1, 'H2(g)'], [0.5, 'O2(g)']], [[1, 'H2O(l)']], -286),
+          E([[1, 'C2H6(g)'], [3.5, 'O2(g)']], [[2, 'CO2(g)'], [3, 'H2O(l)']], -1560)],
         sol: [[1, false], [1, false], [1, true]] }
     ];
     var MULTS = [0, 0.5, 1, 2, 3, 4];
@@ -340,12 +341,12 @@
      3. Formation or combustion data (AHL)
      ======================================================================= */
   S1.widgets.register('r1-2.route', function (w) {
-    // Given data, kJ mol-1. ΔHc derived from the ΔHf set so both routes agree.
+    // Given standard data, kJ mol-1 (rounded). The two routes can differ by 1–3 kJ mol-1.
     var D = {
       'C(s)': { f: 0, c: -394 }, 'H2(g)': { f: 0, c: -286 }, 'O2(g)': { f: 0, c: null },
       'CO2(g)': { f: -394, c: null }, 'H2O(l)': { f: -286, c: null },
-      'CH4(g)': { f: -75, c: -891 }, 'C2H4(g)': { f: 52, c: -1412 }, 'C2H6(g)': { f: -84, c: -1562 },
-      'C2H5OH(l)': { f: -278, c: -1368 }, 'C3H8(g)': { f: -104, c: -2222 }, 'CH3OH(l)': { f: -239, c: -727 }
+      'CH4(g)': { f: -75, c: -891 }, 'C2H4(g)': { f: 52, c: -1411 }, 'C2H6(g)': { f: -84, c: -1560 },
+      'C2H5OH(l)': { f: -278, c: -1367 }, 'C3H8(g)': { f: -104, c: -2219 }, 'CH3OH(l)': { f: -239, c: -726 }
     };
     var RX = [
       { name: t('Hydrogenation of ethene'), r: [[1, 'C2H4(g)'], [1, 'H2(g)']], p: [[1, 'C2H6(g)']] },
@@ -440,7 +441,9 @@
       else note = k === 'f' ? t('Formation: products minus reactants. Elements in their standard states count as zero.') : t('Combustion: reactants minus products. Anything that cannot burn further counts as zero.');
       work.appendChild(el('p', { class: 'r12-status' + (swap ? ' is-warn' : ' is-ok'), html: note }));
       setR(sg(R.s) + ' ' + KJ); setP(sg(Pp.s) + ' ' + KJ); setH('<b>' + sg(H) + ' ' + KJ + '</b>');
-      setN(swap ? t('Sign flipped by the slip.') : t('Both data sets give the same ΔH: switch the data to check.'));
+      var ko = k === 'f' ? 'c' : 'f', Ro = sum(r.r, ko), Po = sum(r.p, ko), other = ko === 'f' ? Po.s - Ro.s : Ro.s - Po.s;
+      setN(swap ? t('Sign flipped by the slip.') : (Math.round(other) === Math.round(right) ? t('The other data set gives the same ΔH: {h} kJ mol<sup>−1</sup>.', { h: sg(other) })
+        : t('The other data set gives {h} kJ mol<sup>−1</sup>: the same within the rounding of the given data.', { h: sg(other) })));
     }
     update();
   });
@@ -462,14 +465,15 @@
       F: { at: 79, bond: 'F–F', bondV: 158, ea1: bookletEA('F', 'ea', -328), q: 1, x2: 'F2(g)' },
       O: { at: 249, bond: 'O=O', bondV: 498, ea1: bookletEA('O', 'ea', -141), ea2: bookletEA('O', 'ea2', 753), q: 2, x2: 'O2(g)' }
     };
+    // hf: standard enthalpy of formation (given, literature). booklet: lattice enthalpy in the data booklet, for comparison only.
     var CMP = [
-      { f: 'NaCl', m: 'Na', x: 'Cl', b: 1, latt: 790 },
-      { f: 'KCl', m: 'K', x: 'Cl', b: 1, latt: 720 },
-      { f: 'NaF', m: 'Na', x: 'F', b: 1, latt: 930 },
-      { f: 'MgCl2', m: 'Mg', x: 'Cl', b: 2, latt: 2540 },
-      { f: 'CaCl2', m: 'Ca', x: 'Cl', b: 2, latt: 2271 },
-      { f: 'MgO', m: 'Mg', x: 'O', b: 1, latt: 3791 },
-      { f: 'CaO', m: 'Ca', x: 'O', b: 1, latt: 3401 }
+      { f: 'NaCl', m: 'Na', x: 'Cl', b: 1, hf: -411, booklet: 790 },
+      { f: 'KCl', m: 'K', x: 'Cl', b: 1, hf: -437, booklet: 720 },
+      { f: 'NaF', m: 'Na', x: 'F', b: 1, hf: -576, booklet: 930 },
+      { f: 'MgCl2', m: 'Mg', x: 'Cl', b: 2, hf: -641, booklet: 2540 },
+      { f: 'CaCl2', m: 'Ca', x: 'Cl', b: 2, hf: -796, booklet: 2271 },
+      { f: 'MgO', m: 'Mg', x: 'O', b: 1, hf: -602, booklet: 3791 },
+      { f: 'CaO', m: 'Ca', x: 'O', b: 1, hf: -635, booklet: 3401 }
     ];
     function build(c) {
       var M = MET[c.m], X = NON[c.x], b = c.b;
@@ -502,8 +506,8 @@
       else L.push(mCat + ' + ' + xIon1);
       var E = [0], s = 0;
       steps.forEach(function (st) { st.val = st.per * st.n; s += st.val; E.push(s); });
-      var top = s, hf = top - c.latt;
-      return { c: c, steps: steps, labels: L, E: E, top: top, hf: hf, eTxt: eTxt };
+      var top = s, hf = c.hf, latt = top - hf;   // the cycle closes on its own lattice enthalpy
+      return { c: c, steps: steps, labels: L, E: E, top: top, hf: hf, latt: latt, eTxt: eTxt };
     }
     var cmp = w.select({ label: t('Compound'), options: CMP.map(function (c, i) { return { value: i, label: uni(c.f) }; }), value: Number(w.options.start) || 0, onChange: function () { reset(); } });
     var mode = w.select({ label: t('Mode'), options: [{ value: 'build', label: t('Build it step by step') }, { value: 'find', label: t('Find the unknown') }], value: 'build', onChange: function () { reset(); } });
@@ -529,7 +533,7 @@
     var legend = el('div', { class: 'table-scroll' }); w.stage.appendChild(legend);
     var work = el('div', { class: 'r12-work' }); w.stage.appendChild(work);
     var dataNote = el('p', { class: 'r12-note' }); w.stage.appendChild(dataNote);
-    var setStep = w.readoutItem(t('Step'), { text: true }), setVal = w.readoutItem(t('Enthalpy change')), setLat = w.readoutItem(t('Lattice enthalpy')), setF = w.readoutItem('ΔH<sub>f</sub>');
+    var setStep = w.readoutItem(t('Step'), { text: true }), setVal = w.readoutItem(t('Enthalpy change')), setLat = w.readoutItem(t('Lattice enthalpy from this cycle')), setF = w.readoutItem('ΔH<sub>f</sub>');
 
     var cyc, shown = 0, answered = false, reveal = false;
     function maxShown() { return cyc.steps.length + 2; }   // steps, then lattice, then ΔHf
@@ -548,7 +552,7 @@
       render();
     }
     function valueOf(key) {
-      if (key === 'latt') return cyc.c.latt;
+      if (key === 'latt') return cyc.latt;
       if (key === 'hf') return cyc.hf;
       for (var i = 0; i < cyc.steps.length; i++) if (cyc.steps[i].key === key) return cyc.steps[i].per;
       return NaN;
@@ -568,26 +572,26 @@
           '<br>' + (st.n > 1 ? '<span class="mono">' + st.n + ' ×</span> ' : '') + '<span class="chem">' + chem.formula(st.eq) + '</span>' + (st.note ? '<br><span class="muted small">' + st.note + '</span>' : '') + '</td></tr>';
       });
       var lOn = shown > cyc.steps.length, fOn = shown > cyc.steps.length + 1;
-      var latLabel = U === 'latt' && hidden ? '?' : sg(c.latt);
+      var latLabel = U === 'latt' && hidden ? '?' : sg(cyc.latt);
       var hfLabel = U === 'hf' && hidden ? '?' : sg(cyc.hf);
-      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td class="num nowrap">' + (lOn ? latLabel : '') + '</td><td>' + t('Lattice enthalpy (booklet value, positive)') + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td></tr>';
+      rows += '<tr class="' + (lOn ? '' : 'r12-dim') + '"><th scope="row">L</th><td class="num nowrap">' + (lOn ? latLabel : '') + '</td><td>' + t('Lattice enthalpy from this cycle (booklet value: {v})', { v: sg(c.booklet) }) + '<br><span class="chem">' + chem.formula(c.f + '(s) -> ' + ionsText()) + '</span></td></tr>';
       rows += '<tr class="' + (fOn ? '' : 'r12-dim') + '"><th scope="row">f</th><td class="num nowrap">' + (fOn ? hfLabel : '') + '</td><td>' + t('Enthalpy of formation') + ' <span class="muted">(' + t('given') + ')</span><br><span class="chem">' + chem.formula(cyc.labels[0] + ' -> ' + c.f + '(s)') + '</span></td></tr>';
       legend.innerHTML = '<table class="data r12-table r12-legend"><caption>' + t('Steps in the cycle for {f}', { f: chem.formula(c.f) }) + '</caption><thead><tr><th scope="col">#</th><th scope="col" class="num">' + KJ + '</th><th scope="col">' + t('Step') + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
       // readouts
       if (!find) {
         if (shown === 0) { setStep(t('Elements in their standard states: the zero of the cycle.')); setVal('0'); }
         else if (shown <= cyc.steps.length) { var st = cyc.steps[shown - 1]; setStep(st.name); setVal(sg(st.val) + ' ' + KJ); }
-        else if (shown === cyc.steps.length + 1) { setStep(t('Lattice enthalpy: solid to gaseous ions')); setVal(sg(c.latt) + ' ' + KJ); }
+        else if (shown === cyc.steps.length + 1) { setStep(t('Lattice enthalpy from this cycle: solid to gaseous ions')); setVal(sg(cyc.latt) + ' ' + KJ); }
         else { setStep(t('Enthalpy of formation: elements to solid')); setVal(sg(cyc.hf) + ' ' + KJ); }
-        setLat(shown > cyc.steps.length ? sg(c.latt) + ' ' + KJ : '—');
+        setLat(shown > cyc.steps.length ? sg(cyc.latt) + ' ' + KJ : '—');
         setF(shown > cyc.steps.length + 1 ? sg(cyc.hf) + ' ' + KJ : '—');
         work.innerHTML = shown >= maxShown() ? sumHtml(null) : '';
       } else {
         setStep(t('Find: {name}', { name: nameOf(U) })); setVal(hidden ? '?' : sg(valueOf(U)) + ' ' + KJ);
-        setLat(U === 'latt' && hidden ? '?' : sg(c.latt) + ' ' + KJ); setF(U === 'hf' && hidden ? '?' : sg(cyc.hf) + ' ' + KJ);
+        setLat(U === 'latt' && hidden ? '?' : sg(cyc.latt) + ' ' + KJ); setF(U === 'hf' && hidden ? '?' : sg(cyc.hf) + ' ' + KJ);
         work.innerHTML = reveal || answered ? sumHtml(U) : '';
       }
-      dataNote.innerHTML = t('Booklet values: first ionization energies, electron affinities, lattice enthalpies and the O=O bond enthalpy. The other values are given data. Each ΔH<sub>f</sub> is chosen so that the cycle closes exactly; tables measured by different methods usually disagree by a few kJ mol<sup>−1</sup>.');
+      dataNote.innerHTML = t('Booklet values: first ionization energies, electron affinities and the O=O bond enthalpy. Atomization enthalpies of the metals, second ionization energies and ΔH<sub>f</sub> are given data. The lattice enthalpy shown is the one this cycle gives; the booklet value ({v} kJ mol<sup>−1</sup>) differs slightly because the data come from different sources.', { v: sg(cyc.c.booklet) });
     }
     function nameOf(key) {
       if (key === 'latt') return t('Lattice enthalpy');
@@ -607,20 +611,20 @@
       out.push('<p class="r12-label">' + t('Hess’s law: going round the cycle, the total enthalpy change is zero.') + '</p>');
       out.push('<div class="worked__math">ΔH<sub>f</sub> = ' + t('sum of steps 1 to {n}', { n: cyc.steps.length }) + ' − ΔH<sub>latt</sub></div>');
       if (!U || U === 'hf') {
-        out.push('<div class="worked__math">ΔH<sub>f</sub> = ' + terms.join(' + ') + ' − (' + sg(c.latt) + ')</div>');
-        out.push('<div class="worked__math">ΔH<sub>f</sub> = ' + sg(cyc.top) + ' − ' + c.latt + ' = <b>' + sg(cyc.hf) + ' ' + KJ + '</b></div>');
+        out.push('<div class="worked__math">ΔH<sub>f</sub> = ' + terms.join(' + ') + ' − (' + sg(cyc.latt) + ')</div>');
+        out.push('<div class="worked__math">ΔH<sub>f</sub> = ' + sg(cyc.top) + ' − ' + cyc.latt + ' = <b>' + sg(cyc.hf) + ' ' + KJ + '</b></div>');
       } else if (U === 'latt') {
         out.push('<div class="worked__math">ΔH<sub>latt</sub> = ' + t('sum of steps') + ' − ΔH<sub>f</sub></div>');
         out.push('<div class="worked__math">ΔH<sub>latt</sub> = ' + terms.join(' + ') + ' − (' + sg(cyc.hf) + ')</div>');
-        out.push('<div class="worked__math">ΔH<sub>latt</sub> = ' + sg(cyc.top) + ' + ' + Math.abs(cyc.hf) + ' = <b>' + sg(c.latt) + ' ' + KJ + '</b></div>');
+        out.push('<div class="worked__math">ΔH<sub>latt</sub> = ' + sg(cyc.top) + ' + ' + Math.abs(cyc.hf) + ' = <b>' + sg(cyc.latt) + ' ' + KJ + '</b></div>');
       } else {
         var st, idx;
         cyc.steps.forEach(function (s, i) { if (s.key === U) { st = s; idx = i; } });
         var others = 0, oterms = [];
         cyc.steps.forEach(function (s, i) { if (i !== idx) { others += s.val; oterms.push(s.n > 1 ? s.n + '(' + sg(s.per) + ')' : '(' + sg(s.per) + ')'); } });
         var lhs = st.n > 1 ? st.n + 'x' : 'x';
-        out.push('<div class="worked__math">' + sg(cyc.hf) + ' = ' + oterms.join(' + ') + ' + ' + lhs + ' − ' + c.latt + '</div>');
-        out.push('<div class="worked__math">' + lhs + ' = ' + sg(cyc.hf) + ' − (' + sg(others) + ') + ' + c.latt + ' = ' + sg(st.val) + '</div>');
+        out.push('<div class="worked__math">' + sg(cyc.hf) + ' = ' + oterms.join(' + ') + ' + ' + lhs + ' − ' + cyc.latt + '</div>');
+        out.push('<div class="worked__math">' + lhs + ' = ' + sg(cyc.hf) + ' − (' + sg(others) + ') + ' + cyc.latt + ' = ' + sg(st.val) + '</div>');
         if (st.n > 1) out.push('<div class="worked__math">x = ' + sg(st.val) + ' ÷ ' + st.n + ' = <b>' + sg(st.per) + ' ' + KJ + '</b></div>');
         else out.push('<div class="worked__math">x = <b>' + sg(st.per) + ' ' + KJ + '</b></div>');
       }
@@ -697,7 +701,7 @@
         var ml = (y[n + 1] + y[n]) / 2;
         g.appendChild(sv('rect', { x: xL - 74, y: ml - 16, width: 70, height: 30, fill: 'var(--surface)' }));
         g.appendChild(sv('text', { x: xL - 6, y: ml - 4, 'text-anchor': 'end', class: 'r12-svg__val' }, 'ΔH(latt)'));
-        g.appendChild(sv('text', { x: xL - 6, y: ml + 10, 'text-anchor': 'end', class: 'r12-svg__val' }, isUL ? '= ?' : '= ' + sg(c.latt)));
+        g.appendChild(sv('text', { x: xL - 6, y: ml + 10, 'text-anchor': 'end', class: 'r12-svg__val' }, isUL ? '= ?' : '= ' + sg(cyc.latt)));
       }
       // formation arrow: elements down to compound
       if (shown > n + 1) {
