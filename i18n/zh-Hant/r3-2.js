@@ -125,7 +125,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Cu²⁺ is the oxidizing agent": "Cu²⁺ 是氧化劑",
 
     // Oxidation and reduction > figure label
-    "OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)": "OIL RIG：氧化（Oxidation）即失去（Loss），還原（Reduction）即得到（Gain）電子",
+    "OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)": "OIL RIG：氧化是失去，還原是得到（電子）",
 
     // Oxidation and reduction > figcaption
     "<b>Figure.</b> Electron transfer in Mg + Cu²⁺. The electrons leave the magnesium (oxidation, state rises) and arrive at the copper ion (reduction, state falls).": "<b>圖。</b>Mg + Cu²⁺ 中的電子轉移。電子離開鎂（氧化，氧化態上升），到達銅離子（還原，氧化態下降）。",

@@ -316,7 +316,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
       solution: "<p>K<sup>+</sup> 離子移向陰極 (−) 並被還原：<span class=\"chem\">K+ + e- -> K</span>。Br<sup>−</sup> 離子移向陽極 (+) 並被氧化：<span class=\"chem\">2Br- -> Br2 + 2e-</span>。所以是<strong>陰極得到鉀，陽極得到溴</strong>。</p>",
       misconception: {
         // EN (option A): The cathode is negative, so it attracts the positive K<sup>+</sup> ions, which gain electrons there.
-        "0": "陰極是負極，所以吸引帶正電的 K<sup>+</sup> 離子，K<sup>+</sup> 在那裏得到電子。",
+        "0": "陰極是負極，所以吸引帶正電的 K<sup>+</sup> 離子，離子在那裏得到電子。",
         // EN (option B): There is no water in a molten salt, so there is nothing to form hydrogen. Only K<sup>+</sup> and Br<sup>−</sup> are present.
         "1": "熔融鹽中沒有水，所以沒有東西可以生成氫。只有 K<sup>+</sup> 和 Br<sup>−</sup>。",
         // EN (option C): A molten salt has no water, so oxygen cannot form. The only anions are Br<sup>−</sup>.

@@ -69,10 +69,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         "輸入的能量（斷鍵）是正值。釋出的能量（成鍵）是負值。",
       ],
       // EN: <p>Δ<i>H</i> = Σ(bonds broken) − Σ(bonds formed). The bonds broken are those in the reactants, the bonds formed are those in the products, and each is multiplied by the number of moles in the balanced equation.</p>
-      solution: "<p>Δ<i>H</i> = Σ(斷開的鍵) − Σ(形成的鍵)。斷開的鍵是反應物中的鍵，形成的鍵是產物中的鍵，每種鍵都要乘以配平方程中的摩爾數。</p>",
+      solution: "<p>Δ<i>H</i> = Σ(斷開的鍵) − Σ(形成的鍵)。斷開的鍵是反應物中的鍵，形成的鍵是生成物中的鍵，每種鍵都要乘以配平方程中的摩爾數。</p>",
       misconception: {
         // EN (option B): This is "products minus reactants" applied to bond enthalpies. It gives the right size but the wrong sign. Breaking bonds is the energy taken in, so it carries the + sign.
-        "1": "這是把「產物減反應物」套用到鍵焓上。數值正確，但正負號錯誤。斷鍵是吸入的能量，所以帶正號。",
+        "1": "這是把「生成物減反應物」套用到鍵焓上。數值正確，但正負號錯誤。斷鍵是吸入的能量，所以帶正號。",
         // EN (option C): Adding the two treats both processes as absorbing energy. Forming bonds releases energy, so its total is subtracted.
         "2": "相加就是把兩個過程都當作吸收能量。成鍵釋出能量，所以它的總和要減去。",
         // EN (option D): The coefficients tell you how many molecules react. Two molecules of O<sub>2</sub> means two O=O bonds to break, so the coefficients must be used.
@@ -100,10 +100,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: Ask what an "average" bond enthalpy is averaged over.
         "想一想「平均」鍵焓是就甚麼取平均值。",
         // EN: Ask what state the species must be in for a bond enthalpy to apply.
-        "想一想物質要處於甚麼狀態，鍵焓才適用。",
+        "想一想物種要處於甚麼狀態，鍵焓才適用。",
       ],
       // EN: <p>The C–H bond in methane is not exactly as strong as a C–H bond in ethanol, so the table gives an average over many compounds. Bond enthalpies also refer to gaseous species. If water forms as a liquid, extra energy is released as it condenses, and the bond-enthalpy calculation leaves that out.</p>
-      solution: "<p>甲烷中的 C–H 鍵，強度與乙醇中的 C–H 鍵並不完全相同，所以表中列出的是就許多化合物取的平均值。鍵焓也只適用於氣態物質。如果水是以液態生成，它凝結時會釋出額外的能量，而鍵焓計算沒有計入這部分。</p>",
+      solution: "<p>甲烷中的 C–H 鍵，強度與乙醇中的 C–H 鍵並不完全相同，所以表中列出的是就許多化合物取的平均值。鍵焓也只適用於氣態物種。如果水是以液態生成，它凝結時會釋出額外的能量，而鍵焓計算沒有計入這部分。</p>",
       misconception: {
         // EN (option C): Heat loss is a problem with a <em>measurement</em> in a calorimeter. A calculation from a table of data involves no experiment, so nothing is lost.
         "2": "熱量散失是在量熱計中進行<em>量度</em>時的問題。由數據表計算並不涉及實驗，所以沒有任何東西散失。",
@@ -143,7 +143,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // ── r1-2-q007 · mcq · exam · SL · Reactivity 1.2.1 · 1 mark
     "r1-2-q007": {
       // EN: <p>Hydrazine has been used as a rocket fuel: <span class="chem">N2H4(g) + O2(g) -> N2(g) + 2H2O(g)</span></p><p>Hydrazine has the structure H<sub>2</sub>N–NH<sub>2</sub>. Use the booklet values for N–N, O=O and O–H, and these given values: N–H 391 <span class="unit">kJ mol-1</span>, N≡N 945 <span class="unit">kJ mol-1</span>. What is the enthalpy change, in <span class="unit">kJ mol-1</span>?</p>
-      stem: "<p>聯氨曾用作火箭燃料：<span class=\"chem\">N2H4(g) + O2(g) -> N2(g) + 2H2O(g)</span></p><p>聯氨的結構是 H<sub>2</sub>N–NH<sub>2</sub>。使用手冊中 N–N、O=O 和 O–H 的數值，以及以下已知數值：N–H 391 <span class=\"unit\">kJ mol-1</span>，N≡N 945 <span class=\"unit\">kJ mol-1</span>。焓變是多少，單位為 <span class=\"unit\">kJ mol-1</span>？</p>",
+      stem: "<p>肼曾用作火箭燃料：<span class=\"chem\">N2H4(g) + O2(g) -> N2(g) + 2H2O(g)</span></p><p>肼的結構是 H<sub>2</sub>N–NH<sub>2</sub>。使用手冊中 N–N、O=O 和 O–H 的數值，以及以下已知數值：N–H 391 <span class=\"unit\">kJ mol-1</span>，N≡N 945 <span class=\"unit\">kJ mol-1</span>。焓變是多少，單位為 <span class=\"unit\">kJ mol-1</span>？</p>",
       options: [
         // EN: −577
         "−577",
@@ -166,7 +166,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN (option B): Right size, wrong sign: you calculated bonds formed − bonds broken.
         "1": "數值正確，正負號錯誤：你計算的是形成的鍵 − 斷開的鍵。",
         // EN (option C): You left out the N–N bond in hydrazine. Bonds broken are 4(N–H) + N–N + O=O.
-        "2": "你漏了聯氨中的 N–N 鍵。斷開的鍵是 4(N–H) + N–N + O=O。",
+        "2": "你漏了肼中的 N–N 鍵。斷開的鍵是 4(N–H) + N–N + O=O。",
         // EN (option D): You counted the O–H bonds in only one water molecule. 2H<sub>2</sub>O contains 4 O–H bonds.
         "3": "你只數了一個水分子中的 O–H 鍵。2H<sub>2</sub>O 含有 4 個 O–H 鍵。",
       },
@@ -175,7 +175,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // ── r1-2-q008 · short · exam · SL · Reactivity 1.2.1 · 2 marks
     "r1-2-q008": {
       // EN: <p>The enthalpy of combustion of ethanol calculated from average bond enthalpies is −1263 <span class="unit">kJ mol-1</span> (with all species as gases). An accurate value measured under standard conditions, with ethanol and water as liquids, is −1367 <span class="unit">kJ mol-1</span>.</p><p>Explain why the two values differ.</p>
-      stem: "<p>由平均鍵焓算出的乙醇燃燒焓是 −1263 <span class=\"unit\">kJ mol-1</span>（所有物質均視為氣體）。在標準條件下準確量度所得的數值是 −1367 <span class=\"unit\">kJ mol-1</span>，此時乙醇和水均為液體。</p><p>解釋 (explain) 為何兩個數值不同。</p>",
+      stem: "<p>由平均鍵焓算出的乙醇燃燒焓是 −1263 <span class=\"unit\">kJ mol-1</span>（所有物種均視為氣體）。在標準條件下準確量度所得的數值是 −1367 <span class=\"unit\">kJ mol-1</span>，此時乙醇和水均為液體。</p><p>解釋 (explain) 為何兩個數值不同。</p>",
       hints: [
         // EN: There are two separate reasons. One is about the word "average".
         "有兩個獨立的原因。其中一個與「平均」這個詞有關。",
@@ -185,7 +185,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       // EN: <p>Two reasons are needed for two marks. "Heat loss" scores nothing here: no experiment was done for the bond-enthalpy value, and the measured value is described as accurate.</p>
       solution: "<p>要得 2 分，需要兩個原因。這裏寫「heat loss」（熱量損失）不得分：鍵焓的數值並沒有做實驗，而且量度值已說明是準確的。</p>",
       // EN: <p>Average bond enthalpies are averages over many compounds, so the bonds in ethanol, CO<sub>2</sub> and H<sub>2</sub>O do not have exactly these strengths. Bond enthalpies also apply only to gaseous species; under standard conditions water forms as a liquid (and ethanol starts as a liquid), and the energy changes for these changes of state are not included in the calculation.</p>
-      answer: "<p>平均鍵焓是就許多化合物取的平均值，所以乙醇、CO<sub>2</sub> 和 H<sub>2</sub>O 中的鍵，強度並不剛好是這些數值。鍵焓也只適用於氣態物質；在標準條件下，水是以液態生成（乙醇起初也是液體），而這些物態變化的能量變化沒有計入計算之內。</p>",
+      answer: "<p>平均鍵焓是就許多化合物取的平均值，所以乙醇、CO<sub>2</sub> 和 H<sub>2</sub>O 中的鍵，強度並不剛好是這些數值。鍵焓也只適用於氣態物種；在標準條件下，水是以液態生成（乙醇起初也是液體），而這些物態變化的能量變化沒有計入計算之內。</p>",
       markscheme: [
         // EN: Bond enthalpies are average values (from a range of compounds), not the values for the specific bonds in these molecules.
         "鍵焓是平均值（就一系列化合物取的），而不是這些分子中特定的鍵的數值。",
@@ -214,11 +214,11 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       stem: "<p>把這些步驟排成正確次序，以便由平均鍵焓計算焓變。</p>",
       options: [
         // EN: Write the balanced equation and draw the structure of every species, so that every bond is visible.
-        "寫出配平方程，並畫出每種物質的結構，使每個鍵都看得見。",
+        "寫出配平方程，並畫出每個物種的結構，使每個鍵都看得見。",
         // EN: List the bonds broken in the reactants, multiplied by the coefficients, and add their bond enthalpies.
         "列出反應物中斷開的鍵，乘以系數，並把它們的鍵焓相加。",
         // EN: List the bonds formed in the products, multiplied by the coefficients, and add their bond enthalpies.
-        "列出產物中形成的鍵，乘以系數，並把它們的鍵焓相加。",
+        "列出生成物中形成的鍵，乘以系數，並把它們的鍵焓相加。",
         // EN: Subtract: Δ<i>H</i> = Σ(bonds broken) − Σ(bonds formed).
         "相減：Δ<i>H</i> = Σ(斷開的鍵) − Σ(形成的鍵)。",
         // EN: Write the answer with its sign and the unit kJ mol<sup>−1</sup>.
@@ -262,12 +262,12 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       ],
       hints: [
         // EN: Two things make bond-enthalpy answers inaccurate: averaging, and non-gaseous species.
-        "有兩件事使由鍵焓得出的答案不準確：取平均值，以及物質不是氣態。",
+        "有兩件事使由鍵焓得出的答案不準確：取平均值，以及物種不是氣態。",
         // EN: For a diatomic molecule there is only one compound the value can come from.
         "雙原子分子的數值只可能來自一種化合物。",
       ],
       // EN: <p>Every species in H<sub>2</sub> + Cl<sub>2</sub> → 2HCl is a gas, and each bond is in a diatomic molecule. The H–H, Cl–Cl and H–Cl values come from those exact molecules, not from an average, so the calculated value matches experiment closely.</p>
-      solution: "<p>H<sub>2</sub> + Cl<sub>2</sub> → 2HCl 中每種物質都是氣體，而且每個鍵都在雙原子分子中。H–H、Cl–Cl 和 H–Cl 的數值都來自這些確切的分子，而不是平均值，所以算出的數值與實驗值非常接近。</p>",
+      solution: "<p>H<sub>2</sub> + Cl<sub>2</sub> → 2HCl 中每個物種都是氣體，而且每個鍵都在雙原子分子中。H–H、Cl–Cl 和 H–Cl 的數值都來自這些確切的分子，而不是平均值，所以算出的數值與實驗值非常接近。</p>",
       misconception: {
         // EN (option B): Ethanol and water are liquids here, and bond enthalpies apply only to gases. The C–H, C–C and C–O values are also averages over many compounds.
         "1": "這裏的乙醇和水是液體，而鍵焓只適用於氣體。C–H、C–C 和 C–O 的數值也是就許多化合物取的平均值。",
@@ -298,13 +298,13 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       stem: "<p>丙烷的燃燒是放熱的。以下哪項敘述從鍵的角度解釋這一點？</p>",
       options: [
         // EN: More energy is absorbed when the bonds in the reactants break than is released when the bonds in the products form.
-        "反應物中的鍵斷開時吸收的能量，多於產物中的鍵形成時釋出的能量。",
+        "反應物中的鍵斷開時吸收的能量，多於生成物中的鍵形成時釋出的能量。",
         // EN: More energy is released when the bonds in the products form than is absorbed when the bonds in the reactants break.
-        "產物中的鍵形成時釋出的能量，多於反應物中的鍵斷開時吸收的能量。",
+        "生成物中的鍵形成時釋出的能量，多於反應物中的鍵斷開時吸收的能量。",
         // EN: Energy is released when the bonds in propane break.
         "丙烷中的鍵斷開時釋出能量。",
         // EN: The products have more bonds than the reactants.
-        "產物的鍵比反應物多。",
+        "生成物的鍵比反應物多。",
       ],
       hints: [
         // EN: Exothermic means more energy out than in. Where does energy come out?
@@ -404,7 +404,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: Ethanol is a reactant in the target, so keep the first equation as it is.
         "乙醇在目標方程中是反應物，所以保留第一條方程不變。",
         // EN: Ethanal is a product in the target, so reverse the second equation. Then add.
-        "乙醛在目標方程中是產物，所以把第二條方程反轉。然後相加。",
+        "乙醛在目標方程中是生成物，所以把第二條方程反轉。然後相加。",
       ],
       // EN: <div class="worked__math">first: <span class="chem">C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)</span> &nbsp; −1367</div><div class="worked__math">reverse second: <span class="chem">2CO2(g) + 2H2O(l) -> CH3CHO(l) + 5/2O2(g)</span> &nbsp; +1167</div><div class="worked__math">Add: 2CO<sub>2</sub> cancels, 2H<sub>2</sub>O cancels leaving H<sub>2</sub>O on the right, 3O<sub>2</sub> − 5/2O<sub>2</sub> leaves ½O<sub>2</sub> on the left</div><div class="worked__math">Δ<i>H</i> = −1367 + 1167 = <strong>−200 <span class="unit">kJ mol-1</span></strong></div>
       solution: "<div class=\"worked__math\">第一條：<span class=\"chem\">C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)</span> &nbsp; −1367</div><div class=\"worked__math\">反轉第二條：<span class=\"chem\">2CO2(g) + 2H2O(l) -> CH3CHO(l) + 5/2O2(g)</span> &nbsp; +1167</div><div class=\"worked__math\">相加：2CO<sub>2</sub> 抵消，2H<sub>2</sub>O 抵消，右邊剩下 H<sub>2</sub>O，3O<sub>2</sub> − 5/2O<sub>2</sub> 使左邊剩下 ½O<sub>2</sub></div><div class=\"worked__math\">Δ<i>H</i> = −1367 + 1167 = <strong>−200 <span class=\"unit\">kJ mol-1</span></strong></div>",
@@ -413,7 +413,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // ── r1-2-q019 · mcq · exam · SL · Reactivity 1.2.2 · 1 mark
     "r1-2-q019": {
       // EN: <p>In an energy cycle, reactants X can be turned into products Y directly (Δ<i>H</i><sub>x</sub>). Both X and Y can also be turned into the same substances Z: X → Z has Δ<i>H</i><sub>1</sub> and Y → Z has Δ<i>H</i><sub>2</sub>.</p><p>Which expression gives Δ<i>H</i><sub>x</sub>?</p>
-      stem: "<p>在一個能量循環中，反應物 X 可以直接變成產物 Y (Δ<i>H</i><sub>x</sub>)。X 和 Y 也可以變成相同的物質 Z：X → Z 的焓變是 Δ<i>H</i><sub>1</sub>，Y → Z 的焓變是 Δ<i>H</i><sub>2</sub>。</p><p>哪個表達式給出 Δ<i>H</i><sub>x</sub>？</p>",
+      stem: "<p>在一個能量循環中，反應物 X 可以直接變成生成物 Y (Δ<i>H</i><sub>x</sub>)。X 和 Y 也可以變成相同的物質 Z：X → Z 的焓變是 Δ<i>H</i><sub>1</sub>，Y → Z 的焓變是 Δ<i>H</i><sub>2</sub>。</p><p>哪個表達式給出 Δ<i>H</i><sub>x</sub>？</p>",
       options: [
         // EN: Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub>
         "Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub>",
@@ -459,7 +459,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // ── r1-2-q021 · short · exam · SL · Reactivity 1.2.2 · 2 marks
     "r1-2-q021": {
       // EN: <p>State Hess’s law and explain why it must be true.</p>
-      stem: "<p>陳述 (state) 赫斯定律，並解釋 (explain) 它為何必定成立。</p>",
+      stem: "<p>寫出 (state) 赫斯定律，並解釋 (explain) 它為何必定成立。</p>",
       hints: [
         // EN: The guiding question of this topic names the law that Hess’s law depends on.
         "本課題的引導問題，已點出赫斯定律所依據的定律。",
@@ -577,7 +577,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // ── r1-2-q026 · mcq · foundation · AHL · Reactivity 1.2.3 · 1 mark
     "r1-2-q026": {
       // EN: <p>Which species has a standard enthalpy of formation of zero?</p>
-      stem: "<p>哪種物質的標準生成焓為零？</p>",
+      stem: "<p>哪個物種的標準生成焓為零？</p>",
       options: [
         // EN: <span class="chem">O3(g)</span>
         "<span class=\"chem\">O3(g)</span>",
@@ -623,7 +623,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         "1 摩爾燃料，完全燃燒，在 298 K 的標準態。",
       ],
       // EN: <p>The standard enthalpy of combustion is for one mole of the substance burned completely in oxygen under standard conditions, with products in their standard states: <span class="chem">CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)</span>.</p>
-      solution: "<p>標準燃燒焓針對 1 摩爾物質在標準條件下於氧中完全燃燒，產物處於標準態：<span class=\"chem\">CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)</span>。</p>",
+      solution: "<p>標準燃燒焓針對 1 摩爾物質在標準條件下於氧中完全燃燒，生成物處於標準態：<span class=\"chem\">CH3OH(l) + 3/2O2(g) -> CO2(g) + 2H2O(l)</span>。</p>",
       misconception: {
         // EN (option A): This is correct chemistry but for 2 mol of methanol. ΔH<sub>c</sub> is per mole of the substance burned.
         "0": "這條方程在化學上正確，但針對的是 2 mol 甲醇。ΔH<sub>c</sub> 是針對每摩爾燃燒的物質。",
@@ -698,7 +698,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: Enthalpy change when one mole of the substance is burned completely / in excess oxygen.
         "1 摩爾物質完全燃燒／在過量氧中燃燒時的焓變。",
         // EN: Under standard conditions (100 kPa and 298 K) / with reactants and products in their standard states.
-        "在標準條件 (100 kPa 和 298 K) 下／反應物和產物處於標準態。",
+        "在標準條件 (100 kPa 和 298 K) 下／反應物和生成物處於標準態。",
       ],
     },
 
@@ -708,10 +708,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       stem: "<p>碳酸鈣受熱分解：<span class=\"chem\">CaCO3(s) -> CaO(s) + CO2(g)</span></p><div class=\"table-scroll\"><table class=\"data\"><caption>已知的標準生成焓</caption><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">Δ<i>H</i><sub>f</sub><sup>⦵</sup> / <span class=\"unit\">kJ mol-1</span></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">CaCO3(s)</span></th><td class=\"num\">−1207</td></tr><tr><th scope=\"row\"><span class=\"chem\">CaO(s)</span></th><td class=\"num\">−635</td></tr><tr><th scope=\"row\"><span class=\"chem\">CO2(g)</span></th><td class=\"num\">−394</td></tr></tbody></table></div><p>計算 (calculate) 這個反應的標準焓變，單位為 <span class=\"unit\">kJ mol-1</span>。</p>",
       hints: [
         // EN: Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(products) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(reactants).
-        "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(產物) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(反應物)。",
+        "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(生成物) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(反應物)。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = −635 + (−394) = −1029 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(reactants) = −1207 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i> = −1029 − (−1207) = <strong>+178 <span class="unit">kJ mol-1</span></strong></div><p>The reaction is endothermic, which is why limestone has to be heated strongly to decompose.</p>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(產物) = −635 + (−394) = −1029 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = −1207 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1029 − (−1207) = <strong>+178 <span class=\"unit\">kJ mol-1</span></strong></div><p>這個反應是吸熱的，這就是石灰石必須強力加熱才會分解的原因。</p>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(生成物) = −635 + (−394) = −1029 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = −1207 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1029 − (−1207) = <strong>+178 <span class=\"unit\">kJ mol-1</span></strong></div><p>這個反應是吸熱的，這就是石灰石必須強力加熱才會分解的原因。</p>",
     },
 
     // ── r1-2-q032 · mcq · exam · AHL · Reactivity 1.2.4 · 1 mark
@@ -733,10 +733,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         "O<sub>2</sub>(g) 的 ΔH<sub>f</sub> 為零。把每個數值乘以它的系數。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(reactants) = −278 + 3(0) = −278 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i> = −1646 − (−278) = <strong>−1368 <span class="unit">kJ mol-1</span></strong></div>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(產物) = 2(−394) + 3(−286) = −788 − 858 = −1646 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = −278 + 3(0) = −278 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1646 − (−278) = <strong>−1368 <span class=\"unit\">kJ mol-1</span></strong></div>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(生成物) = 2(−394) + 3(−286) = −788 − 858 = −1646 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = −278 + 3(0) = −278 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1646 − (−278) = <strong>−1368 <span class=\"unit\">kJ mol-1</span></strong></div>",
       misconception: {
         // EN (option A): You used reactants − products. With formation data it is products − reactants.
-        "0": "你用了反應物 − 產物。使用生成數據時，應為產物 − 反應物。",
+        "0": "你用了反應物 − 生成物。使用生成數據時，應為生成物 − 反應物。",
         // EN (option B): You used the ΔH<sub>f</sub> of water once. The equation has 3H<sub>2</sub>O, so multiply by 3.
         "1": "你只用了一次水的 ΔH<sub>f</sub>。方程中有 3H<sub>2</sub>O，所以要乘以 3。",
         // EN (option D): You left out the ethanol term. ΔH<sub>f</sub>(ethanol) is not zero; only elements in their standard states, such as O<sub>2</sub>, are zero.
@@ -752,10 +752,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: Target: <span class="chem">3C(s) + 4H2(g) -> C3H8(g)</span>.
         "目標方程：<span class=\"chem\">3C(s) + 4H2(g) -> C3H8(g)</span>。",
         // EN: With combustion data: Δ<i>H</i> = ΣΔ<i>H</i><sub>c</sub>(reactants) − ΣΔ<i>H</i><sub>c</sub>(products).
-        "使用燃燒數據：Δ<i>H</i> = ΣΔ<i>H</i><sub>c</sub>(反應物) − ΣΔ<i>H</i><sub>c</sub>(產物)。",
+        "使用燃燒數據：Δ<i>H</i> = ΣΔ<i>H</i><sub>c</sub>(反應物) − ΣΔ<i>H</i><sub>c</sub>(生成物)。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(reactants) = 3(−394) + 4(−286) = −1182 − 1144 = −2326 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(products) = −2219 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i><sub>f</sub><sup>⦵</sup>(C<sub>3</sub>H<sub>8</sub>) = −2326 − (−2219) = <strong>−107 <span class="unit">kJ mol-1</span></strong></div><p>Using products − reactants by mistake gives +107: the right size with the wrong sign. Tables list −104 or −105 kJ mol<sup>−1</sup>; small differences come from rounding of data from different sources.</p>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = 3(−394) + 4(−286) = −1182 − 1144 = −2326 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(產物) = −2219 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i><sub>f</sub><sup>⦵</sup>(C<sub>3</sub>H<sub>8</sub>) = −2326 − (−2219) = <strong>−107 <span class=\"unit\">kJ mol-1</span></strong></div><p>誤用產物 − 反應物會得出 +107：數值正確，正負號錯誤。數據表列出 −104 或 −105 kJ mol<sup>−1</sup>；細小的差異來自不同來源的數據的捨入。</p>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = 3(−394) + 4(−286) = −1182 − 1144 = −2326 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(生成物) = −2219 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i><sub>f</sub><sup>⦵</sup>(C<sub>3</sub>H<sub>8</sub>) = −2326 − (−2219) = <strong>−107 <span class=\"unit\">kJ mol-1</span></strong></div><p>誤用生成物 − 反應物會得出 +107：數值正確，正負號錯誤。數據表列出 −104 或 −105 kJ mol<sup>−1</sup>；細小的差異來自不同來源的數據的捨入。</p>",
     },
 
     // ── r1-2-q034 · numeric · exam · AHL · Reactivity 1.2.4 · 2 marks
@@ -769,7 +769,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         "NO 的 ΔH<sub>f</sub> 是正值；保留它的正負號。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(products) = 4(+90) + 6(−242) = 360 − 1452 = −1092 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>f</sub>(reactants) = 4(−46) + 5(0) = −184 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i> = −1092 − (−184) = <strong>−908 <span class="unit">kJ mol-1</span></strong></div>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(產物) = 4(+90) + 6(−242) = 360 − 1452 = −1092 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = 4(−46) + 5(0) = −184 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1092 − (−184) = <strong>−908 <span class=\"unit\">kJ mol-1</span></strong></div>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(生成物) = 4(+90) + 6(−242) = 360 − 1452 = −1092 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>f</sub>(反應物) = 4(−46) + 5(0) = −184 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1092 − (−184) = <strong>−908 <span class=\"unit\">kJ mol-1</span></strong></div>",
     },
 
     // ── r1-2-q035 · mcq · foundation · AHL · Reactivity 1.2.4 · 1 mark
@@ -778,27 +778,27 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       stem: "<p>哪個表達式可由標準<strong>燃燒</strong>焓求出反應的標準焓變？</p>",
       options: [
         // EN: ΣΔH<sub>c</sub><sup>⦵</sup>(products) − ΣΔH<sub>c</sub><sup>⦵</sup>(reactants)
-        "ΣΔH<sub>c</sub><sup>⦵</sup>(產物) − ΣΔH<sub>c</sub><sup>⦵</sup>(反應物)",
+        "ΣΔH<sub>c</sub><sup>⦵</sup>(生成物) − ΣΔH<sub>c</sub><sup>⦵</sup>(反應物)",
         // EN: ΣΔH<sub>c</sub><sup>⦵</sup>(reactants) + ΣΔH<sub>c</sub><sup>⦵</sup>(products)
-        "ΣΔH<sub>c</sub><sup>⦵</sup>(反應物) + ΣΔH<sub>c</sub><sup>⦵</sup>(產物)",
+        "ΣΔH<sub>c</sub><sup>⦵</sup>(反應物) + ΣΔH<sub>c</sub><sup>⦵</sup>(生成物)",
         // EN: ΣΔH<sub>c</sub><sup>⦵</sup>(reactants) − ΣΔH<sub>c</sub><sup>⦵</sup>(products)
-        "ΣΔH<sub>c</sub><sup>⦵</sup>(反應物) − ΣΔH<sub>c</sub><sup>⦵</sup>(產物)",
+        "ΣΔH<sub>c</sub><sup>⦵</sup>(反應物) − ΣΔH<sub>c</sub><sup>⦵</sup>(生成物)",
         // EN: ΣΔH<sub>c</sub><sup>⦵</sup>(products) only, because the reactants are burned
-        "只有 ΣΔH<sub>c</sub><sup>⦵</sup>(產物)，因為被燃燒的是反應物",
+        "只有 ΣΔH<sub>c</sub><sup>⦵</sup>(生成物)，因為被燃燒的是反應物",
       ],
       hints: [
         // EN: Picture the cycle: reactants → combustion products → back up to products.
-        "想像這個循環：反應物 → 燃燒產物 → 再向上回到產物。",
+        "想像這個循環：反應物 → 燃燒生成物 → 再向上回到生成物。",
       ],
       // EN: <p>Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(reactants) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(products). Both this and the formation formula are in the data booklet; the skill is choosing the right one.</p>
-      solution: "<p>Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(反應物) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(產物)。這條和生成公式都在數據手冊內；技巧在於選出正確的一條。</p>",
+      solution: "<p>Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(反應物) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(生成物)。這條和生成公式都在數據手冊內；技巧在於選出正確的一條。</p>",
       misconception: {
         // EN (option A): That is the order for formation data. Combustion arrows point <em>down</em> from the reactants and products, so the order is reversed.
-        "0": "那是生成數據的次序。燃燒的箭嘴由反應物和產物<em>向下</em>指，所以次序相反。",
+        "0": "那是生成數據的次序。燃燒的箭嘴由反應物和生成物<em>向下</em>指，所以次序相反。",
         // EN (option B): In a cycle one arrow is followed forwards and the other backwards, so one sum is subtracted.
         "1": "在循環中，一個箭嘴順着走，另一個逆着走，所以其中一個總和要減去。",
         // EN (option D): Both reactants and products can be burned to the same combustion products; both sums are needed.
-        "3": "反應物和產物都可以燃燒成相同的燃燒產物；兩個總和都需要。",
+        "3": "反應物和生成物都可以燃燒成相同的燃燒生成物；兩個總和都需要。",
       },
     },
 
@@ -824,10 +824,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
         // EN: What is the enthalpy of combustion of CO<sub>2</sub>? It cannot burn any further.
         "CO<sub>2</sub> 的燃燒焓是多少？它不能再燃燒了。",
         // EN: ΣΔH<sub>c</sub>(reactants) − ΣΔH<sub>c</sub>(products).
-        "ΣΔH<sub>c</sub>(反應物) − ΣΔH<sub>c</sub>(產物)。",
+        "ΣΔH<sub>c</sub>(反應物) − ΣΔH<sub>c</sub>(生成物)。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(reactants) = −2803 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(products) = 2(−1367) + 2(0) = −2734 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i> = −2803 − (−2734) = <strong>−69 <span class="unit">kJ mol-1</span></strong></div><p>CO<sub>2</sub> is already fully oxidized, so it has no enthalpy of combustion: it counts as zero, just as an element counts as zero in a formation calculation.</p>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = −2803 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(產物) = 2(−1367) + 2(0) = −2734 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −2803 − (−2734) = <strong>−69 <span class=\"unit\">kJ mol-1</span></strong></div><p>CO<sub>2</sub> 已經完全氧化，所以沒有燃燒焓：它視為零，就像元素在生成焓計算中視為零一樣。</p>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = −2803 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(生成物) = 2(−1367) + 2(0) = −2734 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −2803 − (−2734) = <strong>−69 <span class=\"unit\">kJ mol-1</span></strong></div><p>CO<sub>2</sub> 已經完全氧化，所以沒有燃燒焓：它視為零，就像元素在生成焓計算中視為零一樣。</p>",
     },
 
     // ── r1-2-q038 · short · challenge · AHL · Reactivity 1.2.4 · 3 marks
@@ -860,10 +860,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       stem: "<p>利用已知的標準燃燒焓，計算 (calculate) <span class=\"chem\">C2H4(g) + H2(g) -> C2H6(g)</span> 的標準焓變，單位為 <span class=\"unit\">kJ mol-1</span>。</p><div class=\"table-scroll\"><table class=\"data\"><caption>已知的標準燃燒焓</caption><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">Δ<i>H</i><sub>c</sub><sup>⦵</sup> / <span class=\"unit\">kJ mol-1</span></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">C2H4(g)</span></th><td class=\"num\">−1411</td></tr><tr><th scope=\"row\"><span class=\"chem\">H2(g)</span></th><td class=\"num\">−286</td></tr><tr><th scope=\"row\"><span class=\"chem\">C2H6(g)</span></th><td class=\"num\">−1560</td></tr></tbody></table></div>",
       hints: [
         // EN: ΣΔH<sub>c</sub>(reactants) − ΣΔH<sub>c</sub>(products).
-        "ΣΔH<sub>c</sub>(反應物) − ΣΔH<sub>c</sub>(產物)。",
+        "ΣΔH<sub>c</sub>(反應物) − ΣΔH<sub>c</sub>(生成物)。",
       ],
       // EN: <div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(reactants) = −1411 + (−286) = −1697 <span class="unit">kJ mol-1</span></div><div class="worked__math">ΣΔ<i>H</i><sub>c</sub>(products) = −1560 <span class="unit">kJ mol-1</span></div><div class="worked__math">Δ<i>H</i> = −1697 − (−1560) = <strong>−137 <span class="unit">kJ mol-1</span></strong></div><p>Compare: average bond enthalpies give −124 <span class="unit">kJ mol-1</span> for the same reaction. The difference comes from using averages.</p>
-      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = −1411 + (−286) = −1697 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(產物) = −1560 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1697 − (−1560) = <strong>−137 <span class=\"unit\">kJ mol-1</span></strong></div><p>比較：平均鍵焓對同一個反應給出 −124 <span class=\"unit\">kJ mol-1</span>。差異來自使用平均值。</p>",
+      solution: "<div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(反應物) = −1411 + (−286) = −1697 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">ΣΔ<i>H</i><sub>c</sub>(生成物) = −1560 <span class=\"unit\">kJ mol-1</span></div><div class=\"worked__math\">Δ<i>H</i> = −1697 − (−1560) = <strong>−137 <span class=\"unit\">kJ mol-1</span></strong></div><p>比較：平均鍵焓對同一個反應給出 −124 <span class=\"unit\">kJ mol-1</span>。差異來自使用平均值。</p>",
     },
 
     // ── r1-2-q040 · mcq · foundation · AHL · Reactivity 1.2.5 · 1 mark
@@ -942,7 +942,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
       ],
       hints: [
         // EN: What is the charge on the species receiving the electron?
-        "接受電子的粒子帶有甚麼電荷？",
+        "接受電子的物種帶有甚麼電荷？",
       ],
       // EN: <p>Adding a second electron means pushing it onto a negative ion. The repulsion must be overcome, so the process absorbs energy: the second electron affinity of oxygen is +753 <span class="unit">kJ mol-1</span>.</p>
       solution: "<p>加上第二個電子，就是把它推向一個帶負電的離子。必須克服排斥力，所以這個過程吸收能量：氧的第二電子親合勢是 +753 <span class=\"unit\">kJ mol-1</span>。</p>",

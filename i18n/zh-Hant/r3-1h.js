@@ -1230,7 +1230,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
     "after adding acid": "加入酸後",
 
     // Buffer solutions > figure label
-    "add 2 H⁺": "加入 2 個 H⁺",
+    "add 2 H⁺": "加 2 H⁺",
 
     // Buffer solutions > figure label
     "A⁻ + H⁺ → HA": "A⁻ + H⁺ → HA",

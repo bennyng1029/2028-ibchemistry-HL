@@ -33,13 +33,13 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Explain why bond enthalpy values are averages, and why a Δ<i>H</i> found from them can differ from a measured value.": "解釋為何鍵焓值是平均值，以及為何由鍵焓求得的 Δ<i>H</i> 可能與量度值不同。",
 
     // What you need to be able to do > checklist > span
-    "State Hess’s law and link it to the conservation of energy.": "陳述赫斯定律，並把它與能量守恆聯繫起來。",
+    "State Hess’s law and link it to the conservation of energy.": "寫出赫斯定律，並把它與能量守恆聯繫起來。",
 
     // What you need to be able to do > checklist > span
     "Reverse, multiply and add given thermochemical equations to find an unknown Δ<i>H</i>.": "把已知的熱化學方程反轉、乘以倍數並相加，以求出未知的 Δ<i>H</i>。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Define the standard enthalpies of formation and combustion, and write their equations with state symbols.": "定義標準生成焓和標準燃燒焓，並寫出附有狀態符號的方程。",
+    "Define the standard enthalpies of formation and combustion, and write their equations with state symbols.": "定義標準生成焓和標準燃燒焓，並寫出附有物態符號的方程。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Calculate Δ<i>H</i><sup>⦵</sup> of a reaction from enthalpies of formation.": "根據生成焓計算反應的 Δ<i>H</i><sup>⦵</sup>。",
@@ -63,7 +63,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Two bonded atoms attract each other. To pull them apart you have to put energy in, so <strong>breaking a bond is always endothermic</strong>. When the bond forms again, the same energy comes out, so <strong>forming a bond is always exothermic</strong>.": "兩個成鍵的原子互相吸引。要把它們拉開，必須輸入能量，所以<strong>斷鍵必定是吸熱的</strong>。鍵再次形成時，會釋出相同的能量，所以<strong>成鍵必定是放熱的</strong>。",
 
     // Bond breaking absorbs energy, bond forming releases it > p
-    "A chemical reaction does both. The bonds in the reactants break, and the bonds in the products form. Whether the whole reaction is exothermic depends on which is bigger.": "化學反應兩者都有。反應物中的鍵斷開，產物中的鍵形成。整個反應是否放熱，要看哪一邊的能量較大。",
+    "A chemical reaction does both. The bonds in the reactants break, and the bonds in the products form. Whether the whole reaction is exothermic depends on which is bigger.": "化學反應兩者都有。反應物中的鍵斷開，生成物中的鍵形成。整個反應是否放熱，要看哪一邊的能量較大。",
 
     // Bond breaking absorbs energy, bond forming releases it > li
     "More energy released forming bonds than absorbed breaking them: <b>exothermic</b>, Δ<i>H</i> negative.": "成鍵釋出的能量多於斷鍵吸收的能量：<b>放熱</b>，Δ<i>H</i> 為負值。",
@@ -72,7 +72,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "More energy absorbed breaking bonds than released forming them: <b>endothermic</b>, Δ<i>H</i> positive.": "斷鍵吸收的能量多於成鍵釋出的能量：<b>吸熱</b>，Δ<i>H</i> 為正值。",
 
     // Bond breaking absorbs energy, bond forming releases it > common mistake > p
-    "“Burning fuel releases energy, so breaking the bonds in the fuel releases energy.” No. Breaking bonds always takes energy in. The energy from a fuel comes from forming the strong C=O and O–H bonds in the products.": "「燃料燃燒時釋出能量，所以燃料中的鍵斷開時會釋出能量。」不對。斷鍵一定要吸收能量。燃料的能量來自產物中形成的強 C=O 鍵和 O–H 鍵。",
+    "“Burning fuel releases energy, so breaking the bonds in the fuel releases energy.” No. Breaking bonds always takes energy in. The energy from a fuel comes from forming the strong C=O and O–H bonds in the products.": "「燃料燃燒時釋出能量，所以燃料中的鍵斷開時會釋出能量。」不對。斷鍵一定要吸收能量。燃料的能量來自生成物中形成的強 C=O 鍵和 O–H 鍵。",
 
     // Bond breaking absorbs energy, bond forming releases it > h3
     "Average bond enthalpy": "平均鍵焓",
@@ -112,16 +112,16 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Σ(bonds formed)": "Σ(形成的鍵)",
 
     // Bond breaking absorbs energy, bond forming releases it > equation > dd
-    "total of the bond enthalpies of all bonds in the products <span class=\"unit\">kJ mol-1</span>": "產物中所有鍵的鍵焓總和 <span class=\"unit\">kJ mol-1</span>",
+    "total of the bond enthalpies of all bonds in the products <span class=\"unit\">kJ mol-1</span>": "生成物中所有鍵的鍵焓總和 <span class=\"unit\">kJ mol-1</span>",
 
     // Bond breaking absorbs energy, bond forming releases it > p
-    "This relationship is not one of the data booklet equations (the booklet gives the bond enthalpy values, not this rule), so learn it. It reads “energy in minus energy out”. Every species must be a gas for it to apply.": "這個關係式不是數據手冊中的方程（手冊給出的是鍵焓值，而不是這條規則），所以要記住它。它的意思是「輸入的能量減去釋出的能量」。所有物質都必須是氣態，這條式才適用。",
+    "This relationship is not one of the data booklet equations (the booklet gives the bond enthalpy values, not this rule), so learn it. It reads “energy in minus energy out”. Every species must be a gas for it to apply.": "這個關係式不是數據手冊中的方程（手冊給出的是鍵焓值，而不是這條規則），所以要記住它。它的意思是「輸入的能量減去釋出的能量」。所有物種都必須是氣態，這條式才適用。",
 
     // Bond breaking absorbs energy, bond forming releases it > widget > data-title attribute
     "Bond-enthalpy calculator": "鍵焓計算器",
 
     // Bond breaking absorbs energy, bond forming releases it > widget > figcaption
-    "Choose a reaction to see every bond broken and formed, and the energy-level diagram: up to separated atoms, then down to the products. Switch to “Only bonds that change” to see that bonds on both sides cancel.": "選一個反應，就會看到每一個斷開和形成的鍵，以及能量圖：先上升至分開的原子，再下降至產物。切換到「只顯示有變化的鍵」，就會看到兩邊都有的鍵互相抵消。",
+    "Choose a reaction to see every bond broken and formed, and the energy-level diagram: up to separated atoms, then down to the products. Switch to “Only bonds that change” to see that bonds on both sides cancel.": "選一個反應，就會看到每一個斷開和形成的鍵，以及能量圖：先上升至分開的原子，再下降至生成物。切換到「只顯示有變化的鍵」，就會看到兩邊都有的鍵互相抵消。",
 
     // Bond breaking absorbs energy, bond forming releases it > worked example > h3
     "Combustion of propane from bond enthalpies": "由鍵焓計算丙烷的燃燒焓",
@@ -176,7 +176,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     // Bond breaking absorbs energy, bond forming releases it > figure label
     // Hess’s law with formation and combustion data > Additional HL > figure label
     // widget string (assets/js/widgets-r1-2.js)
-    "products": "產物",
+    "products": "生成物",
 
     // Bond breaking absorbs energy, bond forming releases it > figcaption
     "The worked example above, drawn to scale. Each bar is one kind of bond, as long as its total bond enthalpy: the three bars up are the energy you pay, the two bars down are the energy you get back. The second set is bigger, so Δ<i>H</i> is negative.": "按比例繪製上面的例題。每條柱代表一種鍵，長度是該種鍵的總鍵焓：向上的三條柱是你付出的能量，向下的兩條柱是你取回的能量。第二組較大，所以 Δ<i>H</i> 為負值。",
@@ -325,7 +325,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Check which side each target substance is on": "檢查每種目標物質在哪一邊",
 
     // Hess’s law: the route does not matter > worked example > p
-    "C is a reactant in the target and in equation 1, so keep equation 1. CO is a product in the target but a reactant in equation 2, so reverse equation 2.": "C 在目標方程和方程 1 中都是反應物，所以保留方程 1。CO 在目標方程中是產物，但在方程 2 中是反應物，所以把方程 2 反轉。",
+    "C is a reactant in the target and in equation 1, so keep equation 1. CO is a product in the target but a reactant in equation 2, so reverse equation 2.": "C 在目標方程和方程 1 中都是反應物，所以保留方程 1。CO 在目標方程中是生成物，但在方程 2 中是反應物，所以把方程 2 反轉。",
 
     // Hess’s law: the route does not matter > worked example > maths line
     "reverse 2: CO<sub>2</sub>(g) → CO(g) + ½O<sub>2</sub>(g) &nbsp; Δ<i>H</i> = +283 kJ mol<sup>−1</sup>": "反轉 2：CO<sub>2</sub>(g) → CO(g) + ½O<sub>2</sub>(g) &nbsp; Δ<i>H</i> = +283 kJ mol<sup>−1</sup>",
@@ -427,7 +427,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "C<sub>2</sub>H<sub>5</sub>OH(l)": "C<sub>2</sub>H<sub>5</sub>OH(l)",
 
     // Standard enthalpies of formation and combustion > equation > Additional HL > dd
-    "exactly one mole of product, so fractions such as ½O<sub>2</sub> are fine": "產物剛好是 1 摩爾，所以可以用 ½O<sub>2</sub> 這類分數",
+    "exactly one mole of product, so fractions such as ½O<sub>2</sub> are fine": "生成物剛好是 1 摩爾，所以可以用 ½O<sub>2</sub> 這類分數",
 
     // Standard enthalpies of formation and combustion > key idea > Additional HL > p
     "The enthalpy of formation of an element in its standard state is zero: forming O<sub>2</sub>(g) from O<sub>2</sub>(g) is no change at all. This is why O<sub>2</sub> drops out of formation calculations. It is not zero for an element in another form, such as O<sub>3</sub>(g) or O(g).": "處於標準態的元素，其生成焓為零：由 O<sub>2</sub>(g) 生成 O<sub>2</sub>(g)，根本沒有任何變化。這就是 O<sub>2</sub> 在生成焓計算中不用計算的原因。對於以其他形態存在的元素，例如 O<sub>3</sub>(g) 或 O(g)，生成焓則不是零。",
@@ -460,7 +460,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Some equations do two jobs. <span class=\"chem\">H2(g) + ½O2(g) -&gt; H2O(l)</span> is both the combustion of hydrogen and the formation of water, so the two values are equal. The same is true for graphite and carbon dioxide.": "有些方程有兩重身分。<span class=\"chem\">H2(g) + ½O2(g) -&gt; H2O(l)</span> 既是氫的燃燒，也是水的生成，所以兩個數值相等。石墨和二氧化碳也是這樣。",
 
     // Standard enthalpies of formation and combustion > Additional HL > aria-label attribute
-    "Energy-level diagram to scale for ethanol. The elements are at zero. Ethanol plus oxygen is 278 kilojoules per mole lower, the standard enthalpy of formation. Carbon dioxide plus water is at minus 1646. The step from ethanol down to the products is the enthalpy of combustion, minus 1368.": "按比例繪製的乙醇能級圖。元素在零。乙醇加氧低 278 千焦耳每摩爾，這是標準生成焓。二氧化碳加水在負 1646。由乙醇下降至產物的一步是燃燒焓，負 1368。",
+    "Energy-level diagram to scale for ethanol. The elements are at zero. Ethanol plus oxygen is 278 kilojoules per mole lower, the standard enthalpy of formation. Carbon dioxide plus water is at minus 1646. The step from ethanol down to the products is the enthalpy of combustion, minus 1368.": "按比例繪製的乙醇能級圖。元素在零。乙醇加氧低 278 千焦耳每摩爾，這是標準生成焓。二氧化碳加水在負 1646。由乙醇下降至生成物的一步是燃燒焓，負 1368。",
 
     // Standard enthalpies of formation and combustion > Additional HL > figure label
     // Born–Haber cycles > Additional HL > figure label
@@ -494,10 +494,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Hess’s law with formation and combustion data": "利用生成數據和燃燒數據的赫斯定律",
 
     // Hess’s law with formation and combustion data > Additional HL > p
-    "Every reaction can go “through the elements”: break the reactants down into their elements, then build the products from them. Every reaction of compounds of C, H and O can also go “through the combustion products”: burn the reactants, and compare with burning the products. These two cycles give the two formulas in the data booklet.": "每個反應都可以「經過元素」進行：把反應物分解成元素，再由元素生成產物。含 C、H 和 O 的化合物的每個反應，也可以「經過燃燒產物」進行：燃燒反應物，再與燃燒產物比較。這兩個循環得出數據手冊中的兩條公式。",
+    "Every reaction can go “through the elements”: break the reactants down into their elements, then build the products from them. Every reaction of compounds of C, H and O can also go “through the combustion products”: burn the reactants, and compare with burning the products. These two cycles give the two formulas in the data booklet.": "每個反應都可以「經過元素」進行：把反應物分解成元素，再由元素生成生成物。含 C、H 和 O 的化合物的每個反應，也可以「經過燃燒生成物」進行：燃燒反應物，再與燃燒生成物比較。這兩個循環得出數據手冊中的兩條公式。",
 
     // Hess’s law with formation and combustion data > equation > Additional HL > maths line
-    "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(products) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(reactants)": "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(產物) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(反應物)",
+    "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(products) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(reactants)": "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(生成物) − ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>(反應物)",
 
     // Hess’s law with formation and combustion data > equation > Additional HL > dt
     "ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>": "ΣΔ<i>H</i><sub>f</sub><sup>⦵</sup>",
@@ -506,7 +506,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "sum of the enthalpies of formation, each multiplied by its coefficient <span class=\"unit\">kJ mol-1</span>": "生成焓的總和，每個數值都乘以它的系數 <span class=\"unit\">kJ mol-1</span>",
 
     // Hess’s law with formation and combustion data > equation > Additional HL > maths line
-    "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(reactants) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(products)": "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(反應物) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(產物)",
+    "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(reactants) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(products)": "Δ<i>H</i><sup>⦵</sup> = ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(反應物) − ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>(生成物)",
 
     // Hess’s law with formation and combustion data > equation > Additional HL > dt
     "ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>": "ΣΔ<i>H</i><sub>c</sub><sup>⦵</sup>",
@@ -518,10 +518,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Both formulas are in the data booklet. The skill is to pick the one that matches the data you are given, and to multiply every value by its coefficient.": "兩條公式都在數據手冊內。技巧在於挑選與所給數據相符的公式，並把每個數值乘以它的系數。",
 
     // Hess’s law with formation and combustion data > Additional HL > p
-    "Why are they opposite ways round? In the formation cycle the arrows point <em>up</em> from the elements to both reactants and products. In the combustion cycle the arrows point <em>down</em> from both reactants and products to CO<sub>2</sub> and H<sub>2</sub>O. Going against an arrow changes its sign, so the order flips.": "為何它們的先後次序相反？在生成循環中，箭嘴由元素<em>向上</em>指向反應物和產物。在燃燒循環中，箭嘴由反應物和產物<em>向下</em>指向 CO<sub>2</sub> 和 H<sub>2</sub>O。逆着箭嘴的方向走，正負號會改變，所以次序就倒轉了。",
+    "Why are they opposite ways round? In the formation cycle the arrows point <em>up</em> from the elements to both reactants and products. In the combustion cycle the arrows point <em>down</em> from both reactants and products to CO<sub>2</sub> and H<sub>2</sub>O. Going against an arrow changes its sign, so the order flips.": "為何它們的先後次序相反？在生成循環中，箭嘴由元素<em>向上</em>指向反應物和生成物。在燃燒循環中，箭嘴由反應物和生成物<em>向下</em>指向 CO<sub>2</sub> 和 H<sub>2</sub>O。逆着箭嘴的方向走，正負號會改變，所以次序就倒轉了。",
 
     // Hess’s law with formation and combustion data > Additional HL > aria-label attribute
-    "Decision map for choosing a method to find an enthalpy change. Average bond enthalpies lead to delta H equals bonds broken minus bonds formed. Other equations with delta H values lead to Hess law: reverse, multiply, add. A table of enthalpies of formation leads to products minus reactants. A table of enthalpies of combustion leads to reactants minus products. The last two are Additional HL, drawn with dashed boxes.": "選擇求焓變方法的決策圖。平均鍵焓，得出 ΔH 等於斷開的鍵減去形成的鍵。附有 ΔH 值的其他方程，用赫斯定律：反轉、相乘、相加。生成焓表，得出產物減去反應物。燃燒焓表，得出反應物減去產物。後兩者屬於 HL 附加內容，以虛線框表示。",
+    "Decision map for choosing a method to find an enthalpy change. Average bond enthalpies lead to delta H equals bonds broken minus bonds formed. Other equations with delta H values lead to Hess law: reverse, multiply, add. A table of enthalpies of formation leads to products minus reactants. A table of enthalpies of combustion leads to reactants minus products. The last two are Additional HL, drawn with dashed boxes.": "選擇求焓變方法的決策圖。平均鍵焓，得出 ΔH 等於斷開的鍵減去形成的鍵。附有 ΔH 值的其他方程，用赫斯定律：反轉、相乘、相加。生成焓表，得出生成物減去反應物。燃燒焓表，得出反應物減去生成物。後兩者屬於 HL 附加內容，以虛線框表示。",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "Which route?": "選哪條途徑？",
@@ -536,7 +536,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Average bond enthalpies": "平均鍵焓",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
-    "all species gaseous": "所有物質均為氣態",
+    "all species gaseous": "所有物種均為氣態",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "ΔH = Σ(broken) − Σ(formed)": "ΔH = Σ(斷開) − Σ(形成)",
@@ -560,7 +560,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "elements count as zero": "元素視為零",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
-    "Σ(products) − Σ(reactants)": "Σ(產物) − Σ(反應物)",
+    "Σ(products) − Σ(reactants)": "Σ(生成物) − Σ(反應物)",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "Additional HL": "HL 附加內容",
@@ -572,7 +572,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "CO₂ and H₂O count as zero": "CO₂ 和 H₂O 視為零",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
-    "Σ(reactants) − Σ(products)": "Σ(反應物) − Σ(產物)",
+    "Σ(reactants) − Σ(products)": "Σ(反應物) − Σ(生成物)",
 
     // Hess’s law with formation and combustion data > Additional HL > figcaption
     "Look at the data first; the data choose the method. Dashed boxes are Additional HL. If the question gives ionization energies and electron affinities for an ionic solid, the route is a Born–Haber cycle.": "先看數據；由數據決定方法。虛線框屬於 HL 附加內容。如果題目為離子固體提供電離能和電子親合勢，所用的途徑就是玻恩–哈伯循環。",
@@ -593,13 +593,13 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Given Δ<i>H</i><sub>f</sub><sup>⦵</sup> / kJ mol<sup>−1</sup>: C<sub>2</sub>H<sub>5</sub>OH(l) −278, CO<sub>2</sub>(g) −394, H<sub>2</sub>O(l) −286.": "已知 Δ<i>H</i><sub>f</sub><sup>⦵</sup> / kJ mol<sup>−1</sup>：C<sub>2</sub>H<sub>5</sub>OH(l) −278，CO<sub>2</sub>(g) −394，H<sub>2</sub>O(l) −286。",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > data-title attribute
-    "Sum for the products": "產物的總和",
+    "Sum for the products": "生成物的總和",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > p
     "Multiply each value by its coefficient.": "把每個數值乘以它的系數。",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > maths line
-    "ΣΔ<i>H</i><sub>f</sub>(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>f</sub>(產物) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ mol<sup>−1</sup>",
+    "ΣΔ<i>H</i><sub>f</sub>(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>f</sub>(生成物) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ mol<sup>−1</sup>",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > data-title attribute
     "Sum for the reactants": "反應物的總和",
@@ -611,7 +611,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "ΣΔ<i>H</i><sub>f</sub>(reactants) = −278 + 3(0) = −278 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>f</sub>(反應物) = −278 + 3(0) = −278 kJ mol<sup>−1</sup>",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > data-title attribute
-    "Products minus reactants": "產物減去反應物",
+    "Products minus reactants": "生成物減去反應物",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > p
     "Write the bracket round the negative number so the two minus signs are not lost.": "把括號寫在負數的外面，這樣兩個負號就不會漏掉。",
@@ -620,7 +620,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Δ<i>H</i><sup>⦵</sup> = −1368 kJ mol<sup>−1</sup>. This is the enthalpy of combustion of ethanol; tables give −1367, the same within rounding.": "Δ<i>H</i><sup>⦵</sup> = −1368 kJ mol<sup>−1</sup>。這是乙醇的燃燒焓；數據表給出 −1367，在捨入誤差範圍內相同。",
 
     // Hess’s law with formation and combustion data > Additional HL > aria-label attribute
-    "Hess cycle for the formation-data worked example. Reactants ethanol and oxygen top left, products carbon dioxide and water top right, elements in their standard states at the bottom. Arrows up from the elements to the reactants, minus 278, and to the products, minus 1646. The top arrow, delta H, is minus 1646 minus minus 278, which is minus 1368.": "生成數據例題的赫斯循環。左上方是反應物乙醇和氧，右上方是產物二氧化碳和水，下方是處於標準態的元素。由元素向上指向反應物的箭嘴是負 278，指向產物的箭嘴是負 1646。頂部的箭嘴 ΔH 是負 1646 減負 278，即負 1368。",
+    "Hess cycle for the formation-data worked example. Reactants ethanol and oxygen top left, products carbon dioxide and water top right, elements in their standard states at the bottom. Arrows up from the elements to the reactants, minus 278, and to the products, minus 1646. The top arrow, delta H, is minus 1646 minus minus 278, which is minus 1368.": "生成數據例題的赫斯循環。左上方是反應物乙醇和氧，右上方是生成物二氧化碳和水，下方是處於標準態的元素。由元素向上指向反應物的箭嘴是負 278，指向生成物的箭嘴是負 1646。頂部的箭嘴 ΔH 是負 1646 減負 278，即負 1368。",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "elements in standard states": "處於標準態的元素",
@@ -632,7 +632,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "ΣΔHf = −1646": "ΣΔHf = −1646",
 
     // Hess’s law with formation and combustion data > Additional HL > figcaption
-    "Formation data: both arrows start at the elements, so Δ<i>H</i> = Σ products − Σ reactants.": "生成數據：兩個箭嘴都由元素出發，所以 Δ<i>H</i> = Σ 產物 − Σ 反應物。",
+    "Formation data: both arrows start at the elements, so Δ<i>H</i> = Σ products − Σ reactants.": "生成數據：兩個箭嘴都由元素出發，所以 Δ<i>H</i> = Σ 生成物 − Σ 反應物。",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > h3
     "From enthalpies of combustion": "由燃燒焓計算",
@@ -656,7 +656,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "ΣΔ<i>H</i><sub>c</sub>(reactants) = −394 + 2(−286) = −966 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>c</sub>(反應物) = −394 + 2(−286) = −966 kJ mol<sup>−1</sup>",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > data-title attribute
-    "Reactants minus products": "反應物減去產物",
+    "Reactants minus products": "反應物減去生成物",
 
     // Hess’s law with formation and combustion data > worked example > Additional HL > p
     "With combustion data the order is reversed compared with formation data.": "使用燃燒數據時，次序與使用生成數據時相反。",
@@ -665,7 +665,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Δ<i>H</i><sub>f</sub><sup>⦵</sup>(CH<sub>4</sub>) = −75 kJ mol<sup>−1</sup>": "Δ<i>H</i><sub>f</sub><sup>⦵</sup>(CH<sub>4</sub>) = −75 kJ mol<sup>−1</sup>",
 
     // Hess’s law with formation and combustion data > Additional HL > aria-label attribute
-    "Hess cycle for the combustion-data worked example. Reactants carbon and hydrogen top left, product methane top right, carbon dioxide and water at the bottom. Arrows down from the reactants, minus 966, and from methane, minus 891. The enthalpy of formation of methane is minus 966 minus minus 891, which is minus 75.": "燃燒數據例題的赫斯循環。左上方是反應物碳和氫，右上方是產物甲烷，下方是二氧化碳和水。由反應物向下的箭嘴是負 966，由甲烷向下的箭嘴是負 891。甲烷的生成焓是負 966 減負 891，即負 75。",
+    "Hess cycle for the combustion-data worked example. Reactants carbon and hydrogen top left, product methane top right, carbon dioxide and water at the bottom. Arrows down from the reactants, minus 966, and from methane, minus 891. The enthalpy of formation of methane is minus 966 minus minus 891, which is minus 75.": "燃燒數據例題的赫斯循環。左上方是反應物碳和氫，右上方是生成物甲烷，下方是二氧化碳和水。由反應物向下的箭嘴是負 966，由甲烷向下的箭嘴是負 891。甲烷的生成焓是負 966 減負 891，即負 75。",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "ΣΔHc = −966": "ΣΔHc = −966",
@@ -677,25 +677,25 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "ΔHf = −966 − (−891)": "ΔHf = −966 − (−891)",
 
     // Hess’s law with formation and combustion data > Additional HL > figcaption
-    "Combustion data: both arrows end at CO<sub>2</sub> and H<sub>2</sub>O, so Δ<i>H</i> = Σ reactants − Σ products.": "燃燒數據：兩個箭嘴都終止於 CO<sub>2</sub> 和 H<sub>2</sub>O，所以 Δ<i>H</i> = Σ 反應物 − Σ 產物。",
+    "Combustion data: both arrows end at CO<sub>2</sub> and H<sub>2</sub>O, so Δ<i>H</i> = Σ reactants − Σ products.": "燃燒數據：兩個箭嘴都終止於 CO<sub>2</sub> 和 H<sub>2</sub>O，所以 Δ<i>H</i> = Σ 反應物 − Σ 生成物。",
 
     // Hess’s law with formation and combustion data > try it > Additional HL > p
     "Calculate the standard enthalpy of combustion of propane, <span class=\"chem\">C3H8(g) + 5O2(g) -&gt; 3CO2(g) + 4H2O(l)</span>, from these given Δ<i>H</i><sub>f</sub><sup>⦵</sup> values in kJ mol<sup>−1</sup>: C<sub>3</sub>H<sub>8</sub>(g) −104, CO<sub>2</sub>(g) −394, H<sub>2</sub>O(l) −286.": "根據以下已知的 Δ<i>H</i><sub>f</sub><sup>⦵</sup> 值（單位為 kJ mol<sup>−1</sup>），計算丙烷的標準燃燒焓，即 <span class=\"chem\">C3H8(g) + 5O2(g) -&gt; 3CO2(g) + 4H2O(l)</span>：C<sub>3</sub>H<sub>8</sub>(g) −104，CO<sub>2</sub>(g) −394，H<sub>2</sub>O(l) −286。",
 
     // Hess’s law with formation and combustion data > try it > Additional HL > li
-    "Formation data: products minus reactants. O<sub>2</sub> counts as zero.": "生成數據：產物減去反應物。O<sub>2</sub> 視為零。",
+    "Formation data: products minus reactants. O<sub>2</sub> counts as zero.": "生成數據：生成物減去反應物。O<sub>2</sub> 視為零。",
 
     // Hess’s law with formation and combustion data > try it > Additional HL > li
-    "Products: 3(−394) + 4(−286). Reactants: −104.": "產物：3(−394) + 4(−286)。反應物：−104。",
+    "Products: 3(−394) + 4(−286). Reactants: −104.": "生成物：3(−394) + 4(−286)。反應物：−104。",
 
     // Hess’s law with formation and combustion data > try it > Additional HL > maths line
-    "ΣΔ<i>H</i><sub>f</sub>(products) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>f</sub>(產物) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup>",
+    "ΣΔ<i>H</i><sub>f</sub>(products) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup>": "ΣΔ<i>H</i><sub>f</sub>(生成物) = −1182 − 1144 = −2326 kJ mol<sup>−1</sup>",
 
     // Hess’s law with formation and combustion data > try it > Additional HL > p
     "Tables of combustion data give −2219 kJ mol<sup>−1</sup>; the small difference is rounding in the data.": "燃燒數據表給出 −2219 kJ mol<sup>−1</sup>；這個小差異來自數據的捨入。",
 
     // Hess’s law with formation and combustion data > common mistake > Additional HL > p
-    "The two commonest slips: using “products − reactants” with combustion data, which flips the sign; and giving O<sub>2</sub> a non-zero enthalpy of formation. O<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub> and C(graphite) are elements in their standard states, so their Δ<i>H</i><sub>f</sub><sup>⦵</sup> is zero. In combustion data, CO<sub>2</sub> and H<sub>2</sub>O cannot burn further, so they count as zero too.": "兩個最常見的失誤：對燃燒數據使用「產物 − 反應物」，結果正負號倒轉；以及給 O<sub>2</sub> 一個不是零的生成焓。O<sub>2</sub>、H<sub>2</sub>、N<sub>2</sub> 和 C(石墨) 都是處於標準態的元素，所以它們的 Δ<i>H</i><sub>f</sub><sup>⦵</sup> 為零。在燃燒數據中，CO<sub>2</sub> 和 H<sub>2</sub>O 不能再燃燒，所以也視為零。",
+    "The two commonest slips: using “products − reactants” with combustion data, which flips the sign; and giving O<sub>2</sub> a non-zero enthalpy of formation. O<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub> and C(graphite) are elements in their standard states, so their Δ<i>H</i><sub>f</sub><sup>⦵</sup> is zero. In combustion data, CO<sub>2</sub> and H<sub>2</sub>O cannot burn further, so they count as zero too.": "兩個最常見的失誤：對燃燒數據使用「生成物 − 反應物」，結果正負號倒轉；以及給 O<sub>2</sub> 一個不是零的生成焓。O<sub>2</sub>、H<sub>2</sub>、N<sub>2</sub> 和 C(石墨) 都是處於標準態的元素，所以它們的 Δ<i>H</i><sub>f</sub><sup>⦵</sup> 為零。在燃燒數據中，CO<sub>2</sub> 和 H<sub>2</sub>O 不能再燃燒，所以也視為零。",
 
     // Hess’s law with formation and combustion data > exam tip (shown in English + translation) > Additional HL > p
     "Write the formula you are using before you substitute. Markschemes usually say “Award [2] for correct final answer”, but if the answer is wrong, a correctly written sum with coefficients can still earn the first mark.": "代入數值之前，先寫出你所用的公式。評分準則通常寫「Award [2] for correct final answer」（最終答案正確，給 [2] 分），但如果答案錯誤，一個寫得正確並附有系數的求和式，仍可得第一分。",
@@ -1125,7 +1125,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Hydration of ethene": "乙烯的水合",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Hydrazine burning in oxygen": "聯氨在氧中燃燒",
+    "Hydrazine burning in oxygen": "肼在氧中燃燒",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Reaction": "反應",
@@ -1140,7 +1140,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Only bonds that change": "只顯示有變化的鍵",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Energy-level diagram: reactants, an upward arrow for the energy absorbed to break bonds, a higher level of separated atoms, a downward arrow for the energy released when new bonds form, and the products; a third arrow shows ΔH from reactants to products": "能級圖：反應物，一個向上的箭嘴代表斷鍵時吸收的能量，更高的一級是分開的原子，一個向下的箭嘴代表新鍵形成時釋出的能量，然後是產物；第三個箭嘴顯示由反應物到產物的 ΔH",
+    "Energy-level diagram: reactants, an upward arrow for the energy absorbed to break bonds, a higher level of separated atoms, a downward arrow for the energy released when new bonds form, and the products; a third arrow shows ΔH from reactants to products": "能級圖：反應物，一個向上的箭嘴代表斷鍵時吸收的能量，更高的一級是分開的原子，一個向下的箭嘴代表新鍵形成時釋出的能量，然後是生成物；第三個箭嘴顯示由反應物到生成物的 ΔH",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Bonds broken (absorbed)": "斷開的鍵（吸收）",
@@ -1188,7 +1188,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Bonds that appear on both sides cancel. The answer is the same as counting every bond, with less arithmetic.": "兩邊都出現的鍵會互相抵消。答案與數算每一個鍵相同，但運算較少。",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Every species is a gas, so these average bond enthalpies apply. ΔH = Σ(bonds broken) − Σ(bonds formed).": "所有物質都是氣態，所以適用這些平均鍵焓。ΔH = Σ(斷開的鍵) − Σ(形成的鍵)。",
+    "Every species is a gas, so these average bond enthalpies apply. ΔH = Σ(bonds broken) − Σ(bonds formed).": "所有物種都是氣態，所以適用這些平均鍵焓。ΔH = Σ(斷開的鍵) − Σ(形成的鍵)。",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Enthalpy of formation of carbon monoxide": "一氧化碳的生成焓",
@@ -1299,13 +1299,13 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Swapped order (a common slip)": "次序對調（常見失誤）",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Hess cycle. Top left: reactants. Top right: products. A horizontal arrow between them is the ΔH wanted. With formation data, arrows go up from the elements at the bottom to the reactants and to the products. With combustion data, arrows go down from the reactants and from the products to the combustion products at the bottom.": "赫斯循環。左上方：反應物。右上方：產物。兩者之間的水平箭嘴是要求的 ΔH。使用生成數據時，箭嘴由下方的元素向上指向反應物和產物。使用燃燒數據時，箭嘴由反應物和產物向下指向下方的燃燒產物。",
+    "Hess cycle. Top left: reactants. Top right: products. A horizontal arrow between them is the ΔH wanted. With formation data, arrows go up from the elements at the bottom to the reactants and to the products. With combustion data, arrows go down from the reactants and from the products to the combustion products at the bottom.": "赫斯循環。左上方：反應物。右上方：生成物。兩者之間的水平箭嘴是要求的 ΔH。使用生成數據時，箭嘴由下方的元素向上指向反應物和生成物。使用燃燒數據時，箭嘴由反應物和生成物向下指向下方的燃燒生成物。",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Σ reactants": "Σ 反應物",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Σ products": "Σ 產物",
+    "Σ products": "Σ 生成物",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Check": "檢查",
@@ -1314,7 +1314,7 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "elements in their standard states": "處於標準態的元素",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "combustion products": "燃燒產物",
+    "combustion products": "燃燒生成物",
 
     // widget string (assets/js/widgets-r1-2.js)
     "0 (does not burn)": "0（不會燃燒）",
@@ -1341,10 +1341,10 @@ S1.i18n.register('zh-Hant', 'r1-2', {
     "Wrong order: the sign is flipped. The correct answer is {h} kJ mol<sup>−1</sup>.": "次序錯誤：正負號倒轉了。正確答案是 {h} kJ mol<sup>−1</sup>。",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Formation: products minus reactants. Elements in their standard states count as zero.": "生成：產物減去反應物。處於標準態的元素視為零。",
+    "Formation: products minus reactants. Elements in their standard states count as zero.": "生成：生成物減去反應物。處於標準態的元素視為零。",
 
     // widget string (assets/js/widgets-r1-2.js)
-    "Combustion: reactants minus products. Anything that cannot burn further counts as zero.": "燃燒：反應物減去產物。不能再燃燒的物質視為零。",
+    "Combustion: reactants minus products. Anything that cannot burn further counts as zero.": "燃燒：反應物減去生成物。不能再燃燒的物質視為零。",
 
     // widget string (assets/js/widgets-r1-2.js)
     "Sign flipped by the slip.": "正負號因失誤而倒轉。",

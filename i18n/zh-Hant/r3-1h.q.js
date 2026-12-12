@@ -30,7 +30,7 @@ S1.i18n.register('zh-Hant', 'r3-1h', {
         // EN (option A): pH and pOH are only equal in a neutral solution (both 7.00). This solution is alkaline, so its pOH is below 7.
         "0": "只有中性溶液的 pH 和 pOH 才相等（同為 7.00）。這個溶液是鹼性的，所以它的 pOH 低於 7。",
         // EN (option B): pH and pOH add up to 14.00 at 298 K. They are not added to 14 to give pOH.
-        "1": "在 298 K，pH 和 pOH 加起來是 14.00。不是把它們相加來得到 pOH。",
+        "1": "在 298 K，pH 和 pOH 加起來是 14.00。不是把 14 加到 pH 上來求 pOH。",
         // EN (option C): That is [H<sup>+</sup>] = 10<sup>−9.40</sup>, a concentration. pOH is a number on a log scale, like pH.
         "2": "那是 [H<sup>+</sup>] = 10<sup>−9.40</sup>，是一個濃度。pOH 和 pH 一樣，是對數標度上的數字。",
       },

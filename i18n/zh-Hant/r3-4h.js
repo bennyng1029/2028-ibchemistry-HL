@@ -275,7 +275,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Complex ions and their charge": "絡離子及其電荷",
 
     // Complex ions and their charge > p
-    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "過渡元素的離子是良好的路易斯酸。它們帶正電，並有可以接受電子對的空軌態。帶孤電子對的分子或離子會聚集在它們周圍，形成配位鍵。這些給予體稱為<dfn data-def=\"向過渡元素陽離子給出電子對、從而形成配位鍵的物種。\">配位體 <span class=\"en-term\">(ligand)</span></dfn>。產物是<dfn>絡離子 <span class=\"en-term\">(complex ion)</span></dfn>。",
+    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "過渡元素的離子是良好的路易斯酸。它們帶正電，並有可以接受電子對的空軌態。帶孤電子對的分子或離子會聚集在它們周圍，形成配位鍵。這些給予體稱為<dfn data-def=\"向過渡元素陽離子給出電子對、從而形成配位鍵的物種。\">配位體 <span class=\"en-term\">(ligands)</span></dfn>。產物是<dfn>絡離子 <span class=\"en-term\">(complex ion)</span></dfn>。",
 
     // Complex ions and their charge > data-def attribute
     "A species that donates an electron pair to a transition element cation, forming a coordination bond.": "向過渡元素陽離子給出電子對、從而形成配位鍵的物種。",
@@ -847,7 +847,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class=\"chem\">Br2</span>, show the δ+ and δ− you have induced.": "一個機理的典型得分點：由 C=C 鍵指向親電試劑的箭嘴；由 H–Br（或 Br–Br）鍵指向 Br 的箭嘴；+ 標在正確的碳上的碳正離子；由親核試劑的孤電子對指向 C<sup>+</sup> 的箭嘴。對於 <span class=\"chem\">Br2</span>，要標出你誘導出來的 δ+ 和 δ−。",
 
     // Electrophilic addition mechanisms > common mistake > p
-    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "第一個箭嘴由雙鍵<em>出發</em>，指向 HBr 的 H。如果由 H 畫向雙鍵，電子的流向便相反了。此外，碳正離子形成之前，Br<sup>−</sup> 不能進攻：它屬於第二步。",
+    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "第一個箭嘴<em>由</em>雙鍵出發，<em>指向</em> HBr 的 H。如果由 H 畫向雙鍵，電子的流向便相反了。此外，碳正離子形成之前，Br<sup>−</sup> 不能進攻：它屬於第二步。",
 
     // Electrophilic addition mechanisms > not needed for IB > p
     "A carbocation intermediate is the mechanism expected here. Cyclic “bromonium ion” intermediates are not required. You need symmetric alkenes with halogens, water and hydrogen halides. Unsymmetrical alkenes are only needed with hydrogen halides and water (next section).": "這裏預期的機理是碳正離子中間體。環狀的「溴鎓離子」中間體不需要掌握。你需要掌握對稱烯烴與鹵素、水和鹵化氫的反應。不對稱烯烴只需要掌握與鹵化氫和水的反應（見下一節）。",
@@ -1009,7 +1009,7 @@ S1.i18n.register('zh-Hant', 'r3-4h', {
     "Cl<sup>−</sup> bonds to the carbon that carries the +.": "Cl<sup>−</sup> 與帶有 + 的碳成鍵。",
 
     // Carbocation stability and the major product > worked example > maths line
-    "<b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>": "<b>主要產物：(CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>，2-氯-2-甲基丁烷</b>",
+    "<b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b>": "<b>主要產物：(CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>，2‑氯‑2‑甲基丁烷</b>",
 
     // Carbocation stability and the major product > worked example > p
     "2-chloro-2-methylbutane, formed through the more stable tertiary carbocation.": "2-氯-2-甲基丁烷，經由較穩定的三級碳正離子形成。",
