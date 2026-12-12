@@ -385,350 +385,350 @@ S1.i18n.register('ja', 'r3-1h', {
     // ── r3-1h-q020 · mcq · exam · AHL · Reactivity 3.1.12 · 1 mark
     "r3-1h-q020": {
       // EN: <p>Solutions of four salts have the same concentration. Which solution has the <strong>lowest</strong> pH? (p<i>K</i><sub>a</sub> values: HCOOH 3.75, CH<sub>3</sub>COOH 4.76; p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75)</p>
-      stem: "",
+      stem: "<p>濃度が同じ 4 種類の塩の水溶液があります。pH が<strong>最も低い</strong>のはどれですか。（p<i>K</i><sub>a</sub> の値：HCOOH 3.75、CH<sub>3</sub>COOH 4.76。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75）</p>",
       options: [
         // EN: NH<sub>4</sub>NO<sub>3</sub>
-        "",
+        "NH<sub>4</sub>NO<sub>3</sub>",
         // EN: KNO<sub>3</sub>
-        "",
+        "KNO<sub>3</sub>",
         // EN: HCOONa
-        "",
+        "HCOONa",
         // EN: CH<sub>3</sub>COONa
-        "",
+        "CH<sub>3</sub>COONa",
       ],
       hints: [
         // EN: Decide for each salt: acidic, neutral or alkaline?
-        "",
+        "それぞれの塩について、酸性、中性、アルカリ性のどれになるかを判断します。",
       ],
       // EN: <p>NH<sub>4</sub><sup>+</sup> (conjugate acid of a weak base) donates H<sup>+</sup> to water: acidic. KNO<sub>3</sub>: neutral. HCOONa and CH<sub>3</sub>COONa: alkaline. Lowest pH: <b>NH<sub>4</sub>NO<sub>3</sub></b>.</p>
-      solution: "",
+      solution: "<p>NH<sub>4</sub><sup>+</sup>（弱塩基の共役酸）は水に H<sup>+</sup> を与えるので、酸性です。KNO<sub>3</sub> は中性。HCOONa と CH<sub>3</sub>COONa はアルカリ性です。pH が最も低いのは <b>NH<sub>4</sub>NO<sub>3</sub></b> です。</p>",
       misconception: {
         // EN (option B): K<sup>+</sup> and NO<sub>3</sub><sup>−</sup> come from a strong base and a strong acid, so this solution is neutral (pH 7). One of the others is acidic.
-        "1": "",
+        "1": "K<sup>+</sup> と NO<sub>3</sub><sup>−</sup> は、強塩基と強酸からできたイオンなので、この水溶液は中性（pH 7）です。ほかのどれかは酸性になります。",
         // EN (option C): HCOO<sup>−</sup> is a base: it makes the solution alkaline, so its pH is above 7.
-        "2": "",
+        "2": "HCOO<sup>−</sup> は塩基で、水溶液をアルカリ性にするので、pH は 7 より大きくなります。",
         // EN (option D): CH<sub>3</sub>COO<sup>−</sup> is a base, slightly stronger than HCOO<sup>−</sup>, so this solution has the highest pH of the four.
-        "3": "",
+        "3": "CH<sub>3</sub>COO<sup>−</sup> は塩基で、HCOO<sup>−</sup> よりわずかに強いので、この水溶液は 4 つの中で pH が最も高くなります。",
       },
     },
 
     // ── r3-1h-q034 · numeric · challenge · AHL · Reactivity 3.1.12 · 3 marks
     "r3-1h-q034": {
       // EN: <p>Calculate the pH of 0.150 <span class="unit">mol dm-3</span> ammonium chloride, <span class="chem">NH4Cl</span>, at 298 K. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Give the pH to 2 decimal places.</p>
-      stem: "",
+      stem: "<p>298 K で、0.150 <span class=\"unit\">mol dm-3</span> の塩化アンモニウム <span class=\"chem\">NH4Cl</span> 水溶液の pH を計算しなさい。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75。pH は小数第 2 位まで答えなさい。</p>",
       hints: [
         // EN: NH<sub>4</sub><sup>+</sup> is a weak acid. Find its p<i>K</i><sub>a</sub> from p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.
-        "",
+        "NH<sub>4</sub><sup>+</sup> は弱酸です。p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 から p<i>K</i><sub>a</sub> を求めます。",
         // EN: Then treat it exactly like a weak acid: [H<sup>+</sup>] = √(<i>K</i><sub>a</sub> × 0.150).
-        "",
+        "あとは、弱酸とまったく同じように扱います：[H<sup>+</sup>] = √(<i>K</i><sub>a</sub> × 0.150)。",
       ],
       // EN: <div class="worked__math">p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 14.00 − 4.75 = 9.25</div><div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−9.25</sup> = 5.62 × 10<sup>−10</sup></div><div class="worked__math">[H<sup>+</sup>] = √(5.62 × 10<sup>−10</sup> × 0.150) = 9.18 × 10<sup>−6</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pH = <b>5.04</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 14.00 − 4.75 = 9.25</div><div class=\"worked__math\"><i>K</i><sub>a</sub> = 10<sup>−9.25</sup> = 5.62 × 10<sup>−10</sup></div><div class=\"worked__math\">[H<sup>+</sup>] = √(5.62 × 10<sup>−10</sup> × 0.150) = 9.18 × 10<sup>−6</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\">pH = <b>5.04</b></div>",
     },
 
     // ── r3-1h-q041 · numeric · challenge · AHL · Reactivity 3.1.11 · 3 marks
     "r3-1h-q041": {
       // EN: <p>A 0.100 <span class="unit">mol dm-3</span> solution of the sodium salt NaA of a weak acid HA has a pH of 8.60 at 298 K. Calculate <i>K</i><sub>a</sub> of HA.</p>
-      stem: "",
+      stem: "<p>弱酸 HA のナトリウム塩 NaA の 0.100 <span class=\"unit\">mol dm-3</span> 水溶液の pH は、298 K で 8.60 です。HA の <i>K</i><sub>a</sub> を計算しなさい。</p>",
       hints: [
         // EN: A<sup>−</sup> + H<sub>2</sub>O ⇌ HA + OH<sup>−</sup>. Find [OH<sup>−</sup>] from the pH, then <i>K</i><sub>b</sub> of A<sup>−</sup>.
-        "",
+        "A<sup>−</sup> + H<sub>2</sub>O ⇌ HA + OH<sup>−</sup>。pH から [OH<sup>−</sup>] を求め、次に A<sup>−</sup> の <i>K</i><sub>b</sub> を求めます。",
         // EN: Finally <i>K</i><sub>a</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub>.
-        "",
+        "最後に <i>K</i><sub>a</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub> です。",
       ],
       // EN: <div class="worked__math">pOH = 14.00 − 8.60 = 5.40, so [OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class="worked__math"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>This is p<i>K</i><sub>a</sub> = 4.20, the value for benzoic acid.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">pOH = 14.00 − 8.60 = 5.40, so [OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class=\"worked__math\"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>これは p<i>K</i><sub>a</sub> = 4.20 で、安息香酸の値です。</p>",
     },
 
     // ── r3-1h-q009 · mcq · foundation · AHL · Reactivity 3.1.13 · 1 mark
     "r3-1h-q009": {
       // EN: <p>Ethanoic acid is titrated with sodium hydroxide solution. What is the pH at the equivalence point?</p>
-      stem: "",
+      stem: "<p>エタン酸を水酸化ナトリウム水溶液で滴定します。当量点での pH はどうなりますか。</p>",
       options: [
         // EN: greater than 7
-        "",
+        "7 より大きい",
         // EN: exactly 7
-        "",
+        "ちょうど 7",
         // EN: less than 7
-        "",
+        "7 より小さい",
         // EN: equal to the p<i>K</i><sub>a</sub> of ethanoic acid
-        "",
+        "エタン酸の p<i>K</i><sub>a</sub> に等しい",
       ],
       hints: [
         // EN: At equivalence the flask holds only the salt, CH<sub>3</sub>COONa, and water. Is that salt acidic, neutral or basic?
-        "",
+        "当量点では、フラスコには塩 CH<sub>3</sub>COONa と水だけがあります。その塩は酸性、中性、塩基性のどれでしょうか。",
       ],
       // EN: <p>At equivalence the solution contains CH<sub>3</sub>COO<sup>−</sup>, a weak base: <span class="chem">CH3COO- + H2O <=> CH3COOH + OH-</span>. So the pH is above 7 (about 8.7 for 0.1 <span class="unit">mol dm-3</span> solutions).</p>
-      solution: "",
+      solution: "<p>当量点では、水溶液に弱塩基の CH<sub>3</sub>COO<sup>−</sup> が含まれます：<span class=\"chem\">CH3COO- + H2O <=> CH3COOH + OH-</span>。したがって pH は 7 より大きくなります（0.1 <span class=\"unit\">mol dm-3</span> の水溶液では約 8.7）。</p>",
       misconception: {
         // EN (option B): Only a strong acid–strong base titration reaches equivalence at pH 7. Here the flask then holds sodium ethanoate, which is basic.
-        "1": "",
+        "1": "当量点が pH 7 になるのは、強酸と強塩基の滴定だけです。ここでは、フラスコには塩基性のエタン酸ナトリウムがあります。",
         // EN (option C): A pH below 7 at equivalence is typical of a strong acid with a weak base, where the salt contains NH<sub>4</sub><sup>+</sup>.
-        "2": "",
+        "2": "当量点で pH が 7 より小さくなるのは、強酸と弱塩基の滴定に特有で、塩に NH<sub>4</sub><sup>+</sup> が含まれる場合です。",
         // EN (option D): pH = p<i>K</i><sub>a</sub> at the <em>half</em>-equivalence point, when half of the acid has been neutralized.
-        "3": "",
+        "3": "pH = p<i>K</i><sub>a</sub> になるのは<em>半</em>当量点で、酸の半分が中和されたときです。",
       },
     },
 
     // ── r3-1h-q021 · mcq · exam · AHL · Reactivity 3.1.13 · 1 mark
     "r3-1h-q021": {
       // EN: <p>A pH curve starts at pH 1.0. The pH changes sharply from about 3 to about 7 at the equivalence point, which is at pH 5.3. After equivalence the pH levels off at about 9. Which titration does it show?</p>
-      stem: "",
+      stem: "<p>pH 曲線は pH 1.0 から始まります。当量点では pH が約 3 から約 7 まで急に変化し、当量点の pH は 5.3 です。当量点のあとは、pH は約 9 で落ち着きます。これはどの滴定を示していますか。</p>",
       options: [
         // EN: A strong base added to a strong acid
-        "",
+        "強塩基を強酸に加える",
         // EN: A strong base added to a weak acid
-        "",
+        "強塩基を弱酸に加える",
         // EN: A weak base added to a strong acid
-        "",
+        "弱塩基を強酸に加える",
         // EN: A weak base added to a weak acid
-        "",
+        "弱塩基を弱酸に加える",
       ],
       hints: [
         // EN: The start tells you about the acid in the flask. The level reached at the end tells you about the base.
-        "",
+        "初めの pH からは、フラスコ内の酸がわかります。最後に落ち着く pH からは、塩基がわかります。",
         // EN: Equivalence below 7 means the salt formed is acidic.
-        "",
+        "当量点が 7 より小さいなら、できた塩は酸性です。",
       ],
       // EN: <p>Start at pH 1.0: a strong acid in the flask. Equivalence at 5.3 (below 7) and a final pH of only about 9: the base is weak (the excess NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup> form a buffer). So it is a <b>weak base added to a strong acid</b>.</p>
-      solution: "",
+      solution: "<p>pH 1.0 から始まるので、フラスコには強酸があります。当量点は 5.3（7 より小さい）で、最後の pH は約 9 にしかなりません。塩基は弱いのです（過剰な NH<sub>3</sub> と NH<sub>4</sub><sup>+</sup> が緩衝液になります）。したがって、<b>弱塩基を強酸に加える</b>滴定です。</p>",
       misconception: {
         // EN (option A): With a strong base the equivalence point would be at pH 7 and the final pH would be about 12–13.
-        "0": "",
+        "0": "強塩基なら、当量点は pH 7 で、最後の pH は約 12〜13 になります。",
         // EN (option B): A weak acid starts near pH 3, not pH 1, and its equivalence point is above 7.
-        "1": "",
+        "1": "弱酸は pH 1 ではなく、pH 3 付近から始まり、当量点は 7 より大きくなります。",
         // EN (option D): A weak acid would start near pH 3, and a weak acid–weak base curve has no sharp jump at all.
-        "3": "",
+        "3": "弱酸なら pH 3 付近から始まります。また、弱酸と弱塩基の曲線には、急な変化がまったくありません。",
       },
     },
 
     // ── r3-1h-q022 · numeric · exam · AHL · Reactivity 3.1.13 · 2 marks
     "r3-1h-q022": {
       // EN: <p>20.0 <span class="unit">cm3</span> of a weak monoprotic acid is titrated with sodium hydroxide. The equivalence point is at 16.40 <span class="unit">cm3</span>. After 8.20 <span class="unit">cm3</span> of the alkali has been added, the pH is 4.87.</p><p>Determine <i>K</i><sub>a</sub> of the acid.</p>
-      stem: "",
+      stem: "<p>弱い 1 価の酸 20.0 <span class=\"unit\">cm3</span> を水酸化ナトリウムで滴定します。当量点は 16.40 <span class=\"unit\">cm3</span> です。アルカリを 8.20 <span class=\"unit\">cm3</span> 加えたとき、pH は 4.87 でした。</p><p>この酸の <i>K</i><sub>a</sub> を求めなさい。</p>",
       hints: [
         // EN: 8.20 <span class="unit">cm3</span> is exactly half of 16.40 <span class="unit">cm3</span>. What is special about that point?
-        "",
+        "8.20 <span class=\"unit\">cm3</span> は、16.40 <span class=\"unit\">cm3</span> のちょうど半分です。その点にはどんな特徴があるでしょうか。",
         // EN: At half-equivalence, [HA] = [A<sup>−</sup>], so pH = p<i>K</i><sub>a</sub>.
-        "",
+        "半当量点では [HA] = [A<sup>−</sup>] なので、pH = p<i>K</i><sub>a</sub> です。",
       ],
       // EN: <div class="worked__math">8.20 = ½ × 16.40, so this is the half-equivalence point: p<i>K</i><sub>a</sub> = pH = 4.87</div><div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>Why: half of the HA has become A<sup>−</sup>, so [HA] = [A<sup>−</sup>] and <i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>].</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">8.20 = ½ × 16.40, so this is the half-equivalence point: p<i>K</i><sub>a</sub> = pH = 4.87</div><div class=\"worked__math\"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>理由：HA の半分が A<sup>−</sup> になっているので、[HA] = [A<sup>−</sup>] となり、<i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>] です。</p>",
     },
 
     // ── r3-1h-q023 · multi · exam · AHL · Reactivity 3.1.13 · 2 marks
     "r3-1h-q023": {
       // EN: <p>Which statements describe the pH curve when 0.10 <span class="unit">mol dm-3</span> sodium hydroxide is added to 25 <span class="unit">cm3</span> of 0.10 <span class="unit">mol dm-3</span> ethanoic acid? Select all that apply.</p>
-      stem: "",
+      stem: "<p>0.10 <span class=\"unit\">mol dm-3</span> の水酸化ナトリウムを、0.10 <span class=\"unit\">mol dm-3</span> のエタン酸 25 <span class=\"unit\">cm3</span> に加えたときの pH 曲線について正しい記述はどれですか。当てはまるものをすべて選びなさい。</p>",
       options: [
         // EN: The initial pH is higher than for 0.10 <span class="unit">mol dm-3</span> hydrochloric acid.
-        "",
+        "初めの pH は、0.10 <span class=\"unit\">mol dm-3</span> の塩酸のときより高い。",
         // EN: There is a buffer region before the equivalence point.
-        "",
+        "当量点の前に緩衝領域がある。",
         // EN: The pH at the equivalence point is 7.
-        "",
+        "当量点での pH は 7 である。",
         // EN: The pH halfway to the equivalence point equals the p<i>K</i><sub>a</sub> of ethanoic acid.
-        "",
+        "当量点までの半分の点での pH は、エタン酸の p<i>K</i><sub>a</sub> に等しい。",
         // EN: The steep section at equivalence is longer than for hydrochloric acid.
-        "",
+        "当量点で pH が急に変化する部分は、塩酸のときより長い。",
       ],
       hints: [
         // EN: A weak acid is only slightly ionized at the start.
-        "",
+        "弱酸は、初めはわずかしか電離していません。",
         // EN: Think about what is in the flask halfway, and at the end.
-        "",
+        "途中の半分の点と、最後に、フラスコの中に何があるかを考えます。",
       ],
       // EN: <p>Correct: higher starting pH (about 2.9, weak acid); a buffer region (ethanoic acid and ethanoate both present); pH = p<i>K</i><sub>a</sub> at half-equivalence. Wrong: equivalence is above 7, and the vertical section is shorter (about pH 7 to 11) than for a strong acid (about 3 to 11).</p>
-      solution: "",
+      solution: "<p>正しいもの：初めの pH が高い（約 2.9、弱酸のため）。緩衝領域がある（エタン酸とエタン酸イオンの両方がある）。半当量点で pH = p<i>K</i><sub>a</sub>。誤りのもの：当量点は 7 より大きい。垂直な部分は、強酸の場合（約 3〜11）より短い（約 pH 7〜11）。</p>",
       misconception: {
         // EN (option C): The salt formed, sodium ethanoate, is basic, so the equivalence point is above 7 (about 8.7).
-        "2": "",
+        "2": "できる塩のエタン酸ナトリウムは塩基性なので、当量点は 7 より大きくなります（約 8.7）。",
         // EN (option E): The steep section is shorter: it starts higher, around pH 7, because of the buffer before it.
-        "4": "",
+        "4": "急に変化する部分は短くなります。手前に緩衝領域があるため、pH 7 付近の高いところから始まります。",
       },
     },
 
     // ── r3-1h-q035 · short · challenge · AHL · Reactivity 3.1.13 · 4 marks
     "r3-1h-q035": {
       // EN: <p>25.0 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> aqueous ammonia is titrated with 0.100 <span class="unit">mol dm-3</span> hydrochloric acid. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75.</p><p>Describe the main features of the pH curve. Include the approximate initial pH, the volume and pH region of the equivalence point, the buffer region, and the pH at half-equivalence.</p>
-      stem: "",
+      stem: "<p>0.100 <span class=\"unit\">mol dm-3</span> のアンモニア水 25.0 <span class=\"unit\">cm3</span> を、0.100 <span class=\"unit\">mol dm-3</span> の塩酸で滴定します。p<i>K</i><sub>b</sub>(<span class=\"chem\">NH3</span>) = 4.75。</p><p>pH 曲線の主な特徴を記述しなさい。初めのおよその pH、当量点の体積と pH の領域、緩衝領域、半当量点での pH を含めなさい。</p>",
       hints: [
         // EN: Equal concentrations and 1:1 reaction: equivalence at the same volume as in the flask.
-        "",
+        "濃度が等しく、反応が 1：1 なので、当量点の体積はフラスコ内の溶液の体積と同じです。",
         // EN: At half-equivalence, [NH<sub>3</sub>] = [NH<sub>4</sub><sup>+</sup>], so pOH = p<i>K</i><sub>b</sub>.
-        "",
+        "半当量点では [NH<sub>3</sub>] = [NH<sub>4</sub><sup>+</sup>] なので、pOH = p<i>K</i><sub>b</sub> です。",
       ],
       // EN: <p>Initial pH: [OH<sup>−</sup>] = √(10<sup>−4.75</sup> × 0.100) = 1.33 × 10<sup>−3</sup>, pOH 2.88, pH 11.12. Half-equivalence (12.5 cm<sup>3</sup>): pH = 14.00 − 4.75 = 9.25. Equivalence (25.0 cm<sup>3</sup>): only NH<sub>4</sub>Cl, acidic, pH about 5.3. Then the curve levels off at about pH 1.5–2.</p>
-      solution: "",
+      solution: "<p>初めの pH：[OH<sup>−</sup>] = √(10<sup>−4.75</sup> × 0.100) = 1.33 × 10<sup>−3</sup>、pOH 2.88、pH 11.12。半当量点（12.5 cm<sup>3</sup>）：pH = 14.00 − 4.75 = 9.25。当量点（25.0 cm<sup>3</sup>）：NH<sub>4</sub>Cl だけがあり、酸性で、pH は約 5.3。そのあと曲線は pH 約 1.5〜2 で落ち着きます。</p>",
       // EN: <p>The curve falls as acid is added. Initial pH about 11.1 (weak base). Buffer region from a few cm<sup>3</sup> to about 22 <span class="unit">cm3</span>, where NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup> are both present. At 12.5 <span class="unit">cm3</span> (half-equivalence), pOH = p<i>K</i><sub>b</sub> = 4.75, so pH = 9.25. Equivalence at 25.0 <span class="unit">cm3</span>, at a pH below 7 (about 5.3), because NH<sub>4</sub><sup>+</sup> is acidic. After equivalence the pH falls towards about 1.5–2 (excess strong acid).</p>
-      answer: "",
+      answer: "<p>曲線は、酸を加えるにつれて下がります。初めの pH は約 11.1（弱塩基）。緩衝領域は、数 cm<sup>3</sup> から約 22 <span class=\"unit\">cm3</span> までで、NH<sub>3</sub> と NH<sub>4</sub><sup>+</sup> の両方があります。12.5 <span class=\"unit\">cm3</span>（半当量点）で pOH = p<i>K</i><sub>b</sub> = 4.75 なので、pH = 9.25。当量点は 25.0 <span class=\"unit\">cm3</span> で、pH は 7 より小さく（約 5.3）、NH<sub>4</sub><sup>+</sup> が酸性だからです。当量点のあと、pH は約 1.5〜2 に向かって下がります（過剰な強酸）。</p>",
       markscheme: [
         // EN: Starts at about pH 11 (weak base, accept 10.5–11.5) and the pH falls.
-        "",
+        "約 pH 11 から始まり（弱塩基。10.5〜11.5 も可）、pH は下がる。",
         // EN: Equivalence point at 25.0 cm<sup>3</sup> with pH below 7 (accept about 5–5.5).
-        "",
+        "当量点は 25.0 cm<sup>3</sup> で、pH は 7 より小さい（約 5〜5.5 も可）。",
         // EN: Buffer region before equivalence (NH<sub>3</sub>/NH<sub>4</sub><sup>+</sup> both present).
-        "",
+        "当量点の前に緩衝領域がある（NH<sub>3</sub>/NH<sub>4</sub><sup>+</sup> の両方がある）。",
         // EN: At 12.5 cm<sup>3</sup>, pOH = p<i>K</i><sub>b</sub> = 4.75, so pH ≈ 9.25.
-        "",
+        "12.5 cm<sup>3</sup> で pOH = p<i>K</i><sub>b</sub> = 4.75 なので、pH ≈ 9.25。",
       ],
     },
 
     // ── r3-1h-q036 · numeric · challenge · AHL · Reactivity 3.1.10 · 4 marks
     "r3-1h-q036": {
       // EN: <p>25.00 <span class="unit">cm3</span> of a weak monoprotic acid needs 21.50 <span class="unit">cm3</span> of 0.120 <span class="unit">mol dm-3</span> sodium hydroxide to reach the equivalence point. The pH of the acid before any alkali was added was 2.92.</p><p>Calculate <i>K</i><sub>a</sub> of the acid.</p>
-      stem: "",
+      stem: "<p>弱い 1 価の酸 25.00 <span class=\"unit\">cm3</span> が当量点に達するのに、0.120 <span class=\"unit\">mol dm-3</span> の水酸化ナトリウムが 21.50 <span class=\"unit\">cm3</span> 必要でした。アルカリを加える前の酸の pH は 2.92 でした。</p><p>この酸の <i>K</i><sub>a</sub> を計算しなさい。</p>",
       hints: [
         // EN: First find the concentration of the acid from the titration: <i>n</i>(NaOH) = <i>n</i>(HA).
-        "",
+        "まず、滴定から酸の濃度を求めます：<i>n</i>(NaOH) = <i>n</i>(HA)。",
         // EN: Then [H<sup>+</sup>] = 10<sup>−2.92</sup> and <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA].
-        "",
+        "次に [H<sup>+</sup>] = 10<sup>−2.92</sup>、<i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA] です。",
       ],
       // EN: <div class="worked__math"><i>n</i>(NaOH) = 0.120 × 0.02150 = 2.58 × 10<sup>−3</sup> mol = <i>n</i>(HA)</div><div class="worked__math">[HA] = 2.58 × 10<sup>−3</sup> / 0.02500 = 0.1032 <span class="unit">mol dm-3</span></div><div class="worked__math">[H<sup>+</sup>] = 10<sup>−2.92</sup> = 1.202 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>a</sub> = (1.202 × 10<sup>−3</sup>)<sup>2</sup> / 0.1032 = <b>1.40 × 10<sup>−5</sup></b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(NaOH) = 0.120 × 0.02150 = 2.58 × 10<sup>−3</sup> mol = <i>n</i>(HA)</div><div class=\"worked__math\">[HA] = 2.58 × 10<sup>−3</sup> / 0.02500 = 0.1032 <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\">[H<sup>+</sup>] = 10<sup>−2.92</sup> = 1.202 × 10<sup>−3</sup> <span class=\"unit\">mol dm-3</span></div><div class=\"worked__math\"><i>K</i><sub>a</sub> = (1.202 × 10<sup>−3</sup>)<sup>2</sup> / 0.1032 = <b>1.40 × 10<sup>−5</sup></b></div>",
     },
 
     // ── r3-1h-q010 · mcq · foundation · AHL · Reactivity 3.1.14 · 1 mark
     "r3-1h-q010": {
       // EN: <p>Which statement about an acid–base indicator, HIn, is correct?</p>
-      stem: "",
+      stem: "<p>酸塩基指示薬 HIn について正しい記述はどれですか。</p>",
       options: [
         // EN: It is a strong acid that changes colour when it is neutralized.
-        "",
+        "強酸であり、中和されると色が変わる。",
         // EN: It is a weak acid, and HIn and In<sup>−</sup> have different colours.
-        "",
+        "弱酸であり、HIn と In<sup>−</sup> の色が異なる。",
         // EN: It changes colour at pH 7 in every titration.
-        "",
+        "どの滴定でも pH 7 で色が変わる。",
         // EN: Its colour depends on its own concentration, not on the pH.
-        "",
+        "色は pH ではなく、自分自身の濃度で決まる。",
       ],
       hints: [
         // EN: Write the equilibrium HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
-        "",
+        "平衡 HIn ⇌ H<sup>+</sup> + In<sup>−</sup> を書きます。",
       ],
       // EN: <p>An indicator is a weak acid: <span class="chem">HIn <=> H+ + In-</span>. The two forms have different colours, and the position of the equilibrium depends on [H<sup>+</sup>].</p>
-      solution: "",
+      solution: "<p>指示薬は弱酸です：<span class=\"chem\">HIn <=> H+ + In-</span>。2 つの形は色が違い、平衡の位置は [H<sup>+</sup>] で決まります。</p>",
       misconception: {
         // EN (option A): An indicator must be a weak acid, so that both HIn and In<sup>−</sup> are present in an equilibrium that shifts with pH.
-        "0": "",
+        "0": "指示薬は弱酸でなければなりません。そうでないと、pH に応じて移動する平衡の中に HIn と In<sup>−</sup> の両方が存在しないからです。",
         // EN (option C): Each indicator changes colour at a pH close to its own p<i>K</i><sub>a</sub>, which can be far from 7 (methyl orange about 3.7, phenolphthalein about 9.6).
-        "2": "",
+        "2": "指示薬はそれぞれ、自分の p<i>K</i><sub>a</sub> に近い pH で色が変わり、それは 7 から大きく離れていることもあります（メチルオレンジは約 3.7、フェノールフタレインは約 9.6）。",
         // EN (option D): The colour depends on the ratio [In<sup>−</sup>]/[HIn], which is set by [H<sup>+</sup>].
-        "3": "",
+        "3": "色は [In<sup>−</sup>]/[HIn] の比で決まり、その比は [H<sup>+</sup>] で決まります。",
       },
     },
 
     // ── r3-1h-q025 · short · exam · AHL · Reactivity 3.1.14 · 3 marks
     "r3-1h-q025": {
       // EN: <p>Methyl orange is a weak acid, HIn. HIn is red and In<sup>−</sup> is yellow. Explain why methyl orange is red in a solution of pH 2 and yellow in a solution of pH 6.</p>
-      stem: "",
+      stem: "<p>メチルオレンジは弱酸 HIn です。HIn は赤色、In<sup>−</sup> は黄色です。メチルオレンジが pH 2 の溶液で赤く、pH 6 の溶液で黄色になる理由を説明しなさい。</p>",
       hints: [
         // EN: Write the equilibrium, then use Le Chatelier’s principle.
-        "",
+        "平衡を書き、ル・シャトリエの原理を使います。",
       ],
       // EN: <p>Increasing [H<sup>+</sup>] pushes the equilibrium to the left (more HIn). Decreasing [H<sup>+</sup>] pulls it to the right (more In<sup>−</sup>). The colour changes over about one pH unit either side of p<i>K</i><sub>a</sub> (3.7), where neither form dominates.</p>
-      solution: "",
+      solution: "<p>[H<sup>+</sup>] が増えると、平衡は左に移動します（HIn が増える）。[H<sup>+</sup>] が減ると、右に移動します（In<sup>−</sup> が増える）。色が変わるのは、p<i>K</i><sub>a</sub>（3.7）の前後それぞれ約 1 pH 単位の範囲で、そこではどちらの形も優勢ではありません。</p>",
       // EN: <p><span class="chem">HIn <=> H+ + In-</span>. At pH 2, [H<sup>+</sup>] is high, so the equilibrium shifts to the left: HIn (red) is the main form. At pH 6, [H<sup>+</sup>] is low (or OH<sup>−</sup> removes H<sup>+</sup>), so the equilibrium shifts to the right: In<sup>−</sup> (yellow) is the main form.</p>
-      answer: "",
+      answer: "<p><span class=\"chem\">HIn <=> H+ + In-</span>。pH 2 では [H<sup>+</sup>] が高いので、平衡は左に移動し、HIn（赤）が主な形になります。pH 6 では [H<sup>+</sup>] が低いので（または OH<sup>−</sup> が H<sup>+</sup> を取り除くので）、平衡は右に移動し、In<sup>−</sup>（黄）が主な形になります。</p>",
       markscheme: [
         // EN: Equilibrium: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
-        "",
+        "平衡：HIn ⇌ H<sup>+</sup> + In<sup>−</sup>。",
         // EN: At low pH / high [H<sup>+</sup>] the equilibrium lies to the left, so HIn / the red form is the main species.
-        "",
+        "低 pH / 高 [H<sup>+</sup>] では平衡が左に偏るので、HIn / 赤色の形が主な化学種である。",
         // EN: At high pH / low [H<sup>+</sup>] the equilibrium lies to the right, so In<sup>−</sup> / the yellow form is the main species.
-        "",
+        "高 pH / 低 [H<sup>+</sup>] では平衡が右に偏るので、In<sup>−</sup> / 黄色の形が主な化学種である。",
       ],
     },
 
     // ── r3-1h-q011 · mcq · foundation · AHL · Reactivity 3.1.15 · 1 mark
     "r3-1h-q011": {
       // EN: <p>Which statement best distinguishes the <strong>end point</strong> of a titration from its <strong>equivalence point</strong>?</p>
-      stem: "",
+      stem: "<p>滴定の<strong>終点</strong>と<strong>当量点</strong>を最もよく区別している記述はどれですか。</p>",
       options: [
         // EN: They are two names for the same point.
-        "",
+        "同じ点の 2 つの名前である。",
         // EN: The end point is where the pH is 7; the equivalence point is where the indicator changes colour.
-        "",
+        "終点は pH が 7 になる点で、当量点は指示薬の色が変わる点である。",
         // EN: The end point is where the indicator changes colour; the equivalence point is where the amounts of acid and base match the equation.
-        "",
+        "終点は指示薬の色が変わる点で、当量点は酸と塩基の物質量が反応式に合う点である。",
         // EN: The end point is reached only when excess base has been added.
-        "",
+        "終点は、過剰な塩基を加えたときにだけ到達する。",
       ],
       hints: [
         // EN: One point is about the indicator. The other is about the stoichiometry.
-        "",
+        "一方は指示薬についてのこと、もう一方は化学量論についてのことです。",
       ],
       // EN: <p>End point: the indicator changes colour (pH ≈ its p<i>K</i><sub>a</sub>). Equivalence point: stoichiometrically equivalent amounts of acid and base have reacted. A suitable indicator has its end point at the equivalence point.</p>
-      solution: "",
+      solution: "<p>終点：指示薬の色が変わる点（pH ≈ その p<i>K</i><sub>a</sub>）。当量点：化学量論的に等しい物質量の酸と塩基が反応した点。適した指示薬では、終点が当量点にあります。</p>",
       misconception: {
         // EN (option A): They are different ideas. A good indicator makes them coincide, but a poor choice gives an end point far from equivalence.
-        "0": "",
+        "0": "これらは別の考え方です。よい指示薬なら両者は一致しますが、選び方が悪いと、終点は当量点から大きくずれます。",
         // EN (option B): Neither point has to be at pH 7. Only a strong acid–strong base equivalence point is at pH 7.
-        "1": "",
+        "1": "どちらの点も pH 7 である必要はありません。当量点が pH 7 になるのは、強酸と強塩基の場合だけです。",
         // EN (option D): With a well-chosen indicator, the end point comes within a drop of equivalence, not with a large excess.
-        "3": "",
+        "3": "指示薬をうまく選べば、終点は当量点の 1 滴以内に来ます。大きく過剰になってからではありません。",
       },
     },
 
     // ── r3-1h-q024 · mcq · exam · AHL · Reactivity 3.1.15 · 1 mark
     "r3-1h-q024": {
       // EN: <p>Aqueous ammonia is titrated with hydrochloric acid. The equivalence point is at pH 5.3 and the steep section runs from about pH 7 to pH 3.5. Which indicator is most suitable?</p>
-      stem: "",
+      stem: "<p>アンモニア水を塩酸で滴定します。当量点の pH は 5.3 で、急に変化する部分は約 pH 7 から pH 3.5 までです。最も適した指示薬はどれですか。</p>",
       options: [
         // EN: phenolphthalein, range 8.3–10.0
-        "",
+        "フェノールフタレイン、範囲 8.3〜10.0",
         // EN: methyl red, range 4.4–6.2
-        "",
+        "メチルレッド、範囲 4.4〜6.2",
         // EN: phenol red, range 6.8–8.4
-        "",
+        "フェノールレッド、範囲 6.8〜8.4",
         // EN: any indicator, because all of them change colour during the titration
-        "",
+        "どの指示薬でもよい。どれも滴定中に色が変わるから。",
       ],
       hints: [
         // EN: Find the indicator whose range lies inside the steep section and includes the equivalence pH.
-        "",
+        "範囲が急に変化する部分の内側にあり、当量点の pH を含む指示薬を探します。",
       ],
       // EN: <p>Methyl red changes between 4.4 and 6.2, inside the steep section (7 to 3.5) and around the equivalence pH of 5.3. So it changes colour within a drop of equivalence.</p>
-      solution: "",
+      solution: "<p>メチルレッドは 4.4〜6.2 で色が変わり、急に変化する部分（7〜3.5）の内側にあり、当量点の pH 5.3 をまたいでいます。したがって、当量点の 1 滴以内で色が変わります。</p>",
       misconception: {
         // EN (option A): Phenolphthalein changes colour in the buffer region, long before equivalence. It would give a titre that is far too small.
-        "0": "",
+        "0": "フェノールフタレインは、当量点よりずっと前の緩衝領域で色が変わります。滴定値がかなり小さくなってしまいます。",
         // EN (option C): Most of the phenol red range lies above the steep section, so it would change colour before the equivalence point.
-        "2": "",
+        "2": "フェノールレッドの範囲の大部分は、急に変化する部分より上にあるので、当量点の前に色が変わってしまいます。",
         // EN (option D): The colour must change exactly when the pH jumps at equivalence. An indicator that changes in the buffer region changes slowly and at the wrong volume.
-        "3": "",
+        "3": "色は、当量点で pH が急に変わるちょうどそのときに変わらなければなりません。緩衝領域で色が変わる指示薬は、ゆっくりと、間違った体積で変化します。",
       },
     },
 
     // ── r3-1h-q037 · mcq · challenge · AHL · Reactivity 3.1.15 · 1 mark
     "r3-1h-q037": {
       // EN: <p>A student titrates 25.0 <span class="unit">cm3</span> of hydrochloric acid with sodium hydroxide twice: first with both solutions at 0.100 <span class="unit">mol dm-3</span>, then with both at 0.00100 <span class="unit">mol dm-3</span>. In the dilute titration the pH changes only from about 5.4 to 8.6 within 0.2 <span class="unit">cm3</span> of equivalence. Which indicator is suitable for <strong>both</strong> titrations?</p>
-      stem: "",
+      stem: "<p>ある生徒が、25.0 <span class=\"unit\">cm3</span> の塩酸を水酸化ナトリウムで 2 回滴定します。1 回目は両方の溶液が 0.100 <span class=\"unit\">mol dm-3</span>、2 回目は両方が 0.00100 <span class=\"unit\">mol dm-3</span> です。薄いほうの滴定では、当量点の前後 0.2 <span class=\"unit\">cm3</span> の間に、pH は約 5.4 から 8.6 までしか変化しません。<strong>どちらの</strong>滴定にも適した指示薬はどれですか。</p>",
       options: [
         // EN: methyl orange, p<i>K</i><sub>a</sub> 3.7, range 3.1–4.4
-        "",
+        "メチルオレンジ、p<i>K</i><sub>a</sub> 3.7、範囲 3.1〜4.4",
         // EN: phenolphthalein, p<i>K</i><sub>a</sub> 9.6, range 8.3–10.0
-        "",
+        "フェノールフタレイン、p<i>K</i><sub>a</sub> 9.6、範囲 8.3〜10.0",
         // EN: bromothymol blue, p<i>K</i><sub>a</sub> 7.0, range 6.0–7.6
-        "",
+        "ブロモチモールブルー、p<i>K</i><sub>a</sub> 7.0、範囲 6.0〜7.6",
         // EN: none: an indicator cannot be used with dilute solutions
-        "",
+        "なし：薄い溶液には指示薬は使えない。",
       ],
       hints: [
         // EN: Dilution shortens the steep section at both ends, but it stays centred on pH 7.
-        "",
+        "希釈すると、急に変化する部分は両端で短くなりますが、pH 7 を中心とする点は変わりません。",
         // EN: Find the p<i>K</i><sub>a</sub> that lies inside 5.4–8.6.
-        "",
+        "5.4〜8.6 の内側にある p<i>K</i><sub>a</sub> を探します。",
       ],
       // EN: <p>Only bromothymol blue, with p<i>K</i><sub>a</sub> 7.0 and range 6.0–7.6, lies within the dilute steep section (5.4–8.6). It also lies inside the longer steep section of the concentrated titration (about 3.4–10.6).</p>
-      solution: "",
+      solution: "<p>薄い滴定で急に変化する部分（5.4〜8.6）の内側にあるのは、p<i>K</i><sub>a</sub> 7.0、範囲 6.0〜7.6 のブロモチモールブルーだけです。これは、濃い滴定のより長い急に変化する部分（約 3.4〜10.6）の内側でもあります。</p>",
       misconception: {
         // EN (option A): Methyl orange is fine for the 0.100 <span class="unit">mol dm-3</span> titration, but in the dilute one its p<i>K</i><sub>a</sub> (3.7) is below the steep section, so it changes too early.
-        "0": "",
+        "0": "メチルオレンジは 0.100 <span class=\"unit\">mol dm-3</span> の滴定ならよいのですが、薄いほうでは p<i>K</i><sub>a</sub>（3.7）が急に変化する部分より下にあるので、色が変わるのが早すぎます。",
         // EN (option B): Phenolphthalein works at 0.100 <span class="unit">mol dm-3</span>, but its p<i>K</i><sub>a</sub> (9.6) is above the narrower steep section of the dilute titration.
-        "1": "",
+        "1": "フェノールフタレインは 0.100 <span class=\"unit\">mol dm-3</span> でははたらきますが、その p<i>K</i><sub>a</sub>（9.6）は、薄い滴定のより狭い急に変化する部分より上にあります。",
         // EN (option D): The dilute titration still has a jump of about 3 pH units. An indicator with p<i>K</i><sub>a</sub> inside that jump works.
-        "3": "",
+        "3": "薄い滴定でも、約 3 pH 単位の跳ね上がりはあります。p<i>K</i><sub>a</sub> がその跳ね上がりの内側にある指示薬なら使えます。",
       },
     },
 

@@ -9,7 +9,7 @@ S1.i18n.register('ja', 'r1-4', {
     "1.4 Entropy and spontaneity | IB Chem Lab": "1.4 エントロピーと自発性 | IB Chem Lab",
 
     // Entropy and spontaneity > page header > p
-    "Reactivity 1.4 · Additional HL": "Reactivity 1.4 · Additional HL",
+    "Reactivity 1.4 · Additional HL": "Reactivity 1.4 · HL 追加内容",
 
     // Entropy and spontaneity > page header > h1
     "Entropy and spontaneity": "エントロピーと自発性",
@@ -24,7 +24,7 @@ S1.i18n.register('ja', 'r1-4', {
     "What you need to be able to do": "できるようになること",
 
     // What you need to be able to do > p
-    "Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.": "このページの内容はすべて Additional HL です。ノートを見ずにできるようになったら、1 つずつチェックしましょう。",
+    "Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.": "このページの内容は、すべて HL 追加内容（AHL）です。ノートを見ないでできるようになったら、1 つずつチェックを入れましょう。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Describe entropy as a measure of the dispersal of matter and energy, and rank solids, liquids and gases.": "エントロピーを物質とエネルギーの分散の度合いとして説明し、固体・液体・気体を順に並べる。",
