@@ -75,6 +75,8 @@
   function coupleUni(c) {
     return c.ox.map(function (p) { return uni(p[1]); }).join(', ') + ' / ' + c.red.map(function (p) { return uni(p[1]); }).join(', ');
   }
+  /** Short couple label for the ladder: first oxidized species / first reduced species. */
+  function ladderLabel(c) { return uni(c.ox[0][1]) + ' / ' + uni(c.red[0][1]); }
   function gcd(a, b) { while (b) { var r = a % b; a = b; b = r; } return a; }
   /** Balanced overall equation for: oxidizing agent from couple `o` (reduced) + reducing agent from couple `r` (oxidized). */
   function combine(o, r) {
@@ -279,7 +281,7 @@
     var oxSel = w.select({ label: t('Oxidizing agent (left side)'), options: pickable.slice().reverse().map(function (c) { return { value: c.id, label: oxLabel(c) }; }), value: w.options.ox || 'cl2', onChange: function () { quiz = null; update(); } });
     var redSel = w.select({ label: t('Reducing agent (right side)'), options: pickable.map(function (c) { return { value: c.id, label: redLabel(c) }; }), value: w.options.red || 'br2', onChange: function () { quiz = null; update(); } });
     w.button(t('Test me'), newQuiz, { primary: true });
-    var svg = w.svg('0 0 360 600', { label: t('Standard electrode potentials on a vertical scale from −3 V to +3 V, most positive at the top') });
+    var svg = w.svg('0 0 320 660', { label: t('Standard electrode potentials on a vertical scale from −3 V to +3 V, most positive at the top') });
     svg.setAttribute('class', 'r32h-svg');
     var box = msgBox(w.stage);
     var setOx = w.readoutItem(t('Oxidizing agent'));
@@ -290,27 +292,27 @@
     w.stage.appendChild(work);
     var quiz = null;
 
-    var TOP = 62, BOT = 548, EMAX = 300, EMIN = -310;
+    var TOP = 66, BOT = 600, EMAX = 300, EMIN = -310;
     function yOf(e100) { return TOP + (EMAX - e100) / (EMAX - EMIN) * (BOT - TOP); }
     // label positions: sorted from top (most positive) to bottom, at least GAP apart
-    var GAP = 18.5, sorted = COUPLES.slice().sort(function (p, q) { return q.E - p.E; });
+    var GAP = 20.5, sorted = COUPLES.slice().sort(function (p, q) { return q.E - p.E; });
     var ly = sorted.map(function (c) { return yOf(c.E); });
     for (var i = 1; i < ly.length; i++) ly[i] = Math.max(ly[i], ly[i - 1] + GAP);
-    if (ly[ly.length - 1] > BOT + 20) { ly[ly.length - 1] = BOT + 20; for (var j = ly.length - 2; j >= 0; j--) ly[j] = Math.min(ly[j], ly[j + 1] - GAP); }
+    if (ly[ly.length - 1] > BOT + 16) { ly[ly.length - 1] = BOT + 16; for (var j = ly.length - 2; j >= 0; j--) ly[j] = Math.min(ly[j], ly[j + 1] - GAP); }
     var LY = {};
     sorted.forEach(function (c, k) { LY[c.id] = ly[k]; });
 
     function draw(showResult) {
       clear(svg);
       var o = BY[oxSel.value], r = BY[redSel.value];
-      txt(svg, 8, 20, t('↑ stronger oxidizing agents (left side)'), { anchor: 'start', size: 13, bold: true });
-      txt(svg, 8, 592, t('↓ stronger reducing agents (right side)'), { anchor: 'start', size: 13, bold: true });
-      txt(svg, 352, 42, t('E⦵ / V'), { anchor: 'end', size: 12, fill: 'var(--ink-2)' });
+      txt(svg, 4, 20, t('↑ stronger oxidizing agents (left side)'), { anchor: 'start', size: 14, bold: true });
+      txt(svg, 4, 652, t('↓ stronger reducing agents (right side)'), { anchor: 'start', size: 14, bold: true });
+      txt(svg, 316, 44, t('E⦵ / V'), { anchor: 'end', size: 13, fill: 'var(--ink-2)' });
       sv('line', { x1: 40, y1: TOP - 8, x2: 40, y2: BOT + 8, stroke: 'var(--ink-2)', 'stroke-width': 2 }, svg);
       for (var v = -3; v <= 3; v++) {
         var y = yOf(v * 100);
         sv('line', { x1: 34, y1: y, x2: 40, y2: y, stroke: 'var(--ink-2)', 'stroke-width': 1.5 }, svg);
-        txt(svg, 30, y + 4, (v > 0 ? '+' : v < 0 ? MINUS : '') + Math.abs(v), { anchor: 'end', size: 12, fill: 'var(--ink-2)', off: true });
+        txt(svg, 30, y + 5, (v > 0 ? '+' : v < 0 ? MINUS : '') + Math.abs(v), { anchor: 'end', size: 14, fill: 'var(--ink-2)', off: true });
       }
       if (showResult && o.id !== r.id) {
         var y1 = yOf(o.E), y2 = yOf(r.E);
@@ -318,12 +320,12 @@
       }
       sorted.forEach(function (c) {
         var yE = yOf(c.E), yL = LY[c.id], isO = c.id === o.id, isR = c.id === r.id;
-        if (isO || isR) sv('rect', { x: 60, y: yL - 13, width: 296, height: 17, fill: 'var(--accent-soft)' }, svg);
-        sv('line', { x1: 40, y1: yE, x2: 62, y2: yL - 4, stroke: isO || isR ? 'var(--accent)' : 'var(--line-strong)', 'stroke-width': 1 }, svg);
-        txt(svg, 66, yL, coupleUni(c), { anchor: 'start', size: 12.5, bold: isO || isR, fill: c.alkaline ? 'var(--ink-3)' : 'var(--ink)', off: true });
-        txt(svg, 354, yL, eV(c.E), { anchor: 'end', size: 12.5, bold: isO || isR, fill: c.alkaline ? 'var(--ink-3)' : 'var(--ink)', off: true });
+        if (isO || isR) sv('rect', { x: 58, y: yL - 15, width: 262, height: 20, fill: 'var(--accent-soft)' }, svg);
+        sv('line', { x1: 40, y1: yE, x2: 60, y2: yL - 5, stroke: isO || isR ? 'var(--accent)' : 'var(--line-strong)', 'stroke-width': 1 }, svg);
+        txt(svg, 63, yL, ladderLabel(c), { anchor: 'start', size: 14.5, bold: isO || isR, fill: c.alkaline ? 'var(--ink-3)' : 'var(--ink)', off: true });
+        txt(svg, 318, yL, eV(c.E), { anchor: 'end', size: 14.5, bold: isO || isR, fill: c.alkaline ? 'var(--ink-3)' : 'var(--ink)', off: true });
         var tag = isO && isR ? t('both') : isO ? t('oxidizing agent') : isR ? t('reducing agent') : '';
-        if (tag) txt(svg, 300, yL, tag, { anchor: 'end', size: 11.5, fill: 'var(--accent-ink)', bold: true });
+        if (tag) txt(svg, 270, yL, tag, { anchor: 'end', size: 12, fill: 'var(--accent-ink)', bold: true });
       });
     }
     function verdict(o, r) {
