@@ -712,7 +712,7 @@ S1.i18n.register('ja', 'r3-2', {
     "Find the amount of zinc": "亜鉛の物質量を求める",
 
     // Reactive metals with acids > worked example > p
-    "Use n = m / M with Ar(Zn) = 65.38 from the data booklet.": "<i>n</i> = <i>m</i> / <i>M</i> を使います。データブックレットから、Ar(Zn) = 65.38 です。",
+    "Use n = m / M with Ar(Zn) = 65.38 from the data booklet.": "n = m / M を使います。データブックレットから、Ar(Zn) = 65.38 です。",
 
     // Reactive metals with acids > worked example > data-title attribute
     "Convert to a gas volume": "気体の体積に直す",
@@ -875,7 +875,7 @@ S1.i18n.register('ja', 'r3-2', {
     "K⁺ (cations) →": "K⁺（陽イオン）→",
 
     // Anode, cathode and primary (voltaic) cells > figure label
-    "zinc anode (−)": "亜鉛のアノード（−）",
+    "zinc anode (−)": "Zn アノード（−）",
 
     // Anode, cathode and primary (voltaic) cells > figure label
     "copper cathode (+)": "銅のカソード（+）",
@@ -1447,7 +1447,7 @@ S1.i18n.register('ja', 'r3-2', {
     "Classify the alcohol": "アルコールの級を分類する",
 
     // Oxidation of alcohols > worked example > maths line
-    "<span class=\"chem\">CH3CH2CH2OH</span>: the OH carbon is bonded to one carbon, so primary": "<span class=\"chem\">CH3CH2CH2OH</span>：OH のついた炭素は炭素 1 個と結合しているので、第一級",
+    "<span class=\"chem\">CH3CH2CH2OH</span>: the OH carbon is bonded to one carbon, so primary": "<span class=\"chem\">CH3CH2CH2OH</span>：OH のついた炭素は、ほかの炭素ひとつと結合しているので、第一級",
 
     // Oxidation of alcohols > worked example > data-title attribute
     "Step 1: to the aldehyde": "段階 1：アルデヒドになる",
@@ -1654,7 +1654,7 @@ S1.i18n.register('ja', 'r3-2', {
     "Each mole of <span class=\"chem\">H2</span> removes one π bond.": "<span class=\"chem\">H2</span> 1 mol ごとに、π 結合が 1 つ減ります。",
 
     // Reduction of unsaturated compounds: hydrogenation > try it > maths line
-    "2 π bonds, so 2 mol of <span class=\"chem\">H2</span> per mole; the degree of unsaturation falls from 2 to 0": "π 結合が 2 つなので、1 mol あたり <span class=\"chem\">H2</span> は 2 mol：不飽和度は 2 から 0 に下がる",
+    "2 π bonds, so 2 mol of <span class=\"chem\">H2</span> per mole; the degree of unsaturation falls from 2 to 0": "π 結合が 2 つなので、<span class=\"chem\">H2</span> は（分子の物質量に対して）2 mol：不飽和度は 2 から 0 に下がる",
 
     // Reduction of unsaturated compounds: hydrogenation > common mistake > p
     "Adding <span class=\"chem\">H2</span> to ethene gives ethane, not ethanol: ethanol comes from adding water. And an alkyne needs two moles of <span class=\"chem\">H2</span> to become an alkane, not one.": "ethene に <span class=\"chem\">H2</span> を付加させると ethane ができます。ethanol ではありません。ethanol は水を付加させてできます。また、アルキンがアルカンになるには、<span class=\"chem\">H2</span> は 1 mol ではなく 2 mol 必要です。",

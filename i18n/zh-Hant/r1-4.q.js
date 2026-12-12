@@ -188,7 +188,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>鎂在氧氣中燃燒：<span class=\"chem\">2Mg(s) + O2(g) -> 2MgO(s)</span>。</p><p>預測 (predict) 系統熵變的正負號，並解釋你的答案。</p>",
       hints: [
         // EN: Look at the state symbols.
-        "看看狀態符號。",
+        "看看物態符號。",
         // EN: What happens to the number of moles of gas?
         "氣體的摩爾數有甚麼變化？",
       ],
@@ -298,17 +298,17 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       ],
       hints: [
         // EN: Products minus reactants.
-        "產物減反應物。",
+        "生成物減反應物。",
         // EN: Multiply each S<sup>⦵</sup> by its coefficient, and include the elements.
         "每個 S<sup>⦵</sup> 乘以它的系數，並且要包括元素。",
       ],
       // EN: <p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(products) − ΣS<sup>⦵</sup>(reactants) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]. Every term is multiplied by its coefficient, and the elements are included because their S<sup>⦵</sup> is not zero.</p>
-      solution: "<p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(產物) − ΣS<sup>⦵</sup>(反應物) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]。每一項都要乘以它的系數，而且要包括元素，因為它們的 S<sup>⦵</sup> 不是零。</p>",
+      solution: "<p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(生成物) − ΣS<sup>⦵</sup>(反應物) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]。每一項都要乘以它的系數，而且要包括元素，因為它們的 S<sup>⦵</sup> 不是零。</p>",
       misconception: {
         // EN (option B): The coefficients are missing. S<sup>⦵</sup> is per mole, so each value must be multiplied by the number of moles in the equation.
         "1": "漏了系數。S<sup>⦵</sup> 是每摩爾的數值，所以每個數值都要乘以方程式中的摩爾數。",
         // EN (option C): This is reactants minus products, which gives the right size but the wrong sign.
-        "2": "這是反應物減產物，大小正確但正負號錯誤。",
+        "2": "這是反應物減生成物，大小正確但正負號錯誤。",
         // EN (option D): This treats the elements as having zero entropy. Elements have positive standard entropies, so they must be included.
         "3": "這把元素的熵當作零。元素的標準熵是正值，所以必須計算在內。",
       },
@@ -322,10 +322,10 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN: Multiply each value by its coefficient: two of SO<sub>2</sub> and two of SO<sub>3</sub>.
         "每個數值乘以它的系數：2 個 SO<sub>2</sub> 和 2 個 SO<sub>3</sub>。",
         // EN: Products: 2(256.8). Reactants: 2(248.2) + 205.2.
-        "產物：2(256.8)。反應物：2(248.2) + 205.2。",
+        "生成物：2(256.8)。反應物：2(248.2) + 205.2。",
       ],
       // EN: <div class="worked__math">ΣS<sup>⦵</sup>(products) = 2(256.8) = 513.6</div><div class="worked__math">ΣS<sup>⦵</sup>(reactants) = 2(248.2) + 205.2 = 701.6</div><div class="worked__math">Δ<i>S</i><sup>⦵</sup> = 513.6 − 701.6 = <strong>−188.0 <span class="unit">J K-1 mol-1</span></strong></div><p>Negative: 3 mol of gas become 2 mol of gas.</p>
-      solution: "<div class=\"worked__math\">ΣS<sup>⦵</sup>(產物) = 2(256.8) = 513.6</div><div class=\"worked__math\">ΣS<sup>⦵</sup>(反應物) = 2(248.2) + 205.2 = 701.6</div><div class=\"worked__math\">Δ<i>S</i><sup>⦵</sup> = 513.6 − 701.6 = <strong>−188.0 <span class=\"unit\">J K-1 mol-1</span></strong></div><p>為負：3 mol 氣體變成 2 mol 氣體。</p>",
+      solution: "<div class=\"worked__math\">ΣS<sup>⦵</sup>(生成物) = 2(256.8) = 513.6</div><div class=\"worked__math\">ΣS<sup>⦵</sup>(反應物) = 2(248.2) + 205.2 = 701.6</div><div class=\"worked__math\">Δ<i>S</i><sup>⦵</sup> = 513.6 − 701.6 = <strong>−188.0 <span class=\"unit\">J K-1 mol-1</span></strong></div><p>為負：3 mol 氣體變成 2 mol 氣體。</p>",
     },
 
     // ── r1-4-q013 · numeric · exam · AHL · Reactivity 1.4.1 · 2 marks
@@ -336,10 +336,10 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN: Check the state of water: use the value for H<sub>2</sub>O(l).
         "檢查水的狀態：使用 H<sub>2</sub>O(l) 的數值。",
         // EN: Products: 213.8 + 2(70.0). Reactants: 186.3 + 2(205.2).
-        "產物：213.8 + 2(70.0)。反應物：186.3 + 2(205.2)。",
+        "生成物：213.8 + 2(70.0)。反應物：186.3 + 2(205.2)。",
       ],
       // EN: <div class="worked__math">ΣS<sup>⦵</sup>(products) = 213.8 + 2(70.0) = 353.8</div><div class="worked__math">ΣS<sup>⦵</sup>(reactants) = 186.3 + 2(205.2) = 596.7</div><div class="worked__math">Δ<i>S</i><sup>⦵</sup> = 353.8 − 596.7 = <strong>−242.9 <span class="unit">J K-1 mol-1</span></strong></div><p>Strongly negative: 3 mol of gas become 1 mol of gas and a liquid.</p>
-      solution: "<div class=\"worked__math\">ΣS<sup>⦵</sup>(產物) = 213.8 + 2(70.0) = 353.8</div><div class=\"worked__math\">ΣS<sup>⦵</sup>(反應物) = 186.3 + 2(205.2) = 596.7</div><div class=\"worked__math\">Δ<i>S</i><sup>⦵</sup> = 353.8 − 596.7 = <strong>−242.9 <span class=\"unit\">J K-1 mol-1</span></strong></div><p>是很大的負值：3 mol 氣體變成 1 mol 氣體和一種液體。</p>",
+      solution: "<div class=\"worked__math\">ΣS<sup>⦵</sup>(生成物) = 213.8 + 2(70.0) = 353.8</div><div class=\"worked__math\">ΣS<sup>⦵</sup>(反應物) = 186.3 + 2(205.2) = 596.7</div><div class=\"worked__math\">Δ<i>S</i><sup>⦵</sup> = 353.8 − 596.7 = <strong>−242.9 <span class=\"unit\">J K-1 mol-1</span></strong></div><p>是很大的負值：3 mol 氣體變成 1 mol 氣體和一種液體。</p>",
     },
 
     // ── r1-4-q014 · mcq · exam · AHL · Reactivity 1.4.1 · 1 mark
@@ -358,7 +358,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       ],
       hints: [
         // EN: Products minus reactants, each multiplied by its coefficient.
-        "產物減反應物，每項乘以它的系數。",
+        "生成物減反應物，每項乘以它的系數。",
         // EN: Predict the sign from the moles of gas before you calculate.
         "計算前，先由氣體的摩爾數預測正負號。",
       ],
@@ -366,7 +366,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       solution: "<div class=\"worked__math\">Δ<i>S</i><sup>⦵</sup> = 2(192.8) − [191.6 + 3(130.7)] = 385.6 − 583.7 = <strong>−198.1 <span class=\"unit\">J K-1 mol-1</span></strong></div>",
       misconception: {
         // EN (option B): Right size, wrong sign: you subtracted products from reactants. Moles of gas fall from 4 to 2, so ΔS must be negative.
-        "1": "大小正確，正負號錯誤：你用了反應物減產物。氣體的摩爾數由 4 減至 2，所以 ΔS 必須為負。",
+        "1": "大小正確，正負號錯誤：你用了反應物減生成物。氣體的摩爾數由 4 減至 2，所以 ΔS 必須為負。",
         // EN (option C): You left out the coefficients. There are 2 mol of NH<sub>3</sub> and 3 mol of H<sub>2</sub> in the equation.
         "2": "你漏了系數。方程式中有 2 mol NH<sub>3</sub> 和 3 mol H<sub>2</sub>。",
         // EN (option D): You treated the elements N<sub>2</sub> and H<sub>2</sub> as having zero entropy. Their S<sup>⦵</sup> values are positive and must be subtracted.
@@ -404,7 +404,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       answer: "<p>(a) ΔS<sup>⦵</sup> = 2(186.9) − (130.7 + 223.1) = 373.8 − 353.8 = +20.0 J K<sup>−1</sup> mol<sup>−1</sup>。</p><p>(b) 兩邊各有 2 mol 氣體，所以氣體的摩爾數沒有改變，物質的分散程度幾乎沒有改變。</p>",
       markscheme: [
         // EN: M1: products 2 × 186.9 = 373.8 AND reactants 130.7 + 223.1 = 353.8 (coefficients used, elements included).
-        "M1：產物 2 × 186.9 = 373.8 以及反應物 130.7 + 223.1 = 353.8（使用了系數，包括元素）。",
+        "M1：生成物 2 × 186.9 = 373.8 以及反應物 130.7 + 223.1 = 353.8（使用了系數，包括元素）。",
         // EN: M2: ΔS⦵ = +20.0 J K⁻¹ mol⁻¹ (sign needed).
         "M2：ΔS⦵ = +20.0 J K⁻¹ mol⁻¹（必須有正負號）。",
         // EN: M3: no change in the number of moles of gas (2 → 2), so little change in dispersal.
@@ -464,7 +464,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>計算碳酸鈣分解 <span class=\"chem\">CaCO3(s) -> CaO(s) + CO2(g)</span> 在 298 K 時的 ΔG<sup>⦵</sup>，單位 <span class=\"unit\">kJ mol-1</span>。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">ΔH<sub>f</sub><sup>⦵</sup> / kJ mol<sup>−1</sup></th><th scope=\"col\" class=\"num\">S<sup>⦵</sup> / J K<sup>−1</sup> mol<sup>−1</sup></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">CaCO3(s)</span></th><td class=\"num\">−1206.9</td><td class=\"num\">92.9</td></tr><tr><th scope=\"row\"><span class=\"chem\">CaO(s)</span></th><td class=\"num\">−634.9</td><td class=\"num\">38.1</td></tr><tr><th scope=\"row\"><span class=\"chem\">CO2(g)</span></th><td class=\"num\">−393.5</td><td class=\"num\">213.8</td></tr></tbody></table></div>",
       hints: [
         // EN: First find ΔH<sup>⦵</sup> (products − reactants of ΔH<sub>f</sub>) and ΔS<sup>⦵</sup> (products − reactants of S<sup>⦵</sup>).
-        "先求 ΔH<sup>⦵</sup>（ΔH<sub>f</sub> 的產物減反應物）和 ΔS<sup>⦵</sup>（S<sup>⦵</sup> 的產物減反應物）。",
+        "先求 ΔH<sup>⦵</sup>（ΔH<sub>f</sub> 的生成物減反應物）和 ΔS<sup>⦵</sup>（S<sup>⦵</sup> 的生成物減反應物）。",
         // EN: ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup>, ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>. Now convert ΔS to kJ and use ΔG = ΔH − TΔS.
         "ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup>，ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>。現在把 ΔS 換算成 kJ，並使用 ΔG = ΔH − TΔS。",
       ],
@@ -524,7 +524,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>氨由 <span class=\"chem\">N2(g) + 3H2(g) -> 2NH3(g)</span> 製成，ΔH<sup>⦵</sup> = −91.8 <span class=\"unit\">kJ mol-1</span>。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">S<sup>⦵</sup> / J K<sup>−1</sup> mol<sup>−1</sup></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">N2(g)</span></th><td class=\"num\">191.6</td></tr><tr><th scope=\"row\"><span class=\"chem\">H2(g)</span></th><td class=\"num\">130.7</td></tr><tr><th scope=\"row\"><span class=\"chem\">NH3(g)</span></th><td class=\"num\">192.8</td></tr></tbody></table></div><p>(a) 計算 (calculate) ΔS<sup>⦵</sup>。[1]</p><p>(b) 計算 298 K 時的 ΔG<sup>⦵</sup>，並指出 (state) 反應在這個溫度下是否自發。[2]</p>",
       hints: [
         // EN: Products minus reactants, with coefficients, for ΔS<sup>⦵</sup>.
-        "計算 ΔS<sup>⦵</sup>：帶系數的產物減反應物。",
+        "計算 ΔS<sup>⦵</sup>：帶系數的生成物減反應物。",
         // EN: Divide ΔS<sup>⦵</sup> by 1000 before using ΔG = ΔH − TΔS.
         "使用 ΔG = ΔH − TΔS 之前，先把 ΔS<sup>⦵</sup> 除以 1000。",
       ],
@@ -738,9 +738,9 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>把這些步驟排成正確次序，以求出熱分解成為自發所需的最低溫度，由 ΔH<sub>f</sub><sup>⦵</sup> 和 S<sup>⦵</sup> 的數據表開始。</p>",
       options: [
         // EN: Calculate ΔH<sup>⦵</sup> from the enthalpies of formation (products − reactants).
-        "由生成焓計算 ΔH<sup>⦵</sup>（產物減反應物）。",
+        "由生成焓計算 ΔH<sup>⦵</sup>（生成物減反應物）。",
         // EN: Calculate ΔS<sup>⦵</sup> from the standard entropies (products − reactants).
-        "由標準熵計算 ΔS<sup>⦵</sup>（產物減反應物）。",
+        "由標準熵計算 ΔS<sup>⦵</sup>（生成物減反應物）。",
         // EN: Convert ΔS<sup>⦵</sup> from J K<sup>−1</sup> mol<sup>−1</sup> to kJ K<sup>−1</sup> mol<sup>−1</sup>.
         "把 ΔS<sup>⦵</sup> 由 J K<sup>−1</sup> mol<sup>−1</sup> 換算成 kJ K<sup>−1</sup> mol<sup>−1</sup>。",
         // EN: Set ΔG<sup>⦵</sup> = 0 and calculate T = ΔH<sup>⦵</sup> ÷ ΔS<sup>⦵</sup>.
@@ -803,10 +803,10 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       // EN: <p>ΔG<sup>⦵</sup> decides whether a reaction can happen by itself; activation energy decides how fast it happens. Methane combustion is spontaneous but has a high activation energy, so it is extremely slow at room temperature until a spark starts it.</p>
       solution: "<p>ΔG<sup>⦵</sup> 決定反應能否自行發生；活化能決定它發生得多快。甲烷燃燒是自發的，但活化能很高，所以在室溫下極其緩慢，直到有火花引發。</p>",
       // EN: <p>The large negative ΔG<sup>⦵</sup> shows the reaction is spontaneous: the products are strongly favoured. But ΔG says nothing about rate. The reaction has a high activation energy, so at room temperature very few collisions have enough energy to react and the rate is extremely slow. A spark or flame supplies the energy to overcome the activation energy, then the heat released keeps it going.</p>
-      answer: "<p>很大的負值 ΔG<sup>⦵</sup> 顯示反應是自發的：非常有利於產物。但 ΔG 並沒有說明速率。反應的活化能很高，所以在室溫下，很少碰撞有足夠的能量引起反應，速率極慢。火花或火焰提供能量去克服活化能，之後釋出的熱令反應持續下去。</p>",
+      answer: "<p>很大的負值 ΔG<sup>⦵</sup> 顯示反應是自發的：非常有利於生成物。但 ΔG 並沒有說明速率。反應的活化能很高，所以在室溫下，很少碰撞有足夠的能量引起反應，速率極慢。火花或火焰提供能量去克服活化能，之後釋出的熱令反應持續下去。</p>",
       markscheme: [
         // EN: Negative ΔG⦵ means the reaction is (thermodynamically) spontaneous / products favoured.
-        "ΔG⦵ 為負，表示反應（在熱力學上）是自發的／有利於產物。",
+        "ΔG⦵ 為負，表示反應（在熱力學上）是自發的／有利於生成物。",
         // EN: Spontaneity / ΔG does not determine the rate of reaction.
         "自發性／ΔG 並不決定反應速率。",
         // EN: High activation energy, so (almost) no collisions have E ≥ Ea at room temperature and the rate is negligible (until a spark supplies energy).
@@ -856,7 +856,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN (option C): K is never zero. At equilibrium Q equals K, which can be large or small.
         "2": "K 永遠不是零。平衡時 Q 等於 K，K 可以很大，也可以很小。",
         // EN (option D): Q = 0 would mean no products at all. At equilibrium, Q = K.
-        "3": "Q = 0 表示完全沒有產物。平衡時，Q = K。",
+        "3": "Q = 0 表示完全沒有生成物。平衡時，Q = K。",
       },
     },
 
@@ -881,7 +881,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         "如果 ΔG<sup>⦵</sup> 為負，ln K 的正負號是甚麼？",
       ],
       // EN: <p>ΔG<sup>⦵</sup> = −RT ln K. If ΔG<sup>⦵</sup> &lt; 0, then ln K &gt; 0, so K &gt; 1: products are favoured at equilibrium.</p>
-      solution: "<p>ΔG<sup>⦵</sup> = −RT ln K。如果 ΔG<sup>⦵</sup> &lt; 0，則 ln K &gt; 0，所以 K &gt; 1：平衡時有利於產物。</p>",
+      solution: "<p>ΔG<sup>⦵</sup> = −RT ln K。如果 ΔG<sup>⦵</sup> &lt; 0，則 ln K &gt; 0，所以 K &gt; 1：平衡時有利於生成物。</p>",
       misconception: {
         // EN (option A): K &lt; 1 goes with a positive ΔG<sup>⦵</sup>. With ΔG<sup>⦵</sup> = −RT ln K, a negative ΔG<sup>⦵</sup> needs a positive ln K.
         "0": "K &lt; 1 對應的是正的 ΔG<sup>⦵</sup>。由 ΔG<sup>⦵</sup> = −RT ln K，負的 ΔG<sup>⦵</sup> 需要正的 ln K。",
@@ -977,16 +977,16 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         "K &lt; 1：方程式的哪一邊較佔優？",
       ],
       // EN: <div class="worked__math">ln <i>K</i> = −15 000 ÷ (8.31 × 298) = −6.057</div><div class="worked__math"><i>K</i> = e<sup>−6.057</sup> = <strong>2.3 × 10<sup>−3</sup></strong></div><p>A positive ΔG<sup>⦵</sup> gives K &lt; 1. The equilibrium mixture is mainly reactants. This answers the linking question with Reactivity 2.3: a positive ΔG<sup>⦵</sup> does not mean “no reaction”, only that little product is present at equilibrium.</p>
-      solution: "<div class=\"worked__math\">ln <i>K</i> = −15 000 ÷ (8.31 × 298) = −6.057</div><div class=\"worked__math\"><i>K</i> = e<sup>−6.057</sup> = <strong>2.3 × 10<sup>−3</sup></strong></div><p>ΔG<sup>⦵</sup> 為正，K &lt; 1。平衡混合物主要是反應物。這回答了與 Reactivity 2.3 的連繫問題：ΔG<sup>⦵</sup> 為正，並不表示「沒有反應」，只是表示平衡時的產物很少。</p>",
+      solution: "<div class=\"worked__math\">ln <i>K</i> = −15 000 ÷ (8.31 × 298) = −6.057</div><div class=\"worked__math\"><i>K</i> = e<sup>−6.057</sup> = <strong>2.3 × 10<sup>−3</sup></strong></div><p>ΔG<sup>⦵</sup> 為正，K &lt; 1。平衡混合物主要是反應物。這回答了與 Reactivity 2.3 的連繫問題：ΔG<sup>⦵</sup> 為正，並不表示「沒有反應」，只是表示平衡時的生成物很少。</p>",
       // EN: <p>(a) ln K = −15 000 ÷ (8.31 × 298) = −6.057, so K = e<sup>−6.057</sup> = 2.3 × 10<sup>−3</sup>.</p><p>(b) K is much less than 1, so the equilibrium mixture contains mostly reactants, with a small amount of products (not zero).</p>
-      answer: "<p>(a) ln K = −15 000 ÷ (8.31 × 298) = −6.057，所以 K = e<sup>−6.057</sup> = 2.3 × 10<sup>−3</sup>。</p><p>(b) K 遠小於 1，所以平衡混合物大部分是反應物，只有少量產物（並非零）。</p>",
+      answer: "<p>(a) ln K = −15 000 ÷ (8.31 × 298) = −6.057，所以 K = e<sup>−6.057</sup> = 2.3 × 10<sup>−3</sup>。</p><p>(b) K 遠小於 1，所以平衡混合物大部分是反應物，只有少量生成物（並非零）。</p>",
       markscheme: [
         // EN: M1: ln K = −15 000 ÷ (8.31 × 298) = −6.06 (ΔG⦵ in J).
         "M1：ln K = −15 000 ÷ (8.31 × 298) = −6.06（ΔG⦵ 用 J）。",
         // EN: M2: K = 2.3 × 10⁻³ (accept 2.34 × 10⁻³).
         "M2：K = 2.3 × 10⁻³（接受 2.34 × 10⁻³）。",
         // EN: M3: mostly reactants / position of equilibrium lies to the left, but some products present.
-        "M3：大部分是反應物／平衡位置偏左，但有一些產物。",
+        "M3：大部分是反應物／平衡位置偏左，但有一些生成物。",
       ],
     },
 

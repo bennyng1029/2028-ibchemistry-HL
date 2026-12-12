@@ -41,7 +41,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q002 · numeric · foundation · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q002": {
       // EN: <p>Pentane, <span class="chem">C5H12</span>, burns completely in oxygen. In the balanced equation with whole-number coefficients and 1 <span class="chem">C5H12</span>, what is the coefficient of <span class="chem">O2</span>?</p>
-      stem: "<p>戊烷 <span class=\"chem\">C5H12</span> 在氧氣中完全燃燒。在以整數系數配平、且 <span class=\"chem\">C5H12</span> 的系數為 1 的方程式中，<span class=\"chem\">O2</span> 的系數是多少？</p>",
+      stem: "<p>戊烷 <span class=\"chem\">C5H12</span> 在氧氣中完全燃燒。在以整數系數寫成的平衡方程式中（<span class=\"chem\">C5H12</span> 的系數為 1），<span class=\"chem\">O2</span> 的系數是多少？</p>",
       hints: [
         // EN: Products: 5 <span class="chem">CO2</span> and 6 <span class="chem">H2O</span>.
         "生成物：5 <span class=\"chem\">CO2</span> 和 6 <span class=\"chem\">H2O</span>。",
@@ -119,7 +119,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     // ── r1-3-q005 · numeric · exam · SL · Reactivity 1.3.1 · 1 mark
     "r1-3-q005": {
       // EN: <p>Propan-1-ol, <span class="chem">C3H7OH</span>, burns completely. What is the <strong>sum of all the coefficients</strong> in the balanced equation written with the smallest whole numbers?</p>
-      stem: "<p>丙-1-醇 <span class=\"chem\">C3H7OH</span> 完全燃燒。把方程式配平並寫成最小的整數系數時，<strong>所有系數的總和</strong>是多少？</p>",
+      stem: "<p>丙-1-醇 <span class=\"chem\">C3H7OH</span> 完全燃燒。以最小整數寫成的平衡方程式中，<strong>所有系數的總和</strong>是多少？</p>",
       hints: [
         // EN: Per mole of propan-1-ol: 3 <span class="chem">CO2</span> and 4 <span class="chem">H2O</span>. The fuel brings one O atom.
         "每 mol 丙-1-醇生成 3 <span class=\"chem\">CO2</span> 和 4 <span class=\"chem\">H2O</span>。燃料本身帶有 1 個 O 原子。",

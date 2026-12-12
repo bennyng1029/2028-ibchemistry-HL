@@ -64,13 +64,13 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Say that an <strong>exothermic</strong> change has a negative ΔH and an <strong>endothermic</strong> change has a positive ΔH, and give ΔH in <span class=\"unit\">kJ mol-1</span> with its sign. If not, go back to <a href=\"r1-1.html\">1.1 Measuring enthalpy changes</a>.": "說明<strong>放熱</strong>變化的 ΔH 為負，<strong>吸熱</strong>變化的 ΔH 為正，並以 <span class=\"unit\">kJ mol-1</span> 寫出帶正負號的 ΔH。如果做不到，請回到 <a href=\"r1-1.html\">1.1 量度焓變</a>。",
 
     // Before you start > li
-    "Calculate ΔH<sup>⦵</sup> from standard enthalpies of formation: products minus reactants, each multiplied by its coefficient, with ΔH<sub>f</sub><sup>⦵</sup> = 0 for an element in its standard state. If not, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a> (the HL part).": "由標準生成焓計算 ΔH<sup>⦵</sup>：產物減反應物，各項乘以各自的系數，而處於標準狀態的元素，其 ΔH<sub>f</sub><sup>⦵</sup> = 0。如果做不到，請回到 <a href=\"r1-2.html\">1.2 反應中的能量循環</a>（HL 部分）。",
+    "Calculate ΔH<sup>⦵</sup> from standard enthalpies of formation: products minus reactants, each multiplied by its coefficient, with ΔH<sub>f</sub><sup>⦵</sup> = 0 for an element in its standard state. If not, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a> (the HL part).": "由標準生成焓計算 ΔH<sup>⦵</sup>：生成物減反應物，各項乘以各自的系數，而處於標準狀態的元素，其 ΔH<sub>f</sub><sup>⦵</sup> = 0。如果做不到，請回到 <a href=\"r1-2.html\">1.2 反應中的能量循環</a>（HL 部分）。",
 
     // Before you start > li
     "Convert a temperature from °C to K by adding 273 (Structure 1.1).": "把溫度由 °C 換算成 K，方法是加 273（Structure 1.1）。",
 
     // Before you start > li
-    "Recognise states of matter from state symbols: (s), (l), (g) and (aq).": "由狀態符號辨認物質的狀態：(s)、(l)、(g) 和 (aq)。",
+    "Recognise states of matter from state symbols: (s), (l), (g) and (aq).": "由物態符號辨認物質的狀態：(s)、(l)、(g) 和 (aq)。",
 
     // Before you start > p
     "Enthalpy alone cannot tell you which way a change goes. Ice melts at room temperature, and that is endothermic. Ammonium nitrate dissolves in water and the beaker gets colder. This page adds the missing piece, <strong>entropy</strong>, and combines it with enthalpy in one quantity, <strong>Gibbs energy</strong>, that does predict the direction of change.": "單靠焓，並不能告訴你變化朝哪個方向進行。冰在室溫下熔化，而熔化是吸熱的。硝酸銨溶於水時，燒杯會變冷。本頁補上缺少的一環：<strong>熵</strong>，並把它和焓合併成一個量，即<strong>吉布斯自由能</strong>，由它預測變化的方向。",
@@ -130,7 +130,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Why S(solid) &lt; S(liquid) &lt; S(gas). The values under liquid and gas are the standard entropies of water, in J K<sup>−1</sup> mol<sup>−1</sup>. Below: a salt dissolving. Ions that were held in a lattice spread through the solution, so matter and energy are more dispersed.": "為何 S(固體) &lt; S(液體) &lt; S(氣體)。液體和氣體下方的數值是水的標準熵，單位是 J K<sup>−1</sup> mol<sup>−1</sup>。下圖：鹽的溶解。原本困在晶格中的離子散佈在溶液中，所以物質和能量更為分散。",
 
     // Entropy: how spread out matter and energy are > key idea > p
-    "Gases dominate entropy changes. To predict the sign of ΔS for a reaction, count the moles of gas on each side first. More moles of gas on the product side means ΔS is positive.": "氣體主導熵的變化。要預測反應的 ΔS 的正負號，先數一數兩邊氣體的摩爾數。產物一邊的氣體摩爾數較多，ΔS 就是正的。",
+    "Gases dominate entropy changes. To predict the sign of ΔS for a reaction, count the moles of gas on each side first. More moles of gas on the product side means ΔS is positive.": "氣體主導熵的變化。要預測反應的 ΔS 的正負號，先數一數兩邊氣體的摩爾數。生成物一邊的氣體摩爾數較多，ΔS 就是正的。",
 
     // Entropy: how spread out matter and energy are > h3
     "Predicting the sign of ΔS": "預測 ΔS 的正負號",
@@ -208,7 +208,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Wrong idea: “entropy is just disorder”. That word earns no marks on its own. Use the guide’s idea: entropy measures how <strong>dispersed</strong> matter and energy are. In an answer, say what changes, for example “3 mol of gas become 2 mol of gas, so there are fewer ways to distribute the energy”.": "錯誤想法：「熵只是混亂」。單用「混亂」這個詞得不到分數。要用本指南的概念：熵量度物質和能量的<strong>分散</strong>程度。作答時要說明甚麼改變了，例如：「3 mol 氣體變成 2 mol 氣體，所以分配能量的方式變少了」。",
 
     // Entropy: how spread out matter and energy are > exam tip (shown in English + translation) > p
-    "When asked to predict the sign of ΔS, a sign alone scores nothing. Give the reason: “ΔS is negative because the number of moles of gas decreases (from 4 to 2)”. Read the state symbols carefully: <span class=\"chem\">H2O(l)</span> and <span class=\"chem\">H2O(g)</span> change the count.": "題目要求預測 ΔS 的正負號時，只寫正負號是得不到分數的。要給出理由：「ΔS 為負，因為氣體的摩爾數減少（由 4 減至 2）」。仔細閱讀狀態符號：<span class=\"chem\">H2O(l)</span> 和 <span class=\"chem\">H2O(g)</span> 會改變氣體的摩爾數。",
+    "When asked to predict the sign of ΔS, a sign alone scores nothing. Give the reason: “ΔS is negative because the number of moles of gas decreases (from 4 to 2)”. Read the state symbols carefully: <span class=\"chem\">H2O(l)</span> and <span class=\"chem\">H2O(g)</span> change the count.": "題目要求預測 ΔS 的正負號時，只寫正負號是得不到分數的。要給出理由：「ΔS 為負，因為氣體的摩爾數減少（由 4 減至 2）」。仔細閱讀物態符號：<span class=\"chem\">H2O(l)</span> 和 <span class=\"chem\">H2O(g)</span> 會改變氣體的摩爾數。",
 
     // Entropy: how spread out matter and energy are > not needed for IB > p
     "You do not need the statistical formula <i>S</i> = <i>k</i> ln <i>W</i>, counting microstates, the Boltzmann constant or the laws of thermodynamics as named content. Entropy on this course is the idea of dispersal plus standard entropy values from the data booklet.": "你不需要統計公式 <i>S</i> = <i>k</i> ln <i>W</i>、微觀狀態的計數、玻爾茲曼常數，也不需要把熱力學定律當作指名內容來學。本課程中的熵，是分散的概念，再加上數據手冊給的標準熵值。",
@@ -223,7 +223,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Calculating ΔS<sup>⦵</sup> from standard entropies": "由標準熵計算 ΔS<sup>⦵</sup>",
 
     // Calculating ΔS⦵ from standard entropies > p
-    "Every substance has a <dfn data-def=\"The entropy of one mole of a substance in its standard state at a stated temperature (usually 298 K) and 100 kPa. Unit J K⁻¹ mol⁻¹.\">standard entropy</dfn>, <i>S</i><sup>⦵</sup>, the entropy of one mole of it in its standard state. Values are positive for every substance at 298 K, including elements. The change for a reaction is worked out just like ΔH from enthalpies of formation: products minus reactants.": "每種物質都有<dfn data-def=\"一摩爾物質在標準狀態、指定溫度（通常是 298 K）和 100 kPa 下的熵。單位 J K⁻¹ mol⁻¹。\">標準熵 <span class=\"en-term\">(standard entropy)</span></dfn> <i>S</i><sup>⦵</sup>，即一摩爾該物質在標準狀態下的熵。在 298 K 時，所有物質（包括元素）的標準熵都是正值。反應的熵變，求法和由生成焓求 ΔH 一樣：產物減反應物。",
+    "Every substance has a <dfn data-def=\"The entropy of one mole of a substance in its standard state at a stated temperature (usually 298 K) and 100 kPa. Unit J K⁻¹ mol⁻¹.\">standard entropy</dfn>, <i>S</i><sup>⦵</sup>, the entropy of one mole of it in its standard state. Values are positive for every substance at 298 K, including elements. The change for a reaction is worked out just like ΔH from enthalpies of formation: products minus reactants.": "每種物質都有<dfn data-def=\"一摩爾物質在標準狀態、指定溫度（通常是 298 K）和 100 kPa 下的熵。單位 J K⁻¹ mol⁻¹。\">標準熵 <span class=\"en-term\">(standard entropy)</span></dfn> <i>S</i><sup>⦵</sup>，即一摩爾該物質在標準狀態下的熵。在 298 K 時，所有物質（包括元素）的標準熵都是正值。反應的熵變，求法和由生成焓求 ΔH 一樣：生成物減反應物。",
 
     // Calculating ΔS⦵ from standard entropies > data-def attribute
     "The entropy of one mole of a substance in its standard state at a stated temperature (usually 298 K) and 100 kPa. Unit J K⁻¹ mol⁻¹.": "一摩爾物質在標準狀態、指定溫度（通常是 298 K）和 100 kPa 下的熵。單位 J K⁻¹ mol⁻¹。",
@@ -292,7 +292,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "moles of gas: 4 → 2, so Δ<i>S</i><sup>⦵</sup> should be negative": "氣體的摩爾數：4 → 2，所以 Δ<i>S</i><sup>⦵</sup> 應為負",
 
     // Calculating ΔS⦵ from standard entropies > worked example > data-title attribute
-    "Products: multiply by coefficients": "產物：乘以系數",
+    "Products: multiply by coefficients": "生成物：乘以系數",
 
     // Calculating ΔS⦵ from standard entropies > worked example > p
     "<i>S</i><sup>⦵</sup> is per mole, and there are 2 mol of ammonia.": "<i>S</i><sup>⦵</sup> 是每摩爾的數值，而氨有 2 mol。",
@@ -310,7 +310,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Σ<i>S</i><sup>⦵</sup>(reactants) = 191.6 + 3(130.7) = 583.7 J K<sup>−1</sup> mol<sup>−1</sup>": "Σ<i>S</i><sup>⦵</sup>(reactants) = 191.6 + 3(130.7) = 583.7 J K<sup>−1</sup> mol<sup>−1</sup>",
 
     // Calculating ΔS⦵ from standard entropies > worked example > data-title attribute
-    "Products minus reactants": "產物減反應物",
+    "Products minus reactants": "生成物減反應物",
 
     // Calculating ΔS⦵ from standard entropies > worked example > p
     "The data have one decimal place, so the answer does too.": "數據有一位小數，所以答案也取一位小數。",
@@ -319,19 +319,19 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Negative, as predicted from the moles of gas.": "ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>。為負，和由氣體摩爾數作出的預測一致。",
 
     // Calculating ΔS⦵ from standard entropies > aria-label attribute
-    "Stacked bar diagram for the synthesis of ammonia. The reactants N2 plus three H2 have a total standard entropy of 583.7. The product, two NH3, has 385.6. The difference is minus 198.1 joules per kelvin per mole.": "合成氨的堆疊條形圖。反應物 N2 加三個 H2 的標準熵總和是 583.7。產物兩個 NH3 是 385.6。兩者之差是每開爾文每摩爾減 198.1 焦耳。",
+    "Stacked bar diagram for the synthesis of ammonia. The reactants N2 plus three H2 have a total standard entropy of 583.7. The product, two NH3, has 385.6. The difference is minus 198.1 joules per kelvin per mole.": "合成氨的堆疊條形圖。反應物 N2 加三個 H2 的標準熵總和是 583.7。生成物兩個 NH3 是 385.6。兩者之差是每開爾文每摩爾減 198.1 焦耳。",
 
     // Calculating ΔS⦵ from standard entropies > figure label
     "reactants: 4 mol of gas": "反應物：4 mol 氣體",
 
     // Calculating ΔS⦵ from standard entropies > figure label
-    "products: 2 mol of gas": "產物：2 mol 氣體",
+    "products: 2 mol of gas": "生成物：2 mol 氣體",
 
     // Calculating ΔS⦵ from standard entropies > figure label
     "Fewer moles of gas, so the entropy falls.": "氣體的摩爾數減少，所以熵下降。",
 
     // Calculating ΔS⦵ from standard entropies > figcaption
-    "The worked example drawn to scale. Each block is a coefficient times S<sup></sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup></sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "按比例繪畫的例題。每一格是係數乘以 S<sup></sup>，單位是 J K<sup>−1</sup> mol<sup>−1</sup>。產物比反應物短，所以 ΔS<sup></sup> 為負。留意元素 N<sub>2</sub> 和 H<sub>2</sub> 的格子很大，並不是零。",
+    "The worked example drawn to scale. Each block is a coefficient times S<sup>⦵</sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup>⦵</sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "按比例繪畫的例題。每一格是系數乘以 S<sup>⦵</sup>，單位是 J K<sup>−1</sup> mol<sup>−1</sup>。生成物比反應物短，所以 ΔS<sup>⦵</sup> 為負。留意元素 N<sub>2</sub> 和 H<sub>2</sub> 的格子很大，並不是零。",
 
     // Calculating ΔS⦵ from standard entropies > try it > p
     "Calculate ΔS<sup>⦵</sup> for the decomposition of calcium carbonate, <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>. Use the data in the table. Include the sign.": "計算碳酸鈣分解 <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span> 的 ΔS<sup>⦵</sup>。使用表中的數據。要寫出正負號。",
@@ -391,7 +391,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Find ΔH⦵ from enthalpies of formation": "由生成焓求 ΔH⦵",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
-    "Products minus reactants, as in Reactivity 1.2.": "產物減反應物，方法和 Reactivity 1.2 一樣。",
+    "Products minus reactants, as in Reactivity 1.2.": "生成物減反應物，方法和 Reactivity 1.2 一樣。",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > data-title attribute
     "Find ΔS⦵ and convert to kJ": "求 ΔS⦵ 並換算成 kJ",
@@ -428,7 +428,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "kJ mol⁻¹ (left of 0: negative, right: positive)": "kJ mol⁻¹（0 的左邊為負，右邊為正）",
 
     // Gibbs energy: combining ΔH and ΔS > figcaption
-    "ΔG<sup></sup> is the sum of the first two bars (ΔH<sup></sup> and −TΔS<sup></sup>). The entropy term grows with temperature: for water, ΔG<sup></sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup></sup> 是前兩條條形（ΔH<sup></sup> 和 −TΔS<sup></sup>）的總和。熵的一項隨溫度增大：以水為例，298 K 時 ΔG<sup></sup> 是 +8.6 kJ mol<sup>−1</sup>，所以水不會沸騰；而 373 K（100 °C）時它幾乎是零，液體和蒸氣在此達至平衡。數據：本頁的數值。",
+    "ΔG<sup>⦵</sup> is the sum of the first two bars (ΔH<sup>⦵</sup> and −TΔS<sup>⦵</sup>). The entropy term grows with temperature: for water, ΔG<sup>⦵</sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup>⦵</sup> 是前兩條條形（ΔH<sup>⦵</sup> 和 −TΔS<sup>⦵</sup>）的總和。熵的一項隨溫度增大：以水為例，298 K 時 ΔG<sup>⦵</sup> 是 +8.6 kJ mol<sup>−1</sup>，所以水不會沸騰；而 373 K（100 °C）時它幾乎是零，液體和蒸氣在此達至平衡。數據：本頁的數值。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > p
     "For <span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.": "<span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span> 的 ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup>，ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>。計算 298 K 時的 ΔG<sup>⦵</sup>。",
@@ -702,7 +702,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "As a reaction runs, ΔG heads to zero": "反應進行時，ΔG 趨向零",
 
     // Gibbs energy and equilibrium > p
-    "Start with only reactants. <i>Q</i> is tiny, ln <i>Q</i> is large and negative, so ΔG is negative and the forward reaction goes. As products form, <i>Q</i> rises and ΔG becomes less negative. When ΔG reaches zero there is no further net change: the system is at <strong>equilibrium</strong>, and <i>Q</i> = <i>K</i>. Put ΔG = 0 and <i>Q</i> = <i>K</i> into the equation:": "一開始只有反應物。<i>Q</i> 很小，ln <i>Q</i> 是很大的負值，所以 ΔG 為負，正向反應進行。隨着產物形成，<i>Q</i> 上升，ΔG 的負值變小。ΔG 達到零時，不再有淨變化：系統處於<strong>平衡</strong>，而 <i>Q</i> = <i>K</i>。把 ΔG = 0 和 <i>Q</i> = <i>K</i> 代入公式：",
+    "Start with only reactants. <i>Q</i> is tiny, ln <i>Q</i> is large and negative, so ΔG is negative and the forward reaction goes. As products form, <i>Q</i> rises and ΔG becomes less negative. When ΔG reaches zero there is no further net change: the system is at <strong>equilibrium</strong>, and <i>Q</i> = <i>K</i>. Put ΔG = 0 and <i>Q</i> = <i>K</i> into the equation:": "一開始只有反應物。<i>Q</i> 很小，ln <i>Q</i> 是很大的負值，所以 ΔG 為負，正向反應進行。隨着生成物形成，<i>Q</i> 上升，ΔG 的負值變小。ΔG 達到零時，不再有淨變化：系統處於<strong>平衡</strong>，而 <i>Q</i> = <i>K</i>。把 ΔG = 0 和 <i>Q</i> = <i>K</i> 代入公式：",
 
     // Gibbs energy and equilibrium > equation > maths line
     "Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>": "Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>",
@@ -726,23 +726,23 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Equilibrium mixture": "平衡混合物",
 
     // Gibbs energy and equilibrium > table > td
-    "mostly products": "大部分是產物",
+    "mostly products": "大部分是生成物",
 
     // Gibbs energy and equilibrium > table > th
     // Gibbs energy and equilibrium > table > td
     "zero": "零",
 
     // Gibbs energy and equilibrium > table > td
-    "similar amounts of reactants and products": "反應物和產物的量相近",
+    "similar amounts of reactants and products": "反應物和生成物的量相近",
 
     // Gibbs energy and equilibrium > table > td
     "mostly reactants": "大部分是反應物",
 
     // Gibbs energy and equilibrium > aria-label attribute
-    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "ΔG 標準值對 298 K 時 K 的數線。左邊的負值，K 大於 1，有利於產物。在 −40 時，K 約為 1.0 乘 10 的 7 次方；−20 時為 3.2 乘 10 的 3 次方；0 時為 1；+20 時為 3.1 乘 10 的 −4 次方；+40 時為 9.6 乘 10 的 −8 次方。",
+    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "ΔG 標準值對 298 K 時 K 的數線。左邊的負值，K 大於 1，有利於生成物。在 −40 時，K 約為 1.0 乘 10 的 7 次方；−20 時為 3.2 乘 10 的 3 次方；0 時為 1；+20 時為 3.1 乘 10 的 −4 次方；+40 時為 9.6 乘 10 的 −8 次方。",
 
     // Gibbs energy and equilibrium > figure label
-    "products favoured": "有利於產物",
+    "products favoured": "有利於生成物",
 
     // Gibbs energy and equilibrium > figure label
     "reactants favoured": "有利於反應物",
@@ -754,7 +754,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "each step of 5.7 kJ mol⁻¹ changes K by a factor of 10": "每增減 5.7 kJ mol⁻¹，K 就變為 10 倍或十分之一",
 
     // Gibbs energy and equilibrium > figcaption
-    "ΔG<sup></sup> and K at 298 K, from ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup></sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K 時的 ΔG<sup></sup> 和 K，由 ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> 求得，R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>。標尺是指數式的：每 5.7 kJ mol<sup>−1</sup> 會令 K 乘以或除以 10。ΔG<sup></sup> 只是 ±40 kJ mol<sup>−1</sup> 這個中等數值，平衡已經非常偏向一方。",
+    "ΔG<sup>⦵</sup> and K at 298 K, from ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup>⦵</sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K 時的 ΔG<sup>⦵</sup> 和 K，由 ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> 求得，R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>。標尺是指數式的：每 5.7 kJ mol<sup>−1</sup> 會令 K 乘以或除以 10。ΔG<sup>⦵</sup> 只是 ±40 kJ mol<sup>−1</sup> 這個中等數值，平衡已經非常偏向一方。",
 
     // Gibbs energy and equilibrium > widget > data-title attribute
     "ΔG⦵ and K converter": "ΔG⦵ 和 K 換算器",
@@ -793,7 +793,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Use the e<sup>x</sup> key, not 10<sup>x</sup>.": "用 e<sup>x</sup> 鍵，不是 10<sup>x</sup>。",
 
     // Gibbs energy and equilibrium > worked example > p
-    "K ≈ 5.6 × 10<sup>5</sup>. ΔG<sup>⦵</sup> is negative and K is much bigger than 1: at equilibrium at 298 K, products are favoured. (In industry the reaction is still run hot, because at 298 K it is far too slow.)": "K ≈ 5.6 × 10<sup>5</sup>。ΔG<sup>⦵</sup> 為負，K 遠大於 1：在 298 K 達至平衡時，有利於產物。（工業上這個反應仍然在高溫下進行，因為在 298 K 時反應太慢。）",
+    "K ≈ 5.6 × 10<sup>5</sup>. ΔG<sup>⦵</sup> is negative and K is much bigger than 1: at equilibrium at 298 K, products are favoured. (In industry the reaction is still run hot, because at 298 K it is far too slow.)": "K ≈ 5.6 × 10<sup>5</sup>。ΔG<sup>⦵</sup> 為負，K 遠大於 1：在 298 K 達至平衡時，有利於生成物。（工業上這個反應仍然在高溫下進行，因為在 298 K 時反應太慢。）",
 
     // Gibbs energy and equilibrium > try it > p
     "An equilibrium has K = 2.5 × 10<sup>3</sup> at 298 K. Calculate ΔG<sup>⦵</sup> in kJ mol<sup>−1</sup>.": "某平衡在 298 K 時 K = 2.5 × 10<sup>3</sup>。計算 ΔG<sup>⦵</sup>，單位 kJ mol<sup>−1</sup>。",
@@ -898,13 +898,13 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "What is the equilibrium mixture likely to contain when ΔG is positive? (Reactivity 2.3)": "ΔG 為正時，平衡混合物大概含有甚麼？（Reactivity 2.3）",
 
     // Linking it up > p
-    "If ΔG<sup>⦵</sup> is positive, ln K is negative and K &lt; 1. The equilibrium mixture contains mostly reactants, with only a small amount of products. It is never zero products: K is never exactly 0. The more positive ΔG<sup>⦵</sup>, the smaller K and the less product there is at equilibrium.": "如果 ΔG<sup>⦵</sup> 為正，ln K 為負，K &lt; 1。平衡混合物大部分是反應物，只有少量產物。產物不會是零：K 永遠不會剛好是 0。ΔG<sup>⦵</sup> 越正，K 越小，平衡時的產物就越少。",
+    "If ΔG<sup>⦵</sup> is positive, ln K is negative and K &lt; 1. The equilibrium mixture contains mostly reactants, with only a small amount of products. It is never zero products: K is never exactly 0. The more positive ΔG<sup>⦵</sup>, the smaller K and the less product there is at equilibrium.": "如果 ΔG<sup>⦵</sup> 為正，ln K 為負，K &lt; 1。平衡混合物大部分是反應物，只有少量生成物。生成物不會是零：K 永遠不會剛好是 0。ΔG<sup>⦵</sup> 越正，K 越小，平衡時的生成物就越少。",
 
     // Linking it up > h3
     "Why does a spontaneous reaction sometimes not happen? (Reactivity 2.2)": "為何自發反應有時不會發生？（Reactivity 2.2）",
 
     // Linking it up > p
-    "ΔG tells you whether products are favoured, not how fast they form. A reaction with a high activation energy can have a very negative ΔG<sup>⦵</sup> and still be too slow to notice, like paper burning in air or diamond turning into graphite. Heat or a catalyst can make it go at a useful rate.": "ΔG 告訴你產物是否有利，而不是產物生成得多快。活化能很高的反應，ΔG<sup>⦵</sup> 可以是很大的負值，但仍然慢得察覺不到，例如紙在空氣中燃燒，或鑽石變成石墨。加熱或使用催化劑，可以令反應以有用的速率進行。",
+    "ΔG tells you whether products are favoured, not how fast they form. A reaction with a high activation energy can have a very negative ΔG<sup>⦵</sup> and still be too slow to notice, like paper burning in air or diamond turning into graphite. Heat or a catalyst can make it go at a useful rate.": "ΔG 告訴你生成物是否有利，而不是生成物生成得多快。活化能很高的反應，ΔG<sup>⦵</sup> 可以是很大的負值，但仍然慢得察覺不到，例如紙在空氣中燃燒，或鑽石變成石墨。加熱或使用催化劑，可以令反應以有用的速率進行。",
 
     // Exam-style practice > h2
     "Exam-style practice": "考試題型練習",
@@ -1129,10 +1129,10 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "For K = {K} at {T} K, ΔG⦵ = {G} kJ mol⁻¹. That is off the scale of this slider (±{max} kJ mol⁻¹), so the graph shows the nearest end.": "K = {K}（{T} K）時，ΔG⦵ = {G} kJ mol⁻¹。這超出了這個滑桿的範圍（±{max} kJ mol⁻¹），所以圖中顯示最接近的一端。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K = 1: about equal amounts of reactants and products": "K = 1：反應物和產物的量大致相等",
+    "K = 1: about equal amounts of reactants and products": "K = 1：反應物和生成物的量大致相等",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K > 1: products favoured": "K > 1：有利於產物",
+    "K > 1: products favoured": "K > 1：有利於生成物",
 
     // widget string (assets/js/widgets-r1-4.js)
     "K < 1: reactants favoured": "K < 1：有利於反應物",
@@ -1147,7 +1147,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "K = {K}": "K = {K}",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "K > 1: products": "K > 1：產物",
+    "K > 1: products": "K > 1：生成物",
 
     // widget string (assets/js/widgets-r1-4.js)
     "K < 1: reactants": "K < 1：反應物",
@@ -1162,7 +1162,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Q = K and ΔG = 0: the mixture is at equilibrium. No further net change.": "Q = K 而且 ΔG = 0：混合物處於平衡，不再有淨變化。",
 
     // widget string (assets/js/widgets-r1-4.js)
-    "ΔG is negative (Q < K): net forward reaction. Products form, Q rises and ΔG becomes less negative.": "ΔG 為負 (Q < K)：淨正向反應。產物形成，Q 上升，ΔG 的負值變小。",
+    "ΔG is negative (Q < K): net forward reaction. Products form, Q rises and ΔG becomes less negative.": "ΔG 為負 (Q < K)：淨正向反應。生成物形成，Q 上升，ΔG 的負值變小。",
 
     // widget string (assets/js/widgets-r1-4.js)
     "ΔG is positive (Q > K): net reverse reaction. Reactants form, Q falls and ΔG becomes less positive.": "ΔG 為正 (Q > K)：淨逆向反應。反應物形成，Q 下降，ΔG 的正值變小。",

@@ -489,7 +489,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     // ── r2-3-q019 · mcq · foundation · SL · Reactivity 2.3.3 · 1 mark
     "r2-3-q019": {
       // EN: <p>For which value of <i>K</i> would the equilibrium mixture contain significant amounts of both reactants and products?</p>
-      stem: "<p>K 的值是以下哪一個時，平衡混合物會含有可觀量的反應物和生成物？</p>",
+      stem: "<p><i>K</i> 的值是以下哪一個時，平衡混合物會含有可觀量的反應物和生成物？</p>",
       options: [
         // EN: 5 × 10<sup>−12</sup>
         "5 × 10<sup>−12</sup>",
