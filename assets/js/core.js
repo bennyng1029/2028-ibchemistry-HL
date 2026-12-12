@@ -619,7 +619,7 @@
       });
       // every bank: the question file of each topic; a topic's page file only if it has no separate question file
       // (the older one-file form).  Page text of other topics is never shown here, so it is not downloaded.
-      if (all) have.forEach(function (sc) { if (/^s\d+-\d+h?\.q$/.test(sc) || (/^s\d+-\d+h?$/.test(sc) && have.indexOf(sc + '.q') < 0)) add(sc); });
+      if (all) have.forEach(function (sc) { if (/^[sr]\d+-\d+h?\.q$/.test(sc) || (/^[sr]\d+-\d+h?$/.test(sc) && have.indexOf(sc + '.q') < 0)) add(sc); });
       return want.filter(function (sc) { return !scopesLoaded[l + '/' + sc]; });
     }
     function next() {

@@ -1,0 +1,1078 @@
+/* r3-1h.q — ja question translations for IB Chem Lab.
+   Each field has the English above it as a comment. Fill in the "" values; "" means "not translated yet".
+   Keep every tag, number, formula and unit. Do not translate numeric answers or option order.
+   Markscheme points and model answers are shown in English with your translation underneath.
+   Rules, lints and workflow: docs/TRANSLATING.md. */
+S1.i18n.register('ja', 'r3-1h.q', {
+  questions: {
+
+    // ── r3-1h-q001 · mcq · foundation · AHL · Reactivity 3.1.9 · 1 mark
+    "r3-1h-q001": {
+      // EN: <p>A solution at 298 K has a pH of 9.40. What is its pOH?</p>
+      stem: "",
+      options: [
+        // EN: 9.40
+        "",
+        // EN: 23.40
+        "",
+        // EN: 3.98 × 10<sup>−10</sup>
+        "",
+        // EN: 4.60
+        "",
+      ],
+      hints: [
+        // EN: At 298 K, pH + pOH = 14.00.
+        "",
+      ],
+      // EN: <div class="worked__math">pOH = 14.00 − pH = 14.00 − 9.40 = <b>4.60</b></div>
+      solution: "",
+      misconception: {
+        // EN (option A): pH and pOH are only equal in a neutral solution (both 7.00). This solution is alkaline, so its pOH is below 7.
+        "0": "",
+        // EN (option B): pH and pOH add up to 14.00 at 298 K. They are not added to 14 to give pOH.
+        "1": "",
+        // EN (option C): That is [H<sup>+</sup>] = 10<sup>−9.40</sup>, a concentration. pOH is a number on a log scale, like pH.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q002 · numeric · foundation · AHL · Reactivity 3.1.9 · 1 mark
+    "r3-1h-q002": {
+      // EN: <p>Calculate the pOH of 0.0050 <span class="unit">mol dm-3</span> potassium hydroxide, <span class="chem">KOH</span>, at 298 K. Give your answer to 2 decimal places.</p>
+      stem: "",
+      hints: [
+        // EN: KOH is a strong base: it is fully ionized, so [OH<sup>−</sup>] equals the concentration of KOH.
+        "",
+        // EN: pOH = −log[OH<sup>−</sup>].
+        "",
+      ],
+      // EN: <div class="worked__math">[OH<sup>−</sup>] = 0.0050 <span class="unit">mol dm-3</span></div><div class="worked__math">pOH = −log(0.0050) = <b>2.30</b></div><p>The pH is then 14.00 − 2.30 = 11.70.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q003 · numeric · foundation · AHL · Reactivity 3.1.9 · 2 marks
+    "r3-1h-q003": {
+      // EN: <p>A cleaning solution has [OH<sup>−</sup>] = 2.5 × 10<sup>−4</sup> <span class="unit">mol dm-3</span> at 298 K. Calculate its pH, to 2 decimal places.</p>
+      stem: "",
+      hints: [
+        // EN: Find pOH first, from [OH<sup>−</sup>].
+        "",
+        // EN: Then use pH + pOH = 14.00.
+        "",
+      ],
+      // EN: <div class="worked__math">pOH = −log(2.5 × 10<sup>−4</sup>) = 3.602</div><div class="worked__math">pH = 14.00 − 3.602 = <b>10.40</b></div>
+      solution: "",
+    },
+
+    // ── r3-1h-q031 · mcq · exam · AHL · Reactivity 3.1.9 · 1 mark
+    "r3-1h-q031": {
+      // EN: <p>The pH of a solution at 298 K is 2.70. What is [OH<sup>−</sup>] in the solution, in <span class="unit">mol dm-3</span>?</p>
+      stem: "",
+      options: [
+        // EN: 2.0 × 10<sup>−3</sup>
+        "",
+        // EN: 5.0 × 10<sup>−12</sup>
+        "",
+        // EN: 5.0 × 10<sup>−3</sup>
+        "",
+        // EN: 11.30
+        "",
+      ],
+      hints: [
+        // EN: First find the pOH.
+        "",
+        // EN: [OH<sup>−</sup>] = 10<sup>−pOH</sup>.
+        "",
+      ],
+      // EN: <div class="worked__math">pOH = 14.00 − 2.70 = 11.30</div><div class="worked__math">[OH<sup>−</sup>] = 10<sup>−11.30</sup> = <b>5.0 × 10<sup>−12</sup> <span class="unit">mol dm-3</span></b></div><p>Check: [H<sup>+</sup>] × [OH<sup>−</sup>] = (2.0 × 10<sup>−3</sup>)(5.0 × 10<sup>−12</sup>) = 1.0 × 10<sup>−14</sup> = <i>K</i><sub>w</sub>.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): That is [H<sup>+</sup>] = 10<sup>−2.70</sup>. An acidic solution has a very small [OH<sup>−</sup>].
+        "0": "",
+        // EN (option C): Check the power of ten: pOH is 11.30, so [OH<sup>−</sup>] = 10<sup>−11.30</sup>, not 10<sup>−2.30</sup>.
+        "2": "",
+        // EN (option D): 11.30 is the pOH, not the concentration. Convert it with [OH<sup>−</sup>] = 10<sup>−pOH</sup>.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q004 · mcq · foundation · AHL · Reactivity 3.1.10 · 1 mark
+    "r3-1h-q004": {
+      // EN: <p>Data for four weak acids are given. Which is the <strong>strongest</strong> acid?</p>
+      stem: "",
+      options: [
+        // EN: Acid X: <i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup>
+        "",
+        // EN: Acid W: p<i>K</i><sub>a</sub> = 4.20
+        "",
+        // EN: Acid Y: p<i>K</i><sub>a</sub> = 4.87
+        "",
+        // EN: Acid Z: <i>K</i><sub>a</sub> = 6.3 × 10<sup>−6</sup>
+        "",
+      ],
+      hints: [
+        // EN: Put all four on the same scale: p<i>K</i><sub>a</sub> = −log <i>K</i><sub>a</sub>.
+        "",
+        // EN: Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>.
+        "",
+      ],
+      // EN: <p>Convert: X has p<i>K</i><sub>a</sub> = −log(1.8 × 10<sup>−4</sup>) = 3.74; Z has p<i>K</i><sub>a</sub> = 5.20. The order of p<i>K</i><sub>a</sub> is X 3.74 &lt; W 4.20 &lt; Y 4.87 &lt; Z 5.20. The smallest p<i>K</i><sub>a</sub> is the strongest acid: <b>X</b>.</p>
+      solution: "",
+      misconception: {
+        // EN (option B): Convert before you compare. <i>K</i><sub>a</sub> = 1.8 × 10<sup>−4</sup> is a p<i>K</i><sub>a</sub> of 3.74, which is smaller than 4.20.
+        "1": "",
+        // EN (option C): A larger p<i>K</i><sub>a</sub> means a weaker acid, not a stronger one. pKa = −log Ka, so the scale runs the other way.
+        "2": "",
+        // EN (option D): Z has the smallest <i>K</i><sub>a</sub> (p<i>K</i><sub>a</sub> 5.20), so it is the weakest acid here.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q005 · mcq · foundation · AHL · Reactivity 3.1.10 · 1 mark
+    "r3-1h-q005": {
+      // EN: <p>Which is the acid dissociation constant expression for methanoic acid, <span class="chem">HCOOH</span>?</p>
+      stem: "",
+      options: [
+        // EN: <i>K</i><sub>a</sub> = [HCOOH] / [HCOO<sup>−</sup>][H<sup>+</sup>]
+        "",
+        // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH]
+        "",
+        // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>]
+        "",
+        // EN: <i>K</i><sub>a</sub> = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH][H<sub>2</sub>O]
+        "",
+      ],
+      hints: [
+        // EN: Write the ionization first: <span class="chem">HCOOH <=> H+ + HCOO-</span>.
+        "",
+      ],
+      // EN: <p><span class="chem">HCOOH(aq) <=> H+(aq) + HCOO-(aq)</span></p><div class="worked__math"><i>K</i><sub>a</sub> = [H<sup>+</sup>][HCOO<sup>−</sup>] / [HCOOH]</div>
+      solution: "",
+      misconception: {
+        // EN (option A): This is upside down. Products of the ionization go on top: <span class="chem">HCOOH <=> H+ + HCOO-</span>.
+        "0": "",
+        // EN (option C): The concentration of the un-ionized acid must be on the bottom of the expression.
+        "2": "",
+        // EN (option D): Water is the solvent. Its concentration is almost constant and is not written in the expression.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q013 · order · foundation · AHL · Reactivity 3.1.10 · 1 mark
+    "r3-1h-q013": {
+      // EN: <p>Put these bases in order of strength, <strong>weakest first</strong>. The values are given.</p>
+      stem: "",
+      options: [
+        // EN: phenylamine, p<i>K</i><sub>b</sub> = 9.13
+        "",
+        // EN: pyridine, <i>K</i><sub>b</sub> = 1.7 × 10<sup>−9</sup>
+        "",
+        // EN: ammonia, p<i>K</i><sub>b</sub> = 4.75
+        "",
+        // EN: methylamine, <i>K</i><sub>b</sub> = 4.6 × 10<sup>−4</sup>
+        "",
+      ],
+      hints: [
+        // EN: Convert the <i>K</i><sub>b</sub> values to p<i>K</i><sub>b</sub> = −log <i>K</i><sub>b</sub>.
+        "",
+        // EN: Weaker base: smaller <i>K</i><sub>b</sub>, larger p<i>K</i><sub>b</sub>.
+        "",
+      ],
+      // EN: <p>p<i>K</i><sub>b</sub> values: phenylamine 9.13, pyridine 8.77, ammonia 4.75, methylamine 3.34. Weakest base has the largest p<i>K</i><sub>b</sub>: phenylamine &lt; pyridine &lt; ammonia &lt; methylamine.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q014 · numeric · exam · AHL · Reactivity 3.1.10 · 3 marks
+    "r3-1h-q014": {
+      // EN: <p>Calculate the pH of 0.200 <span class="unit">mol dm-3</span> methanoic acid, <span class="chem">HCOOH</span>. p<i>K</i><sub>a</sub>(HCOOH) = 3.75. State one assumption you make.</p><p>Enter the pH to 2 decimal places.</p>
+      stem: "",
+      hints: [
+        // EN: <i>K</i><sub>a</sub> = 10<sup>−3.75</sup>. Write the <i>K</i><sub>a</sub> expression with [H<sup>+</sup>] = [HCOO<sup>−</sup>].
+        "",
+        // EN: Assume [HCOOH] ≈ 0.200 <span class="unit">mol dm-3</span>, so [H<sup>+</sup>]<sup>2</sup> = <i>K</i><sub>a</sub> × 0.200.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−3.75</sup> = 1.778 × 10<sup>−4</sup></div><div class="worked__math">[H<sup>+</sup>]<sup>2</sup> = 1.778 × 10<sup>−4</sup> × 0.200 = 3.557 × 10<sup>−5</sup></div><div class="worked__math">[H<sup>+</sup>] = 5.964 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pH = −log(5.964 × 10<sup>−3</sup>) = <b>2.22</b></div><p>Assumptions: the ionization is so small that [HCOOH] at equilibrium ≈ 0.200 <span class="unit">mol dm-3</span> (here 3 % ionizes); [H<sup>+</sup>] = [HCOO<sup>−</sup>] (H<sup>+</sup> from water is negligible).</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q015 · numeric · exam · AHL · Reactivity 3.1.10 · 2 marks
+    "r3-1h-q015": {
+      // EN: <p>A 0.150 <span class="unit">mol dm-3</span> solution of a weak monoprotic acid, HA, has a pH of 2.85. Calculate <i>K</i><sub>a</sub> for HA.</p>
+      stem: "",
+      hints: [
+        // EN: [H<sup>+</sup>] = 10<sup>−2.85</sup>, and [A<sup>−</sup>] = [H<sup>+</sup>].
+        "",
+        // EN: <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / 0.150. Do not forget to square.
+        "",
+      ],
+      // EN: <div class="worked__math">[H<sup>+</sup>] = 10<sup>−2.85</sup> = 1.413 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>a</sub> = (1.413 × 10<sup>−3</sup>)<sup>2</sup> / 0.150 = <b>1.33 × 10<sup>−5</sup></b></div><p>[HA] is taken as 0.150 <span class="unit">mol dm-3</span>, because under 1 % of it ionizes.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q016 · numeric · exam · AHL · Reactivity 3.1.10 · 3 marks
+    "r3-1h-q016": {
+      // EN: <p>Calculate the pH of 0.0500 <span class="unit">mol dm-3</span> aqueous ammonia at 298 K. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Give the pH to 2 decimal places.</p>
+      stem: "",
+      hints: [
+        // EN: Use <i>K</i><sub>b</sub>: <span class="chem">NH3 + H2O <=> NH4+ + OH-</span>, with [NH<sub>4</sub><sup>+</sup>] = [OH<sup>−</sup>].
+        "",
+        // EN: Find [OH<sup>−</sup>], then pOH, then pH = 14.00 − pOH.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−4.75</sup> = 1.778 × 10<sup>−5</sup></div><div class="worked__math">[OH<sup>−</sup>] = √(1.778 × 10<sup>−5</sup> × 0.0500) = 9.43 × 10<sup>−4</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pOH = 3.03</div><div class="worked__math">pH = 14.00 − 3.03 = <b>10.97</b></div><p>A common slip is to stop at the pOH, or to treat [OH<sup>−</sup>] as [H<sup>+</sup>].</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q017 · mcq · exam · AHL · Reactivity 3.1.11 · 1 mark
+    "r3-1h-q017": {
+      // EN: <p>p<i>K</i><sub>a</sub>(HCOOH) = 3.75 and p<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 4.76. Which statement is correct?</p>
+      stem: "",
+      options: [
+        // EN: Methanoate is a stronger base than ethanoate, because methanoic acid is the stronger acid.
+        "",
+        // EN: Both conjugate bases have the same strength, because both acids are weak.
+        "",
+        // EN: Ethanoate is a stronger base, because ethanoic acid has the larger <i>K</i><sub>a</sub>.
+        "",
+        // EN: Ethanoate, <span class="chem">CH3COO-</span>, is a stronger base than methanoate, <span class="chem">HCOO-</span>.
+        "",
+      ],
+      hints: [
+        // EN: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.
+        "",
+      ],
+      // EN: <p>p<i>K</i><sub>b</sub>(HCOO<sup>−</sup>) = 14.00 − 3.75 = 10.25; p<i>K</i><sub>b</sub>(CH<sub>3</sub>COO<sup>−</sup>) = 14.00 − 4.76 = 9.24. The smaller p<i>K</i><sub>b</sub> belongs to ethanoate, so ethanoate is the stronger base. Ethanoic acid is the weaker acid, so its conjugate base is stronger.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): It is the other way round. The stronger the acid, the weaker its conjugate base, because <i>K</i><sub>a</sub> × <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub>.
+        "0": "",
+        // EN (option B): Weak acids differ in strength, so their conjugate bases differ too. Use p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.
+        "1": "",
+        // EN (option C): The conclusion is right but the reason is wrong: ethanoic acid has the larger p<i>K</i><sub>a</sub>, so the <em>smaller</em> <i>K</i><sub>a</sub>.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q006 · mcq · foundation · AHL · Reactivity 3.1.11 · 1 mark
+    "r3-1h-q006": {
+      // EN: <p>The conjugate acid of a weak base B has p<i>K</i><sub>a</sub> = 10.64 at 298 K. What is p<i>K</i><sub>b</sub> of B?</p>
+      stem: "",
+      options: [
+        // EN: 10.64
+        "",
+        // EN: 24.64
+        "",
+        // EN: 2.3 × 10<sup>−11</sup>
+        "",
+        // EN: 3.36
+        "",
+      ],
+      hints: [
+        // EN: For a conjugate pair at 298 K: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.
+        "",
+      ],
+      // EN: <div class="worked__math">p<i>K</i><sub>b</sub> = 14.00 − 10.64 = <b>3.36</b></div>
+      solution: "",
+      misconception: {
+        // EN (option A): p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub> of a conjugate pair are only equal if both are 7.00. Here they add up to 14.00.
+        "0": "",
+        // EN (option B): p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00, so subtract from 14.00, do not add.
+        "1": "",
+        // EN (option C): That is <i>K</i><sub>a</sub> = 10<sup>−10.64</sup>, not a p<i>K</i><sub>b</sub>.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q018 · numeric · exam · AHL · Reactivity 3.1.11 · 2 marks
+    "r3-1h-q018": {
+      // EN: <p>Benzoic acid, <span class="chem">C6H5COOH</span>, has p<i>K</i><sub>a</sub> = 4.20. Calculate <i>K</i><sub>b</sub> of the benzoate ion, <span class="chem">C6H5COO-</span>, at 298 K.</p>
+      stem: "",
+      hints: [
+        // EN: p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.
+        "",
+        // EN: <i>K</i><sub>b</sub> = 10<sup>−p<i>K</i><sub>b</sub></sup>.
+        "",
+      ],
+      // EN: <div class="worked__math">p<i>K</i><sub>b</sub> = 14.00 − 4.20 = 9.80</div><div class="worked__math"><i>K</i><sub>b</sub> = 10<sup>−9.80</sup> = <b>1.58 × 10<sup>−10</sup></b></div><p>Or: <i>K</i><sub>a</sub> = 10<sup>−4.20</sup> = 6.31 × 10<sup>−5</sup>, and <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>a</sub> = 1.00 × 10<sup>−14</sup> / 6.31 × 10<sup>−5</sup> = 1.58 × 10<sup>−10</sup>.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q007 · multi · foundation · AHL · Reactivity 3.1.12 · 2 marks
+    "r3-1h-q007": {
+      // EN: <p>Which of these salts give an aqueous solution with a pH <strong>greater than 7</strong> at 298 K? Select all that apply.</p>
+      stem: "",
+      options: [
+        // EN: sodium ethanoate, <span class="chem">CH3COONa</span>
+        "",
+        // EN: sodium carbonate, <span class="chem">Na2CO3</span>
+        "",
+        // EN: ammonium chloride, <span class="chem">NH4Cl</span>
+        "",
+        // EN: sodium chloride, <span class="chem">NaCl</span>
+        "",
+        // EN: sodium hydrogencarbonate, <span class="chem">NaHCO3</span>
+        "",
+      ],
+      hints: [
+        // EN: Ask for each ion: is it the conjugate of a weak acid or a weak base? Only those ions react with water.
+        "",
+        // EN: Anions of weak acids (CH<sub>3</sub>COO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup>, HCO<sub>3</sub><sup>−</sup>) accept H<sup>+</sup> from water and make OH<sup>−</sup>.
+        "",
+      ],
+      // EN: <p>CH<sub>3</sub>COO<sup>−</sup>, CO<sub>3</sub><sup>2−</sup> and HCO<sub>3</sub><sup>−</sup> are conjugate bases of weak acids. Each accepts a proton from water and releases OH<sup>−</sup>, so these solutions are alkaline. NaHCO<sub>3</sub>(aq) is only weakly alkaline. NH<sub>4</sub>Cl is acidic and NaCl is neutral.</p>
+      solution: "",
+      misconception: {
+        // EN (option C): NH<sub>4</sub><sup>+</sup> is the conjugate acid of a weak base. It donates H<sup>+</sup> to water, so the solution is acidic.
+        "2": "",
+        // EN (option D): Na<sup>+</sup> and Cl<sup>−</sup> come from a strong base and a strong acid. Neither reacts with water, so the solution is neutral.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q008 · mcq · foundation · AHL · Reactivity 3.1.12 · 1 mark
+    "r3-1h-q008": {
+      // EN: <p>Which equation shows why a solution of ammonium chloride is acidic?</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">NH4Cl(aq) -> NH4+(aq) + Cl-(aq)</span>
+        "",
+        // EN: <span class="chem">Cl-(aq) + H2O(l) <=> HCl(aq) + OH-(aq)</span>
+        "",
+        // EN: <span class="chem">NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)</span>
+        "",
+        // EN: <span class="chem">NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)</span>
+        "",
+      ],
+      hints: [
+        // EN: Which ion is the conjugate of a weak species? That ion reacts with water.
+        "",
+      ],
+      // EN: <p>NH<sub>4</sub><sup>+</sup> is the conjugate acid of the weak base NH<sub>3</sub>. It donates a proton to water: <span class="chem">NH4+ + H2O <=> NH3 + H3O+</span>. The H<sub>3</sub>O<sup>+</sup> lowers the pH below 7.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): This only shows the salt dissolving into ions. It produces no H<sup>+</sup>, so it cannot explain the acidity.
+        "0": "",
+        // EN (option B): Cl<sup>−</sup> is the conjugate base of a strong acid. It is too weak a base to take a proton from water. (This equation would also make the solution alkaline.)
+        "1": "",
+        // EN (option C): This is ammonia acting as a base. It makes OH<sup>−</sup>, not H<sub>3</sub>O<sup>+</sup>.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q019 · short · exam · AHL · Reactivity 3.1.12 · 2 marks
+    "r3-1h-q019": {
+      // EN: <p>A solution of sodium carbonate, <span class="chem">Na2CO3</span>, has a pH of about 11. Explain this, with an equation.</p>
+      stem: "",
+      hints: [
+        // EN: Which ion comes from a weak acid?
+        "",
+        // EN: Show that ion taking H<sup>+</sup> from H<sub>2</sub>O.
+        "",
+      ],
+      // EN: <p>The carbonate ion hydrolyses: it accepts a proton from water. <span class="chem">CO3^2- + H2O <=> HCO3- + OH-</span>. The OH<sup>−</sup> produced makes the solution alkaline. Do not write H<sup>+</sup> as a product: a carbonate cannot make the solution acidic.</p>
+      solution: "",
+      // EN: <p><span class="chem">CO3^2-(aq) + H2O(l) <=> HCO3-(aq) + OH-(aq)</span>. The carbonate ion is the conjugate base of a weak acid (HCO<sub>3</sub><sup>−</sup>). It accepts a proton from water, which releases OH<sup>−</sup> ions, so [OH<sup>−</sup>] &gt; [H<sup>+</sup>]. Na<sup>+</sup> does not react with water.</p>
+      answer: "",
+      markscheme: [
+        // EN: Equation: CO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O ⇌ HCO<sub>3</sub><sup>−</sup> + OH<sup>−</sup> (water must be a reactant; equilibrium or single arrow accepted).
+        "",
+        // EN: CO<sub>3</sub><sup>2−</sup> is a (Brønsted–Lowry) base / conjugate base of a weak acid that accepts a proton from water, producing OH<sup>−</sup> ions (so [OH<sup>−</sup>] &gt; [H<sup>+</sup>]).
+        "",
+      ],
+    },
+
+    // ── r3-1h-q020 · mcq · exam · AHL · Reactivity 3.1.12 · 1 mark
+    "r3-1h-q020": {
+      // EN: <p>Solutions of four salts have the same concentration. Which solution has the <strong>lowest</strong> pH? (p<i>K</i><sub>a</sub> values: HCOOH 3.75, CH<sub>3</sub>COOH 4.76; p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75)</p>
+      stem: "",
+      options: [
+        // EN: NH<sub>4</sub>NO<sub>3</sub>
+        "",
+        // EN: KNO<sub>3</sub>
+        "",
+        // EN: HCOONa
+        "",
+        // EN: CH<sub>3</sub>COONa
+        "",
+      ],
+      hints: [
+        // EN: Decide for each salt: acidic, neutral or alkaline?
+        "",
+      ],
+      // EN: <p>NH<sub>4</sub><sup>+</sup> (conjugate acid of a weak base) donates H<sup>+</sup> to water: acidic. KNO<sub>3</sub>: neutral. HCOONa and CH<sub>3</sub>COONa: alkaline. Lowest pH: <b>NH<sub>4</sub>NO<sub>3</sub></b>.</p>
+      solution: "",
+      misconception: {
+        // EN (option B): K<sup>+</sup> and NO<sub>3</sub><sup>−</sup> come from a strong base and a strong acid, so this solution is neutral (pH 7). One of the others is acidic.
+        "1": "",
+        // EN (option C): HCOO<sup>−</sup> is a base: it makes the solution alkaline, so its pH is above 7.
+        "2": "",
+        // EN (option D): CH<sub>3</sub>COO<sup>−</sup> is a base, slightly stronger than HCOO<sup>−</sup>, so this solution has the highest pH of the four.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q034 · numeric · challenge · AHL · Reactivity 3.1.12 · 3 marks
+    "r3-1h-q034": {
+      // EN: <p>Calculate the pH of 0.150 <span class="unit">mol dm-3</span> ammonium chloride, <span class="chem">NH4Cl</span>, at 298 K. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Give the pH to 2 decimal places.</p>
+      stem: "",
+      hints: [
+        // EN: NH<sub>4</sub><sup>+</sup> is a weak acid. Find its p<i>K</i><sub>a</sub> from p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.
+        "",
+        // EN: Then treat it exactly like a weak acid: [H<sup>+</sup>] = √(<i>K</i><sub>a</sub> × 0.150).
+        "",
+      ],
+      // EN: <div class="worked__math">p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 14.00 − 4.75 = 9.25</div><div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−9.25</sup> = 5.62 × 10<sup>−10</sup></div><div class="worked__math">[H<sup>+</sup>] = √(5.62 × 10<sup>−10</sup> × 0.150) = 9.18 × 10<sup>−6</sup> <span class="unit">mol dm-3</span></div><div class="worked__math">pH = <b>5.04</b></div>
+      solution: "",
+    },
+
+    // ── r3-1h-q041 · numeric · challenge · AHL · Reactivity 3.1.11 · 3 marks
+    "r3-1h-q041": {
+      // EN: <p>A 0.100 <span class="unit">mol dm-3</span> solution of the sodium salt NaA of a weak acid HA has a pH of 8.60 at 298 K. Calculate <i>K</i><sub>a</sub> of HA.</p>
+      stem: "",
+      hints: [
+        // EN: A<sup>−</sup> + H<sub>2</sub>O ⇌ HA + OH<sup>−</sup>. Find [OH<sup>−</sup>] from the pH, then <i>K</i><sub>b</sub> of A<sup>−</sup>.
+        "",
+        // EN: Finally <i>K</i><sub>a</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub>.
+        "",
+      ],
+      // EN: <div class="worked__math">pOH = 14.00 − 8.60 = 5.40, so [OH<sup>−</sup>] = 10<sup>−5.40</sup> = 3.98 × 10<sup>−6</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>b</sub>(A<sup>−</sup>) = (3.98 × 10<sup>−6</sup>)<sup>2</sup> / 0.100 = 1.58 × 10<sup>−10</sup></div><div class="worked__math"><i>K</i><sub>a</sub>(HA) = 1.00 × 10<sup>−14</sup> / 1.58 × 10<sup>−10</sup> = <b>6.31 × 10<sup>−5</sup></b></div><p>This is p<i>K</i><sub>a</sub> = 4.20, the value for benzoic acid.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q009 · mcq · foundation · AHL · Reactivity 3.1.13 · 1 mark
+    "r3-1h-q009": {
+      // EN: <p>Ethanoic acid is titrated with sodium hydroxide solution. What is the pH at the equivalence point?</p>
+      stem: "",
+      options: [
+        // EN: greater than 7
+        "",
+        // EN: exactly 7
+        "",
+        // EN: less than 7
+        "",
+        // EN: equal to the p<i>K</i><sub>a</sub> of ethanoic acid
+        "",
+      ],
+      hints: [
+        // EN: At equivalence the flask holds only the salt, CH<sub>3</sub>COONa, and water. Is that salt acidic, neutral or basic?
+        "",
+      ],
+      // EN: <p>At equivalence the solution contains CH<sub>3</sub>COO<sup>−</sup>, a weak base: <span class="chem">CH3COO- + H2O <=> CH3COOH + OH-</span>. So the pH is above 7 (about 8.7 for 0.1 <span class="unit">mol dm-3</span> solutions).</p>
+      solution: "",
+      misconception: {
+        // EN (option B): Only a strong acid–strong base titration reaches equivalence at pH 7. Here the flask then holds sodium ethanoate, which is basic.
+        "1": "",
+        // EN (option C): A pH below 7 at equivalence is typical of a strong acid with a weak base, where the salt contains NH<sub>4</sub><sup>+</sup>.
+        "2": "",
+        // EN (option D): pH = p<i>K</i><sub>a</sub> at the <em>half</em>-equivalence point, when half of the acid has been neutralized.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q021 · mcq · exam · AHL · Reactivity 3.1.13 · 1 mark
+    "r3-1h-q021": {
+      // EN: <p>A pH curve starts at pH 1.0. The pH changes sharply from about 3 to about 7 at the equivalence point, which is at pH 5.3. After equivalence the pH levels off at about 9. Which titration does it show?</p>
+      stem: "",
+      options: [
+        // EN: A strong base added to a strong acid
+        "",
+        // EN: A strong base added to a weak acid
+        "",
+        // EN: A weak base added to a strong acid
+        "",
+        // EN: A weak base added to a weak acid
+        "",
+      ],
+      hints: [
+        // EN: The start tells you about the acid in the flask. The level reached at the end tells you about the base.
+        "",
+        // EN: Equivalence below 7 means the salt formed is acidic.
+        "",
+      ],
+      // EN: <p>Start at pH 1.0: a strong acid in the flask. Equivalence at 5.3 (below 7) and a final pH of only about 9: the base is weak (the excess NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup> form a buffer). So it is a <b>weak base added to a strong acid</b>.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): With a strong base the equivalence point would be at pH 7 and the final pH would be about 12–13.
+        "0": "",
+        // EN (option B): A weak acid starts near pH 3, not pH 1, and its equivalence point is above 7.
+        "1": "",
+        // EN (option D): A weak acid would start near pH 3, and a weak acid–weak base curve has no sharp jump at all.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q022 · numeric · exam · AHL · Reactivity 3.1.13 · 2 marks
+    "r3-1h-q022": {
+      // EN: <p>20.0 <span class="unit">cm3</span> of a weak monoprotic acid is titrated with sodium hydroxide. The equivalence point is at 16.40 <span class="unit">cm3</span>. After 8.20 <span class="unit">cm3</span> of the alkali has been added, the pH is 4.87.</p><p>Determine <i>K</i><sub>a</sub> of the acid.</p>
+      stem: "",
+      hints: [
+        // EN: 8.20 <span class="unit">cm3</span> is exactly half of 16.40 <span class="unit">cm3</span>. What is special about that point?
+        "",
+        // EN: At half-equivalence, [HA] = [A<sup>−</sup>], so pH = p<i>K</i><sub>a</sub>.
+        "",
+      ],
+      // EN: <div class="worked__math">8.20 = ½ × 16.40, so this is the half-equivalence point: p<i>K</i><sub>a</sub> = pH = 4.87</div><div class="worked__math"><i>K</i><sub>a</sub> = 10<sup>−4.87</sup> = <b>1.35 × 10<sup>−5</sup></b></div><p>Why: half of the HA has become A<sup>−</sup>, so [HA] = [A<sup>−</sup>] and <i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] = [H<sup>+</sup>].</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q023 · multi · exam · AHL · Reactivity 3.1.13 · 2 marks
+    "r3-1h-q023": {
+      // EN: <p>Which statements describe the pH curve when 0.10 <span class="unit">mol dm-3</span> sodium hydroxide is added to 25 <span class="unit">cm3</span> of 0.10 <span class="unit">mol dm-3</span> ethanoic acid? Select all that apply.</p>
+      stem: "",
+      options: [
+        // EN: The initial pH is higher than for 0.10 <span class="unit">mol dm-3</span> hydrochloric acid.
+        "",
+        // EN: There is a buffer region before the equivalence point.
+        "",
+        // EN: The pH at the equivalence point is 7.
+        "",
+        // EN: The pH halfway to the equivalence point equals the p<i>K</i><sub>a</sub> of ethanoic acid.
+        "",
+        // EN: The steep section at equivalence is longer than for hydrochloric acid.
+        "",
+      ],
+      hints: [
+        // EN: A weak acid is only slightly ionized at the start.
+        "",
+        // EN: Think about what is in the flask halfway, and at the end.
+        "",
+      ],
+      // EN: <p>Correct: higher starting pH (about 2.9, weak acid); a buffer region (ethanoic acid and ethanoate both present); pH = p<i>K</i><sub>a</sub> at half-equivalence. Wrong: equivalence is above 7, and the vertical section is shorter (about pH 7 to 11) than for a strong acid (about 3 to 11).</p>
+      solution: "",
+      misconception: {
+        // EN (option C): The salt formed, sodium ethanoate, is basic, so the equivalence point is above 7 (about 8.7).
+        "2": "",
+        // EN (option E): The steep section is shorter: it starts higher, around pH 7, because of the buffer before it.
+        "4": "",
+      },
+    },
+
+    // ── r3-1h-q035 · short · challenge · AHL · Reactivity 3.1.13 · 4 marks
+    "r3-1h-q035": {
+      // EN: <p>25.0 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> aqueous ammonia is titrated with 0.100 <span class="unit">mol dm-3</span> hydrochloric acid. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75.</p><p>Describe the main features of the pH curve. Include the approximate initial pH, the volume and pH region of the equivalence point, the buffer region, and the pH at half-equivalence.</p>
+      stem: "",
+      hints: [
+        // EN: Equal concentrations and 1:1 reaction: equivalence at the same volume as in the flask.
+        "",
+        // EN: At half-equivalence, [NH<sub>3</sub>] = [NH<sub>4</sub><sup>+</sup>], so pOH = p<i>K</i><sub>b</sub>.
+        "",
+      ],
+      // EN: <p>Initial pH: [OH<sup>−</sup>] = √(10<sup>−4.75</sup> × 0.100) = 1.33 × 10<sup>−3</sup>, pOH 2.88, pH 11.12. Half-equivalence (12.5 cm<sup>3</sup>): pH = 14.00 − 4.75 = 9.25. Equivalence (25.0 cm<sup>3</sup>): only NH<sub>4</sub>Cl, acidic, pH about 5.3. Then the curve levels off at about pH 1.5–2.</p>
+      solution: "",
+      // EN: <p>The curve falls as acid is added. Initial pH about 11.1 (weak base). Buffer region from a few cm<sup>3</sup> to about 22 <span class="unit">cm3</span>, where NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup> are both present. At 12.5 <span class="unit">cm3</span> (half-equivalence), pOH = p<i>K</i><sub>b</sub> = 4.75, so pH = 9.25. Equivalence at 25.0 <span class="unit">cm3</span>, at a pH below 7 (about 5.3), because NH<sub>4</sub><sup>+</sup> is acidic. After equivalence the pH falls towards about 1.5–2 (excess strong acid).</p>
+      answer: "",
+      markscheme: [
+        // EN: Starts at about pH 11 (weak base, accept 10.5–11.5) and the pH falls.
+        "",
+        // EN: Equivalence point at 25.0 cm<sup>3</sup> with pH below 7 (accept about 5–5.5).
+        "",
+        // EN: Buffer region before equivalence (NH<sub>3</sub>/NH<sub>4</sub><sup>+</sup> both present).
+        "",
+        // EN: At 12.5 cm<sup>3</sup>, pOH = p<i>K</i><sub>b</sub> = 4.75, so pH ≈ 9.25.
+        "",
+      ],
+    },
+
+    // ── r3-1h-q036 · numeric · challenge · AHL · Reactivity 3.1.10 · 4 marks
+    "r3-1h-q036": {
+      // EN: <p>25.00 <span class="unit">cm3</span> of a weak monoprotic acid needs 21.50 <span class="unit">cm3</span> of 0.120 <span class="unit">mol dm-3</span> sodium hydroxide to reach the equivalence point. The pH of the acid before any alkali was added was 2.92.</p><p>Calculate <i>K</i><sub>a</sub> of the acid.</p>
+      stem: "",
+      hints: [
+        // EN: First find the concentration of the acid from the titration: <i>n</i>(NaOH) = <i>n</i>(HA).
+        "",
+        // EN: Then [H<sup>+</sup>] = 10<sup>−2.92</sup> and <i>K</i><sub>a</sub> = [H<sup>+</sup>]<sup>2</sup> / [HA].
+        "",
+      ],
+      // EN: <div class="worked__math"><i>n</i>(NaOH) = 0.120 × 0.02150 = 2.58 × 10<sup>−3</sup> mol = <i>n</i>(HA)</div><div class="worked__math">[HA] = 2.58 × 10<sup>−3</sup> / 0.02500 = 0.1032 <span class="unit">mol dm-3</span></div><div class="worked__math">[H<sup>+</sup>] = 10<sup>−2.92</sup> = 1.202 × 10<sup>−3</sup> <span class="unit">mol dm-3</span></div><div class="worked__math"><i>K</i><sub>a</sub> = (1.202 × 10<sup>−3</sup>)<sup>2</sup> / 0.1032 = <b>1.40 × 10<sup>−5</sup></b></div>
+      solution: "",
+    },
+
+    // ── r3-1h-q010 · mcq · foundation · AHL · Reactivity 3.1.14 · 1 mark
+    "r3-1h-q010": {
+      // EN: <p>Which statement about an acid–base indicator, HIn, is correct?</p>
+      stem: "",
+      options: [
+        // EN: It is a strong acid that changes colour when it is neutralized.
+        "",
+        // EN: It is a weak acid, and HIn and In<sup>−</sup> have different colours.
+        "",
+        // EN: It changes colour at pH 7 in every titration.
+        "",
+        // EN: Its colour depends on its own concentration, not on the pH.
+        "",
+      ],
+      hints: [
+        // EN: Write the equilibrium HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
+        "",
+      ],
+      // EN: <p>An indicator is a weak acid: <span class="chem">HIn <=> H+ + In-</span>. The two forms have different colours, and the position of the equilibrium depends on [H<sup>+</sup>].</p>
+      solution: "",
+      misconception: {
+        // EN (option A): An indicator must be a weak acid, so that both HIn and In<sup>−</sup> are present in an equilibrium that shifts with pH.
+        "0": "",
+        // EN (option C): Each indicator changes colour at a pH close to its own p<i>K</i><sub>a</sub>, which can be far from 7 (methyl orange about 3.7, phenolphthalein about 9.6).
+        "2": "",
+        // EN (option D): The colour depends on the ratio [In<sup>−</sup>]/[HIn], which is set by [H<sup>+</sup>].
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q025 · short · exam · AHL · Reactivity 3.1.14 · 3 marks
+    "r3-1h-q025": {
+      // EN: <p>Methyl orange is a weak acid, HIn. HIn is red and In<sup>−</sup> is yellow. Explain why methyl orange is red in a solution of pH 2 and yellow in a solution of pH 6.</p>
+      stem: "",
+      hints: [
+        // EN: Write the equilibrium, then use Le Chatelier’s principle.
+        "",
+      ],
+      // EN: <p>Increasing [H<sup>+</sup>] pushes the equilibrium to the left (more HIn). Decreasing [H<sup>+</sup>] pulls it to the right (more In<sup>−</sup>). The colour changes over about one pH unit either side of p<i>K</i><sub>a</sub> (3.7), where neither form dominates.</p>
+      solution: "",
+      // EN: <p><span class="chem">HIn <=> H+ + In-</span>. At pH 2, [H<sup>+</sup>] is high, so the equilibrium shifts to the left: HIn (red) is the main form. At pH 6, [H<sup>+</sup>] is low (or OH<sup>−</sup> removes H<sup>+</sup>), so the equilibrium shifts to the right: In<sup>−</sup> (yellow) is the main form.</p>
+      answer: "",
+      markscheme: [
+        // EN: Equilibrium: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
+        "",
+        // EN: At low pH / high [H<sup>+</sup>] the equilibrium lies to the left, so HIn / the red form is the main species.
+        "",
+        // EN: At high pH / low [H<sup>+</sup>] the equilibrium lies to the right, so In<sup>−</sup> / the yellow form is the main species.
+        "",
+      ],
+    },
+
+    // ── r3-1h-q011 · mcq · foundation · AHL · Reactivity 3.1.15 · 1 mark
+    "r3-1h-q011": {
+      // EN: <p>Which statement best distinguishes the <strong>end point</strong> of a titration from its <strong>equivalence point</strong>?</p>
+      stem: "",
+      options: [
+        // EN: They are two names for the same point.
+        "",
+        // EN: The end point is where the pH is 7; the equivalence point is where the indicator changes colour.
+        "",
+        // EN: The end point is where the indicator changes colour; the equivalence point is where the amounts of acid and base match the equation.
+        "",
+        // EN: The end point is reached only when excess base has been added.
+        "",
+      ],
+      hints: [
+        // EN: One point is about the indicator. The other is about the stoichiometry.
+        "",
+      ],
+      // EN: <p>End point: the indicator changes colour (pH ≈ its p<i>K</i><sub>a</sub>). Equivalence point: stoichiometrically equivalent amounts of acid and base have reacted. A suitable indicator has its end point at the equivalence point.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): They are different ideas. A good indicator makes them coincide, but a poor choice gives an end point far from equivalence.
+        "0": "",
+        // EN (option B): Neither point has to be at pH 7. Only a strong acid–strong base equivalence point is at pH 7.
+        "1": "",
+        // EN (option D): With a well-chosen indicator, the end point comes within a drop of equivalence, not with a large excess.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q024 · mcq · exam · AHL · Reactivity 3.1.15 · 1 mark
+    "r3-1h-q024": {
+      // EN: <p>Aqueous ammonia is titrated with hydrochloric acid. The equivalence point is at pH 5.3 and the steep section runs from about pH 7 to pH 3.5. Which indicator is most suitable?</p>
+      stem: "",
+      options: [
+        // EN: phenolphthalein, range 8.3–10.0
+        "",
+        // EN: methyl red, range 4.4–6.2
+        "",
+        // EN: phenol red, range 6.8–8.4
+        "",
+        // EN: any indicator, because all of them change colour during the titration
+        "",
+      ],
+      hints: [
+        // EN: Find the indicator whose range lies inside the steep section and includes the equivalence pH.
+        "",
+      ],
+      // EN: <p>Methyl red changes between 4.4 and 6.2, inside the steep section (7 to 3.5) and around the equivalence pH of 5.3. So it changes colour within a drop of equivalence.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Phenolphthalein changes colour in the buffer region, long before equivalence. It would give a titre that is far too small.
+        "0": "",
+        // EN (option C): Most of the phenol red range lies above the steep section, so it would change colour before the equivalence point.
+        "2": "",
+        // EN (option D): The colour must change exactly when the pH jumps at equivalence. An indicator that changes in the buffer region changes slowly and at the wrong volume.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q037 · mcq · challenge · AHL · Reactivity 3.1.15 · 1 mark
+    "r3-1h-q037": {
+      // EN: <p>A student titrates 25.0 <span class="unit">cm3</span> of hydrochloric acid with sodium hydroxide twice: first with both solutions at 0.100 <span class="unit">mol dm-3</span>, then with both at 0.00100 <span class="unit">mol dm-3</span>. In the dilute titration the pH changes only from about 5.4 to 8.6 within 0.2 <span class="unit">cm3</span> of equivalence. Which indicator is suitable for <strong>both</strong> titrations?</p>
+      stem: "",
+      options: [
+        // EN: methyl orange, p<i>K</i><sub>a</sub> 3.7, range 3.1–4.4
+        "",
+        // EN: phenolphthalein, p<i>K</i><sub>a</sub> 9.6, range 8.3–10.0
+        "",
+        // EN: bromothymol blue, p<i>K</i><sub>a</sub> 7.0, range 6.0–7.6
+        "",
+        // EN: none: an indicator cannot be used with dilute solutions
+        "",
+      ],
+      hints: [
+        // EN: Dilution shortens the steep section at both ends, but it stays centred on pH 7.
+        "",
+        // EN: Find the p<i>K</i><sub>a</sub> that lies inside 5.4–8.6.
+        "",
+      ],
+      // EN: <p>Only bromothymol blue, with p<i>K</i><sub>a</sub> 7.0 and range 6.0–7.6, lies within the dilute steep section (5.4–8.6). It also lies inside the longer steep section of the concentrated titration (about 3.4–10.6).</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Methyl orange is fine for the 0.100 <span class="unit">mol dm-3</span> titration, but in the dilute one its p<i>K</i><sub>a</sub> (3.7) is below the steep section, so it changes too early.
+        "0": "",
+        // EN (option B): Phenolphthalein works at 0.100 <span class="unit">mol dm-3</span>, but its p<i>K</i><sub>a</sub> (9.6) is above the narrower steep section of the dilute titration.
+        "1": "",
+        // EN (option D): The dilute titration still has a jump of about 3 pH units. An indicator with p<i>K</i><sub>a</sub> inside that jump works.
+        "3": "",
+      },
+    },
+
+    // ── r3-1h-q012 · mcq · foundation · AHL · Reactivity 3.1.16 · 1 mark
+    "r3-1h-q012": {
+      // EN: <p>Which mixture is an acidic buffer solution?</p>
+      stem: "",
+      options: [
+        // EN: hydrochloric acid and sodium chloride
+        "",
+        // EN: ethanoic acid and sodium chloride
+        "",
+        // EN: ammonia and ammonium chloride
+        "",
+        // EN: ethanoic acid and sodium ethanoate
+        "",
+      ],
+      hints: [
+        // EN: An acidic buffer contains a weak acid and its conjugate base, both in significant amounts.
+        "",
+      ],
+      // EN: <p>Ethanoic acid (weak acid) with ethanoate ions (its conjugate base, from the salt) is an acidic buffer, pH around 4.8. NH<sub>3</sub>/NH<sub>4</sub>Cl is a basic buffer.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): HCl is a strong acid and Cl<sup>−</sup> is too weak a base to remove added H<sup>+</sup>. A buffer needs a weak acid and its conjugate base.
+        "0": "",
+        // EN (option B): Cl<sup>−</sup> is not the conjugate base of ethanoic acid, and it cannot react with added H<sup>+</sup>.
+        "1": "",
+        // EN (option C): This is a buffer, but a basic one (pH about 9). The question asks for an acidic buffer.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q032 · mcq · exam · AHL · Reactivity 3.1.16 · 1 mark
+    "r3-1h-q032": {
+      // EN: <p>A buffer contains ammonia and ammonium chloride. A small amount of hydrochloric acid is added. Which equation shows how the buffer resists the change in pH?</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">NH4+ + OH- -> NH3 + H2O</span>
+        "",
+        // EN: <span class="chem">NH4+ + H+ -> NH5^2+</span>
+        "",
+        // EN: <span class="chem">Cl- + H+ -> HCl</span>
+        "",
+        // EN: <span class="chem">NH3 + H+ -> NH4+</span>
+        "",
+      ],
+      hints: [
+        // EN: Which component of the buffer is a base?
+        "",
+      ],
+      // EN: <p>The base form, NH<sub>3</sub>, removes the added H<sup>+</sup>: <span class="chem">NH3 + H+ -> NH4+</span>. There is a large reservoir of NH<sub>3</sub>, so [H<sup>+</sup>] hardly changes.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): This is how the buffer removes added OH<sup>−</sup>, not added acid.
+        "0": "",
+        // EN (option B): NH<sub>4</sub><sup>+</sup> is already the acid form. It cannot accept another proton.
+        "1": "",
+        // EN (option C): Cl<sup>−</sup> is the conjugate base of a strong acid. HCl does not stay un-ionized in water, so this reaction does not remove H<sup>+</sup>.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q026 · short · exam · AHL · Reactivity 3.1.16 · 3 marks
+    "r3-1h-q026": {
+      // EN: <p>A buffer is made from ethanoic acid, <span class="chem">CH3COOH</span>, and sodium ethanoate, <span class="chem">CH3COONa</span>. Explain, with equations, how it resists a change in pH when a small amount of acid or of alkali is added.</p>
+      stem: "",
+      hints: [
+        // EN: One component deals with added H<sup>+</sup>, the other with added OH<sup>−</sup>.
+        "",
+        // EN: Why is the change in pH so small?
+        "",
+      ],
+      // EN: <p>Write one equation for each addition, then say why the pH barely moves: both forms are present in large amounts, so their ratio changes little. Do not write that the pH “stays constant”: a buffer only resists change.</p>
+      solution: "",
+      // EN: <p>Added acid: <span class="chem">CH3COO- + H+ -> CH3COOH</span>. Added alkali: <span class="chem">CH3COOH + OH- -> CH3COO- + H2O</span>. Both components are present in large amounts compared with what is added, so the ratio [CH<sub>3</sub>COO<sup>−</sup>]/[CH<sub>3</sub>COOH] changes only slightly, and so does the pH.</p>
+      answer: "",
+      markscheme: [
+        // EN: Added H<sup>+</sup> is removed by ethanoate: CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> → CH<sub>3</sub>COOH.
+        "",
+        // EN: Added OH<sup>−</sup> is removed by ethanoic acid: CH<sub>3</sub>COOH + OH<sup>−</sup> → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O.
+        "",
+        // EN: Large amounts / reservoir of both acid and conjugate base, so the ratio (and [H<sup>+</sup>] / pH) changes very little.
+        "",
+      ],
+    },
+
+    // ── r3-1h-q039 · multi · challenge · AHL · Reactivity 3.1.16 · 2 marks
+    "r3-1h-q039": {
+      // EN: <p>All solutions are 0.100 <span class="unit">mol dm-3</span>. Which mixtures form a buffer solution? Select all that apply.</p>
+      stem: "",
+      options: [
+        // EN: 50 <span class="unit">cm3</span> ethanoic acid + 25 <span class="unit">cm3</span> sodium hydroxide
+        "",
+        // EN: 50 <span class="unit">cm3</span> ethanoic acid + 50 <span class="unit">cm3</span> sodium hydroxide
+        "",
+        // EN: 50 <span class="unit">cm3</span> aqueous ammonia + 25 <span class="unit">cm3</span> hydrochloric acid
+        "",
+        // EN: 50 <span class="unit">cm3</span> hydrochloric acid + 25 <span class="unit">cm3</span> sodium hydroxide
+        "",
+        // EN: 50 <span class="unit">cm3</span> nitric acid + 50 <span class="unit">cm3</span> sodium nitrate
+        "",
+      ],
+      hints: [
+        // EN: A weak acid (or base) partly neutralized by a strong base (or acid) leaves both the weak species and its conjugate.
+        "",
+        // EN: Work out what is left after the reaction in each mixture.
+        "",
+      ],
+      // EN: <p>Mixture 1: 5.0 mmol CH<sub>3</sub>COOH + 2.5 mmol OH<sup>−</sup> → 2.5 mmol CH<sub>3</sub>COOH and 2.5 mmol CH<sub>3</sub>COO<sup>−</sup>: buffer. Mixture 3: 5.0 mmol NH<sub>3</sub> + 2.5 mmol H<sup>+</sup> → 2.5 mmol each of NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup>: buffer. Mixture 2 has no acid left; mixtures 4 and 5 contain only strong species.</p>
+      solution: "",
+      misconception: {
+        // EN (option B): Equal amounts react completely: all the acid becomes ethanoate, so there is no weak acid left. This is the equivalence point, not a buffer.
+        "1": "",
+        // EN (option D): Both are strong. The mixture is just dilute HCl and NaCl, with no weak acid–conjugate base pair.
+        "3": "",
+        // EN (option E): HNO<sub>3</sub> is a strong acid and NO<sub>3</sub><sup>−</sup> is not a useful base, so this cannot resist added acid.
+        "4": "",
+      },
+    },
+
+    // ── r3-1h-q027 · numeric · exam · AHL · Reactivity 3.1.17 · 2 marks
+    "r3-1h-q027": {
+      // EN: <p>A buffer contains 0.250 <span class="unit">mol dm-3</span> ammonia and 0.400 <span class="unit">mol dm-3</span> ammonium chloride. p<i>K</i><sub>b</sub>(<span class="chem">NH3</span>) = 4.75. Calculate the pH of the buffer at 298 K.</p>
+      stem: "",
+      hints: [
+        // EN: <i>K</i><sub>b</sub> = [NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>]/[NH<sub>3</sub>]. Rearrange for [OH<sup>−</sup>], or use pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>]).
+        "",
+        // EN: Then pH = 14.00 − pOH.
+        "",
+      ],
+      // EN: <div class="worked__math">pOH = 4.75 + log(0.400 / 0.250) = 4.75 + 0.204 = 4.954</div><div class="worked__math">pH = 14.00 − 4.954 = <b>9.05</b></div><p>Or with p<i>K</i><sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 9.25: pH = 9.25 + log(0.250/0.400) = 9.05.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q028 · numeric · exam · AHL · Reactivity 3.1.17 · 3 marks
+    "r3-1h-q028": {
+      // EN: <p>40.0 <span class="unit">cm3</span> of 0.150 <span class="unit">mol dm-3</span> ethanoic acid is mixed with 15.0 <span class="unit">cm3</span> of 0.200 <span class="unit">mol dm-3</span> sodium hydroxide. p<i>K</i><sub>a</sub>(<span class="chem">CH3COOH</span>) = 4.76. Calculate the pH of the mixture.</p>
+      stem: "",
+      hints: [
+        // EN: Find the amount of each reactant in mol, then what is left after <span class="chem">CH3COOH + OH- -> CH3COO- + H2O</span>.
+        "",
+        // EN: pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(CH<sub>3</sub>COO<sup>−</sup>)/<i>n</i>(CH<sub>3</sub>COOH)). The total volume cancels.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>n</i>(CH<sub>3</sub>COOH) = 0.150 × 0.0400 = 6.00 × 10<sup>−3</sup> mol</div><div class="worked__math"><i>n</i>(OH<sup>−</sup>) = 0.200 × 0.0150 = 3.00 × 10<sup>−3</sup> mol</div><div class="worked__math">left: CH<sub>3</sub>COOH 3.00 × 10<sup>−3</sup> mol; CH<sub>3</sub>COO<sup>−</sup> 3.00 × 10<sup>−3</sup> mol</div><div class="worked__math">pH = 4.76 + log(1) = <b>4.76</b></div><p>Exactly half of the acid was neutralized: this is the half-equivalence point, where pH = p<i>K</i><sub>a</sub>.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q029 · mcq · exam · AHL · Reactivity 3.1.17 · 1 mark
+    "r3-1h-q029": {
+      // EN: <p>A buffer of pH 4.64 is diluted with an equal volume of distilled water. What happens to its pH?</p>
+      stem: "",
+      options: [
+        // EN: It rises by about 0.30.
+        "",
+        // EN: It falls by about 0.30.
+        "",
+        // EN: It rises to 7.00.
+        "",
+        // EN: It stays almost the same.
+        "",
+      ],
+      hints: [
+        // EN: pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]). What happens to the ratio when both are halved?
+        "",
+      ],
+      // EN: <p>Dilution changes both concentrations by the same factor, so [A<sup>−</sup>]/[HA] and the pH stay (almost) the same. The diluted buffer can, however, neutralize less added acid or alkali before it is used up.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): That would be true for a strong acid, where [H<sup>+</sup>] halves. In a buffer, both [HA] and [A<sup>−</sup>] halve, so their ratio is unchanged.
+        "0": "",
+        // EN (option B): Adding water cannot make a solution more acidic. And the ratio of the buffer components does not change.
+        "1": "",
+        // EN (option C): Water does not neutralize the acid. The buffer keeps the ratio [A<sup>−</sup>]/[HA], which sets the pH.
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q030 · order · exam · AHL · Reactivity 3.1.17 · 1 mark
+    "r3-1h-q030": {
+      // EN: <p>A buffer is made by adding sodium hydroxide solution to an excess of a weak acid HA. Put the steps for calculating its pH in order.</p>
+      stem: "",
+      options: [
+        // EN: Calculate the amounts, in mol, of HA and of OH<sup>−</sup> mixed.
+        "",
+        // EN: Subtract: the OH<sup>−</sup> converts the same amount of HA into A<sup>−</sup>.
+        "",
+        // EN: Write the amounts of HA and A<sup>−</sup> left after the reaction.
+        "",
+        // EN: Substitute into <i>K</i><sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] (the volume cancels) to find [H<sup>+</sup>].
+        "",
+        // EN: Calculate pH = −log[H<sup>+</sup>].
+        "",
+      ],
+      hints: [
+        // EN: React first, then use the equilibrium expression.
+        "",
+      ],
+      // EN: <p>Amounts mixed → reaction (OH<sup>−</sup> + HA → A<sup>−</sup> + H<sub>2</sub>O) → amounts left → <i>K</i><sub>a</sub> expression → pH. The most common error is to use the amounts before the reaction.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q033 · numeric · challenge · AHL · Reactivity 3.1.17 · 3 marks
+    "r3-1h-q033": {
+      // EN: <p>What mass of sodium ethanoate, <span class="chem">CH3COONa</span> (<i>M</i> = 82.04 <span class="unit">g mol-1</span>), must be dissolved in 250.0 <span class="unit">cm3</span> of 0.100 <span class="unit">mol dm-3</span> ethanoic acid to make a buffer of pH 5.00? p<i>K</i><sub>a</sub>(<span class="chem">CH3COOH</span>) = 4.76. Assume the volume does not change.</p>
+      stem: "",
+      hints: [
+        // EN: Use pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]) to find the ratio [A<sup>−</sup>]/[HA].
+        "",
+        // EN: <i>n</i>(HA) = 0.100 × 0.2500 mol. Multiply by the ratio to get <i>n</i>(A<sup>−</sup>), then the mass.
+        "",
+      ],
+      // EN: <div class="worked__math">log([A<sup>−</sup>]/[HA]) = 5.00 − 4.76 = 0.24, so ratio = 10<sup>0.24</sup> = 1.738</div><div class="worked__math"><i>n</i>(HA) = 0.100 × 0.2500 = 0.0250 mol</div><div class="worked__math"><i>n</i>(CH<sub>3</sub>COO<sup>−</sup>) = 1.738 × 0.0250 = 0.04345 mol</div><div class="worked__math"><i>m</i> = 0.04345 × 82.04 = <b>3.56 g</b></div>
+      solution: "",
+    },
+
+    // ── r3-1h-q038 · numeric · challenge · AHL · Reactivity 3.1.17 · 3 marks
+    "r3-1h-q038": {
+      // EN: <p>100.0 <span class="unit">cm3</span> of a buffer contains 0.100 <span class="unit">mol dm-3</span> ethanoic acid and 0.100 <span class="unit">mol dm-3</span> sodium ethanoate (pH 4.76). 2.0 <span class="unit">cm3</span> of 1.00 <span class="unit">mol dm-3</span> hydrochloric acid is added. p<i>K</i><sub>a</sub> = 4.76. Calculate the new pH.</p>
+      stem: "",
+      hints: [
+        // EN: <i>n</i>(H<sup>+</sup>) added = 0.0020 mol. It turns the same amount of CH<sub>3</sub>COO<sup>−</sup> into CH<sub>3</sub>COOH.
+        "",
+        // EN: Start: 0.0100 mol of each. Then pH = p<i>K</i><sub>a</sub> + log(<i>n</i>(A<sup>−</sup>)/<i>n</i>(HA)).
+        "",
+      ],
+      // EN: <div class="worked__math">start: 0.0100 mol CH<sub>3</sub>COOH, 0.0100 mol CH<sub>3</sub>COO<sup>−</sup>; add 0.0020 mol H<sup>+</sup></div><div class="worked__math">after: CH<sub>3</sub>COOH 0.0120 mol; CH<sub>3</sub>COO<sup>−</sup> 0.0080 mol</div><div class="worked__math">pH = 4.76 + log(0.0080 / 0.0120) = 4.76 − 0.18 = <b>4.58</b></div><p>The same acid added to 100 <span class="unit">cm3</span> of pure water would give [H<sup>+</sup>] = 0.0020/0.102 = 0.020 <span class="unit">mol dm-3</span>, pH 1.71: a fall of more than 5 units instead of 0.18.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q040 · short · challenge · AHL · Reactivity 3.1.17 · 2 marks
+    "r3-1h-q040": {
+      // EN: <p>A student dilutes an ammonia–ammonium chloride buffer to ten times its volume with distilled water. Explain what happens to the pH, and to the ability of the buffer to resist added acid.</p>
+      stem: "",
+      hints: [
+        // EN: What sets the pH of a buffer: the concentrations, or their ratio?
+        "",
+        // EN: What does a buffer use up when acid is added?
+        "",
+      ],
+      // EN: <p>Ratio unchanged → pH unchanged (to a good approximation). Amount of base per cm<sup>3</sup> reduced → less acid can be absorbed before the buffer is overwhelmed.</p>
+      solution: "",
+      // EN: <p>The pH stays almost the same: [NH<sub>3</sub>] and [NH<sub>4</sub><sup>+</sup>] are both divided by ten, so their ratio, which sets the pH (pOH = p<i>K</i><sub>b</sub> + log([NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>])), is unchanged. But the same volume now holds a tenth of the amount of NH<sub>3</sub>, so a smaller amount of added acid uses it up: the buffer resists less well.</p>
+      answer: "",
+      markscheme: [
+        // EN: pH (almost) unchanged, because the ratio [NH<sub>3</sub>]/[NH<sub>4</sub><sup>+</sup>] is unchanged (both diluted by the same factor).
+        "",
+        // EN: Less NH<sub>3</sub> (and NH<sub>4</sub><sup>+</sup>) per unit volume, so a smaller amount of added acid can be neutralized before the pH changes sharply.
+        "",
+      ],
+    },
+
+    // ── r3-1h-q042 · mcq · foundation · AHL · Reactivity 3.1.14 · 1 mark
+    "r3-1h-q042": {
+      // EN: <p>Bromothymol blue is an indicator with p<i>K</i><sub>a</sub> = 7.0. Its acid form, HIn, is yellow and its conjugate base, In<sup>−</sup>, is blue. What colour does it show in a solution of pH 7.0?</p>
+      stem: "",
+      options: [
+        // EN: yellow
+        "",
+        // EN: blue
+        "",
+        // EN: colourless
+        "",
+        // EN: green, a mixture of the two colours
+        "",
+      ],
+      hints: [
+        // EN: When pH = p<i>K</i><sub>a</sub>, [H<sup>+</sup>] = <i>K</i><sub>a</sub> of the indicator. What does that say about the amounts of HIn and In<sup>−</sup>?
+        "",
+      ],
+      // EN: <p>At pH = p<i>K</i><sub>a</sub> the two forms are present in equal amounts, [HIn] = [In<sup>−</sup>]. You see a mixture of yellow and blue: <strong>green</strong>.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Yellow is the colour of HIn alone. It is seen well below the p<i>K</i><sub>a</sub>, when HIn is at least ten times In<sup>−</sup>.
+        "0": "",
+        // EN (option B): Blue is the colour of In<sup>−</sup> alone. It is seen well above the p<i>K</i><sub>a</sub>.
+        "1": "",
+        // EN (option C): Both forms are coloured, so the mixture is never colourless. (Phenolphthalein, whose acid form is colourless, is a different case.)
+        "2": "",
+      },
+    },
+
+    // ── r3-1h-q043 · numeric · exam · AHL · Reactivity 3.1.14 · 2 marks
+    "r3-1h-q043": {
+      // EN: <p>Methyl red is a weak acid, HIn, with p<i>K</i><sub>a</sub> = 5.1. Calculate the ratio [In<sup>−</sup>] / [HIn] in a solution of pH 4.50. Give your answer to 2 significant figures.</p>
+      stem: "",
+      hints: [
+        // EN: Rearrange <i>K</i><sub>a</sub> = [H<sup>+</sup>][In<sup>−</sup>] / [HIn] to give [In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>].
+        "",
+        // EN: Or use log([In<sup>−</sup>] / [HIn]) = pH − p<i>K</i><sub>a</sub>.
+        "",
+      ],
+      // EN: <div class="worked__math">[In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>−5.1</sup> / 10<sup>−4.50</sup> = 10<sup>−0.60</sup> = <strong>0.25</strong></div><p>The ratio is below 1, so more of the red acid form is present than of the yellow base form: the solution looks red-orange.</p>
+      solution: "",
+    },
+
+    // ── r3-1h-q044 · short · exam · AHL · Reactivity 3.1.14 · 2 marks
+    "r3-1h-q044": {
+      // EN: <p>Only two or three drops of indicator are added to the flask in a titration. Explain why a large volume of indicator should not be used.</p>
+      stem: "",
+      hints: [
+        // EN: Remember what an indicator is chemically: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.
+        "",
+      ],
+      // EN: <p>Think of HIn as a very small extra amount of acid in the flask. A few drops contain a tiny amount, which is negligible. A large volume would not be.</p>
+      solution: "",
+      // EN: <p>An indicator is itself a weak acid (or base), so it reacts with the alkali (or acid) being added. A large amount would use up some of the titrant, so the volume at the end point would no longer match the equivalence point. A few drops contain a negligible amount.</p>
+      answer: "",
+      markscheme: [
+        // EN: The indicator is itself a weak acid / base, so it reacts with the titrant.
+        "",
+        // EN: A large amount would change the volume of titrant needed, so the end point would not match the equivalence point (a few drops have a negligible effect).
+        "",
+      ],
+    },
+
+    // ── r3-1h-q045 · multi · exam · AHL · Reactivity 3.1.14 · 1 mark
+    "r3-1h-q045": {
+      // EN: <p>Which statements about an indicator HIn with p<i>K</i><sub>a</sub> = 6.0 are correct? Select all that apply.</p>
+      stem: "",
+      options: [
+        // EN: At pH 6.0, [HIn] = [In<sup>−</sup>].
+        "",
+        // EN: At pH 7.0, [In<sup>−</sup>] is ten times [HIn].
+        "",
+        // EN: The colour changes sharply at exactly pH 6.0, with no mixed colour.
+        "",
+        // EN: A strong acid would make a better indicator, because it ionizes completely.
+        "",
+      ],
+      hints: [
+        // EN: Use [In<sup>−</sup>] / [HIn] = <i>K</i><sub>a</sub> / [H<sup>+</sup>] = 10<sup>pH − p<i>K</i><sub>a</sub></sup>.
+        "",
+      ],
+      // EN: <p>At pH = p<i>K</i><sub>a</sub> the ratio is 10<sup>0</sup> = 1, so the amounts are equal. One pH unit higher, the ratio is 10<sup>1</sup> = 10.</p>
+      solution: "",
+      misconception: {
+        // EN (option C): Near the p<i>K</i><sub>a</sub> both forms are present, so the colour passes through a mixed colour. The eye sees a change over about 2 pH units, around the p<i>K</i><sub>a</sub>.
+        "2": "",
+        // EN (option D): A strong acid is fully ionized, so there is no equilibrium between HIn and In<sup>−</sup> to respond to [H<sup>+</sup>]. An indicator must be a weak acid.
+        "3": "",
+      },
+    },
+
+  }
+});

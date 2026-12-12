@@ -15,11 +15,11 @@ function pageFile(id) {
   if (id === 'practice') return 'practice.html';
   if (id === 'labs') return 'labs.html';
   if (/^lab-[a-z0-9-]+$/.test(id)) return 'labs/' + id + '.html';
-  if (/^s\d+-\d+h?$/.test(id)) return 'topics/' + id + '.html';
+  if (/^[sr]\d+-\d+h?$/.test(id)) return 'topics/' + id + '.html';
   if (id === 'dev') return 'dev/kitchen-sink.html';
   return null;
 }
-const isTopic = id => /^s\d+-\d+h?$/.test(id) || /^lab-[a-z0-9-]+$/.test(id) || id === 'dev';
+const isTopic = id => /^[sr]\d+-\d+h?$/.test(id) || /^lab-[a-z0-9-]+$/.test(id) || id === 'dev';
 
 /* ---------- Finding t("…") strings in source files ---------------------------- */
 function unquote(lit) {
