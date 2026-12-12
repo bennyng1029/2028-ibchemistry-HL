@@ -369,7 +369,7 @@
     var EMAX = 10;   // energy axis in graph units; kT = T / 300 units
     var T1 = w.slider({ label: t('Temperature T₁'), min: 200, max: 800, step: 10, value: Number(w.options.t1) || 300, unit: 'K', onInput: update });
     var T2 = w.slider({ label: t('Temperature T₂'), min: 200, max: 800, step: 10, value: Number(w.options.t2) || 400, unit: 'K', onInput: update });
-    var EaS = w.slider({ label: t('Activation energy, Ea (graph units)'), min: 2, max: 8, step: 0.1, value: Number(w.options.ea) || 5, onInput: update });
+    var EaS = w.slider({ label: t('Activation energy, Ea (graph units)'), min: 2, max: 8, step: 0.1, value: Number(w.options.ea) || 4, onInput: update });
     var cat = w.select({ label: t('Catalyst'), value: w.options.catalyst || 'off', onChange: update,
       options: [{ value: 'off', label: t('No catalyst') }, { value: 'on', label: t('Catalyst added') }] });
     var zoom = w.select({ label: t('Vertical scale'), value: 'x1', onChange: update,
@@ -433,18 +433,20 @@
       }
       eaLine(Ea, t('Ea'));
       if (cat.value === 'on') eaLine(catEa(), t('Ea (catalyst)'), true);
-      // curve labels at the peaks
-      ctx.font = font(w, 12, 'mono');
-      function peakLabel(kt, text, color, dy) {
-        var e = kt / 2, f = mbDensity(e, kt), y = Y(f);
-        var x = X(e) + 10;
-        label(w, ctx, text, x, Math.max(T + 30, Math.min(T + ph - 12, y + dy)), 'left', color);
-      }
-      if (mag === 1) {
-        var same = T1.value === T2.value;
-        peakLabel(kt1, t('T₁ = {T} K', { T: T1.value }) + (same ? '' : ' (' + t('dashed') + ')'), ink2, kt1 < kt2 ? -12 : 14);
-        if (!same) peakLabel(kt2, t('T₂ = {T} K', { T: T2.value }), accInk, kt2 < kt1 ? -12 : 14);
-      }
+      // legend (top right): line samples so the curves read without colour
+      ctx.font = font(w, 12, 'mono'); ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+      var rows = [[t('T₁ = {T} K', { T: T1.value }), ink2, true]];
+      if (T1.value !== T2.value) rows.push([t('T₂ = {T} K', { T: T2.value }), acc, false]);
+      var lw = 0; rows.forEach(function (r) { lw = Math.max(lw, ctx.measureText(r[0]).width); });
+      var lx = W - R - lw - 36, ly = T + (mag > 1 ? 30 : 34);
+      if (X(Ea) > lx - 10 && X(Ea) < W - R) ly = T + 40;
+      rows.forEach(function (r, i) {
+        var yy = ly + i * 20;
+        ctx.globalAlpha = 0.85; ctx.fillStyle = w.color('--surface'); ctx.fillRect(lx - 4, yy - 9, lw + 38, 18); ctx.globalAlpha = 1;
+        ctx.strokeStyle = r[1]; ctx.lineWidth = 2.4; if (r[2]) ctx.setLineDash([7, 4]);
+        ctx.beginPath(); ctx.moveTo(lx, yy); ctx.lineTo(lx + 26, yy); ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillStyle = ink; ctx.fillText(r[0], lx + 32, yy);
+      });
     });
 
     function pc(f) { return f >= 0.0995 ? chem.fixed(100 * f, 1) + ' %' : sig(100 * f, 2) + ' %'; }

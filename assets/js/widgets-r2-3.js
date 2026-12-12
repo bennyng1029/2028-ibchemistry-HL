@@ -223,8 +223,14 @@
           ctx.fillStyle = w.color(SERIES[k].color === '--line-strong' ? '--ink-2' : SERIES[k].color);
           ctx.font = font(w, 'body', 12); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
           var yv = ax.Y(fn(TMAX)), other = ax.Y(p.f[1 - k](TMAX));
-          if (Math.abs(yv - other) < 14) yv += (yv <= other ? -7 : 7);
-          ctx.fillText(p.names[k], r + 4, yv);
+          if (pi) {
+            // rate lines meet at equilibrium: label inside the plot, forward above and backward below
+            ctx.textAlign = 'right'; ctx.textBaseline = k ? 'top' : 'bottom';
+            ctx.fillText(p.names[k], r - 4, Math.min(yv, other) + (k ? Math.abs(yv - other) + 5 : -5));
+          } else {
+            if (Math.abs(yv - other) < 14) yv += (yv <= other ? -7 : 7);
+            ctx.fillText(p.names[k], r + 4, yv);
+          }
         });
         // time cursor
         ctx.strokeStyle = ink2; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(ax.X(x) + 0.5, p.y0); ctx.lineTo(ax.X(x) + 0.5, p.y1); ctx.stroke();
@@ -524,7 +530,7 @@
         { note: t('Q uses the concentrations right now, which need not be equilibrium values. K is fixed at this temperature.') }
       ]);
       var r = Q / K;
-      setQ(F(Q, 3)); setK(F(K, 2));
+      setQ(F(Q, 3)); setK(F(K, 3));
       if (Math.abs(r - 1) < 0.02) { setCmp('Q ≈ K'); setDir(t('The mixture is at (or very close to) equilibrium. No net change.')); }
       else if (r < 1) { setCmp('Q < K'); setDir(t('Net forward reaction: products form and reactants are used up, so Q rises until it equals K.')); }
       else { setCmp('Q > K'); setDir(t('Net backward reaction: reactants re-form and products are used up, so Q falls until it equals K.')); }
