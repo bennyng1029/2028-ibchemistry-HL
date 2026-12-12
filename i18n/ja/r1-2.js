@@ -373,7 +373,7 @@ S1.i18n.register('ja', 'r1-2', {
     "Keep the first equation; halve the second. Δ<i>H</i> = −297 + ½(−198).": "1 つ目の式はそのまま使い、2 つ目の式は半分にします。Δ<i>H</i> = −297 + ½(−198)。",
 
     // Hess’s law: the route does not matter > try it > maths line
-    "½ × second: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>": "2 つ目の式の ½ 倍：SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>",
+    "½ × second: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>": "½ × 二つ目の式：SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>",
 
     // Hess’s law: the route does not matter > h3
     "Hess’s law in the laboratory": "実験室でのヘスの法則",
@@ -530,7 +530,7 @@ S1.i18n.register('ja', 'r1-2', {
     "You are given…": "与えられるもの",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
-    "Use…": "使うもの",
+    "Use…": "使用",
 
     // Hess’s law with formation and combustion data > Additional HL > figure label
     "Average bond enthalpies": "平均結合エンタルピー",
