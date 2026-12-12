@@ -1389,7 +1389,7 @@ S1.i18n.register('ja', 'r2-1', {
     "The two numbers are equal, so the reactants are in the exact mole ratio of the equation. Both are used up and nothing is left over.": "2 つの数は等しいので、反応物は化学反応式の物質量の比ちょうどです。どちらも使い切られ、何も余りません。",
 
     // widget string (assets/js/widgets-r2-1.js)
-    "The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.": "小さいほうの数は {f} のものなので、{f} が先になくなります。{f} が制限反応物です。{g} は過剰です。",
+    "The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.": "小さいほうの数は {f} のものなので、{f} が先になくなります。つまり、これが制限反応物です。{g} は過剰です。",
 
     // widget string (assets/js/widgets-r2-1.js)
     "{f} that reacts = {n}; left over = {l}": "反応する {f} = {n}、余り = {l}",

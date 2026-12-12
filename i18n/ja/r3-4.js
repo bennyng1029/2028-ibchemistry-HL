@@ -688,7 +688,7 @@ S1.i18n.register('ja', 'r3-4', {
     "3.4 Challenge": "3.4 チャレンジ",
 
     // Where this topic continues > data-toc attribute
-    "Next: Additional HL": "次は：Additional HL",
+    "Next: Additional HL": "次は：HL 追加内容",
 
     // Where this topic continues > h2
     "Where this topic continues": "この単元の続き",
@@ -697,10 +697,10 @@ S1.i18n.register('ja', 'r3-4', {
     "This is the end of the SL and HL core for Reactivity 3.4. SL students have now finished the topic.": "ここまでが、Reactivity 3.4 の SL と HL に共通の内容です。SL の生徒は、この単元を学び終えました。",
 
     // Where this topic continues > p
-    "HL students continue on the Additional HL page. It covers Lewis acids and bases, coordination bonds and complex ions, the SN1 and SN2 mechanisms, how the leaving group affects the rate, the mechanisms of electrophilic addition, carbocation stability with unsymmetrical alkenes, and electrophilic substitution of benzene.": "HL の生徒は、Additional HL のページに進みます。ルイス酸とルイス塩基、配位結合と錯イオン、SN1 と SN2 の反応機構、脱離基が反応速度に与える影響、求電子付加の反応機構、非対称なアルケンでのカルボカチオンの安定性、ベンゼンの求電子置換反応を扱います。",
+    "HL students continue on the Additional HL page. It covers Lewis acids and bases, coordination bonds and complex ions, the SN1 and SN2 mechanisms, how the leaving group affects the rate, the mechanisms of electrophilic addition, carbocation stability with unsymmetrical alkenes, and electrophilic substitution of benzene.": "HL の生徒は、HL 追加内容のページに進みます。ルイス酸とルイス塩基、配位結合と錯イオン、SN1 と SN2 の反応機構、脱離基が反応速度に与える影響、求電子付加の反応機構、非対称なアルケンでのカルボカチオンの安定性、ベンゼンの求電子置換反応を扱います。",
 
     // Where this topic continues > p
-    "<a class=\"btn btn--primary\" href=\"r3-4h.html\">Go to 3.4 Additional HL</a>": "<a class=\"btn btn--primary\" href=\"r3-4h.html\">3.4 Additional HL へ進む</a>",
+    "<a class=\"btn btn--primary\" href=\"r3-4h.html\">Go to 3.4 Additional HL</a>": "<a class=\"btn btn--primary\" href=\"r3-4h.html\">3.4 HL 追加内容へ進む</a>",
 
     // widget string (assets/js/widgets-r3-4.js)
     "The oxygen has three lone pairs and a negative charge. It donates a lone pair to form a new bond.": "酸素には 3 組の非共有電子対と負電荷があります。非共有電子対の 1 組を供与して、新しい結合をつくります。",
