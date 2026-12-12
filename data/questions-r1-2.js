@@ -14,8 +14,11 @@
    - Lattice enthalpies: data booklet values, positive (NaCl 790, KCl 720,
      NaF 930, MgCl2 2540, CaCl2 2271, MgO 3791, CaO 3401).
    - ΔHf, ΔHc, atomization enthalpies of metals and second ionization
-     energies are given in each stem. ΔHf of the ionic compounds is chosen so
-     the cycle closes with the booklet values (same set as the widget).
+     energies are given in each stem, as standard literature values
+     (ΔHf: NaCl −411, MgCl2 −641, MgO −602, CaO −635, Na2O −414; ΔHc:
+     C2H4 −1411, C2H6 −1560, C2H5OH −1367, C3H8 −2219, C6H12O6 −2803).
+     Where a question mixes these with booklet values, the cycle does not
+     close exactly on the booklet number; the solution says so.
    Every number was recomputed in node before it was written here.
    ========================================================================== */
 (function () {
@@ -150,7 +153,7 @@
     {
       id: 'r1-2-q008', level: 'sl', tier: 'exam', type: 'short', marks: 2,
       syllabus: 'Reactivity 1.2.1',
-      stem: '<p>The enthalpy of combustion of ethanol calculated from average bond enthalpies is −1263 ' + KJ + ' (with all species as gases). An accurate value measured under standard conditions, with ethanol and water as liquids, is −1368 ' + KJ + '.</p><p>Explain why the two values differ.</p>',
+      stem: '<p>The enthalpy of combustion of ethanol calculated from average bond enthalpies is −1263 ' + KJ + ' (with all species as gases). An accurate value measured under standard conditions, with ethanol and water as liquids, is −1367 ' + KJ + '.</p><p>Explain why the two values differ.</p>',
       answer: '<p>Average bond enthalpies are averages over many compounds, so the bonds in ethanol, CO<sub>2</sub> and H<sub>2</sub>O do not have exactly these strengths. Bond enthalpies also apply only to gaseous species; under standard conditions water forms as a liquid (and ethanol starts as a liquid), and the energy changes for these changes of state are not included in the calculation.</p>',
       markscheme: [
         'Bond enthalpies are average values (from a range of compounds), not the values for the specific bonds in these molecules.',
@@ -300,15 +303,15 @@
       id: 'r1-2-q018', level: 'sl', tier: 'exam', type: 'numeric', marks: 2,
       syllabus: 'Reactivity 1.2.2',
       stem: '<p>Use these equations:</p>' +
-        '<p>' + C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; Δ<i>H</i> = −1368 ' + KJ + '</p>' +
+        '<p>' + C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; Δ<i>H</i> = −1367 ' + KJ + '</p>' +
         '<p>' + C('CH3CHO(l) + 5/2O2(g) -> 2CO2(g) + 2H2O(l)') + ' &nbsp; Δ<i>H</i> = −1167 ' + KJ + '</p>' +
         '<p>to calculate Δ<i>H</i>, in ' + KJ + ', for the oxidation of ethanol to ethanal: ' + C('C2H5OH(l) + ½O2(g) -> CH3CHO(l) + H2O(l)') + '.</p>',
-      answer: -201, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      answer: -200, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
       hints: ['Ethanol is a reactant in the target, so keep the first equation as it is.', 'Ethanal is a product in the target, so reverse the second equation. Then add.'],
-      solution: M('first: ' + C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; −1368') +
+      solution: M('first: ' + C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; −1367') +
         M('reverse second: ' + C('2CO2(g) + 2H2O(l) -> CH3CHO(l) + 5/2O2(g)') + ' &nbsp; +1167') +
         M('Add: 2CO<sub>2</sub> cancels, 2H<sub>2</sub>O cancels leaving H<sub>2</sub>O on the right, 3O<sub>2</sub> − 5/2O<sub>2</sub> leaves ½O<sub>2</sub> on the left') +
-        M(DH + ' = −1368 + 1167 = <strong>−201 ' + KJ + '</strong>')
+        M(DH + ' = −1367 + 1167 = <strong>−200 ' + KJ + '</strong>')
     },
     {
       id: 'r1-2-q019', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
@@ -532,14 +535,14 @@
       id: 'r1-2-q033', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2,
       syllabus: 'Reactivity 1.2.4',
       stem: '<p>Propane cannot be made directly from carbon and hydrogen in a calorimeter, but its enthalpy of formation can be found from combustion data.</p>' +
-        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C(s)'), '−394'], [C('H2(g)'), '−286'], [C('C3H8(g)'), '−2222']]) +
+        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C(s)'), '−394'], [C('H2(g)'), '−286'], [C('C3H8(g)'), '−2219']]) +
         '<p>Calculate the standard enthalpy of formation of propane, in ' + KJ + '.</p>',
-      answer: -104, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      answer: -107, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
       hints: ['Target: ' + C('3C(s) + 4H2(g) -> C3H8(g)') + '.', 'With combustion data: Δ<i>H</i> = ΣΔ<i>H</i><sub>c</sub>(reactants) − ΣΔ<i>H</i><sub>c</sub>(products).'],
       solution: M('ΣΔ<i>H</i><sub>c</sub>(reactants) = 3(−394) + 4(−286) = −1182 − 1144 = −2326 ' + KJ) +
-        M('ΣΔ<i>H</i><sub>c</sub>(products) = −2222 ' + KJ) +
-        M(HF + '(C<sub>3</sub>H<sub>8</sub>) = −2326 − (−2222) = <strong>−104 ' + KJ + '</strong>') +
-        P('Using products − reactants by mistake gives +104: the right size with the wrong sign.')
+        M('ΣΔ<i>H</i><sub>c</sub>(products) = −2219 ' + KJ) +
+        M(HF + '(C<sub>3</sub>H<sub>8</sub>) = −2326 − (−2219) = <strong>−107 ' + KJ + '</strong>') +
+        P('Using products − reactants by mistake gives +107: the right size with the wrong sign. Tables list −104 or −105 kJ mol<sup>−1</sup>; small differences come from rounding of data from different sources.')
     },
     {
       id: 'r1-2-q034', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2,
@@ -575,26 +578,26 @@
     {
       id: 'r1-2-q036', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
       syllabus: 'Reactivity 1.2.4',
-      stem: '<p>The standard enthalpy of combustion of ethanol, ' + C('C2H5OH(l)') + ', is −1368 ' + KJ + '. The standard enthalpies of formation of ' + C('CO2(g)') + ' and ' + C('H2O(l)') + ' are −394 and −286 ' + KJ + '.</p><p>Calculate the standard enthalpy of formation of ethanol, in ' + KJ + '.</p>',
-      answer: -278, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
-      hints: ['Write the combustion equation and apply the formation formula to it, with ΔH<sub>f</sub>(ethanol) as the unknown <i>x</i>.', '−1368 = [2(−394) + 3(−286)] − <i>x</i>.'],
-      solution: M(C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; Δ<i>H</i> = −1368 ' + KJ) +
-        M('−1368 = [2(−394) + 3(−286)] − [<i>x</i> + 3(0)]') +
-        M('−1368 = −1646 − <i>x</i>') +
-        M('<i>x</i> = −1646 + 1368 = <strong>−278 ' + KJ + '</strong>') +
+      stem: '<p>The standard enthalpy of combustion of ethanol, ' + C('C2H5OH(l)') + ', is −1367 ' + KJ + '. The standard enthalpies of formation of ' + C('CO2(g)') + ' and ' + C('H2O(l)') + ' are −394 and −286 ' + KJ + '.</p><p>Calculate the standard enthalpy of formation of ethanol, in ' + KJ + '.</p>',
+      answer: -279, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      hints: ['Write the combustion equation and apply the formation formula to it, with ΔH<sub>f</sub>(ethanol) as the unknown <i>x</i>.', '−1367 = [2(−394) + 3(−286)] − <i>x</i>.'],
+      solution: M(C('C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)') + ' &nbsp; Δ<i>H</i> = −1367 ' + KJ) +
+        M('−1367 = [2(−394) + 3(−286)] − [<i>x</i> + 3(0)]') +
+        M('−1367 = −1646 − <i>x</i>') +
+        M('<i>x</i> = −1646 + 1367 = <strong>−279 ' + KJ + '</strong>') +
         P('The trick is to see the combustion reaction as just another reaction whose Δ<i>H</i> is known, then solve for the missing formation value.')
     },
     {
       id: 'r1-2-q037', level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
       syllabus: 'Reactivity 1.2.4',
       stem: '<p>Yeast ferments glucose: ' + C('C6H12O6(s) -> 2C2H5OH(l) + 2CO2(g)') + '</p>' +
-        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C6H12O6(s)'), '−2807'], [C('C2H5OH(l)'), '−1368']]) +
+        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C6H12O6(s)'), '−2803'], [C('C2H5OH(l)'), '−1367']]) +
         '<p>Calculate the standard enthalpy change of fermentation, in ' + KJ + '.</p>',
-      answer: -71, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      answer: -69, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
       hints: ['What is the enthalpy of combustion of CO<sub>2</sub>? It cannot burn any further.', 'ΣΔH<sub>c</sub>(reactants) − ΣΔH<sub>c</sub>(products).'],
-      solution: M('ΣΔ<i>H</i><sub>c</sub>(reactants) = −2807 ' + KJ) +
-        M('ΣΔ<i>H</i><sub>c</sub>(products) = 2(−1368) + 2(0) = −2736 ' + KJ) +
-        M(DH + ' = −2807 − (−2736) = <strong>−71 ' + KJ + '</strong>') +
+      solution: M('ΣΔ<i>H</i><sub>c</sub>(reactants) = −2803 ' + KJ) +
+        M('ΣΔ<i>H</i><sub>c</sub>(products) = 2(−1367) + 2(0) = −2734 ' + KJ) +
+        M(DH + ' = −2803 − (−2734) = <strong>−69 ' + KJ + '</strong>') +
         P('CO<sub>2</sub> is already fully oxidized, so it has no enthalpy of combustion: it counts as zero, just as an element counts as zero in a formation calculation.')
     },
     {
@@ -615,12 +618,12 @@
       id: 'r1-2-q039', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2,
       syllabus: 'Reactivity 1.2.4',
       stem: '<p>Use the given standard enthalpies of combustion to calculate the standard enthalpy change for ' + C('C2H4(g) + H2(g) -> C2H6(g)') + ', in ' + KJ + '.</p>' +
-        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C2H4(g)'), '−1412'], [C('H2(g)'), '−286'], [C('C2H6(g)'), '−1562']]),
-      answer: -136, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+        T('Given standard enthalpies of combustion', ['Substance', HC + ' / ' + KJ], [[C('C2H4(g)'), '−1411'], [C('H2(g)'), '−286'], [C('C2H6(g)'), '−1560']]),
+      answer: -137, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
       hints: ['ΣΔH<sub>c</sub>(reactants) − ΣΔH<sub>c</sub>(products).'],
-      solution: M('ΣΔ<i>H</i><sub>c</sub>(reactants) = −1412 + (−286) = −1698 ' + KJ) +
-        M('ΣΔ<i>H</i><sub>c</sub>(products) = −1562 ' + KJ) +
-        M(DH + ' = −1698 − (−1562) = <strong>−136 ' + KJ + '</strong>') +
+      solution: M('ΣΔ<i>H</i><sub>c</sub>(reactants) = −1411 + (−286) = −1697 ' + KJ) +
+        M('ΣΔ<i>H</i><sub>c</sub>(products) = −1560 ' + KJ) +
+        M(DH + ' = −1697 − (−1560) = <strong>−137 ' + KJ + '</strong>') +
         P('Compare: average bond enthalpies give −124 ' + KJ + ' for the same reaction. The difference comes from using averages.')
     },
 
@@ -685,12 +688,12 @@
       stem: '<p>Use the data to determine the lattice enthalpy of sodium chloride, in ' + KJ + '.</p>' +
         T('Data', ['Enthalpy change', 'Value / ' + KJ], [
           ['Atomization of Na (given)', '+107'], ['½ × Cl–Cl bond enthalpy (given)', '+121'], ['First ionization energy of Na', '+496'],
-          ['First electron affinity of Cl', '−349'], ['Enthalpy of formation of NaCl(s) (given)', '−415']]),
-      answer: 790, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
-      hints: ['Going round the cycle: ΔH<sub>f</sub> = atomizations + IE + EA − ΔH<sub>latt</sub>.', 'Rearrange: ΔH<sub>latt</sub> = (107 + 121 + 496 − 349) − (−415).'],
+          ['First electron affinity of Cl', '−349'], ['Enthalpy of formation of NaCl(s) (given)', '−411']]),
+      answer: 786, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+      hints: ['Going round the cycle: ΔH<sub>f</sub> = atomizations + IE + EA − ΔH<sub>latt</sub>.', 'Rearrange: ΔH<sub>latt</sub> = (107 + 121 + 496 − 349) − (−411).'],
       solution: M('Sum of steps to gaseous ions = 107 + 121 + 496 + (−349) = +375 ' + KJ) +
-        M(HL + ' = 375 − (−415) = <strong>+790 ' + KJ + '</strong>') +
-        P('This matches the booklet value. A negative answer means the lattice enthalpy was treated as the formation of the lattice.')
+        M(HL + ' = 375 − (−411) = <strong>+786 ' + KJ + '</strong>') +
+        P('This is close to the booklet value, +790 ' + KJ + '. The small difference arises because the data come from different sources. A negative answer means the lattice enthalpy was treated as the formation of the lattice.')
     },
     {
       id: 'r1-2-q044', level: 'ahl', tier: 'exam', type: 'numeric', marks: 3,
@@ -698,11 +701,12 @@
       stem: '<p>Use the data to determine the lattice enthalpy of magnesium oxide, in ' + KJ + '.</p>' +
         T('Data', ['Enthalpy change', 'Value / ' + KJ], [
           ['Atomization of Mg (given)', '+148'], ['½ × O=O bond enthalpy', '+249'], ['First ionization energy of Mg', '+738'], ['Second ionization energy of Mg (given)', '+1451'],
-          ['First electron affinity of O', '−141'], ['Second electron affinity of O', '+753'], ['Enthalpy of formation of MgO(s) (given)', '−593']]),
-      answer: 3791, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
+          ['First electron affinity of O', '−141'], ['Second electron affinity of O', '+753'], ['Enthalpy of formation of MgO(s) (given)', '−602']]),
+      answer: 3800, tolerance: { abs: 0.5 }, unit: 'kJ mol-1',
       hints: ['Both ionization energies of Mg and both electron affinities of O are needed for Mg<sup>2+</sup> and O<sup>2−</sup>.', 'ΔH<sub>latt</sub> = (sum of steps to gaseous ions) − ΔH<sub>f</sub>.'],
       solution: M('Sum = 148 + 249 + 738 + 1451 + (−141) + 753 = +3198 ' + KJ) +
-        M(HL + ' = 3198 − (−593) = <strong>+3791 ' + KJ + '</strong>')
+        M(HL + ' = 3198 − (−602) = <strong>+3800 ' + KJ + '</strong>') +
+        P('The booklet lists +3791 ' + KJ + '. Values calculated from data of different sources usually differ by a few kJ mol<sup>−1</sup>.')
     },
     {
       id: 'r1-2-q045', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2,

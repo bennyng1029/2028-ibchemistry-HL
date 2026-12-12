@@ -149,14 +149,14 @@
     bond(g, C.x, C.y, me.x, me.y, 1, 12, 12); txt(g, me.x - 4, me.y - 8, 'CH3');
     bond(g, C.x, C.y, hw.x, hw.y, 'wedge', 12, 10); txt(g, hw.x - 6, hw.y + 4, 'H');
     bond(g, C.x, C.y, hh.x, hh.y, 'hash', 12, 10); txt(g, hh.x - 3, hh.y + 8, 'H');
-    bond(g, C.x, C.y, 318, 120, 1, 12, 15); txt(g, 330, 120, 'Br');
-    txt(g, 226, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 356, 102, 'δ−', { size: 15, cls: 'r34h-soft' });
+    bond(g, C.x, C.y, 290, 120, 1, 12, 15); txt(g, 302, 120, 'Br');
+    txt(g, 226, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 328, 102, 'δ−', { size: 15, cls: 'r34h-soft' });
     if (a[0]) curly(svg, g, 84, 113, 190, 112, 34);
-    if (a[1]) curly(svg, g, 262, 113, 324, 103, 22);
-    return { lpO: [80, 120], OH: [42, 120], O: [60, 120], C: [C.x, C.y], CBr: [262, 120], Br: [330, 120], CH: [hw.x + 20, hw.y - 7] };
+    if (a[1]) curly(svg, g, 248, 113, 296, 103, 20);
+    return { lpO: [80, 120], OH: [42, 120], O: [60, 120], C: [C.x, C.y], CBr: [248, 120], Br: [302, 120], CH: [hw.x + 20, hw.y - 7] };
   };
   FR.sn2TS = function (svg, g) {
-    brackets(g, 22, 40, 410, 200);
+    brackets(g, 22, 40, 380, 200);
     txt(g, 56, 120, 'HO', { anchor: 'middle' });
     bond(g, 60, 120, 205, 120, 'partial', 20, 13);
     var C = { x: 205, y: 120 };
@@ -165,8 +165,8 @@
     bond(g, C.x, C.y, me.x, me.y, 1, 12, 12); txt(g, me.x, me.y - 6, 'CH3');
     bond(g, C.x, C.y, hw.x, hw.y, 'wedge', 12, 10); txt(g, hw.x - 7, hw.y + 6, 'H');
     bond(g, C.x, C.y, hh.x, hh.y, 'hash', 12, 10); txt(g, hh.x + 7, hh.y + 6, 'H');
-    bond(g, C.x, C.y, 345, 120, 'partial', 13, 16); txt(g, 358, 120, 'Br');
-    txt(g, 428, 36, '−', { size: 22 });
+    bond(g, C.x, C.y, 320, 120, 'partial', 13, 16); txt(g, 333, 120, 'Br');
+    txt(g, 396, 36, '−', { size: 22 });
   };
   FR.sn2Prod = function (svg, g) {
     var C = { x: 175, y: 120 };
@@ -526,7 +526,7 @@
         id: 'sn2', name: t('SN2: OH⁻ + bromoethane'),
         intro: t('Draw the two curly arrows of the SN2 mechanism, in order.'),
         draw: function (svg, g) { return FR.sn2React(svg, g, []); },
-        arrows: [{ from: 'lpO', to: 'C', path: [84, 113, 190, 112, 34] }, { from: 'CBr', to: 'Br', path: [262, 113, 324, 103, 22] }],
+        arrows: [{ from: 'lpO', to: 'C', path: [84, 113, 190, 112, 34] }, { from: 'CBr', to: 'Br', path: [248, 113, 296, 103, 20] }],
         spots: [['lpO', t('lone pair on O')], ['OH', t('O–H bond')], ['C', t('C atom bonded to Br')], ['CBr', t('C–Br bond')], ['Br', t('Br atom')], ['CH', t('C–H bond')]],
         start: { OH: t('The O–H bond does not break. OH⁻ uses a lone pair on O.'), C: t('The δ+ carbon is attacked; it does not give electrons. Start at the nucleophile.'), Br: t('Br does not give electrons to anything here. It leaves with the C–Br bond pair.'), CH: t('C–H bonds are not involved in this mechanism.') },
         end: { OH: t('The arrow ends at the atom that forms the new bond: the δ+ carbon.'), Br: t('The first arrow forms the new C–O bond, so it ends at carbon.'), CH: t('End at the carbon atom itself.'), lpO: t('That is where the arrow starts.') },
@@ -707,7 +707,7 @@
     var l2 = w.select({ label: t('Ligand 2'), options: ligOpts, value: 'Cl', onChange: update });
     var n2 = w.slider({ label: t('How many of ligand 2'), min: 0, max: 6, step: 1, value: 0, onInput: function () { limit(2); update(); } });
     var setF = w.readoutItem(t('Complex')), setSum = w.readoutItem(t('Working'), { text: true }), setQ = w.readoutItem(t('Charge on the complex'));
-    var svg = newSvg(w.stage, '0 0 480 250', '');
+    var svg = newSvg(w.stage, '100 15 280 225', '');
     var g = sv('g', null, svg);
     var note = el('p', { class: 'small muted r34h-note' }); w.stage.appendChild(note);
 
