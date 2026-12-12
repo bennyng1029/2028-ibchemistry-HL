@@ -1,0 +1,1074 @@
+/* r3-2h — ko question translations for IB Chem Lab.
+   Each field has the English above it as a comment. Fill in the "" values; "" means "not translated yet".
+   Keep every tag, number, formula and unit. Do not translate numeric answers or option order.
+   Markscheme points and model answers are shown in English with your translation underneath.
+   Rules, lints and workflow: docs/TRANSLATING.md. */
+S1.i18n.register('ko', 'r3-2h', {
+  questions: {
+
+    // ── r3-2h-q001 · mcq · foundation · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q001": {
+      // EN: <p>What is the standard electrode potential of the standard hydrogen electrode?</p>
+      stem: "",
+      options: [
+        // EN: +1.00 V, because the H<sup>+</sup> concentration is 1.00 <span class="unit">mol dm-3</span>
+        "",
+        // EN: +1.23 V
+        "",
+        // EN: It depends on the half-cell it is connected to.
+        "",
+        // EN: 0.00 V, by convention
+        "",
+      ],
+      hints: [
+        // EN: The potential of a single half-cell cannot be measured, so one half-cell is chosen as the reference.
+        "",
+      ],
+      // EN: <p>The standard hydrogen electrode is the reference half-cell. Its potential is set at 0.00 V by convention. Every other <i>E</i><sup>⦵</sup> value is measured relative to it.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): The 1.00 <span class="unit">mol dm-3</span> is a standard condition, not a voltage. The value of the reference is chosen, not measured.
+        "0": "",
+        // EN (option B): +1.23 V is the value for the oxygen half-cell, O<sub>2</sub> / H<sub>2</sub>O. It is a different half-equation.
+        "1": "",
+        // EN (option C): The voltmeter reading depends on the other half-cell. The value given to the hydrogen electrode itself is fixed.
+        "2": "",
+      },
+    },
+
+    // ── r3-2h-q002 · mcq · foundation · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q002": {
+      // EN: <p>Which conditions are used for measuring standard electrode potentials?</p>
+      stem: "",
+      options: [
+        // EN: 273 K, 100 kPa, solutions of 1.00 <span class="unit">mol dm-3</span>
+        "",
+        // EN: 298 K, 100 kPa, solutions of 0.100 <span class="unit">mol dm-3</span>
+        "",
+        // EN: 298 K, any pressure, any concentration
+        "",
+        // EN: 298 K, 100 kPa, solutions of 1.00 <span class="unit">mol dm-3</span>
+        "",
+      ],
+      hints: [
+        // EN: They are the same standard conditions as for ΔH<sup>⦵</sup> and Δ<i>G</i><sup>⦵</sup>, plus a fixed concentration.
+        "",
+      ],
+      // EN: <p>Standard conditions: 298 K, 100 kPa (for any gas, such as H<sub>2</sub>) and 1.00 <span class="unit">mol dm-3</span> for the ions in solution.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): 273 K is the temperature used for STP in gas calculations. Standard thermodynamic conditions use 298 K.
+        "0": "",
+        // EN (option B): Standard concentration is 1.00 <span class="unit">mol dm-3</span> for every ion in solution.
+        "1": "",
+        // EN (option C): Electrode potentials change with concentration and gas pressure, so these must be fixed for the values to be comparable.
+        "2": "",
+      },
+    },
+
+    // ── r3-2h-q003 · mcq · foundation · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q003": {
+      // EN: <p>Use these data booklet values.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Zn^2+ + 2e- <=> Zn</span></td><td class="num">−0.76</td></tr><tr><td><span class="chem">Cu^2+ + 2e- <=> Cu</span></td><td class="num">+0.34</td></tr><tr><td><span class="chem">Ag^+ + e- <=> Ag</span></td><td class="num">+0.80</td></tr><tr><td><span class="chem">Br2 + 2e- <=> 2Br^-</span></td><td class="num">+1.07</td></tr></tbody></table></div><p>Which species is the strongest oxidizing agent?</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Zn^2+</span>
+        "",
+        // EN: <span class="chem">Br2</span>
+        "",
+        // EN: <span class="chem">Cu^2+</span>
+        "",
+        // EN: <span class="chem">Ag</span>
+        "",
+      ],
+      hints: [
+        // EN: Oxidizing agents are on the left of the half-equations.
+        "",
+        // EN: The more positive <i>E</i><sup>⦵</sup>, the more readily the left-hand species is reduced.
+        "",
+      ],
+      // EN: <p>Oxidizing agents are on the left. The most positive <i>E</i><sup>⦵</sup> is +1.07 V, so <span class="chem">Br2</span> is the most easily reduced: it is the strongest oxidizing agent.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): <span class="chem">Zn^2+</span> has the most negative value, so it is the <em>weakest</em> oxidizing agent here. A negative <i>E</i><sup>⦵</sup> means the oxidized form is hard to reduce.
+        "0": "",
+        // EN (option C): <span class="chem">Cu^2+</span> is an oxidizing agent, but its <i>E</i><sup>⦵</sup> is less positive than that of bromine.
+        "2": "",
+        // EN (option D): <span class="chem">Ag</span> is on the right-hand side of its half-equation. It is a reducing agent, not an oxidizing agent.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q004 · mcq · foundation · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q004": {
+      // EN: <p>Use these data booklet values.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Mg^2+ + 2e- <=> Mg</span></td><td class="num">−2.37</td></tr><tr><td><span class="chem">Fe^2+ + 2e- <=> Fe</span></td><td class="num">−0.45</td></tr><tr><td><span class="chem">Ag^+ + e- <=> Ag</span></td><td class="num">+0.80</td></tr></tbody></table></div><p>Which species is the strongest reducing agent?</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Mg^2+</span>
+        "",
+        // EN: <span class="chem">Ag</span>
+        "",
+        // EN: <span class="chem">Ag^+</span>
+        "",
+        // EN: <span class="chem">Mg</span>
+        "",
+      ],
+      hints: [
+        // EN: Reducing agents are on the right of the half-equations.
+        "",
+        // EN: The more negative <i>E</i><sup>⦵</sup>, the more readily the right-hand species gives away electrons.
+        "",
+      ],
+      // EN: <p>Reducing agents are on the right. The most negative <i>E</i><sup>⦵</sup> is −2.37 V, so <span class="chem">Mg</span> loses electrons most readily: it is the strongest reducing agent.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): <span class="chem">Mg^2+</span> is on the left of its half-equation. It can only gain electrons, so it is an (extremely weak) oxidizing agent.
+        "0": "",
+        // EN (option B): Silver is the reduced form with the most positive <i>E</i><sup>⦵</sup>, so it is the weakest reducing agent of the three metals.
+        "1": "",
+        // EN (option C): <span class="chem">Ag^+</span> is the strongest oxidizing agent here, not a reducing agent.
+        "2": "",
+      },
+    },
+
+    // ── r3-2h-q005 · numeric · exam · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q005": {
+      // EN: <p>A nickel half-cell, <span class="chem">Ni^2+(aq) | Ni(s)</span>, is connected to a standard hydrogen electrode under standard conditions. The voltmeter reads 0.26 V, and the nickel electrode is the negative electrode.</p><p>Deduce the standard electrode potential of the nickel half-cell, in V.</p>
+      stem: "",
+      hints: [
+        // EN: The hydrogen electrode is 0.00 V, so the reading is the size of <i>E</i><sup>⦵</sup>.
+        "",
+        // EN: If the metal electrode is negative, electrons leave it: it is oxidized more readily than H<sub>2</sub>. What sign does that give?
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = 0.26 V; the nickel electrode is negative, so it is the anode.</div><div class="worked__math"><i>E</i><sup>⦵</sup>(Ni<sup>2+</sup>/Ni) = 0.00 − 0.26 = <b>−0.26 V</b></div><p>A half-cell that is negative against the hydrogen electrode has a negative <i>E</i><sup>⦵</sup>.</p>
+      solution: "",
+    },
+
+    // ── r3-2h-q006 · order · exam · AHL · Reactivity 3.2.12 · 1 mark
+    "r3-2h-q006": {
+      // EN: <p>Use the data booklet values: <span class="chem">Zn^2+</span> −0.76 V, <span class="chem">Fe^2+</span> (to Fe) −0.45 V, <span class="chem">Cu^2+</span> +0.34 V, <span class="chem">Ag^+</span> +0.80 V, <span class="chem">Cl2</span> +1.36 V.</p><p>Put these species in order of strength as oxidizing agents, <strong>weakest first</strong>.</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Zn^2+</span>
+        "",
+        // EN: <span class="chem">Fe^2+</span>
+        "",
+        // EN: <span class="chem">Cu^2+</span>
+        "",
+        // EN: <span class="chem">Ag^+</span>
+        "",
+        // EN: <span class="chem">Cl2</span>
+        "",
+      ],
+      hints: [
+        // EN: All five are on the left of their half-equations, so all are oxidizing agents.
+        "",
+        // EN: The more positive <i>E</i><sup>⦵</sup>, the stronger the oxidizing agent.
+        "",
+      ],
+      // EN: <p>Order of <i>E</i><sup>⦵</sup> from most negative to most positive: <span class="chem">Zn^2+</span> (−0.76) &lt; <span class="chem">Fe^2+</span> (−0.45) &lt; <span class="chem">Cu^2+</span> (+0.34) &lt; <span class="chem">Ag^+</span> (+0.80) &lt; <span class="chem">Cl2</span> (+1.36).</p>
+      solution: "",
+    },
+
+    // ── r3-2h-q007 · short · exam · AHL · Reactivity 3.2.12 · 2 marks
+    "r3-2h-q007": {
+      // EN: <p>Explain why standard electrode potentials are measured against a standard hydrogen electrode, rather than measured for each half-cell on its own.</p>
+      stem: "",
+      hints: [
+        // EN: What does a voltmeter actually measure?
+        "",
+        // EN: Why does every value need the same partner?
+        "",
+      ],
+      // EN: <p>Only a difference in potential between two electrodes can be measured. Choosing one reference half-cell and calling it 0.00 V lets every other half-cell be given a value on the same scale.</p>
+      solution: "",
+      // EN: <p>A voltmeter can only measure a potential <em>difference</em>, which needs a complete circuit of two half-cells. The potential of one half-cell alone cannot be measured. So a reference half-cell, the standard hydrogen electrode, is given a potential of 0.00 V, and every other half-cell is measured against it under standard conditions.</p>
+      answer: "",
+      markscheme: [
+        // EN: The potential of a single half-cell cannot be measured / only a potential difference between two half-cells can be measured.
+        "",
+        // EN: The hydrogen electrode is a reference assigned 0.00 V, so all values are measured relative to it (and can be compared).
+        "",
+      ],
+    },
+
+    // ── r3-2h-q008 · multi · exam · AHL · Reactivity 3.2.12 · 2 marks
+    "r3-2h-q008": {
+      // EN: <p>Half-cell X has a more positive standard electrode potential than half-cell Y. Which statements are correct? Select <strong>all</strong> that apply.</p>
+      stem: "",
+      options: [
+        // EN: The oxidized form in X is a stronger oxidizing agent than the oxidized form in Y.
+        "",
+        // EN: The reduced form in X is a weaker reducing agent than the reduced form in Y.
+        "",
+        // EN: In a cell made from X and Y, X is the positive electrode.
+        "",
+        // EN: The reaction at X is faster than the reaction at Y.
+        "",
+        // EN: If the half-equation of X is doubled, its <i>E</i><sup>⦵</sup> is doubled.
+        "",
+      ],
+      hints: [
+        // EN: A more positive <i>E</i><sup>⦵</sup> means the left-hand species is more easily reduced.
+        "",
+        // EN: One of the wrong statements is about kinetics, the other about stoichiometry.
+        "",
+      ],
+      // EN: <p>More positive <i>E</i><sup>⦵</sup>: the oxidized form is more easily reduced (stronger oxidizing agent), so the reduced form gives up electrons less readily (weaker reducing agent). In a cell, reduction happens at X, the positive electrode. <i>E</i><sup>⦵</sup> says nothing about rate, and it is not multiplied by coefficients.</p>
+      solution: "",
+      misconception: {
+        // EN (option D): <i>E</i><sup>⦵</sup> values tell you about the position of equilibrium and spontaneity. They say nothing about rate.
+        "3": "",
+        // EN (option E): <i>E</i><sup>⦵</sup> does not depend on the amount: it is the same however the half-equation is multiplied.
+        "4": "",
+      },
+    },
+
+    // ── r3-2h-q009 · numeric · foundation · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q009": {
+      // EN: <p>A voltaic cell is made from a zinc half-cell and a silver half-cell under standard conditions.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Zn^2+ + 2e- <=> Zn</span></td><td class="num">−0.76</td></tr><tr><td><span class="chem">Ag^+ + e- <=> Ag</span></td><td class="num">+0.80</td></tr></tbody></table></div><p>Calculate the standard cell potential, <i>E</i><sup>⦵</sup><sub>cell</sub>, in V.</p>
+      stem: "",
+      hints: [
+        // EN: The half-cell with the more positive <i>E</i><sup>⦵</sup> is the cathode.
+        "",
+        // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(cathode) − <i>E</i><sup>⦵</sup>(anode).
+        "",
+      ],
+      // EN: <div class="worked__math">Cathode: Ag (+0.80 V). Anode: Zn (−0.76 V).</div><div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.80 − (−0.76) = <b>+1.56 V</b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q010 · mcq · foundation · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q010": {
+      // EN: <p>A voltaic cell is made from a magnesium half-cell (<i>E</i><sup>⦵</sup> = −2.37 V) and a copper half-cell (<i>E</i><sup>⦵</sup> = +0.34 V). Which row is correct?</p>
+      stem: "",
+      options: [
+        // EN: Copper electrode: positive, cathode
+        "",
+        // EN: Copper electrode: negative, anode
+        "",
+        // EN: Magnesium electrode: positive, cathode
+        "",
+        // EN: Magnesium electrode: positive, anode
+        "",
+      ],
+      hints: [
+        // EN: The more positive <i>E</i><sup>⦵</sup> is reduced.
+        "",
+        // EN: In a voltaic cell: cathode positive, anode negative.
+        "",
+      ],
+      // EN: <p><span class="chem">Cu^2+</span> has the more positive <i>E</i><sup>⦵</sup>, so it is reduced at the copper electrode. Reduction happens at the cathode, which is the positive electrode of a voltaic cell. Magnesium is oxidized at the negative anode.</p>
+      solution: "",
+      misconception: {
+        // EN (option B): Copper has the more positive <i>E</i><sup>⦵</sup>, so <span class="chem">Cu^2+</span> is reduced there. Reduction happens at the cathode.
+        "1": "",
+        // EN (option C): Magnesium has the more negative <i>E</i><sup>⦵</sup>, so it is oxidized. Oxidation happens at the anode.
+        "2": "",
+        // EN (option D): In a voltaic cell the anode is the negative electrode. (In an electrolytic cell it is positive.)
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q011 · mcq · foundation · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q011": {
+      // EN: <p>In a voltaic cell made from a lead half-cell (<i>E</i><sup>⦵</sup> = −0.13 V) and a silver half-cell (<i>E</i><sup>⦵</sup> = +0.80 V), how do electrons move?</p>
+      stem: "",
+      options: [
+        // EN: From silver to lead, through the external wire
+        "",
+        // EN: From lead to silver, through the external wire
+        "",
+        // EN: From lead to silver, through the salt bridge
+        "",
+        // EN: From silver to lead, through the salt bridge
+        "",
+      ],
+      hints: [
+        // EN: Which metal is oxidized? It gives away the electrons.
+        "",
+        // EN: What carries the current in the salt bridge?
+        "",
+      ],
+      // EN: <p>Lead (−0.13 V) is oxidized: <span class="chem">Pb -> Pb^2+ + 2e-</span>. The electrons travel through the external wire to the silver electrode, where <span class="chem">Ag^+</span> is reduced. Ions, not electrons, move through the salt bridge.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Electrons leave the anode, where oxidation happens. Lead has the more negative <i>E</i><sup>⦵</sup>, so lead is the anode.
+        "0": "",
+        // EN (option C): Electrons never travel through the salt bridge. Ions move in the salt bridge; electrons move in the wire.
+        "2": "",
+        // EN (option D): Electrons do not move through the salt bridge, and they flow from the anode (lead), not from silver.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q012 · mcq · exam · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q012": {
+      // EN: <p>Calculate <i>E</i><sup>⦵</sup><sub>cell</sub> for this reaction under standard conditions.</p><p><span class="chem">Al(s) + 3Ag^+(aq) -> Al^3+(aq) + 3Ag(s)</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Al^3+ + 3e- <=> Al</span></td><td class="num">−1.66</td></tr><tr><td><span class="chem">Ag^+ + e- <=> Ag</span></td><td class="num">+0.80</td></tr></tbody></table></div>
+      stem: "",
+      options: [
+        // EN: −0.86 V
+        "",
+        // EN: +0.86 V
+        "",
+        // EN: +2.46 V
+        "",
+        // EN: +4.06 V
+        "",
+      ],
+      hints: [
+        // EN: Silver ions are reduced (cathode); aluminium is oxidized (anode).
+        "",
+        // EN: Do not multiply by 3.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(cathode) − <i>E</i><sup>⦵</sup>(anode)</div><div class="worked__math">= +0.80 − (−1.66) = <b>+2.46 V</b></div><p>The coefficient 3 balances the electrons. It does not change <i>E</i><sup>⦵</sup>.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): This adds the two values as written: +0.80 + (−1.66). Subtract the anode value from the cathode value instead.
+        "0": "",
+        // EN (option B): The sign of the aluminium value has been lost. +0.80 − (−1.66) is +0.80 + 1.66.
+        "1": "",
+        // EN (option D): This multiplies the silver value by 3. <i>E</i><sup>⦵</sup> values are never multiplied by the coefficients.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q013 · mcq · exam · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q013": {
+      // EN: <p>Use the data booklet values below. Which reaction is spontaneous under standard conditions?</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Cu^2+ + 2e- <=> Cu</span></td><td class="num">+0.34</td></tr><tr><td><span class="chem">2H^+ + 2e- <=> H2</span></td><td class="num">0.00</td></tr><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">Br2 + 2e- <=> 2Br^-</span></td><td class="num">+1.07</td></tr><tr><td><span class="chem">Cl2 + 2e- <=> 2Cl^-</span></td><td class="num">+1.36</td></tr></tbody></table></div>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Br2 + 2I^- -> 2Br^- + I2</span>
+        "",
+        // EN: <span class="chem">I2 + 2Cl^- -> 2I^- + Cl2</span>
+        "",
+        // EN: <span class="chem">Cu + 2H^+ -> Cu^2+ + H2</span>
+        "",
+        // EN: <span class="chem">I2 + 2Br^- -> 2I^- + Br2</span>
+        "",
+      ],
+      hints: [
+        // EN: For each equation, find the species that is reduced and the species that is oxidized.
+        "",
+        // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(species reduced) − <i>E</i><sup>⦵</sup>(species oxidized). Spontaneous if positive.
+        "",
+      ],
+      // EN: <div class="worked__math">Br<sub>2</sub> is reduced (+1.07 V); I<sup>−</sup> is oxidized (+0.54 V).</div><div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +1.07 − (+0.54) = +0.53 V, positive, so spontaneous.</div><p>The other three all give a negative <i>E</i><sup>⦵</sup><sub>cell</sub>.</p>
+      solution: "",
+      misconception: {
+        // EN (option B): Here <span class="chem">I2</span> would oxidize <span class="chem">Cl^-</span>. <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.54 − (+1.36) = −0.82 V, so it does not happen. The reverse is spontaneous.
+        "1": "",
+        // EN (option C): Here <span class="chem">H^+</span> would oxidize copper. <i>E</i><sup>⦵</sup><sub>cell</sub> = 0.00 − (+0.34) = −0.34 V. Copper does not react with dilute acids.
+        "2": "",
+        // EN (option D): Here <span class="chem">I2</span> would oxidize <span class="chem">Br^-</span>. <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.54 − (+1.07) = −0.53 V, so it is not spontaneous.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q014 · numeric · exam · AHL · Reactivity 3.2.13 · 1 mark
+    "r3-2h-q014": {
+      // EN: <p>Chlorine oxidizes iron(II) ions:</p><p><span class="chem">Cl2(aq) + 2Fe^2+(aq) -> 2Cl^-(aq) + 2Fe^3+(aq)</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr><tr><td><span class="chem">Cl2 + 2e- <=> 2Cl^-</span></td><td class="num">+1.36</td></tr></tbody></table></div><p>Calculate <i>E</i><sup>⦵</sup><sub>cell</sub> for this reaction, in V.</p>
+      stem: "",
+      hints: [
+        // EN: Chlorine is reduced. Which half-equation is reversed?
+        "",
+        // EN: Do not multiply the iron value by 2.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(Cl<sub>2</sub>/Cl<sup>−</sup>) − <i>E</i><sup>⦵</sup>(Fe<sup>3+</sup>/Fe<sup>2+</sup>)</div><div class="worked__math">= +1.36 − (+0.77) = <b>+0.59 V</b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q015 · short · exam · AHL · Reactivity 3.2.13 · 3 marks
+    "r3-2h-q015": {
+      // EN: <p>A student wants to know whether acidified potassium manganate(VII) can oxidize chloride ions to chlorine under standard conditions.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Cl2 + 2e- <=> 2Cl^-</span></td><td class="num">+1.36</td></tr><tr><td><span class="chem">MnO4^- + 8H^+ + 5e- <=> Mn^2+ + 4H2O</span></td><td class="num">+1.51</td></tr></tbody></table></div><p>Deduce whether the reaction is spontaneous. Include the overall equation and <i>E</i><sup>⦵</sup><sub>cell</sub>.</p>
+      stem: "",
+      hints: [
+        // EN: Manganate(VII) has the more positive <i>E</i><sup>⦵</sup>, so it is the one that is reduced.
+        "",
+        // EN: To balance: the manganese half-equation uses 5 electrons, the chlorine one 2. Find the lowest common multiple.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +1.51 − (+1.36) = +0.15 V → spontaneous</div><div class="worked__math">×2: <span class="chem">2MnO4^- + 16H^+ + 10e- -> 2Mn^2+ + 8H2O</span></div><div class="worked__math">×5: <span class="chem">10Cl^- -> 5Cl2 + 10e-</span></div><div class="worked__math"><span class="chem">2MnO4^- + 16H^+ + 10Cl^- -> 2Mn^2+ + 8H2O + 5Cl2</span></div>
+      solution: "",
+      // EN: <p><span class="chem">MnO4^-</span> is reduced and <span class="chem">Cl^-</span> is oxidized. <i>E</i><sup>⦵</sup><sub>cell</sub> = +1.51 − (+1.36) = +0.15 V. This is positive, so the reaction is spontaneous under standard conditions.</p><p><span class="chem">2MnO4^- + 16H^+ + 10Cl^- -> 2Mn^2+ + 8H2O + 5Cl2</span></p>
+      answer: "",
+      markscheme: [
+        // EN: <span class="chem">MnO4^-</span> is reduced / is the oxidizing agent AND <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.15 V.
+        "",
+        // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> is positive, so the reaction is spontaneous (under standard conditions).
+        "",
+        // EN: Balanced equation: <span class="chem">2MnO4^- + 16H^+ + 10Cl^- -> 2Mn^2+ + 8H2O + 5Cl2</span>.
+        "",
+      ],
+    },
+
+    // ── r3-2h-q016 · numeric · challenge · AHL · Reactivity 3.2.13 · 2 marks
+    "r3-2h-q016": {
+      // EN: <p>A half-cell of an unknown metal M in a 1.00 <span class="unit">mol dm-3</span> solution of <span class="chem">M^2+</span> is connected to a standard copper half-cell (<i>E</i><sup>⦵</sup> = +0.34 V). The cell potential is 1.52 V, and the copper electrode is positive.</p><p>Determine the standard electrode potential of the <span class="chem">M^2+</span> / M half-cell, in V.</p>
+      stem: "",
+      hints: [
+        // EN: Copper is the cathode, so M is the anode.
+        "",
+        // EN: Rearrange <i>E</i><sup>⦵</sup><sub>cell</sub> = <i>E</i><sup>⦵</sup>(cathode) − <i>E</i><sup>⦵</sup>(anode).
+        "",
+      ],
+      // EN: <div class="worked__math">1.52 = +0.34 − <i>E</i><sup>⦵</sup>(M<sup>2+</sup>/M)</div><div class="worked__math"><i>E</i><sup>⦵</sup>(M<sup>2+</sup>/M) = 0.34 − 1.52 = <b>−1.18 V</b></div><p>This matches manganese in the data booklet.</p>
+      solution: "",
+    },
+
+    // ── r3-2h-q017 · multi · challenge · AHL · Reactivity 3.2.13 · 2 marks
+    "r3-2h-q017": {
+      // EN: <p>Use the data booklet values below.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Zn^2+ + 2e- <=> Zn</span></td><td class="num">−0.76</td></tr><tr><td><span class="chem">Fe^2+ + 2e- <=> Fe</span></td><td class="num">−0.45</td></tr><tr><td><span class="chem">Ni^2+ + 2e- <=> Ni</span></td><td class="num">−0.26</td></tr><tr><td><span class="chem">2H^+ + 2e- <=> H2</span></td><td class="num">0.00</td></tr><tr><td><span class="chem">Cu^2+ + 2e- <=> Cu</span></td><td class="num">+0.34</td></tr><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr><tr><td><span class="chem">Br2 + 2e- <=> 2Br^-</span></td><td class="num">+1.07</td></tr></tbody></table></div><p>Which species can reduce <span class="chem">I2</span> to <span class="chem">I^-</span> but <strong>cannot</strong> reduce <span class="chem">Fe^2+</span> to <span class="chem">Fe</span>, under standard conditions? Select <strong>all</strong> that apply.</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Zn</span>
+        "",
+        // EN: <span class="chem">Ni</span>
+        "",
+        // EN: <span class="chem">H2</span>
+        "",
+        // EN: <span class="chem">Cu</span>
+        "",
+        // EN: <span class="chem">Fe^2+</span>
+        "",
+        // EN: <span class="chem">Br^-</span>
+        "",
+      ],
+      hints: [
+        // EN: To reduce <span class="chem">I2</span>, the reducing agent's half-equation must have <i>E</i><sup>⦵</sup> less positive than +0.54 V.
+        "",
+        // EN: To be unable to reduce <span class="chem">Fe^2+</span>, its <i>E</i><sup>⦵</sup> must be more positive than −0.45 V.
+        "",
+      ],
+      // EN: <p>The reducing agent must come from a half-equation with <i>E</i><sup>⦵</sup> between −0.45 V and +0.54 V. These are Ni (−0.26 V), H<sub>2</sub> (0.00 V) and Cu (+0.34 V). Zn is too strong; <span class="chem">Fe^2+</span> and <span class="chem">Br^-</span> are too weak.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Zinc (−0.76 V) is below iron on the ladder, so it is a strong enough reducing agent to reduce <span class="chem">Fe^2+</span> as well.
+        "0": "",
+        // EN (option E): <span class="chem">Fe^2+</span> as a reducing agent belongs to the +0.77 V half-equation. That is above iodine, so it cannot reduce <span class="chem">I2</span>.
+        "4": "",
+        // EN (option F): <span class="chem">Br^-</span> belongs to the +1.07 V half-equation, above iodine, so it cannot reduce <span class="chem">I2</span>.
+        "5": "",
+      },
+    },
+
+    // ── r3-2h-q018 · short · challenge · AHL · Reactivity 3.2.13 · 2 marks
+    "r3-2h-q018": {
+      // EN: <p><i>E</i><sup>⦵</sup><sub>cell</sub> for the reaction between magnesium and water is large and positive. Yet a piece of magnesium ribbon in cold water shows almost no visible reaction.</p><p>Suggest two reasons why a positive <i>E</i><sup>⦵</sup><sub>cell</sub> does not guarantee that a reaction will be seen.</p>
+      stem: "",
+      hints: [
+        // EN: Think about kinetics (Reactivity 2.2).
+        "",
+        // EN: What conditions does a "standard" value assume?
+        "",
+      ],
+      // EN: <p>Spontaneous does not mean fast. A high activation energy or a protective surface layer can make a favourable reaction too slow to see. And <i>E</i><sup>⦵</sup><sub>cell</sub> is calculated for standard conditions, which may not apply.</p>
+      solution: "",
+      // EN: <p><i>E</i><sup>⦵</sup><sub>cell</sub> shows that a reaction is thermodynamically favourable, but says nothing about its rate: the activation energy may be high, so the reaction is very slow (here a surface oxide layer also protects the metal). Also, <i>E</i><sup>⦵</sup><sub>cell</sub> applies to standard conditions; real concentrations, pressures or temperature may differ.</p>
+      answer: "",
+      markscheme: [
+        // EN: <i>E</i><sup>⦵</sup> / <i>E</i><sup>⦵</sup><sub>cell</sub> gives no information about rate / the activation energy may be high / the reaction may be very slow (accept: a protective oxide layer).
+        "",
+        // EN: Conditions are not standard (concentration, pressure or temperature differ from standard values).
+        "",
+      ],
+    },
+
+    // ── r3-2h-q019 · mcq · foundation · AHL · Reactivity 3.2.14 · 1 mark
+    "r3-2h-q019": {
+      // EN: <p>A redox reaction has a positive <i>E</i><sup>⦵</sup><sub>cell</sub>. What can be deduced about Δ<i>G</i><sup>⦵</sup> for the reaction?</p>
+      stem: "",
+      options: [
+        // EN: Δ<i>G</i><sup>⦵</sup> is positive, so the reaction is spontaneous.
+        "",
+        // EN: Δ<i>G</i><sup>⦵</sup> is negative, so the reaction is spontaneous.
+        "",
+        // EN: Δ<i>G</i><sup>⦵</sup> is positive, so the reaction is not spontaneous.
+        "",
+        // EN: Δ<i>G</i><sup>⦵</sup> is zero.
+        "",
+      ],
+      hints: [
+        // EN: Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>. <i>n</i> and <i>F</i> are always positive.
+        "",
+      ],
+      // EN: <p>Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>. With <i>n</i> and <i>F</i> positive, a positive <i>E</i><sup>⦵</sup><sub>cell</sub> gives a negative Δ<i>G</i><sup>⦵</sup>: the reaction is spontaneous.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): A spontaneous reaction has a negative Δ<i>G</i><sup>⦵</sup> (Reactivity 1.4). The two signs are linked by the minus sign in Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>.
+        "0": "",
+        // EN (option C): Because of the minus sign in Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, a positive <i>E</i><sup>⦵</sup><sub>cell</sub> gives a negative Δ<i>G</i><sup>⦵</sup>.
+        "2": "",
+        // EN (option D): Δ<i>G</i><sup>⦵</sup> is zero only when <i>E</i><sup>⦵</sup><sub>cell</sub> is zero.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q020 · numeric · foundation · AHL · Reactivity 3.2.14 · 2 marks
+    "r3-2h-q020": {
+      // EN: <p>For the reaction <span class="chem">Mg(s) + Cu^2+(aq) -> Mg^2+(aq) + Cu(s)</span>, <i>E</i><sup>⦵</sup><sub>cell</sub> = +2.71 V.</p><p>Calculate Δ<i>G</i><sup>⦵</sup>, in <span class="unit">kJ mol-1</span>. Use <i>F</i> = 9.65 × 10<sup>4</sup> <span class="unit">C mol-1</span>.</p>
+      stem: "",
+      hints: [
+        // EN: How many electrons are transferred in the equation as written?
+        "",
+        // EN: Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> gives J mol<sup>−1</sup>. Divide by 1000 for kJ.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>n</i> = 2 (each Mg gives two electrons to one Cu<sup>2+</sup>)</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 2.71 = −523 030 J mol<sup>−1</sup></div><div class="worked__math">= <b>−523 kJ mol<sup>−1</sup></b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q021 · numeric · exam · AHL · Reactivity 3.2.14 · 2 marks
+    "r3-2h-q021": {
+      // EN: <p>Chlorine reacts with bromide ions: <span class="chem">Cl2 + 2Br^- -> 2Cl^- + Br2</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">Br2 + 2e- <=> 2Br^-</span></td><td class="num">+1.07</td></tr><tr><td><span class="chem">Cl2 + 2e- <=> 2Cl^-</span></td><td class="num">+1.36</td></tr></tbody></table></div><p>Calculate Δ<i>G</i><sup>⦵</sup> for this reaction, in <span class="unit">kJ mol-1</span>.</p>
+      stem: "",
+      hints: [
+        // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> = +1.36 − (+1.07). Then find <i>n</i> from the equation.
+        "",
+        // EN: Two electrons pass from 2Br<sup>−</sup> to Cl<sub>2</sub>.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +1.36 − 1.07 = +0.29 V</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.29 = −55 970 J mol<sup>−1</sup></div><div class="worked__math">= <b>−56.0 kJ mol<sup>−1</sup></b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q022 · mcq · exam · AHL · Reactivity 3.2.14 · 1 mark
+    "r3-2h-q022": {
+      // EN: <p>For <span class="chem">Al(s) + 3Ag^+(aq) -> Al^3+(aq) + 3Ag(s)</span>, <i>E</i><sup>⦵</sup><sub>cell</sub> = +2.46 V. What is Δ<i>G</i><sup>⦵</sup>?</p>
+      stem: "",
+      options: [
+        // EN: −237 <span class="unit">kJ mol-1</span>
+        "",
+        // EN: −712 <span class="unit">kJ mol-1</span>
+        "",
+        // EN: +712 <span class="unit">kJ mol-1</span>
+        "",
+        // EN: −2140 <span class="unit">kJ mol-1</span>
+        "",
+      ],
+      hints: [
+        // EN: <i>n</i> is the number of electrons transferred in the equation as written.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>n</i> = 3</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −3 × 96 500 × 2.46 = −712 170 J mol<sup>−1</sup> = <b>−712 kJ mol<sup>−1</sup></b></div>
+      solution: "",
+      misconception: {
+        // EN (option A): This uses <i>n</i> = 1. Each aluminium atom loses three electrons, one to each of three silver ions, so <i>n</i> = 3.
+        "0": "",
+        // EN (option C): The minus sign has been lost. A positive <i>E</i><sup>⦵</sup><sub>cell</sub> always gives a negative Δ<i>G</i><sup>⦵</sup>.
+        "2": "",
+        // EN (option D): This multiplies by 3 twice: once in <i>n</i> and once more by tripling <i>E</i><sup>⦵</sup><sub>cell</sub>. <i>E</i><sup>⦵</sup><sub>cell</sub> is never multiplied.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q023 · numeric · exam · AHL · Reactivity 3.2.14 · 3 marks
+    "r3-2h-q023": {
+      // EN: <p>Iron(III) ions oxidize iodide ions:</p><p><span class="chem">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr></tbody></table></div><p>Determine Δ<i>G</i><sup>⦵</sup> for this reaction, in <span class="unit">kJ mol-1</span>.</p>
+      stem: "",
+      hints: [
+        // EN: First find <i>E</i><sup>⦵</sup><sub>cell</sub>. Which species is reduced?
+        "",
+        // EN: Two electrons are transferred in the equation as written.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.77 − (+0.54) = +0.23 V</div><div class="worked__math"><i>n</i> = 2</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.23 = −44 390 J mol<sup>−1</sup> = <b>−44.4 kJ mol<sup>−1</sup></b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q024 · short · challenge · AHL · Reactivity 3.2.14 · 2 marks
+    "r3-2h-q024": {
+      // EN: <p>Two equations describe the same reaction:</p><p>(1) <span class="chem">Cu + 2Ag^+ -> Cu^2+ + 2Ag</span></p><p>(2) <span class="chem">2Cu + 4Ag^+ -> 2Cu^2+ + 4Ag</span></p><p>Compare <i>E</i><sup>⦵</sup><sub>cell</sub> and Δ<i>G</i><sup>⦵</sup> for equations (1) and (2). Explain your answer.</p>
+      stem: "",
+      hints: [
+        // EN: Does a voltage depend on how much of the reaction there is?
+        "",
+        // EN: Count <i>n</i> in each equation.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.80 − (+0.34) = +0.46 V for both</div><div class="worked__math">(1): Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88.8 kJ mol<sup>−1</sup></div><div class="worked__math">(2): Δ<i>G</i><sup>⦵</sup> = −4 × 96 500 × 0.46 = −178 kJ mol<sup>−1</sup></div>
+      solution: "",
+      // EN: <p><i>E</i><sup>⦵</sup><sub>cell</sub> is the same for both (+0.46 V), because a potential does not depend on the amount of substance. Δ<i>G</i><sup>⦵</sup> for (2) is twice that for (1), because <i>n</i> doubles from 2 to 4: Δ<i>G</i><sup>⦵</sup> is per mole of reaction <em>as written</em>.</p>
+      answer: "",
+      markscheme: [
+        // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> is the same for both equations (it does not depend on the amount / coefficients).
+        "",
+        // EN: Δ<i>G</i><sup>⦵</sup>(2) = 2 × Δ<i>G</i><sup>⦵</sup>(1), because <i>n</i> is 4 instead of 2 (Δ<i>G</i><sup>⦵</sup> refers to the equation as written).
+        "",
+      ],
+    },
+
+    // ── r3-2h-q025 · numeric · challenge · AHL · Reactivity 3.2.14 · 2 marks
+    "r3-2h-q025": {
+      // EN: <p>For a redox reaction in which two electrons are transferred, Δ<i>G</i><sup>⦵</sup> = −409 <span class="unit">kJ mol-1</span>.</p><p>Calculate <i>E</i><sup>⦵</sup><sub>cell</sub>, in V.</p>
+      stem: "",
+      hints: [
+        // EN: Rearrange: <i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>).
+        "",
+        // EN: Convert Δ<i>G</i><sup>⦵</sup> to J mol<sup>−1</sup> first.
+        "",
+      ],
+      // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)</div><div class="worked__math">= −(−409 000) / (2 × 96 500) = <b>+2.12 V</b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q026 · numeric · challenge · AHL · Reactivity 3.2.14 · 3 marks
+    "r3-2h-q026": {
+      // EN: <p>For <span class="chem">Cu(s) + 2Ag^+(aq) <=> Cu^2+(aq) + 2Ag(s)</span>, <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.46 V.</p><p>Calculate the equilibrium constant, <i>K</i>, at 298 K. Use Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> and Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> (Reactivity 1.4), with <i>R</i> = 8.31 <span class="unit">J K-1 mol-1</span>.</p>
+      stem: "",
+      hints: [
+        // EN: First find Δ<i>G</i><sup>⦵</sup> in J mol<sup>−1</sup>, with <i>n</i> = 2.
+        "",
+        // EN: ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> / (<i>RT</i>). Then <i>K</i> = e<sup>ln <i>K</i></sup>.
+        "",
+      ],
+      // EN: <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88 780 J mol<sup>−1</sup></div><div class="worked__math">ln <i>K</i> = 88 780 / (8.31 × 298) = 35.85</div><div class="worked__math"><i>K</i> = e<sup>35.85</sup> = <b>3.7 × 10<sup>15</sup></b></div><p>A very large <i>K</i>: the reaction goes essentially to completion.</p>
+      solution: "",
+    },
+
+    // ── r3-2h-q027 · multi · exam · AHL · Reactivity 3.2.14 · 2 marks
+    "r3-2h-q027": {
+      // EN: <p>Which statements about Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> are correct? Select <strong>all</strong> that apply.</p>
+      stem: "",
+      options: [
+        // EN: <i>n</i> is the number of moles of electrons transferred in the equation as written.
+        "",
+        // EN: Using <i>F</i> in <span class="unit">C mol-1</span> and <i>E</i><sup>⦵</sup> in V gives Δ<i>G</i><sup>⦵</sup> in J mol<sup>−1</sup>.
+        "",
+        // EN: A negative <i>E</i><sup>⦵</sup><sub>cell</sub> gives a positive Δ<i>G</i><sup>⦵</sup>: the reaction is not spontaneous as written.
+        "",
+        // EN: <i>n</i> is the number of moles of ions in the equation.
+        "",
+        // EN: The equation gives Δ<i>G</i><sup>⦵</sup> directly in kJ mol<sup>−1</sup>.
+        "",
+      ],
+      hints: [
+        // EN: 1 C × 1 V = 1 J.
+        "",
+      ],
+      // EN: <p><i>n</i> is the amount of electrons transferred. Coulombs × volts = joules, so the result is in J mol<sup>−1</sup>; divide by 1000 for kJ mol<sup>−1</sup>. The minus sign means negative <i>E</i><sup>⦵</sup><sub>cell</sub> ↔ positive Δ<i>G</i><sup>⦵</sup>.</p>
+      solution: "",
+      misconception: {
+        // EN (option D): <i>n</i> counts electrons, not ions. Find it from the balanced half-equations.
+        "3": "",
+        // EN (option E): C mol<sup>−1</sup> × V = J mol<sup>−1</sup>. You must divide by 1000 to get kJ mol<sup>−1</sup>.
+        "4": "",
+      },
+    },
+
+    // ── r3-2h-q028 · mcq · foundation · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q028": {
+      // EN: <p>Aqueous sodium chloride is electrolysed with inert electrodes. What is formed at the cathode?</p>
+      stem: "",
+      options: [
+        // EN: sodium
+        "",
+        // EN: hydrogen
+        "",
+        // EN: chlorine
+        "",
+        // EN: oxygen
+        "",
+      ],
+      hints: [
+        // EN: Compare <i>E</i><sup>⦵</sup> for <span class="chem">Na^+</span> (−2.71 V) with water (−0.83 V).
+        "",
+      ],
+      // EN: <p>At the cathode the species with the more positive <i>E</i><sup>⦵</sup> is reduced. Water (−0.83 V) beats <span class="chem">Na^+</span> (−2.71 V): <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Sodium forms only from <em>molten</em> sodium chloride. In water, <span class="chem">H2O</span> (−0.83 V) is reduced much more readily than <span class="chem">Na^+</span> (−2.71 V).
+        "0": "",
+        // EN (option C): Chlorine forms by oxidation of chloride ions. Oxidation happens at the anode.
+        "2": "",
+        // EN (option D): Oxygen forms by oxidation of water. Oxidation happens at the anode.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q029 · mcq · foundation · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q029": {
+      // EN: <p>Aqueous copper(II) sulfate is electrolysed with inert electrodes. What is formed at the anode?</p>
+      stem: "",
+      options: [
+        // EN: copper
+        "",
+        // EN: sulfur dioxide
+        "",
+        // EN: oxygen
+        "",
+        // EN: hydrogen
+        "",
+      ],
+      hints: [
+        // EN: Which species can be oxidized at the anode: sulfate ions or water?
+        "",
+      ],
+      // EN: <p>Sulfate ions are not oxidized, so water is: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. Oxygen forms at the anode.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Copper forms by reduction of <span class="chem">Cu^2+</span>, at the cathode.
+        "0": "",
+        // EN (option B): Sulfate ions are very hard to oxidize, so they are not discharged. Water is oxidized instead.
+        "1": "",
+        // EN (option D): Hydrogen would come from reduction, at the cathode. Here <span class="chem">Cu^2+</span> is reduced there instead.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q030 · mcq · exam · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q030": {
+      // EN: <p>Aqueous sodium chloride is electrolysed with inert electrodes, first as a concentrated solution and then as a very dilute solution. What is the main product at the anode in each case?</p>
+      stem: "",
+      options: [
+        // EN: concentrated: chlorine; dilute: chlorine
+        "",
+        // EN: concentrated: oxygen; dilute: chlorine
+        "",
+        // EN: concentrated: sodium; dilute: hydrogen
+        "",
+        // EN: concentrated: chlorine; dilute: oxygen
+        "",
+      ],
+      hints: [
+        // EN: The <i>E</i><sup>⦵</sup> values for water (+1.23 V) and chloride (+1.36 V) are close.
+        "",
+        // EN: Which ion is present in large amounts in the concentrated solution?
+        "",
+      ],
+      // EN: <p><i>E</i><sup>⦵</sup> values favour oxidation of water slightly. In concentrated solution, the high <span class="chem">Cl^-</span> concentration makes chlorine the main product. In dilute solution, mainly oxygen forms.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): In a very dilute solution there are few chloride ions, and <i>E</i><sup>⦵</sup> favours water (+1.23 V against +1.36 V). Mainly oxygen forms.
+        "0": "",
+        // EN (option B): This is the wrong way round. A high chloride concentration makes chlorine the main product.
+        "1": "",
+        // EN (option C): Sodium and hydrogen would both come from reduction, which happens at the cathode, not the anode.
+        "2": "",
+      },
+    },
+
+    // ── r3-2h-q031 · short · exam · AHL · Reactivity 3.2.15 · 3 marks
+    "r3-2h-q031": {
+      // EN: <p>Concentrated aqueous potassium chloride is electrolysed with inert electrodes. Hydrogen, not potassium, forms at the cathode.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">K^+ + e- <=> K</span></td><td class="num">−2.93</td></tr><tr><td><span class="chem">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr></tbody></table></div><p>Explain this, and write the half-equation for the reaction at the cathode.</p>
+      stem: "",
+      hints: [
+        // EN: Reduction happens at the cathode. Which two species could be reduced?
+        "",
+        // EN: The more positive <i>E</i><sup>⦵</sup> wins.
+        "",
+      ],
+      // EN: <p>Compare: <span class="chem">K^+</span> −2.93 V; water −0.83 V. Water is reduced: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>. The <span class="chem">OH^-</span> ions formed make the solution alkaline.</p>
+      solution: "",
+      // EN: <p>At the cathode, the species that is most easily reduced is discharged: the one with the more positive <i>E</i><sup>⦵</sup>. Water (−0.83 V) has a much more positive <i>E</i><sup>⦵</sup> than <span class="chem">K^+</span> (−2.93 V), so water is reduced: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.</p>
+      answer: "",
+      markscheme: [
+        // EN: Water and <span class="chem">K^+</span> both compete to be reduced at the cathode.
+        "",
+        // EN: <i>E</i><sup>⦵</sup> for water (−0.83 V) is more positive / less negative than for <span class="chem">K^+</span> (−2.93 V), so water is more easily reduced.
+        "",
+        // EN: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span> (accept <span class="chem">2H^+ + 2e- -> H2</span>).
+        "",
+      ],
+    },
+
+    // ── r3-2h-q032 · order · exam · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q032": {
+      // EN: <p>Use these values: <span class="chem">Ag^+</span> +0.80 V, <span class="chem">Cu^2+</span> +0.34 V, <span class="chem">H2O</span> (to <span class="chem">H2</span>) −0.83 V, <span class="chem">Na^+</span> −2.71 V.</p><p>Put these species in order of how readily they are reduced at the cathode in aqueous electrolysis, <strong>most readily reduced first</strong>.</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Ag^+</span>
+        "",
+        // EN: <span class="chem">Cu^2+</span>
+        "",
+        // EN: <span class="chem">H2O</span>
+        "",
+        // EN: <span class="chem">Na^+</span>
+        "",
+      ],
+      hints: [
+        // EN: The more positive <i>E</i><sup>⦵</sup>, the more readily the species is reduced.
+        "",
+      ],
+      // EN: <p><span class="chem">Ag^+</span> (+0.80) &gt; <span class="chem">Cu^2+</span> (+0.34) &gt; <span class="chem">H2O</span> (−0.83) &gt; <span class="chem">Na^+</span> (−2.71). So silver and copper are deposited from their solutions, but sodium never is: water is reduced first.</p>
+      solution: "",
+    },
+
+    // ── r3-2h-q033 · multi · exam · AHL · Reactivity 3.2.15 · 2 marks
+    "r3-2h-q033": {
+      // EN: <p>Aqueous copper(II) sulfate is electrolysed using two <strong>copper</strong> electrodes. Which observations are expected? Select <strong>all</strong> that apply.</p>
+      stem: "",
+      options: [
+        // EN: The cathode gains mass.
+        "",
+        // EN: The anode loses mass.
+        "",
+        // EN: The blue colour of the solution stays the same.
+        "",
+        // EN: Bubbles of oxygen form at the anode.
+        "",
+        // EN: The solution becomes acidic.
+        "",
+      ],
+      hints: [
+        // EN: Which is more easily oxidized at the anode: copper metal (+0.34 V) or water (+1.23 V)?
+        "",
+        // EN: Copper enters the solution at one electrode and leaves it at the other.
+        "",
+      ],
+      // EN: <p>Anode: <span class="chem">Cu -> Cu^2+ + 2e-</span> (it dissolves). Cathode: <span class="chem">Cu^2+ + 2e- -> Cu</span> (it gains mass). Copper ions are added and removed at the same rate, so the concentration and colour do not change.</p>
+      solution: "",
+      misconception: {
+        // EN (option D): With a copper anode, copper (+0.34 V) is oxidized much more readily than water (+1.23 V), so the anode dissolves instead of making oxygen.
+        "3": "",
+        // EN (option E): Acid forms only when water is oxidized at the anode. Here the copper anode is oxidized instead.
+        "4": "",
+      },
+    },
+
+    // ── r3-2h-q034 · short · challenge · AHL · Reactivity 3.2.15 · 4 marks
+    "r3-2h-q034": {
+      // EN: <p>Aqueous potassium iodide is electrolysed with inert electrodes.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">K^+ + e- <=> K</span></td><td class="num">−2.93</td></tr><tr><td><span class="chem">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class="num">+1.23</td></tr></tbody></table></div><p>Deduce the product at each electrode, with half-equations, and state what happens to the pH of the solution.</p>
+      stem: "",
+      hints: [
+        // EN: At the anode, the half-equation with the less positive <i>E</i><sup>⦵</sup> runs backwards (oxidation).
+        "",
+        // EN: Which ions are left in solution at the end?
+        "",
+      ],
+      // EN: <div class="worked__math">Cathode: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span></div><div class="worked__math">Anode: <span class="chem">2I^- -> I2 + 2e-</span></div><p><span class="chem">K^+</span> and <span class="chem">OH^-</span> remain, so the solution becomes alkaline. Iodine colours the solution near the anode brown.</p>
+      solution: "",
+      // EN: <p>Cathode: water (−0.83 V) is reduced rather than <span class="chem">K^+</span> (−2.93 V): <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>. Anode: <span class="chem">I^-</span> (+0.54 V) is oxidized rather than water (+1.23 V): <span class="chem">2I^- -> I2 + 2e-</span>. The pH rises: <span class="chem">OH^-</span> ions build up, so the solution becomes alkaline (KOH forms).</p>
+      answer: "",
+      markscheme: [
+        // EN: Cathode: hydrogen, because water has the more positive <i>E</i><sup>⦵</sup> than <span class="chem">K^+</span>.
+        "",
+        // EN: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.
+        "",
+        // EN: Anode: iodine, <span class="chem">2I^- -> I2 + 2e-</span>, because <span class="chem">I^-</span> (+0.54 V) is more easily oxidized than water (+1.23 V).
+        "",
+        // EN: pH increases / the solution becomes alkaline (OH<sup>−</sup> forms).
+        "",
+      ],
+    },
+
+    // ── r3-2h-q035 · mcq · challenge · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q035": {
+      // EN: <p>Aqueous copper(II) sulfate is electrolysed with inert electrodes for a long time. What happens to the solution?</p>
+      stem: "",
+      options: [
+        // EN: The blue colour fades and the pH rises.
+        "",
+        // EN: The blue colour stays the same and the pH stays the same.
+        "",
+        // EN: The blue colour fades and the pH falls.
+        "",
+        // EN: The blue colour stays the same and the pH falls.
+        "",
+      ],
+      hints: [
+        // EN: What happens to <span class="chem">Cu^2+</span> at the cathode? Is it replaced?
+        "",
+        // EN: Write the anode half-equation. What ion does it produce?
+        "",
+      ],
+      // EN: <p>Cathode: <span class="chem">Cu^2+</span> is deposited, so the blue fades. Anode: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>, so <span class="chem">H^+</span> builds up (with the sulfate ions, sulfuric acid forms) and the pH falls.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): The anode makes <span class="chem">H^+</span>, not <span class="chem">OH^-</span>: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. <span class="chem">OH^-</span> would form only if water were reduced at the cathode.
+        "0": "",
+        // EN (option B): That is what happens with <em>copper</em> electrodes. With inert electrodes, copper ions are removed and not replaced.
+        "1": "",
+        // EN (option D): Copper ions are deposited on the cathode and not replaced, so the blue colour must fade.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q036 · numeric · foundation · AHL · Reactivity 3.2.15 · 1 mark
+    "r3-2h-q036": {
+      // EN: <p>Water acidified with dilute sulfuric acid is electrolysed with inert electrodes. 36.0 <span class="unit">cm3</span> of hydrogen is collected at the cathode.</p><p>Calculate the volume of oxygen collected at the anode at the same temperature and pressure, in <span class="unit">cm3</span>.</p>
+      stem: "",
+      hints: [
+        // EN: Overall: <span class="chem">2H2O -> 2H2 + O2</span>.
+        "",
+        // EN: Equal amounts of gas have equal volumes at the same temperature and pressure.
+        "",
+      ],
+      // EN: <div class="worked__math">Cathode: <span class="chem">4H^+ + 4e- -> 2H2</span>; anode: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span></div><div class="worked__math">For 4 electrons: 2 mol H<sub>2</sub> and 1 mol O<sub>2</sub></div><div class="worked__math"><i>V</i>(O<sub>2</sub>) = 36.0 / 2 = <b>18.0 cm<sup>3</sup></b></div>
+      solution: "",
+    },
+
+    // ── r3-2h-q037 · mcq · foundation · AHL · Reactivity 3.2.16 · 1 mark
+    "r3-2h-q037": {
+      // EN: <p>A steel spoon is to be electroplated with silver. Which electrode should the spoon be?</p>
+      stem: "",
+      options: [
+        // EN: The anode, connected to the positive terminal
+        "",
+        // EN: The cathode, connected to the positive terminal
+        "",
+        // EN: Either electrode: it makes no difference
+        "",
+        // EN: The cathode, connected to the negative terminal
+        "",
+      ],
+      hints: [
+        // EN: <span class="chem">Ag^+ + e- -> Ag</span> is a reduction.
+        "",
+      ],
+      // EN: <p>The silver must be deposited by reduction, <span class="chem">Ag^+ + e- -> Ag</span>, which happens at the cathode. In electrolysis the cathode is connected to the negative terminal.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): Metal ions gain electrons to form metal. That is reduction, which happens at the cathode. As the anode, the spoon would be oxidized and would corrode.
+        "0": "",
+        // EN (option B): In an electrolytic cell the cathode is the <em>negative</em> electrode.
+        "1": "",
+        // EN (option C): Only the cathode receives the deposit, because only there are metal ions reduced.
+        "2": "",
+      },
+    },
+
+    // ── r3-2h-q038 · multi · foundation · AHL · Reactivity 3.2.16 · 2 marks
+    "r3-2h-q038": {
+      // EN: <p>A brass key is to be nickel-plated. Which features of the set-up are correct? Select <strong>all</strong> that apply.</p>
+      stem: "",
+      options: [
+        // EN: The key is the cathode.
+        "",
+        // EN: The anode is a bar of nickel.
+        "",
+        // EN: The electrolyte is an aqueous solution of a nickel(II) salt.
+        "",
+        // EN: The key is connected to the positive terminal.
+        "",
+        // EN: The electrolyte is aqueous sodium chloride.
+        "",
+      ],
+      hints: [
+        // EN: Where does the nickel come from? Where is it deposited?
+        "",
+      ],
+      // EN: <p>Object = cathode (negative). Anode = nickel bar, which dissolves: <span class="chem">Ni -> Ni^2+ + 2e-</span>. Electrolyte contains <span class="chem">Ni^2+</span>, which is deposited on the key: <span class="chem">Ni^2+ + 2e- -> Ni</span>.</p>
+      solution: "",
+      misconception: {
+        // EN (option D): The positive electrode is the anode, where oxidation happens. The key would corrode, not be plated.
+        "3": "",
+        // EN (option E): There are no nickel ions to deposit. At the cathode, water would be reduced to hydrogen.
+        "4": "",
+      },
+    },
+
+    // ── r3-2h-q039 · short · exam · AHL · Reactivity 3.2.16 · 3 marks
+    "r3-2h-q039": {
+      // EN: <p>Describe how a copper ring could be electroplated with silver. Include the half-equations at both electrodes.</p>
+      stem: "",
+      hints: [
+        // EN: Three things to choose: the electrode the ring is, the other electrode, the electrolyte.
+        "",
+      ],
+      // EN: <p>Ring = cathode (−); silver bar = anode (+); electrolyte = silver nitrate solution. Silver dissolves at the anode and is deposited on the ring, so the concentration of <span class="chem">Ag^+</span> stays constant.</p>
+      solution: "",
+      // EN: <p>Connect the ring to the negative terminal of a DC supply, so it is the cathode, and a bar of silver to the positive terminal as the anode. Dip both into a solution of a silver salt, such as aqueous silver nitrate. Anode: <span class="chem">Ag -> Ag^+ + e-</span>. Cathode (ring): <span class="chem">Ag^+ + e- -> Ag</span>.</p>
+      answer: "",
+      markscheme: [
+        // EN: The ring is the cathode / connected to the negative terminal, AND the anode is silver.
+        "",
+        // EN: The electrolyte contains <span class="chem">Ag^+</span> ions (e.g. AgNO<sub>3</sub>(aq)).
+        "",
+        // EN: Both half-equations: anode <span class="chem">Ag -> Ag^+ + e-</span>; cathode <span class="chem">Ag^+ + e- -> Ag</span>.
+        "",
+      ],
+    },
+
+    // ── r3-2h-q040 · mcq · exam · AHL · Reactivity 3.2.16 · 1 mark
+    "r3-2h-q040": {
+      // EN: <p>An iron nail is copper-plated, with a copper anode in aqueous copper(II) sulfate. Which half-equation shows the reaction at the anode?</p>
+      stem: "",
+      options: [
+        // EN: <span class="chem">Cu^2+ + 2e- -> Cu</span>
+        "",
+        // EN: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>
+        "",
+        // EN: <span class="chem">Cu -> Cu^2+ + 2e-</span>
+        "",
+        // EN: <span class="chem">Fe -> Fe^2+ + 2e-</span>
+        "",
+      ],
+      hints: [
+        // EN: The anode is made of copper. Oxidation happens at the anode.
+        "",
+      ],
+      // EN: <p>At the copper anode, copper atoms are oxidized and dissolve: <span class="chem">Cu -> Cu^2+ + 2e-</span>. These ions replace the <span class="chem">Cu^2+</span> deposited on the nail.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): This is reduction, the reaction on the nail at the cathode.
+        "0": "",
+        // EN (option B): Water is oxidized only when the anode is inert. Copper (+0.34 V) is oxidized more readily than water (+1.23 V).
+        "1": "",
+        // EN (option D): The iron nail is the cathode, so it is not oxidized. This would happen only if it were wrongly connected as the anode.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q041 · mcq · challenge · AHL · Reactivity 3.2.16 · 1 mark
+    "r3-2h-q041": {
+      // EN: <p>A student copper-plates a key in aqueous copper(II) sulfate, but uses a graphite rod as the anode instead of a copper bar. How does this change the process?</p>
+      stem: "",
+      options: [
+        // EN: Nothing changes: copper is still deposited and the <span class="chem">Cu^2+</span> concentration stays constant.
+        "",
+        // EN: Oxygen forms at the anode and the concentration of <span class="chem">Cu^2+</span> falls, so the plating slows down.
+        "",
+        // EN: No copper is deposited, because there is no copper anode to supply it.
+        "",
+        // EN: The graphite anode dissolves and carbon is deposited on the key.
+        "",
+      ],
+      hints: [
+        // EN: What is oxidized at an inert anode in copper(II) sulfate solution?
+        "",
+        // EN: Is anything replacing the copper ions deposited on the key?
+        "",
+      ],
+      // EN: <p>At an inert anode water is oxidized: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. Copper ions are still deposited on the key, but nothing replaces them, so their concentration (and the blue colour) falls and the solution becomes acidic.</p>
+      solution: "",
+      misconception: {
+        // EN (option A): A copper anode replaces the copper ions that are deposited. Graphite cannot do this, so the solution is gradually used up.
+        "0": "",
+        // EN (option C): The copper ions already in the solution are deposited on the key at first. The anode is not the direct source of the deposit.
+        "2": "",
+        // EN (option D): Graphite is inert in this cell. Water is oxidized at its surface instead.
+        "3": "",
+      },
+    },
+
+    // ── r3-2h-q042 · order · exam · AHL · Reactivity 3.2.16 · 1 mark
+    "r3-2h-q042": {
+      // EN: <p>Put these steps for silver-plating a metal spoon in a sensible order.</p>
+      stem: "",
+      options: [
+        // EN: Clean and degrease the spoon so the coating will stick.
+        "",
+        // EN: Connect the spoon to the negative terminal and a silver bar to the positive terminal.
+        "",
+        // EN: Dip both electrodes into aqueous silver nitrate.
+        "",
+        // EN: Pass a small direct current for a measured time.
+        "",
+        // EN: Remove the spoon, rinse it with water and dry it.
+        "",
+      ],
+      hints: [
+        // EN: The surface must be ready before any metal is deposited.
+        "",
+        // EN: Current flows only once the circuit is complete through the electrolyte.
+        "",
+      ],
+      // EN: <p>Clean → connect (spoon = cathode, silver = anode) → immerse in silver nitrate solution → pass a small current → rinse and dry. A small current gives an even coating that sticks well.</p>
+      solution: "",
+    },
+
+  }
+});
