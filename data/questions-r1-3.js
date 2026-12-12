@@ -31,14 +31,14 @@
       options: [
         C('C3H8 + 10O2 -> 3CO2 + 4H2O'),
         C('C3H8 + 3O2 -> 3CO2 + 4H2'),
-        C('C3H8 + 5O2 -> 3CO2 + 4H2O'),
-        C('2C3H8 + 7O2 -> 6CO + 8H2O')
+        C('2C3H8 + 7O2 -> 6CO + 8H2O'),
+        C('C3H8 + 5O2 -> 3CO2 + 4H2O')
       ],
-      answer: 2,
+      answer: 3,
       misconception: {
         1: 'The hydrogen in a fuel is oxidized to water, never released as hydrogen gas. Burning means reacting with oxygen.',
         0: 'You counted oxygen <em>atoms</em> (10) and wrote that as the number of ' + C('O2') + ' molecules. Each ' + C('O2') + ' supplies two O atoms, so halve it.',
-        3: 'This equation is balanced, but the carbon product is carbon monoxide. That is incomplete combustion.'
+        2: 'This equation is balanced, but the carbon product is carbon monoxide. That is incomplete combustion.'
       },
       hints: [
         'Complete combustion gives only carbon dioxide and water.',
@@ -66,15 +66,15 @@
       stem: '<p>Which is the balanced equation for magnesium burning in oxygen?</p>',
       options: [
         C('Mg + O2 -> MgO2'),
-        C('2Mg + O2 -> 2MgO'),
         C('Mg + O -> MgO'),
-        C('4Mg + O2 -> 2Mg2O')
+        C('4Mg + O2 -> 2Mg2O'),
+        C('2Mg + O2 -> 2MgO')
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'You balanced by changing the formula of the product. Magnesium oxide is ' + C('MgO') + ' (' + C('Mg^2+') + ' and ' + C('O^2-') + '). Balance with coefficients instead.',
-        2: 'Oxygen exists as diatomic molecules, ' + C('O2') + ', not as single atoms.',
-        3: 'Magnesium forms ' + C('Mg^2+') + ' ions, so its oxide is ' + C('MgO') + ', not ' + C('Mg2O') + '. ' + C('Na2O') + ' has this pattern because sodium forms 1+ ions.'
+        1: 'Oxygen exists as diatomic molecules, ' + C('O2') + ', not as single atoms.',
+        2: 'Magnesium forms ' + C('Mg^2+') + ' ions, so its oxide is ' + C('MgO') + ', not ' + C('Mg2O') + '. ' + C('Na2O') + ' has this pattern because sodium forms 1+ ions.'
       },
       hints: [
         'Work out the formula of the oxide from the ion charges first.',
@@ -185,13 +185,13 @@
       stem: '<p>A hydrocarbon burns in a <strong>limited</strong> supply of oxygen. Which list contains only substances that can be products?</p>',
       options: [
         C('CO2') + ' and ' + C('H2') + ' only',
-        C('CO') + ', ' + C('C') + ' and ' + C('H2'),
         C('CO') + ', ' + C('C') + ' and ' + C('H2O'),
+        C('CO') + ', ' + C('C') + ' and ' + C('H2'),
         C('CO') + ', ' + C('H2O') + ' and ' + C('O3')
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
-        1: 'Hydrogen in the fuel still forms water. Hydrogen is more easily oxidized than carbon, so it is the carbon that runs short of oxygen.',
+        2: 'Hydrogen in the fuel still forms water. Hydrogen is more easily oxidized than carbon, so it is the carbon that runs short of oxygen.',
         0: 'Hydrogen gas is not a combustion product. With limited oxygen, some carbon forms CO or C rather than ' + C('CO2') + '.',
         3: 'Ozone is not made by burning fuels. You may be mixing up incomplete combustion with ozone in the upper atmosphere.'
       },
@@ -206,14 +206,14 @@
       syllabus: 'Reactivity 1.3.2',
       stem: '<p>Why is carbon monoxide from a faulty gas heater dangerous to people in the room?</p>',
       options: [
-        'It dissolves in rain to form an acid.',
         'It binds to haemoglobin and reduces the amount of oxygen the blood can carry.',
+        'It dissolves in rain to form an acid.',
         'It absorbs infrared radiation and warms the room.',
         'It destroys ozone and lets ultraviolet radiation in.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'Carbon monoxide is not an acidic oxide in this sense, and acid rain does not harm people indoors. The danger is to the blood.',
+        1: 'Carbon monoxide is not an acidic oxide in this sense, and acid rain does not harm people indoors. The danger is to the blood.',
         2: 'Absorbing infrared is a property of greenhouse gases. It does not explain why CO is poisonous.',
         3: 'Ozone depletion is caused by CFCs high in the atmosphere. It has nothing to do with CO in a room.'
       },
@@ -241,14 +241,14 @@
       stem: '<p>Which equation shows the incomplete combustion of ethanol in which the only carbon product is carbon (soot)?</p>',
       options: [
         C('C2H5OH + 2O2 -> 2CO + 3H2O'),
-        C('C2H5OH + 1.5O2 -> 2C + 3H2O'),
         C('C2H5OH + O2 -> 2C + 3H2O'),
+        C('C2H5OH + 1.5O2 -> 2C + 3H2O'),
         C('C2H5OH -> 2C + 2H2 + H2O')
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
         0: 'This is balanced, but the carbon product is carbon monoxide, not carbon.',
-        1: 'You forgot the O atom already in the ethanol. The right side has 3 O atoms; the fuel brings 1, so only 2 O atoms (one ' + C('O2') + ') are needed.',
+        2: 'You forgot the O atom already in the ethanol. The right side has 3 O atoms; the fuel brings 1, so only 2 O atoms (one ' + C('O2') + ') are needed.',
         3: 'With no oxygen this is not combustion at all, and hydrogen gas is not a product of burning.'
       },
       hints: [
@@ -368,14 +368,14 @@
       stem: '<p>Which statement best describes how carbon dioxide contributes to the greenhouse effect?</p>',
       options: [
         'It absorbs ultraviolet radiation from the Sun before it reaches the Earth.',
-        'It destroys ozone, so more radiation reaches the surface.',
         'It absorbs infrared radiation emitted by the Earth’s surface and re-emits some of it back towards the surface.',
+        'It destroys ozone, so more radiation reaches the surface.',
         'It reflects visible sunlight back down to the Earth.'
       ],
-      answer: 2,
+      answer: 1,
       misconception: {
         0: 'Absorbing UV on the way in is what ozone does. The greenhouse effect is about infrared radiation leaving the warm surface.',
-        1: 'That is ozone depletion, caused by CFCs. It is a different problem from the greenhouse effect.',
+        2: 'That is ozone depletion, caused by CFCs. It is a different problem from the greenhouse effect.',
         3: 'Visible sunlight passes through CO<sub>2</sub>. What CO<sub>2</sub> absorbs is the infrared given off by the surface.'
       },
       hints: [
@@ -535,16 +535,16 @@
       syllabus: 'Reactivity 1.3.4',
       stem: '<p>Which is the balanced equation for photosynthesis?</p>',
       options: [
+        C('6CO2 + 6H2O -> C6H12O6 + 6O2'),
         C('6CO + 6H2O -> C6H12O6 + 3O2'),
         C('C6H12O6 + 6O2 -> 6CO2 + 6H2O'),
-        C('6CO2 + 6H2O -> C6H12O6 + 3O2'),
-        C('6CO2 + 6H2O -> C6H12O6 + 6O2')
+        C('6CO2 + 6H2O -> C6H12O6 + 3O2')
       ],
-      answer: 3,
+      answer: 0,
       misconception: {
-        1: 'This is the reverse: respiration (or the combustion of glucose). Photosynthesis uses carbon dioxide and water.',
-        2: 'Count the O atoms: 12 + 6 = 18 on the left, but 6 + 6 = 12 on the right. Six ' + C('O2') + ' are released.',
-        0: 'Plants fix carbon dioxide, not carbon monoxide. The reactants of photosynthesis are ' + C('CO2') + ' and ' + C('H2O') + '.'
+        2: 'This is the reverse: respiration (or the combustion of glucose). Photosynthesis uses carbon dioxide and water.',
+        3: 'Count the O atoms: 12 + 6 = 18 on the left, but 6 + 6 = 12 on the right. Six ' + C('O2') + ' are released.',
+        1: 'Plants fix carbon dioxide, not carbon monoxide. The reactants of photosynthesis are ' + C('CO2') + ' and ' + C('H2O') + '.'
       },
       hints: [
         'Plants take in carbon dioxide and water and release oxygen.',
@@ -557,14 +557,14 @@
       syllabus: 'Reactivity 1.3.4',
       stem: '<p>What is meant by a <strong>renewable</strong> energy source?</p>',
       options: [
-        'A source that produces no carbon dioxide.',
         'A source that is replaced naturally at least as fast as it is used.',
+        'A source that produces no carbon dioxide.',
         'Any fuel that was originally made by living things.',
         'A fuel whose combustion products can be collected and burned again.'
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'Renewable is about supply, not emissions. Burning a biofuel releases CO<sub>2</sub>, yet it is renewable.',
+        1: 'Renewable is about supply, not emissions. Burning a biofuel releases CO<sub>2</sub>, yet it is renewable.',
         2: 'Coal and crude oil came from living things, but they are non-renewable: they took millions of years to form.',
         3: 'Combustion products (' + C('CO2') + ', ' + C('H2O') + ') cannot be burned again; they are fully oxidized.'
       },
@@ -703,15 +703,15 @@
       stem: '<p>What does a fuel cell do?</p>',
       options: [
         'It burns a fuel to heat water, and the steam drives a turbine.',
-        'It converts chemical energy from a fuel directly into electrical energy.',
         'It stores electrical energy and releases it later, like a rechargeable battery.',
-        'It uses electrical energy to split water into hydrogen and oxygen.'
+        'It uses electrical energy to split water into hydrogen and oxygen.',
+        'It converts chemical energy from a fuel directly into electrical energy.'
       ],
-      answer: 1,
+      answer: 3,
       misconception: {
         0: 'That is a thermal power station. A fuel cell does not burn the fuel; it oxidizes it at an electrode.',
-        2: 'A fuel cell is not recharged: it keeps working as long as fuel and oxygen are supplied.',
-        3: 'That is electrolysis, the reverse process. A fuel cell produces electrical energy.'
+        1: 'A fuel cell is not recharged: it keeps working as long as fuel and oxygen are supplied.',
+        2: 'That is electrolysis, the reverse process. A fuel cell produces electrical energy.'
       },
       hints: [
         'The key word in the definition is “directly”.',
@@ -788,14 +788,14 @@
       options: [
         'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the cathode.',
         'Water forms at the cathode, and H<sup>+</sup> ions move through the electrolyte towards the cathode.',
-        'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the anode.',
-        'Water forms at the cathode, and electrons move through the electrolyte towards the cathode.'
+        'Water forms at the cathode, and electrons move through the electrolyte towards the cathode.',
+        'Water forms at the anode, and OH<sup>−</sup> ions move through the electrolyte towards the anode.'
       ],
-      answer: 2,
+      answer: 3,
       misconception: {
         1: 'That describes the acidic cell. An alkaline electrolyte carries charge with OH<sup>−</sup> ions.',
         0: 'OH<sup>−</sup> ions are made at the cathode (' + C('O2 + 2H2O + 4e- -> 4OH-') + ') and used up at the anode, so they move towards the anode.',
-        3: 'Electrons travel through the external wire, not through the electrolyte. Ions carry the charge in the electrolyte.'
+        2: 'Electrons travel through the external wire, not through the electrolyte. Ions carry the charge in the electrolyte.'
       },
       hints: [
         'Write both half-equations for the alkaline cell. Where does H<sub>2</sub>O appear as a product?',

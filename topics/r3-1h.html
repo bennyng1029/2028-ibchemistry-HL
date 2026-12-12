@@ -23,6 +23,27 @@
 .r31h-step__why { margin: 0.15rem 0 0.35rem; color: var(--ink-2); font-size: 0.95rem; }
 .r31h-chart { width: 100%; }
 .r31h-ind { display: block; max-width: 34rem; margin: 0 auto; }
+.r31h-figure { margin: 1.5rem 0; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r31h-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.r31h-svg { display: block; width: 100%; height: auto; max-width: 38rem; margin: 0 auto; padding: 0.75rem 0.5rem 0.25rem; }
+.r31h-svg--panel { max-width: none; padding: 0.4rem 0.25rem 0.1rem; }
+.r31h-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.25rem 0.5rem; padding: 0.5rem; }
+.r31h-panel { border: 1px solid var(--line); }
+.r31h-svg .r31h-lab { font-family: var(--font-body); font-size: 12px; fill: var(--ink-2); }
+.r31h-svg .r31h-lab--b { fill: var(--accent-ink); font-weight: 700; }
+.r31h-svg .r31h-sm { font-family: var(--font-body); font-size: 11px; fill: var(--ink-2); }
+.r31h-svg .r31h-sm--b { fill: var(--ink); font-weight: 700; }
+.r31h-svg .r31h-mono { font-family: var(--font-mono); font-size: 11px; fill: var(--ink-2); }
+.r31h-svg .r31h-f { font-family: var(--font-body); font-size: 14px; font-weight: 700; fill: var(--ink); }
+.r31h-svg .r31h-box { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r31h-svg .r31h-box--acid { fill: var(--accent-soft); }
+.r31h-svg .r31h-box--key { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2; }
+.r31h-svg .r31h-ln { fill: none; stroke: var(--ink-2); stroke-width: 1.5; }
+.r31h-svg .r31h-ln--dash { stroke-dasharray: 5 4; }
+.r31h-svg .r31h-ln--acc { fill: none; stroke: var(--accent); stroke-width: 2.4; }
+.r31h-svg .r31h-ln--thin { fill: none; stroke: var(--line-strong); stroke-width: 1; }
+.r31h-svg .r31h-fill-acc { fill: var(--accent); }
+.r31h-svg .r31h-fill-ink { fill: var(--ink); }
 .r31h-log { margin: 0.5rem 0 0; color: var(--ink-2); }
 </style>
 </head>
@@ -108,6 +129,67 @@
           <p>The data booklet gives pH = −log[H<sup>+</sup>], pOH = −log[OH<sup>−</sup>] and <i>K</i><sub>w</sub> = 1.00 × 10<sup>−14</sup> at 298 K. The value 14.00 is p<i>K</i><sub>w</sub> at 298 K. At other temperatures <i>K</i><sub>w</sub> changes, so the sum is not 14.</p>
         </aside>
 
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 150" role="img" aria-label="Two aligned scales. The top scale is pH from 0 on the left to 14 on the right. The bottom scale is pOH from 14 on the left to 0 on the right. Any vertical line crosses both scales and the two numbers add up to 14. For example pH 3 lines up with pOH 11. Neutral, pH 7 and pOH 7, is in the middle.">
+<text x="139.999" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">acidic</text>
+<text x="319.99699999999996" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">alkaline</text>
+<rect x="50.0" y="42" width="179.998" height="24" class="r31h-box r31h-box--acid"/>
+<rect x="229.998" y="42" width="179.998" height="24" class="r31h-box"/>
+<line x1="50.0" y1="42" x2="50.0" y2="66" class="r31h-ln--thin"/>
+<text x="50.0" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="50.0" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">14</text>
+<line x1="75.7" y1="42" x2="75.7" y2="66" class="r31h-ln--thin"/>
+<text x="75.7" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">1</text>
+<text x="75.7" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">13</text>
+<line x1="101.4" y1="42" x2="101.4" y2="66" class="r31h-ln--thin"/>
+<text x="101.4" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">2</text>
+<text x="101.4" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">12</text>
+<line x1="127.1" y1="42" x2="127.1" y2="66" class="r31h-ln--thin"/>
+<text x="127.1" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">3</text>
+<text x="127.1" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">11</text>
+<line x1="152.9" y1="42" x2="152.9" y2="66" class="r31h-ln--thin"/>
+<text x="152.9" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">4</text>
+<text x="152.9" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">10</text>
+<line x1="178.6" y1="42" x2="178.6" y2="66" class="r31h-ln--thin"/>
+<text x="178.6" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">5</text>
+<text x="178.6" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">9</text>
+<line x1="204.3" y1="42" x2="204.3" y2="66" class="r31h-ln--thin"/>
+<text x="204.3" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">6</text>
+<text x="204.3" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">8</text>
+<line x1="230.0" y1="42" x2="230.0" y2="66" class="r31h-ln--thin"/>
+<text x="230.0" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">7</text>
+<text x="230.0" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">7</text>
+<line x1="255.7" y1="42" x2="255.7" y2="66" class="r31h-ln--thin"/>
+<text x="255.7" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">8</text>
+<text x="255.7" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">6</text>
+<line x1="281.4" y1="42" x2="281.4" y2="66" class="r31h-ln--thin"/>
+<text x="281.4" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">9</text>
+<text x="281.4" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">5</text>
+<line x1="307.1" y1="42" x2="307.1" y2="66" class="r31h-ln--thin"/>
+<text x="307.1" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">10</text>
+<text x="307.1" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">4</text>
+<line x1="332.9" y1="42" x2="332.9" y2="66" class="r31h-ln--thin"/>
+<text x="332.9" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">11</text>
+<text x="332.9" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">3</text>
+<line x1="358.6" y1="42" x2="358.6" y2="66" class="r31h-ln--thin"/>
+<text x="358.6" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">12</text>
+<text x="358.6" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">2</text>
+<line x1="384.3" y1="42" x2="384.3" y2="66" class="r31h-ln--thin"/>
+<text x="384.3" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">13</text>
+<text x="384.3" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">1</text>
+<line x1="410.0" y1="42" x2="410.0" y2="66" class="r31h-ln--thin"/>
+<text x="410.0" y="36" text-anchor="middle" class="r31h-mono" data-i18n="off">14</text>
+<text x="410.0" y="82" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="6" y="36" class="r31h-lab r31h-lab--b">pH</text><text x="6" y="82" class="r31h-lab r31h-lab--b">pOH</text>
+<line x1="230.0" y1="38" x2="230.0" y2="70" stroke="var(--ink)" stroke-width="2.5"/>
+<line x1="127.1" y1="38" x2="127.1" y2="70" class="r31h-ln--acc"/>
+<text x="127.1" y="104" text-anchor="middle" class="r31h-lab r31h-lab--b">pH 3 + pOH 11 = 14</text>
+<text x="307.1" y="104" text-anchor="middle" class="r31h-lab">pH 10 + pOH 4 = 14</text>
+<text x="230.0" y="130" text-anchor="middle" class="r31h-lab">neutral: pH = pOH = 7.00</text>
+</svg>
+          <figcaption>The pH and pOH scales run in opposite directions. Line up any vertical, and the two numbers add up to 14.00 (at 298 K).</figcaption>
+        </figure>
+
         <div class="worked" data-s1-worked data-kicker="Worked example 1">
           <h3 class="worked__title">pOH and pH of a strong base</h3>
           <div class="worked__problem"><p>Calculate the pOH and the pH of 0.0250 mol dm<sup>−3</sup> sodium hydroxide at 298 K.</p></div>
@@ -180,6 +262,35 @@
         <aside class="callout callout--key">
           <p>Stronger acid: larger <i>K</i><sub>a</sub>, smaller p<i>K</i><sub>a</sub>. Stronger base: larger <i>K</i><sub>b</sub>, smaller p<i>K</i><sub>b</sub>. Convert every value to the same form before you compare.</p>
         </aside>
+
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 190" role="img" aria-label="A number line of pKa values from 3 to 10. Methanoic acid, pKa 3.75, benzoic acid, 4.20, ethanoic acid, 4.76, and the ammonium ion, 9.25, are marked. The smaller the pKa, the stronger the acid. The conjugate base of each has pKb equal to 14.00 minus pKa: 10.25, 9.80, 9.24 and 4.75. A stronger acid has a weaker conjugate base.">
+<line x1="77.5" y1="46" x2="77.5" y2="124" class="r31h-ln--thin"/>
+<circle cx="77.5" cy="124" r="4.5" class="r31h-fill-acc"/>
+<text x="83.5" y="32" class="r31h-lab r31h-lab--b">methanoic acid</text><text x="83.5" y="46" class="r31h-sm">conjugate base pKb 10.25</text>
+<line x1="100.0" y1="80" x2="100.0" y2="124" class="r31h-ln--thin"/>
+<circle cx="100.0" cy="124" r="4.5" class="r31h-fill-acc"/>
+<text x="106.0" y="66" class="r31h-lab r31h-lab--b">benzoic acid</text><text x="106.0" y="80" class="r31h-sm">conjugate base pKb 9.80</text>
+<line x1="128.0" y1="114" x2="128.0" y2="124" class="r31h-ln--thin"/>
+<circle cx="128.0" cy="124" r="4.5" class="r31h-fill-acc"/>
+<text x="134.0" y="100" class="r31h-lab r31h-lab--b">ethanoic acid</text><text x="134.0" y="114" class="r31h-sm">conjugate base pKb 9.24</text>
+<line x1="352.5" y1="46" x2="352.5" y2="124" class="r31h-ln--thin"/>
+<circle cx="352.5" cy="124" r="4.5" class="r31h-fill-acc"/>
+<text x="346.5" y="32" text-anchor="end" class="r31h-lab r31h-lab--b">ammonium ion</text><text x="346.5" y="46" text-anchor="end" class="r31h-sm">conjugate base pKb 4.75</text>
+<line x1="30" y1="124" x2="400" y2="124" class="r31h-ln"/>
+<line x1="40" y1="124" x2="40" y2="130" class="r31h-ln"/><text x="40" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">3</text>
+<line x1="90" y1="124" x2="90" y2="130" class="r31h-ln"/><text x="90" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">4</text>
+<line x1="140" y1="124" x2="140" y2="130" class="r31h-ln"/><text x="140" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">5</text>
+<line x1="190" y1="124" x2="190" y2="130" class="r31h-ln"/><text x="190" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">6</text>
+<line x1="240" y1="124" x2="240" y2="130" class="r31h-ln"/><text x="240" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">7</text>
+<line x1="290" y1="124" x2="290" y2="130" class="r31h-ln"/><text x="290" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">8</text>
+<line x1="340" y1="124" x2="340" y2="130" class="r31h-ln"/><text x="340" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">9</text>
+<line x1="390" y1="124" x2="390" y2="130" class="r31h-ln"/><text x="390" y="144" text-anchor="middle" class="r31h-mono" data-i18n="off">10</text>
+<text x="215.0" y="160" text-anchor="middle" class="r31h-lab">pKa of the acid</text>
+<path d="M 30 176 L 120 176 M 36 172 L 30 176 L 36 180" class="r31h-ln"/><text x="126" y="180" class="r31h-sm">stronger acid, weaker conjugate base</text>
+</svg>
+          <figcaption>Some p<i>K</i><sub>a</sub> values used on this page. Moving left, the acid is stronger and its conjugate base is weaker, because p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.</figcaption>
+        </figure>
 
         <aside class="callout callout--booklet">
           <p>The data booklet lists p<i>K</i><sub>a</sub> values for some weak acids and p<i>K</i><sub>b</sub> values for some weak bases. You do not learn them. On this page the values are always given in the question. Ethanoic acid, for example, is used with p<i>K</i><sub>a</sub> = 4.76.</p>
@@ -360,6 +471,31 @@
         </div>
         <p>Hydrogencarbonate is amphiprotic: it could also lose a proton. In water it acts more strongly as a base than as an acid, so sodium hydrogencarbonate solution is weakly basic (pH about 8).</p>
 
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 262" role="img" aria-label="A two by two grid for the pH of a salt solution. Rows: the acid the salt came from is strong or weak. Columns: the base it came from is strong or weak. Strong acid with strong base, such as NaCl: neutral. Weak acid with strong base, such as CH3COONa: basic, because the anion takes H plus from water and makes OH minus. Strong acid with weak base, such as NH4Cl: acidic, because the cation gives H plus to water. Weak acid with weak base, such as ammonium ethanoate: depends on comparing Ka of the cation with Kb of the anion.">
+<text x="222" y="16" text-anchor="middle" class="r31h-lab r31h-lab--b">base is strong</text><text x="342" y="16" text-anchor="middle" class="r31h-lab r31h-lab--b">base is weak</text>
+<text x="100" y="82" text-anchor="middle" class="r31h-lab r31h-lab--b">acid is strong</text><text x="100" y="202" text-anchor="middle" class="r31h-lab r31h-lab--b">acid is weak</text>
+<text x="100" y="98" text-anchor="middle" class="r31h-sm">(HCl, HNO₃)</text><text x="100" y="218" text-anchor="middle" class="r31h-sm">(CH₃COOH)</text>
+<rect x="166" y="26" width="112" height="106" class="r31h-box"/>
+<text x="222" y="54" text-anchor="middle" class="r31h-f">neutral</text>
+<text x="222" y="78" text-anchor="middle" class="r31h-mono" data-i18n="off">NaCl, KNO₃</text>
+<text x="222" y="106" text-anchor="middle" class="r31h-sm">no ion reacts</text>
+<rect x="286" y="26" width="112" height="106" class="r31h-box r31h-box--key"/>
+<text x="342" y="54" text-anchor="middle" class="r31h-f">acidic</text>
+<text x="342" y="78" text-anchor="middle" class="r31h-mono" data-i18n="off">NH₄Cl</text>
+<text x="342" y="106" text-anchor="middle" class="r31h-sm">NH₄⁺ gives H⁺</text>
+<rect x="166" y="142" width="112" height="106" class="r31h-box r31h-box--key"/>
+<text x="222" y="170" text-anchor="middle" class="r31h-f">basic</text>
+<text x="222" y="194" text-anchor="middle" class="r31h-mono" data-i18n="off">CH₃COONa</text>
+<text x="222" y="222" text-anchor="middle" class="r31h-sm">CH₃COO⁻ takes H⁺</text>
+<rect x="286" y="142" width="112" height="106" class="r31h-box"/>
+<text x="342" y="170" text-anchor="middle" class="r31h-f">compare</text>
+<text x="342" y="194" text-anchor="middle" class="r31h-mono" data-i18n="off">NH₄CH₃COO</text>
+<text x="342" y="218" text-anchor="middle" class="r31h-sm">Ka of cation</text><text x="342" y="232" text-anchor="middle" class="r31h-sm">vs Kb of anion</text>
+</svg>
+          <figcaption>The pH of a salt solution depends on which acid and which base the salt came from. Read the row and the column.</figcaption>
+        </figure>
+
         <aside class="callout callout--key">
           <p>Strong acid + strong base salt: neutral (NaCl). Weak acid + strong base salt: basic (CH<sub>3</sub>COONa, Na<sub>2</sub>CO<sub>3</sub>). Strong acid + weak base salt: acidic (NH<sub>4</sub>Cl). Weak acid + weak base salt: compare <i>K</i><sub>a</sub> of the cation with <i>K</i><sub>b</sub> of the anion (ammonium ethanoate is close to neutral, because 9.25 and 9.24 are almost equal).</p>
         </aside>
@@ -432,6 +568,96 @@
         <figure data-s1-widget="r3-1h.titration" data-title="pH curve explorer" data-combo="wa-sb">
           <p class="widget__fallback">25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (pKa 4.76) titrated with 0.100 mol dm⁻³ NaOH: initial pH 2.88, half-equivalence at 12.50 cm³ with pH 4.76, equivalence at 25.00 cm³ with pH 8.73, steep section from about pH 6.9 to 10.6.</p>
           <figcaption>25.0 cm<sup>3</sup> is in the flask. Choose the combination, which solution is in the burette, the concentrations and the p<i>K</i> values. The curve is calculated exactly. The shaded band is the buffer region. Pick an indicator to see where its colour changes, which is used in the indicator sections below.</figcaption>
+        </figure>
+
+        <figure class="r31h-figure">
+          <div class="r31h-grid">
+<div class="r31h-panel">
+<svg class="r31h-svg r31h-svg--panel" viewBox="0 0 260 205" role="img" aria-label="Curve for a strong acid with a strong base. It starts at pH 1.00, rises slowly, rises steeply through the equivalence point at 25 cubic centimetres and pH 7.00, then levels off near pH 12.5.">
+<text x="143" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">strong acid + strong base</text>
+<line x1="36" y1="26" x2="36" y2="166" class="r31h-ln"/><line x1="36" y1="166" x2="250" y2="166" class="r31h-ln"/>
+<text x="32" y="170.0" text-anchor="end" class="r31h-mono" data-i18n="off">0</text>
+<text x="32" y="100.0" text-anchor="end" class="r31h-mono" data-i18n="off">7</text>
+<text x="32" y="30.0" text-anchor="end" class="r31h-mono" data-i18n="off">14</text>
+<line x1="36" y1="96.0" x2="250" y2="96.0" class="r31h-ln--thin" stroke-dasharray="2 4"/>
+<text x="36.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="143.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">25</text>
+<text x="250.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">50</text>
+<text x="143" y="200" text-anchor="middle" class="r31h-sm">volume of base added / cm³</text>
+<path d="M 36.0 156.0 L 44.6 155.3 L 53.1 154.6 L 61.7 153.9 L 70.2 153.1 L 78.8 152.3 L 87.4 151.5 L 95.9 150.5 L 104.5 149.4 L 113.0 148.1 L 121.6 146.5 L 123.7 146.0 L 125.9 145.4 L 128.0 144.8 L 130.2 144.1 L 132.3 143.2 L 134.4 142.2 L 136.6 140.9 L 137.0 140.6 L 137.9 139.9 L 138.7 139.1 L 139.6 138.1 L 140.4 136.8 L 140.9 136.0 L 141.3 135.1 L 142.1 132.0 L 143.0 96.0 L 143.9 60.0 L 144.7 57.0 L 145.1 56.0 L 145.6 55.3 L 146.4 54.0 L 147.3 53.1 L 148.1 52.3 L 149.0 51.6 L 149.4 51.4 L 151.6 50.1 L 153.7 49.2 L 155.8 48.5 L 158.0 47.8 L 160.1 47.3 L 162.3 46.8 L 164.4 46.4 L 166.5 46.0 L 175.1 44.8 L 183.7 44.0 L 192.2 43.3 L 200.8 42.7 L 209.3 42.3 L 217.9 41.9 L 226.5 41.5 L 235.0 41.2 L 243.6 41.0" class="r31h-ln--acc"/>
+<circle cx="36.0" cy="156.0" r="3.8" class="r31h-fill-acc"/>
+<text x="42.0" y="150.0" text-anchor="start" class="r31h-sm r31h-sm--b">start 1.0</text>
+<circle cx="143.0" cy="96.0" r="3.8" class="r31h-fill-ink"/>
+<text x="135.0" y="112.0" text-anchor="end" class="r31h-sm r31h-sm--b">equivalence 7.0</text>
+</svg>
+</div>
+<div class="r31h-panel">
+<svg class="r31h-svg r31h-svg--panel" viewBox="0 0 260 205" role="img" aria-label="Curve for a weak acid with a strong base. It starts near pH 2.9, has a buffer region before equivalence where pH equals pKa, 4.76, at half equivalence, and equivalence is at 25 cubic centimetres and pH 8.73, above 7.">
+<text x="143" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">weak acid + strong base</text>
+<rect x="44.6" y="26" width="89.9" height="140" class="r31h-box--acid" stroke="none"/>
+<text x="89.5" y="39" text-anchor="middle" class="r31h-sm">buffer region</text>
+<line x1="36" y1="26" x2="36" y2="166" class="r31h-ln"/><line x1="36" y1="166" x2="250" y2="166" class="r31h-ln"/>
+<text x="32" y="170.0" text-anchor="end" class="r31h-mono" data-i18n="off">0</text>
+<text x="32" y="100.0" text-anchor="end" class="r31h-mono" data-i18n="off">7</text>
+<text x="32" y="30.0" text-anchor="end" class="r31h-mono" data-i18n="off">14</text>
+<line x1="36" y1="96.0" x2="250" y2="96.0" class="r31h-ln--thin" stroke-dasharray="2 4"/>
+<text x="36.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="143.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">25</text>
+<text x="250.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">50</text>
+<text x="143" y="200" text-anchor="middle" class="r31h-sm">volume of base added / cm³</text>
+<path d="M 36.0 137.2 L 44.6 128.9 L 53.1 125.6 L 61.7 123.4 L 70.2 121.7 L 78.8 120.2 L 87.4 118.7 L 95.9 117.3 L 104.5 115.9 L 113.0 114.3 L 121.6 112.4 L 123.7 111.8 L 125.9 111.2 L 128.0 110.5 L 130.2 109.7 L 132.3 108.9 L 134.4 107.8 L 136.6 106.4 L 137.0 106.1 L 137.9 105.4 L 138.7 104.6 L 139.6 103.6 L 140.4 102.3 L 140.9 101.5 L 141.3 100.5 L 142.1 97.5 L 143.0 78.7 L 143.9 60.0 L 144.7 57.0 L 145.1 56.0 L 145.6 55.3 L 146.4 54.0 L 147.3 53.1 L 148.1 52.3 L 149.0 51.6 L 149.4 51.4 L 151.6 50.1 L 153.7 49.2 L 155.8 48.5 L 158.0 47.8 L 160.1 47.3 L 162.3 46.8 L 164.4 46.4 L 166.5 46.0 L 175.1 44.8 L 183.7 44.0 L 192.2 43.3 L 200.8 42.7 L 209.3 42.3 L 217.9 41.9 L 226.5 41.5 L 235.0 41.2 L 243.6 41.0" class="r31h-ln--acc"/>
+<circle cx="36.0" cy="137.2" r="3.8" class="r31h-fill-acc"/>
+<text x="42.0" y="153.2" text-anchor="start" class="r31h-sm r31h-sm--b">start 2.9</text>
+<circle cx="89.5" cy="118.4" r="3.8" class="r31h-fill-acc"/>
+<text x="97.5" y="134.4" text-anchor="start" class="r31h-sm r31h-sm--b">pH = pKa = 4.76</text>
+<circle cx="143.0" cy="78.7" r="3.8" class="r31h-fill-ink"/>
+<text x="135.0" y="72.7" text-anchor="end" class="r31h-sm r31h-sm--b">equivalence 8.7</text>
+</svg>
+</div>
+<div class="r31h-panel">
+<svg class="r31h-svg r31h-svg--panel" viewBox="0 0 260 205" role="img" aria-label="Curve for a strong acid with a weak base. It starts at pH 1.00, equivalence is at 25 cubic centimetres and pH 5.28, below 7, and after equivalence there is a buffer region of excess weak base and its conjugate acid.">
+<text x="143" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">strong acid + weak base</text>
+<rect x="151.6" y="26" width="98.4" height="140" class="r31h-box--acid" stroke="none"/>
+<text x="200.8" y="39" text-anchor="middle" class="r31h-sm">buffer region</text>
+<line x1="36" y1="26" x2="36" y2="166" class="r31h-ln"/><line x1="36" y1="166" x2="250" y2="166" class="r31h-ln"/>
+<text x="32" y="170.0" text-anchor="end" class="r31h-mono" data-i18n="off">0</text>
+<text x="32" y="100.0" text-anchor="end" class="r31h-mono" data-i18n="off">7</text>
+<text x="32" y="30.0" text-anchor="end" class="r31h-mono" data-i18n="off">14</text>
+<line x1="36" y1="96.0" x2="250" y2="96.0" class="r31h-ln--thin" stroke-dasharray="2 4"/>
+<text x="36.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="143.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">25</text>
+<text x="250.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">50</text>
+<text x="143" y="200" text-anchor="middle" class="r31h-sm">volume of base added / cm³</text>
+<path d="M 36.0 156.0 L 44.6 155.3 L 53.1 154.6 L 61.7 153.9 L 70.2 153.1 L 78.8 152.3 L 87.4 151.5 L 95.9 150.5 L 104.5 149.4 L 113.0 148.1 L 121.6 146.5 L 123.7 146.0 L 125.9 145.4 L 128.0 144.8 L 130.2 144.1 L 132.3 143.2 L 134.4 142.2 L 136.6 140.9 L 137.0 140.6 L 137.9 139.9 L 138.7 139.1 L 139.6 138.1 L 140.4 136.8 L 140.9 136.0 L 141.3 135.1 L 142.1 132.0 L 143.0 113.2 L 143.9 94.5 L 144.7 91.5 L 145.1 90.5 L 145.6 89.7 L 146.4 88.5 L 147.3 87.5 L 148.1 86.7 L 149.0 86.0 L 149.4 85.7 L 151.6 84.5 L 153.7 83.5 L 155.8 82.7 L 158.0 82.0 L 160.1 81.5 L 162.3 80.9 L 164.4 80.5 L 166.5 80.1 L 175.1 78.7 L 183.7 77.7 L 192.2 76.9 L 200.8 76.2 L 209.3 75.6 L 217.9 75.1 L 226.5 74.6 L 235.0 74.2 L 243.6 73.8" class="r31h-ln--acc"/>
+<circle cx="36.0" cy="156.0" r="3.8" class="r31h-fill-acc"/>
+<text x="42.0" y="150.0" text-anchor="start" class="r31h-sm r31h-sm--b">start 1.0</text>
+<circle cx="143.0" cy="113.2" r="3.8" class="r31h-fill-ink"/>
+<text x="135.0" y="105.2" text-anchor="end" class="r31h-sm r31h-sm--b">equivalence 5.3</text>
+<circle cx="250.0" cy="73.5" r="3.8" class="r31h-fill-acc"/>
+<text x="246.0" y="65.5" text-anchor="end" class="r31h-sm r31h-sm--b">pH = pKa of NH₄⁺, 9.25</text>
+</svg>
+</div>
+<div class="r31h-panel">
+<svg class="r31h-svg r31h-svg--panel" viewBox="0 0 260 205" role="img" aria-label="Curve for a weak acid with a weak base. It starts near pH 2.9 and rises gradually with no steep section; the pH at the equivalence point is about 7.">
+<text x="143" y="14" text-anchor="middle" class="r31h-lab r31h-lab--b">weak acid + weak base</text>
+<line x1="36" y1="26" x2="36" y2="166" class="r31h-ln"/><line x1="36" y1="166" x2="250" y2="166" class="r31h-ln"/>
+<text x="32" y="170.0" text-anchor="end" class="r31h-mono" data-i18n="off">0</text>
+<text x="32" y="100.0" text-anchor="end" class="r31h-mono" data-i18n="off">7</text>
+<text x="32" y="30.0" text-anchor="end" class="r31h-mono" data-i18n="off">14</text>
+<line x1="36" y1="96.0" x2="250" y2="96.0" class="r31h-ln--thin" stroke-dasharray="2 4"/>
+<text x="36.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<text x="143.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">25</text>
+<text x="250.0" y="180" text-anchor="middle" class="r31h-mono" data-i18n="off">50</text>
+<text x="143" y="200" text-anchor="middle" class="r31h-sm">volume of base added / cm³</text>
+<path d="M 36.0 137.2 L 44.6 128.9 L 53.1 125.6 L 61.7 123.4 L 70.2 121.7 L 78.8 120.2 L 87.4 118.7 L 95.9 117.3 L 104.5 115.9 L 113.0 114.3 L 121.6 112.4 L 123.7 111.8 L 125.9 111.2 L 128.0 110.5 L 130.2 109.8 L 132.3 108.9 L 134.4 107.8 L 136.6 106.5 L 137.0 106.2 L 137.9 105.5 L 138.7 104.7 L 139.6 103.7 L 140.4 102.5 L 140.9 101.8 L 141.3 101.0 L 142.1 98.8 L 143.0 96.0 L 143.9 93.1 L 144.7 91.0 L 145.1 90.2 L 145.6 89.5 L 146.4 88.3 L 147.3 87.4 L 148.1 86.6 L 149.0 86.0 L 149.4 85.7 L 151.6 84.4 L 153.7 83.5 L 155.8 82.7 L 158.0 82.0 L 160.1 81.5 L 162.3 80.9 L 164.4 80.5 L 166.5 80.1 L 175.1 78.7 L 183.7 77.7 L 192.2 76.9 L 200.8 76.2 L 209.3 75.6 L 217.9 75.1 L 226.5 74.6 L 235.0 74.2 L 243.6 73.8" class="r31h-ln--acc"/>
+<circle cx="36.0" cy="137.2" r="3.8" class="r31h-fill-acc"/>
+<text x="42.0" y="153.2" text-anchor="start" class="r31h-sm r31h-sm--b">start 2.9</text>
+<circle cx="143.0" cy="96.0" r="3.8" class="r31h-fill-ink"/>
+<text x="151.0" y="114.0" text-anchor="start" class="r31h-sm r31h-sm--b">equivalence about 7</text>
+</svg>
+</div>
+          </div>
+          <figcaption>The four curves, drawn for 0.100 mol dm<sup>−3</sup> solutions with the base added to 25.0 cm<sup>3</sup> of acid. Filled points are landmarks you can read; the shaded band is a buffer region. Calculated exactly, with p<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 4.76 and p<i>K</i><sub>b</sub>(NH<sub>3</sub>) = 4.75.</figcaption>
         </figure>
 
         <div class="table-scroll">
@@ -509,6 +735,33 @@
           <p>The pH at the end point of an indicator is approximately equal to its p<i>K</i><sub>a</sub>.</p>
         </aside>
 
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 250" role="img" aria-label="Two curves against pH for a weak acid with pKa 4.76. The fraction present as HA falls from nearly 1 at low pH to nearly 0 at high pH. The fraction present as A minus rises the other way. They cross at pH equal to pKa, where each is one half. Within one pH unit either side of the pKa both forms are present in useful amounts: this is the buffer region of a titration, and the colour-change zone of an indicator.">
+<rect x="142.0" y="40" width="136.0" height="150" class="r31h-box--acid" stroke="none"/>
+<text x="210.0" y="34" text-anchor="middle" class="r31h-lab r31h-lab--b">pKa ± 1</text>
+<line x1="40" y1="40" x2="40" y2="190" class="r31h-ln"/><line x1="40" y1="190" x2="385" y2="190" class="r31h-ln"/>
+<text x="34" y="194.0" text-anchor="end" class="r31h-mono" data-i18n="off">0</text>
+<text x="34" y="119.0" text-anchor="end" class="r31h-mono" data-i18n="off">0.5</text>
+<text x="34" y="44.0" text-anchor="end" class="r31h-mono" data-i18n="off">1</text>
+<line x1="40" y1="115.0" x2="385" y2="115.0" class="r31h-ln--thin" stroke-dasharray="3 4"/>
+<line x1="74.0" y1="190" x2="74.0" y2="195" class="r31h-ln"/><text x="74.0" y="208" text-anchor="middle" class="r31h-sm" data-i18n="off">pKa − 2</text>
+<line x1="142.0" y1="190" x2="142.0" y2="195" class="r31h-ln"/><text x="142.0" y="208" text-anchor="middle" class="r31h-sm" data-i18n="off">pKa − 1</text>
+<line x1="210.0" y1="190" x2="210.0" y2="195" class="r31h-ln"/><text x="210.0" y="208" text-anchor="middle" class="r31h-sm" data-i18n="off">pKa</text>
+<line x1="278.0" y1="190" x2="278.0" y2="195" class="r31h-ln"/><text x="278.0" y="208" text-anchor="middle" class="r31h-sm" data-i18n="off">pKa + 1</text>
+<line x1="346.0" y1="190" x2="346.0" y2="195" class="r31h-ln"/><text x="346.0" y="208" text-anchor="middle" class="r31h-sm" data-i18n="off">pKa + 2</text>
+<path d="M 40.0 40.5 L 46.8 40.6 L 53.6 40.7 L 60.4 40.9 L 67.2 41.2 L 74.0 41.5 L 80.8 41.9 L 87.6 42.3 L 94.4 42.9 L 101.2 43.7 L 108.0 44.6 L 114.8 45.7 L 121.6 47.2 L 128.4 48.9 L 135.2 51.0 L 142.0 53.6 L 148.8 56.8 L 155.6 60.5 L 162.4 65.0 L 169.2 70.1 L 176.0 76.0 L 182.8 82.7 L 189.6 90.1 L 196.4 98.0 L 203.2 106.4 L 210.0 115.0 L 216.8 123.6 L 223.6 132.0 L 230.4 139.9 L 237.2 147.3 L 244.0 154.0 L 250.8 159.9 L 257.6 165.0 L 264.4 169.5 L 271.2 173.2 L 278.0 176.4 L 284.8 179.0 L 291.6 181.1 L 298.4 182.8 L 305.2 184.3 L 312.0 185.4 L 318.8 186.3 L 325.6 187.1 L 332.4 187.7 L 339.2 188.1 L 346.0 188.5 L 352.8 188.8 L 359.6 189.1 L 366.4 189.3 L 373.2 189.4 L 380.0 189.5" class="r31h-ln--acc"/><path d="M 40.0 189.5 L 46.8 189.4 L 53.6 189.3 L 60.4 189.1 L 67.2 188.8 L 74.0 188.5 L 80.8 188.1 L 87.6 187.7 L 94.4 187.1 L 101.2 186.3 L 108.0 185.4 L 114.8 184.3 L 121.6 182.8 L 128.4 181.1 L 135.2 179.0 L 142.0 176.4 L 148.8 173.2 L 155.6 169.5 L 162.4 165.0 L 169.2 159.9 L 176.0 154.0 L 182.8 147.3 L 189.6 139.9 L 196.4 132.0 L 203.2 123.6 L 210.0 115.0 L 216.8 106.4 L 223.6 98.0 L 230.4 90.1 L 237.2 82.7 L 244.0 76.0 L 250.8 70.1 L 257.6 65.0 L 264.4 60.5 L 271.2 56.8 L 278.0 53.6 L 284.8 51.0 L 291.6 48.9 L 298.4 47.2 L 305.2 45.7 L 312.0 44.6 L 318.8 43.7 L 325.6 42.9 L 332.4 42.3 L 339.2 41.9 L 346.0 41.5 L 352.8 41.2 L 359.6 40.9 L 366.4 40.7 L 373.2 40.6 L 380.0 40.5" class="r31h-ln r31h-ln--dash" stroke-width="2.2"/>
+<circle cx="210.0" cy="115.0" r="5" class="r31h-fill-ink"/>
+<text x="46" y="95.0" class="r31h-lab r31h-lab--b">at pH = pKa</text><text x="46" y="109.0" class="r31h-lab r31h-lab--b" data-i18n="off">[HA] = [A⁻]</text>
+<text x="60.4" y="54.0" class="r31h-f" data-i18n="off">HA</text>
+<text x="346.0" y="54.0" text-anchor="end" class="r31h-f" data-i18n="off">A⁻</text>
+<text x="346.0" y="182.0" text-anchor="end" class="r31h-f" data-i18n="off">HA</text>
+<text x="60.4" y="182.0" class="r31h-f" data-i18n="off">A⁻</text>
+<text x="212" y="240" text-anchor="middle" class="r31h-lab">pH</text>
+<text x="10" y="115" transform="rotate(-90 10 115)" text-anchor="middle" class="r31h-lab">fraction of the acid</text>
+</svg>
+          <figcaption>The fraction of a weak acid present as HA and as A<sup>−</sup>, against pH. Where both forms are present in useful amounts (p<i>K</i><sub>a</sub> ± 1), a buffer works and an indicator shows a mixed colour.</figcaption>
+        </figure>
+
         <figure data-s1-widget="r3-1h.indicator" data-title="Inside an indicator">
           <p class="widget__fallback">For methyl orange (pKa 3.7), at pH 3.7 the ratio [In⁻] : [HIn] is 1 : 1 and the colour is orange. At pH 2.7 the ratio is 0.1 : 1 (red); at pH 4.7 it is 10 : 1 (yellow).</p>
           <figcaption>Move the pH and watch the ratio of the two forms. Each unit of pH changes the ratio ten times. The colours of each form are given as words in the labels and readout.</figcaption>
@@ -530,10 +783,10 @@
         </div>
 
         <aside class="callout callout--booklet">
-          <p>The data booklet has a table of indicators with p<i>K</i><sub>a</sub>, pH range and colours. Use the booklet in the exam; you do not need to learn the values.</p>
+          <p>The data booklet has a table of indicators with p<i>K</i><sub>a</sub>, pH range and colours. Use the booklet in the exam; you do not need to learn the values. The values in the table above are the long-standing ones from earlier IB booklets. We could not check them against the current booklet, so use the numbers printed in your own copy if they differ.</p>
         </aside>
 
-        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.14" data-count="2" data-title="Indicators: quick check"></div>
+        <div data-s1-quiz data-topic="r3-1h" data-syllabus="Reactivity 3.1.14" data-count="4" data-title="Indicators: quick check"></div>
       </section>
 
       <!-- ============================================================ 3.1.15 -->
@@ -549,12 +802,61 @@
             <thead><tr><th scope="col">Titration</th><th scope="col">Steep section</th><th scope="col">Suitable</th><th scope="col">Unsuitable</th></tr></thead>
             <tbody>
               <tr><th scope="row">strong acid + strong base</th><td>about pH 3–11</td><td>almost any: methyl orange, bromothymol blue, phenolphthalein</td><td>—</td></tr>
-              <tr><th scope="row">weak acid + strong base</th><td>about pH 7–11</td><td>phenolphthalein (phenol red)</td><td>methyl orange, methyl red: they change in the buffer region</td></tr>
+              <tr><th scope="row">weak acid + strong base</th><td>about pH 7–11</td><td>phenolphthalein</td><td>methyl orange, methyl red: they change in the buffer region</td></tr>
               <tr><th scope="row">strong acid + weak base</th><td>about pH 3–7</td><td>methyl orange, methyl red</td><td>phenolphthalein: it changes in the buffer region</td></tr>
               <tr><th scope="row">weak acid + weak base</th><td>none</td><td>no indicator gives a sharp end point</td><td>all; use a pH meter instead</td></tr>
             </tbody>
           </table>
         </div>
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 286" role="img" aria-label="An indicator range ladder on a pH axis from 0 to 14. Bars show the colour-change range of six indicators: methyl orange 3.1 to 4.4, bromophenol blue 3.0 to 4.6, methyl red 4.4 to 6.2, bromothymol blue 6.0 to 7.6, phenol red 6.8 to 8.4 and phenolphthalein 8.3 to 10.0. Below, shaded bands show the steep section of each titration curve: strong acid with strong base about pH 3 to 11, weak acid with strong base about pH 7 to 11, strong acid with weak base about pH 3 to 7. Weak acid with weak base has no steep section. A diamond marks the equivalence point pH: 7.0, 8.7, 5.3 and about 7. An indicator is suitable when its bar lies inside the band.">
+<text x="116" y="33" text-anchor="end" class="r31h-lab">methyl orange</text>
+<rect x="185.1" y="22" width="26.5" height="14" class="r31h-box"/>
+<text x="116" y="53" text-anchor="end" class="r31h-lab">bromophenol blue</text>
+<rect x="183.1" y="42" width="32.6" height="14" class="r31h-box"/>
+<text x="116" y="73" text-anchor="end" class="r31h-lab">methyl red</text>
+<rect x="211.6" y="62" width="36.6" height="14" class="r31h-box"/>
+<text x="116" y="93" text-anchor="end" class="r31h-lab">bromothymol blue</text>
+<rect x="244.1" y="82" width="32.6" height="14" class="r31h-box"/>
+<text x="116" y="113" text-anchor="end" class="r31h-lab">phenol red</text>
+<rect x="260.4" y="102" width="32.6" height="14" class="r31h-box"/>
+<text x="116" y="133" text-anchor="end" class="r31h-lab">phenolphthalein</text>
+<rect x="291.0" y="122" width="34.6" height="14" class="r31h-box"/>
+<text x="116" y="150" text-anchor="end" class="r31h-lab r31h-lab--b">steep section</text>
+<text x="116" y="172" text-anchor="end" class="r31h-lab">strong + strong</text>
+<rect x="183.1" y="160" width="162.9" height="16" class="r31h-box--key r31h-box"/>
+<path d="M 264.5 161 L 270.5 168 L 264.5 175 L 258.5 168 Z" class="r31h-fill-ink"/>
+<text x="116" y="194" text-anchor="end" class="r31h-lab">weak + strong</text>
+<rect x="264.5" y="182" width="81.4" height="16" class="r31h-box--key r31h-box"/>
+<path d="M 299.7 183 L 305.7 190 L 299.7 197 L 293.7 190 Z" class="r31h-fill-ink"/>
+<text x="116" y="216" text-anchor="end" class="r31h-lab">strong + weak</text>
+<rect x="183.1" y="204" width="81.4" height="16" class="r31h-box--key r31h-box"/>
+<path d="M 229.5 205 L 235.5 212 L 229.5 219 L 223.5 212 Z" class="r31h-fill-ink"/>
+<text x="116" y="238" text-anchor="end" class="r31h-lab">weak + weak</text>
+<text x="325.6" y="238" text-anchor="middle" class="r31h-sm">no steep section</text>
+<path d="M 264.5 227 L 270.5 234 L 264.5 241 L 258.5 234 Z" class="r31h-fill-ink"/>
+<line x1="122" y1="150" x2="407" y2="150" class="r31h-ln--thin"/>
+<line x1="122.0" y1="14" x2="122.0" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="122.0" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">0</text>
+<line x1="162.7" y1="14" x2="162.7" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="162.7" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">2</text>
+<line x1="203.4" y1="14" x2="203.4" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="203.4" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">4</text>
+<line x1="244.1" y1="14" x2="244.1" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="244.1" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">6</text>
+<line x1="284.9" y1="14" x2="284.9" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="284.9" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">8</text>
+<line x1="325.6" y1="14" x2="325.6" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="325.6" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">10</text>
+<line x1="366.3" y1="14" x2="366.3" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="366.3" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">12</text>
+<line x1="407.0" y1="14" x2="407.0" y2="248" class="r31h-ln--thin" stroke-dasharray="1 5"/>
+<text x="407.0" y="264" text-anchor="middle" class="r31h-mono" data-i18n="off">14</text>
+<text x="264" y="280" text-anchor="middle" class="r31h-lab">pH</text>
+</svg>
+          <figcaption>Indicator ranges (bars) against the steep section of each titration curve (shaded). Diamonds mark the equivalence point. An indicator is suitable if its whole bar lies inside the shaded band. Acid is named first in each pair. Ranges are the table values above.</figcaption>
+        </figure>
+
         <p>Go back to the pH curve explorer above and try it. Choose “weak acid + strong base” and methyl orange: the readout shows the colour changing after only a few cm<sup>3</sup>. Change to phenolphthalein: the end point falls within a drop of equivalence. Then dilute both solutions to 0.010 mol dm<sup>−3</sup> and watch the steep section shrink.</p>
 
         <div class="worked" data-s1-worked data-kicker="Worked example 7">
@@ -606,6 +908,56 @@
           <li>Added alkali is removed by the weak acid: <span class="chem">CH3COOH(aq) + OH-(aq) -> CH3COO-(aq) + H2O(l)</span></li>
         </ul>
         <p>Each reaction turns a little of one form into the other. Because both forms are present in large amounts, their ratio, and so the pH, changes very little. For the ammonia buffer, <span class="chem">NH3</span> removes added H<sup>+</sup> and <span class="chem">NH4+</span> removes added OH<sup>−</sup>.</p>
+
+        <figure class="r31h-figure">
+<svg class="r31h-svg" viewBox="0 0 420 260" role="img" aria-label="Two beakers of a buffer drawn as particles. Left, before: 8 HA molecules and 8 A minus ions, ratio A minus to HA 1.0. An arrow labelled add 2 H plus leads right to the same buffer after the addition: 10 HA and 6 A minus, ratio 0.6. Added H plus has turned 2 A minus into HA, so the ratio, and therefore the pH, changes only a little. The pH falls by about 0.22.">
+<text x="75" y="16" text-anchor="middle" class="r31h-lab r31h-lab--b">buffer</text><text x="345" y="16" text-anchor="middle" class="r31h-lab r31h-lab--b">after adding acid</text>
+<rect x="15" y="26" width="120" height="124" class="r31h-box" fill="none"/>
+<rect x="285" y="26" width="120" height="124" class="r31h-box" fill="none"/>
+<circle cx="30" cy="43" r="12" class="r31h-box--key r31h-box"/><text x="30" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="60" cy="43" r="12" class="r31h-box"/><text x="60" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="90" cy="43" r="12" class="r31h-box--key r31h-box"/><text x="90" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="120" cy="43" r="12" class="r31h-box--key r31h-box"/><text x="120" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="30" cy="73" r="12" class="r31h-box--key r31h-box"/><text x="30" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="60" cy="73" r="12" class="r31h-box"/><text x="60" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="90" cy="73" r="12" class="r31h-box"/><text x="90" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="120" cy="73" r="12" class="r31h-box--key r31h-box"/><text x="120" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="30" cy="103" r="12" class="r31h-box--key r31h-box"/><text x="30" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="60" cy="103" r="12" class="r31h-box"/><text x="60" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="90" cy="103" r="12" class="r31h-box--key r31h-box"/><text x="90" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="120" cy="103" r="12" class="r31h-box"/><text x="120" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="30" cy="133" r="12" class="r31h-box--key r31h-box"/><text x="30" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="60" cy="133" r="12" class="r31h-box"/><text x="60" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="90" cy="133" r="12" class="r31h-box"/><text x="90" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="120" cy="133" r="12" class="r31h-box"/><text x="120" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="300" cy="43" r="12" class="r31h-box--key r31h-box"/><text x="300" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="330" cy="43" r="12" class="r31h-box"/><text x="330" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="360" cy="43" r="12" class="r31h-box--key r31h-box"/><text x="360" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="390" cy="43" r="12" class="r31h-box"/><text x="390" y="47" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="300" cy="73" r="12" class="r31h-box--key r31h-box"/><text x="300" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="330" cy="73" r="12" class="r31h-box"/><text x="330" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="360" cy="73" r="12" class="r31h-box"/><text x="360" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="390" cy="73" r="12" class="r31h-box"/><text x="390" y="77" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="300" cy="103" r="12" class="r31h-box--key r31h-box"/><text x="300" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="330" cy="103" r="12" class="r31h-box"/><text x="330" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="360" cy="103" r="12" class="r31h-box--key r31h-box"/><text x="360" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="390" cy="103" r="12" class="r31h-box"/><text x="390" y="107" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="300" cy="133" r="12" class="r31h-box--key r31h-box"/><text x="300" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">A⁻</text>
+<circle cx="330" cy="133" r="12" class="r31h-box"/><text x="330" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="360" cy="133" r="12" class="r31h-box"/><text x="360" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<circle cx="390" cy="133" r="12" class="r31h-box"/><text x="390" y="137" text-anchor="middle" class="r31h-sm r31h-sm--b" data-i18n="off">HA</text>
+<path d="M 145 88 L 270 88 M 262 82 L 270 88 L 262 94" class="r31h-ln"/>
+<text x="208" y="76" text-anchor="middle" class="r31h-lab r31h-lab--b">add 2 H⁺</text>
+<text x="208" y="108" text-anchor="middle" class="r31h-sm">A⁻ + H⁺ → HA</text>
+<text x="75" y="172" text-anchor="middle" class="r31h-mono" data-i18n="off">[A⁻] : [HA] = 8 : 8</text>
+<text x="345" y="172" text-anchor="middle" class="r31h-mono" data-i18n="off">[A⁻] : [HA] = 6 : 10</text>
+<text x="75" y="192" text-anchor="middle" class="r31h-lab">pH = pKa</text>
+<text x="345" y="192" text-anchor="middle" class="r31h-lab">pH = pKa − 0.22</text>
+<text x="210" y="228" text-anchor="middle" class="r31h-lab">Both forms are plentiful, so the ratio, and the pH, barely moves.</text>
+<text x="210" y="246" text-anchor="middle" class="r31h-sm">Pure water given the same acid would change by several pH units.</text>
+</svg>
+          <figcaption>A buffer at the particle level. Added H<sup>+</sup> is mopped up by A<sup>−</sup>, turning it into HA. The ratio changes from 1 to 0.6, so the pH falls by only 0.22.</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-1h.buffer" data-title="Buffer simulator">
           <p class="widget__fallback">100 cm³ of a buffer, 0.100 mol dm⁻³ ethanoic acid and 0.100 mol dm⁻³ sodium ethanoate, has pH 4.76. After 1.0 cm³ of 1.00 mol dm⁻³ HCl it is 4.67; 100 cm³ of pure water given the same acid falls to pH 2.00.</p>

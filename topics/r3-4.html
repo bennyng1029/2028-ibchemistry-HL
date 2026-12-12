@@ -45,6 +45,34 @@
 .r34-panel { border: 1px solid var(--line); background: var(--surface); padding: 0.5rem 0.6rem; min-width: 0; display: flex; flex-direction: column; }
 .r34-panel__body { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 6rem; min-width: 0; overflow-x: auto; }
 .r34-panel__body .mol__svg { margin-inline: 0; }
+/* Added figures: tokens only. */
+.r34-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r34-svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.5rem 0.5rem 0; }
+.r34-svg text { font-family: var(--font-body); font-size: 15px; fill: var(--ink); text-anchor: middle; }
+.r34-svg .l { text-anchor: start; }
+.r34-svg .r { text-anchor: end; }
+.r34-svg .b { font-weight: 700; }
+.r34-svg .s { font-size: 13px; fill: var(--ink-2); }
+.r34-svg .a { fill: var(--accent-ink); }
+.r34-svg .big { font-size: 20px; font-weight: 700; }
+.r34-svg .ln { fill: none; stroke: var(--ink); stroke-width: 2; }
+.r34-svg .th { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.r34-svg .fat { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.r34-svg .ac { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.r34-svg .dash { stroke-dasharray: 5 4; }
+.r34-svg .bx { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r34-svg .bxa { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.r34-svg .bxo { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+.r34-svg .bxb { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 1.5; }
+.r34-svg .liq { fill: var(--accent-soft); stroke: none; }
+.r34-svg .liqc { fill: var(--line); stroke: none; }
+.r34-svg .glass { fill: none; stroke: var(--ink-2); stroke-width: 2.5; }
+.r34-svg .dotf { fill: var(--ink); }
+.r34-svg .afill { fill: var(--accent); }
+.r34-svg .kfill { fill: var(--ink-2); }
+.r34-svg .okt { fill: var(--ok); font-weight: 700; }
+.r34-svg .badt { fill: var(--bad); font-weight: 700; }
+.r34-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
 </style>
 </head>
 <body data-page="r3-4">
@@ -111,6 +139,46 @@
           <figcaption>A full curly arrow has a complete arrowhead. It shows a <strong>pair</strong> of electrons moving. Here it starts at the H–Br bond (where the pair is) and ends at Br (where the pair goes).</figcaption>
         </figure>
 
+        <figure class="r34-figure" id="fig-pair">
+          <svg class="r34-svg" viewBox="0 0 440 285" role="img" aria-label="Three polar bonds and where the shared pair goes in heterolytic fission. In H–Cl, chlorine (electronegativity 3.2) is more electronegative than hydrogen (2.2), so the pair goes to chlorine: H plus and Cl minus. In H–Br, bromine (3.0) takes the pair: H plus and Br minus. In H–OH, oxygen (3.4) takes the pair: H plus and OH minus. In each case a curly arrow starts at the bond and ends at the more electronegative atom.">
+            <defs><marker id="r34-pair-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-pair-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-pair-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="50" y="55" class="big" data-i18n="off">H</text>
+            <text x="135" y="55" class="big" data-i18n="off">Cl</text>
+            <path d="M68 49 H112" class="ln"/>
+            <text x="50" y="75" class="s">δ+</text>
+            <text x="135" y="75" class="s">δ−</text>
+            <text x="50" y="93" class="s" data-i18n="off">2.2</text>
+            <text x="135" y="93" class="s" data-i18n="off">3.2</text>
+            <path d="M92 46 C 98 7, 128 7, 133 29" class="ac" marker-end="url(#r34-pair-a)"/>
+            <path d="M190 49 H235" class="ln" marker-end="url(#r34-pair-k)"/>
+            <text x="330" y="55" class="big" data-i18n="off">H⁺ + Cl⁻</text>
+            <text x="330" y="77" class="s">Cl takes the pair</text>
+            <text x="50" y="140" class="big" data-i18n="off">H</text>
+            <text x="135" y="140" class="big" data-i18n="off">Br</text>
+            <path d="M68 134 H112" class="ln"/>
+            <text x="50" y="160" class="s">δ+</text>
+            <text x="135" y="160" class="s">δ−</text>
+            <text x="50" y="178" class="s" data-i18n="off">2.2</text>
+            <text x="135" y="178" class="s" data-i18n="off">3.0</text>
+            <path d="M92 131 C 98 92, 128 92, 133 114" class="ac" marker-end="url(#r34-pair-a)"/>
+            <path d="M190 134 H235" class="ln" marker-end="url(#r34-pair-k)"/>
+            <text x="330" y="140" class="big" data-i18n="off">H⁺ + Br⁻</text>
+            <text x="330" y="162" class="s">Br takes the pair</text>
+            <text x="50" y="225" class="big" data-i18n="off">H</text>
+            <text x="135" y="225" class="big" data-i18n="off">OH</text>
+            <path d="M68 219 H110" class="ln"/>
+            <text x="50" y="245" class="s">δ+</text>
+            <text x="135" y="245" class="s">δ−</text>
+            <text x="50" y="263" class="s" data-i18n="off">2.2</text>
+            <text x="135" y="263" class="s" data-i18n="off">3.4</text>
+            <path d="M92 216 C 98 177, 128 177, 133 199" class="ac" marker-end="url(#r34-pair-a)"/>
+            <path d="M190 219 H235" class="ln" marker-end="url(#r34-pair-k)"/>
+            <text x="330" y="225" class="big" data-i18n="off">H⁺ + OH⁻</text>
+            <text x="330" y="247" class="s">O takes the pair</text>
+          </svg>
+          <figcaption>The pair goes to the more electronegative atom. The curly arrow starts at the bond and ends at that atom. The numbers are electronegativity values from the data booklet.</figcaption>
+        </figure>
+
         <h3>Rules for curly arrows</h3>
         <ul>
           <li>A full curly arrow shows the movement of a <strong>pair</strong> of electrons. (A fishhook, with half a head, shows one electron: Reactivity 3.3.)</li>
@@ -118,6 +186,27 @@
           <li>It <strong>ends</strong> where they go: at an atom (or between two atoms, where a new bond forms).</li>
           <li>Electrons move. Atoms do not: never start an arrow at an atom with no lone pair, or at a positive charge.</li>
         </ul>
+        <figure class="r34-figure" id="fig-flow">
+          <svg class="r34-svg" viewBox="0 0 440 250" role="img" aria-label="Two blobs and an arrow. On the left an electron-rich region labelled nucleophile, with examples hydroxide, water, ammonia and bromide ion. On the right an electron-poor region labelled electrophile, with examples a hydrogen ion, the partly positive carbon of a halogenoalkane, and the partly positive hydrogen of hydrogen bromide. A curly arrow runs from the nucleophile to the electrophile and represents the donated pair that becomes the new bond.">
+            <defs><marker id="r34-flow-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-flow-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-flow-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <ellipse cx="95" cy="110" rx="85" ry="68" class="bxa"/>
+            <ellipse cx="345" cy="110" rx="85" ry="68" class="bx"/>
+            <text x="95" y="70" class="b">Nucleophile</text>
+            <text x="95" y="92" class="s">electron-rich</text>
+            <text x="95" y="120" data-i18n="off">OH⁻   H₂O</text>
+            <text x="95" y="142" data-i18n="off">NH₃   Br⁻</text>
+            <text x="345" y="70" class="b">Electrophile</text>
+            <text x="345" y="92" class="s">electron-poor (δ+ or +)</text>
+            <text x="345" y="120" data-i18n="off">H⁺   δ+ C   δ+ H</text>
+            <path d="M120 44 C 175 -8, 265 -8, 320 44" class="ac" marker-end="url(#r34-flow-a)"/>
+            <text x="220" y="24" class="a b">pair</text>
+            <text x="95" y="204" class="b">donates a pair</text>
+            <text x="345" y="204" class="b">accepts the pair</text>
+            <text x="220" y="232" class="s">the donated pair becomes the new bond</text>
+          </svg>
+          <figcaption>The nucleophile is the electron-pair donor and the electrophile is the acceptor. The curly arrow shows the pair moving, starting at the donor.</figcaption>
+        </figure>
+
         <div class="table-scroll">
           <table class="data">
             <caption>Two ways to break a covalent bond</caption>
@@ -154,10 +243,10 @@
         <div class="table-scroll">
           <table class="data">
             <caption>Common nucleophiles and electrophiles</caption>
-            <thead><tr><th scope="col"></th><th scope="col">Negative</th><th scope="col">Neutral</th><th scope="col">What to look for</th></tr></thead>
+            <thead><tr><th scope="col"></th><th scope="col">Charged</th><th scope="col">Neutral</th><th scope="col">What to look for</th></tr></thead>
             <tbody>
               <tr><th scope="row">Nucleophiles</th><td><span class="chem">OH-</span>, <span class="chem">Cl-</span>, <span class="chem">Br-</span>, <span class="chem">CN-</span></td><td><span class="chem">H2O</span>, <span class="chem">NH3</span></td><td>a lone pair to donate</td></tr>
-              <tr><th scope="row">Electrophiles</th><td>(positive instead) <span class="chem">H+</span>, <span class="chem">NO2+</span></td><td>the δ+ H of <span class="chem">HBr</span>; the δ+ C of a halogenoalkane; <span class="chem">Br2</span> near a C=C bond</td><td>a positive or δ+ atom that can accept a pair</td></tr>
+              <tr><th scope="row">Electrophiles</th><td><span class="chem">H+</span>, <span class="chem">NO2+</span></td><td>the δ+ H of <span class="chem">HBr</span>; the δ+ C of a halogenoalkane; <span class="chem">Br2</span> near a C=C bond</td><td>a positive or δ+ atom that can accept a pair</td></tr>
             </tbody>
           </table>
         </div>
@@ -220,6 +309,37 @@
         <p class="r34-eqn"><span class="chem">CH3CH2Br + H2O -> CH3CH2OH + HBr</span></p>
         <p>Ammonia's lone pair gives an amine:</p>
         <p class="r34-eqn"><span class="chem">CH3CH2Br + NH3 -> CH3CH2NH2 + HBr</span></p>
+        <p>With ammonia in excess, a second ammonia molecule takes the <span class="chem">H+</span>, so the equation is often written with ammonium bromide:</p>
+        <p class="r34-eqn"><span class="chem">CH3CH2Br + 2NH3 -> CH3CH2NH2 + NH4Br</span></p>
+
+        <figure class="r34-figure" id="fig-submap">
+          <svg class="r34-svg" viewBox="0 0 440 300" role="img" aria-label="A map of nucleophilic substitution of bromoethane. Bromoethane, CH3CH2Br, is at the top. Three arrows lead to products depending on the nucleophile. With hydroxide ions the products are ethanol and bromide ion. With ammonia they are ethylamine and hydrogen bromide. With water, slowly, they are ethanol and hydrogen bromide.">
+            <defs><marker id="r34-submap-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-submap-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-submap-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="130" y="12" width="180" height="58" rx="4" class="bxa"/>
+            <text x="220" y="36" class="b" data-i18n="off">CH₃CH₂Br</text>
+            <text x="220" y="58" class="s">bromoethane: δ+ C is attacked</text>
+            <path d="M147.5 70 L75 150" class="ac" marker-end="url(#r34-submap-a)"/>
+            <text x="67" y="118" class="r b a" data-i18n="off">OH⁻</text>
+            <rect x="13" y="154" width="124" height="100" rx="4" class="bx"/>
+            <text x="75" y="180" class="b" data-i18n="off">CH₃CH₂OH</text>
+            <text x="75" y="202" class="s">alcohol</text>
+            <text x="75" y="230" data-i18n="off">+ Br⁻</text>
+            <path d="M220.0 70 L220 150" class="ac" marker-end="url(#r34-submap-a)"/>
+            <text x="220" y="118" class="b a" data-i18n="off">NH₃</text>
+            <rect x="158" y="154" width="124" height="100" rx="4" class="bx"/>
+            <text x="220" y="180" class="b" data-i18n="off">CH₃CH₂NH₂</text>
+            <text x="220" y="202" class="s">amine</text>
+            <text x="220" y="230" data-i18n="off">+ HBr</text>
+            <path d="M292.5 70 L365 150" class="ac" marker-end="url(#r34-submap-a)"/>
+            <text x="373" y="118" class="l b a" data-i18n="off">H₂O</text>
+            <rect x="303" y="154" width="124" height="100" rx="4" class="bx"/>
+            <text x="365" y="180" class="b" data-i18n="off">CH₃CH₂OH</text>
+            <text x="365" y="202" class="s">alcohol (slowly)</text>
+            <text x="365" y="230" data-i18n="off">+ HBr</text>
+            <text x="220" y="284" class="s">nucleophile on each arrow; second product shown under the organic product</text>
+          </svg>
+          <figcaption>One substrate, three nucleophiles. In every case the nucleophile replaces Br and Br leaves with the bonding pair. The product depends on which nucleophile attacks.</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-4.subst" data-title="Nucleophilic substitution builder" data-start="c2h5br">
           <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. You choose a halogenoalkane and a nucleophile, then work out where the electron pairs go, what leaves and what forms.</p>
@@ -306,6 +426,38 @@
           <p>In addition, nothing is lost: the product contains every atom of both reactants. If your equation has a second product, such as HBr, you have written a substitution, not an addition.</p>
         </aside>
 
+        <figure class="r34-figure" id="fig-pi">
+          <svg class="r34-svg" viewBox="0 0 440 275" role="img" aria-label="Side view of a bromine molecule approaching ethene. The two carbon atoms of the C=C bond lie in a horizontal plane. Above and below that plane are lobes of electron density, the pi bond. A bromine molecule approaches from above. The pi electrons repel the electrons in the bromine molecule, so the nearer Br atom becomes slightly positive and the farther Br atom slightly negative: an induced dipole. A curly arrow starts at the pi bond and ends at the nearer bromine atom.">
+            <defs><marker id="r34-pi-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-pi-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-pi-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <ellipse cx="220" cy="168" rx="82" ry="20" class="bxa"/>
+            <ellipse cx="220" cy="232" rx="82" ry="20" class="bxa"/>
+            <text x="335" y="172" class="l s" data-i18n="off">π cloud</text>
+            <text x="335" y="236" class="l s" data-i18n="off">π cloud</text>
+            <path d="M175 192 H265" class="ln"/>
+            <path d="M175 208 H265" class="ln"/>
+            <text x="170" y="205" class="r b" data-i18n="off">C</text>
+            <text x="270" y="205" class="l b" data-i18n="off">C</text>
+            <path d="M155 200 L132 218" class="ln"/>
+            <path d="M155 196 L132 178" class="th"/>
+            <path d="M285 200 L308 218" class="ln"/>
+            <path d="M285 196 L308 178" class="th"/>
+            <text x="124" y="228" class="r" data-i18n="off">H</text>
+            <text x="316" y="228" class="l" data-i18n="off">H</text>
+            <text x="124" y="176" class="r" data-i18n="off">H</text>
+            <text x="316" y="176" class="l" data-i18n="off">H</text>
+            <path d="M205 82 L285 42" class="ln"/>
+            <text x="195" y="88" class="r b" data-i18n="off">Br</text>
+            <text x="295" y="44" class="l b" data-i18n="off">Br</text>
+            <text x="160" y="70" class="r s" data-i18n="off">δ+</text>
+            <text x="330" y="34" class="l s" data-i18n="off">δ−</text>
+            <path d="M195 150 C 190 125, 192 108, 200 95" class="ac" marker-end="url(#r34-pi-a)"/>
+            <text x="100" y="120" class="s">induced dipole</text>
+            <path d="M130 112 L170 92" class="th dash"/>
+            <text x="220" y="262" class="s">plane of the C=C</text>
+          </svg>
+          <figcaption>Why alkenes attract electrophiles: the π electrons sit above and below the plane of the molecule. They induce a dipole in an approaching Br₂, and the δ+ Br is attacked.</figcaption>
+        </figure>
+
         <h3>The bromine water test</h3>
         <p>Bromine water is orange (orange-brown). Shake it with an alkene and it turns <strong>colourless</strong>, because the bromine is used up as it adds across the C=C bond. An alkane gives no colour change (in the dark, there is no radical substitution). So bromine water tells unsaturated compounds from saturated ones.</p>
         <aside class="callout callout--exam">
@@ -314,6 +466,32 @@
         <aside class="callout callout--scope">
           <p>In bromine water some of the product also contains an OH group. You do not need to know this; the colour change is what is tested.</p>
         </aside>
+
+        <figure class="r34-figure" id="fig-tubes">
+          <svg class="r34-svg" viewBox="0 0 440 275" role="img" aria-label="Four test tubes in two pairs. Left pair: bromine water, which is orange, is shaken with an alkene and becomes colourless. Right pair: bromine water is shaken with an alkane and stays orange.">
+            <defs><marker id="r34-tubes-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-tubes-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-tubes-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M42 105 V175 a18 18 0 0 0 36 0 V105 Z" class="liqc"/>
+            <path d="M42 55 V175 a18 18 0 0 0 36 0 V55" class="glass"/>
+            <path d="M142 55 V175 a18 18 0 0 0 36 0 V55" class="glass"/>
+            <path d="M262 105 V175 a18 18 0 0 0 36 0 V105 Z" class="liqc"/>
+            <path d="M262 55 V175 a18 18 0 0 0 36 0 V55" class="glass"/>
+            <path d="M362 105 V175 a18 18 0 0 0 36 0 V105 Z" class="liqc"/>
+            <path d="M362 55 V175 a18 18 0 0 0 36 0 V55" class="glass"/>
+            <path d="M92 120 H128" class="ln" marker-end="url(#r34-tubes-k)"/>
+            <text x="110" y="110" class="s">shake</text>
+            <path d="M312 120 H348" class="ln" marker-end="url(#r34-tubes-k)"/>
+            <text x="330" y="110" class="s">shake</text>
+            <text x="110" y="28" class="b">Bromine water + alkene</text>
+            <text x="330" y="28" class="b">Bromine water + alkane</text>
+            <text x="60" y="226">orange</text>
+            <text x="160" y="226">colourless</text>
+            <text x="280" y="226">orange</text>
+            <text x="380" y="226">orange</text>
+            <text x="110" y="254" class="okt">positive test</text>
+            <text x="330" y="254" class="b">no change</text>
+          </svg>
+          <figcaption>The bromine water test. Alkene: orange to colourless as bromine adds across C=C. Alkane: stays orange, because there is no reaction in the dark.</figcaption>
+        </figure>
 
         <h3>Unsymmetrical alkenes</h3>
         <p>In propene, <span class="chem">CH2=CHCH3</span>, the two carbons of the double bond are different. So when HBr adds, the H can go to either carbon. Two products are possible, 1-bromopropane and 2-bromopropane. With bromine there is only one product, because the same atom adds to both carbons.</p>
@@ -324,6 +502,49 @@
         <figure data-s1-widget="r3-4.addition" data-title="Alkene addition explorer" data-start="ethene">
           <p class="widget__fallback">An interactive explorer appears here when JavaScript is on. You choose an alkene and a reagent and see the product structure, the equation and the conditions.</p>
           <figcaption>Choose an alkene and a reagent. Predict the product first, then press Show the product. Try propene with HBr or water to see two possible products.</figcaption>
+        </figure>
+
+        <figure class="r34-figure" id="fig-adds">
+          <svg class="r34-svg" viewBox="0 0 440 290" role="img" aria-label="A map of the addition reactions of ethene. Ethene reacts with hydrogen, using a nickel catalyst at about 150 degrees Celsius, to give ethane. With bromine at room temperature it gives 1,2-dibromoethane. With hydrogen bromide at room temperature it gives bromoethane. With steam and an acid catalyst at high temperature and pressure it gives ethanol.">
+            <defs><marker id="r34-adds-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-adds-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-adds-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="8" y="108" width="90" height="64" rx="4" class="bxa"/>
+            <text x="53" y="134" class="b">ethene</text>
+            <text x="53" y="156" data-i18n="off">CH₂=CH₂</text>
+            <path d="M98 140 H112" class="ln"/>
+            <path d="M112 140 V40 H122" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="124" y="16" width="150" height="48" rx="4" class="bx"/>
+            <text x="199" y="38" class="b" data-i18n="off">H₂</text>
+            <text x="199" y="56" class="s" data-i18n="off">Ni catalyst, 150 °C</text>
+            <path d="M276 40 H294" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="296" y="16" width="136" height="48" rx="4" class="bx"/>
+            <text x="364" y="38" class="b" data-i18n="off">CH₃CH₃</text>
+            <text x="364" y="56" class="s">ethane</text>
+            <path d="M112 140 V110 H122" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="124" y="86" width="150" height="48" rx="4" class="bx"/>
+            <text x="199" y="108" class="b" data-i18n="off">Br₂</text>
+            <text x="199" y="126" class="s" data-i18n="off">room temperature</text>
+            <path d="M276 110 H294" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="296" y="86" width="136" height="48" rx="4" class="bx"/>
+            <text x="364" y="108" class="b" data-i18n="off">CH₂BrCH₂Br</text>
+            <text x="364" y="126" class="s">1,2-dibromoethane</text>
+            <path d="M112 140 V180 H122" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="124" y="156" width="150" height="48" rx="4" class="bx"/>
+            <text x="199" y="178" class="b" data-i18n="off">HBr</text>
+            <text x="199" y="196" class="s" data-i18n="off">room temperature</text>
+            <path d="M276 180 H294" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="296" y="156" width="136" height="48" rx="4" class="bx"/>
+            <text x="364" y="178" class="b" data-i18n="off">CH₃CH₂Br</text>
+            <text x="364" y="196" class="s">bromoethane</text>
+            <path d="M112 140 V250 H122" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="124" y="226" width="150" height="48" rx="4" class="bx"/>
+            <text x="199" y="248" class="b" data-i18n="off">H₂O (steam)</text>
+            <text x="199" y="266" class="s" data-i18n="off">acid catalyst, high T, p</text>
+            <path d="M276 250 H294" class="ln" marker-end="url(#r34-adds-k)"/>
+            <rect x="296" y="226" width="136" height="48" rx="4" class="bx"/>
+            <text x="364" y="248" class="b" data-i18n="off">CH₃CH₂OH</text>
+            <text x="364" y="266" class="s">ethanol</text>
+          </svg>
+          <figcaption>Ethene and four reagents, with the product and conditions for each. In every case the product contains all the atoms of both reactants: nothing is lost.</figcaption>
         </figure>
 
         <div class="worked" data-s1-worked>
@@ -366,6 +587,32 @@
             <div class="worked__math"><i>m</i> = 0.049893 × 187.86 = 9.37 g</div>
           </div>
         </div>
+
+        <figure class="r34-figure" id="fig-route">
+          <svg class="r34-svg" viewBox="0 0 440 240" role="img" aria-label="A two-route synthesis. Ethene reacts with hydrogen bromide by electrophilic addition to give bromoethane. Bromoethane reacts with hydroxide ions by nucleophilic substitution to give ethanol. A second route goes straight from ethene to ethanol by electrophilic addition of steam with an acid catalyst.">
+            <defs><marker id="r34-route-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r34-route-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r34-route-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="8" y="40" width="96" height="54" rx="4" class="bxa"/>
+            <text x="58" y="64" class="b">ethene</text>
+            <text x="58" y="84" data-i18n="off">CH₂=CH₂</text>
+            <rect x="172" y="40" width="96" height="54" rx="4" class="bx"/>
+            <text x="220" y="64" class="b">bromoethane</text>
+            <text x="220" y="84" data-i18n="off">CH₃CH₂Br</text>
+            <rect x="336" y="40" width="96" height="54" rx="4" class="bxa"/>
+            <text x="384" y="64" class="b">ethanol</text>
+            <text x="384" y="84" data-i18n="off">CH₃CH₂OH</text>
+            <path d="M106 67 H168" class="ln" marker-end="url(#r34-route-k)"/>
+            <text x="137" y="58" class="b" data-i18n="off">HBr</text>
+            <text x="137" y="112" class="s">addition</text>
+            <path d="M270 67 H332" class="ln" marker-end="url(#r34-route-k)"/>
+            <text x="301" y="58" class="b" data-i18n="off">OH⁻</text>
+            <text x="303" y="112" class="s">substitution</text>
+            <path d="M58 96 V170 H384 V98" class="ln" marker-end="url(#r34-route-k)"/>
+            <text x="220" y="154" class="b" data-i18n="off">H₂O (steam), acid catalyst</text>
+            <text x="220" y="192" class="s">Route 2: one step (addition)</text>
+            <text x="220" y="24" class="s">Route 1: two steps (addition, then substitution)</text>
+          </svg>
+          <figcaption>Reactions chain into pathways. Ethene to ethanol takes two steps by way of bromoethane (addition, then substitution), or one step with steam. Naming the type of each step is a common exam task.</figcaption>
+        </figure>
 
         <div data-s1-quiz data-topic="r3-4" data-syllabus="Reactivity 3.4.5" data-count="5" data-title="Electrophilic addition: quick check"></div>
       </section>

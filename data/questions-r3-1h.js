@@ -1,6 +1,6 @@
 /* ==========================================================================
    Question bank: Reactivity 3.1 Proton transfer reactions — Additional HL (r3-1h)
-   41 original questions, all level 'ahl' (understandings 3.1.9–3.1.17).
+   45 original questions, all level 'ahl' (understandings 3.1.9–3.1.17).
    Schema and rules: docs/AUTHORING.md.
    Values: Kw = 1.00 × 10^-14 at 298 K; pH + pOH = 14.00 at 298 K.
    Every pKa / pKb used is GIVEN in the stem (values agree with the data booklet
@@ -24,12 +24,12 @@
     {
       id: 'r3-1h-q001', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.9',
       stem: '<p>A solution at 298 K has a pH of 9.40. What is its pOH?</p>',
-      options: ['4.60', '9.40', '23.40', E('3.98', -10)],
-      answer: 0,
+      options: ['9.40', '23.40', E('3.98', -10), '4.60'],
+      answer: 3,
       misconception: {
-        1: 'pH and pOH are only equal in a neutral solution (both 7.00). This solution is alkaline, so its pOH is below 7.',
-        2: 'pH and pOH add up to 14.00 at 298 K. They are not added to 14 to give pOH.',
-        3: 'That is [H<sup>+</sup>] = 10<sup>−9.40</sup>, a concentration. pOH is a number on a log scale, like pH.'
+        0: 'pH and pOH are only equal in a neutral solution (both 7.00). This solution is alkaline, so its pOH is below 7.',
+        1: 'pH and pOH add up to 14.00 at 298 K. They are not added to 14 to give pOH.',
+        2: 'That is [H<sup>+</sup>] = 10<sup>−9.40</sup>, a concentration. pOH is a number on a log scale, like pH.'
       },
       hints: ['At 298 K, pH + pOH = 14.00.'],
       solution: m('pOH = 14.00 − pH = 14.00 − 9.40 = <b>4.60</b>')
@@ -67,10 +67,10 @@
     {
       id: 'r3-1h-q004', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.10',
       stem: '<p>Data for four weak acids are given. Which is the <strong>strongest</strong> acid?</p>',
-      options: ['Acid W: ' + pKa + ' = 4.20', 'Acid X: ' + Ka + ' = ' + E('1.8', -4), 'Acid Y: ' + pKa + ' = 4.87', 'Acid Z: ' + Ka + ' = ' + E('6.3', -6)],
-      answer: 1,
+      options: ['Acid X: ' + Ka + ' = ' + E('1.8', -4), 'Acid W: ' + pKa + ' = 4.20', 'Acid Y: ' + pKa + ' = 4.87', 'Acid Z: ' + Ka + ' = ' + E('6.3', -6)],
+      answer: 0,
       misconception: {
-        0: 'Convert before you compare. ' + Ka + ' = ' + E('1.8', -4) + ' is a p' + '<i>K</i><sub>a</sub> of 3.74, which is smaller than 4.20.',
+        1: 'Convert before you compare. ' + Ka + ' = ' + E('1.8', -4) + ' is a p' + '<i>K</i><sub>a</sub> of 3.74, which is smaller than 4.20.',
         2: 'A larger p' + '<i>K</i><sub>a</sub> means a weaker acid, not a stronger one. pKa = −log Ka, so the scale runs the other way.',
         3: 'Z has the smallest ' + Ka + ' (p<i>K</i><sub>a</sub> 5.20), so it is the weakest acid here.'
       },
@@ -81,14 +81,14 @@
       id: 'r3-1h-q005', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.10',
       stem: '<p>Which is the acid dissociation constant expression for methanoic acid, ' + c('HCOOH') + '?</p>',
       options: [
-        Ka + ' = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH]',
         Ka + ' = [HCOOH] / [HCOO<sup>−</sup>][H<sup>+</sup>]',
+        Ka + ' = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH]',
         Ka + ' = [HCOO<sup>−</sup>][H<sup>+</sup>]',
         Ka + ' = [HCOO<sup>−</sup>][H<sup>+</sup>] / [HCOOH][H<sub>2</sub>O]'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'This is upside down. Products of the ionization go on top: ' + c('HCOOH <=> H+ + HCOO-') + '.',
+        0: 'This is upside down. Products of the ionization go on top: ' + c('HCOOH <=> H+ + HCOO-') + '.',
         2: 'The concentration of the un-ionized acid must be on the bottom of the expression.',
         3: 'Water is the solvent. Its concentration is almost constant and is not written in the expression.'
       },
@@ -131,16 +131,16 @@
       id: 'r3-1h-q017', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.11',
       stem: '<p>' + pKa + '(HCOOH) = 3.75 and ' + pKa + '(CH<sub>3</sub>COOH) = 4.76. Which statement is correct?</p>',
       options: [
-        'Ethanoate, ' + c('CH3COO-') + ', is a stronger base than methanoate, ' + c('HCOO-') + '.',
         'Methanoate is a stronger base than ethanoate, because methanoic acid is the stronger acid.',
         'Both conjugate bases have the same strength, because both acids are weak.',
-        'Ethanoate is a stronger base, because ethanoic acid has the larger ' + Ka + '.'
+        'Ethanoate is a stronger base, because ethanoic acid has the larger ' + Ka + '.',
+        'Ethanoate, ' + c('CH3COO-') + ', is a stronger base than methanoate, ' + c('HCOO-') + '.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'It is the other way round. The stronger the acid, the weaker its conjugate base, because ' + Ka + ' × ' + Kb + ' = ' + Kw + '.',
-        2: 'Weak acids differ in strength, so their conjugate bases differ too. Use p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.',
-        3: 'The conclusion is right but the reason is wrong: ethanoic acid has the larger p<i>K</i><sub>a</sub>, so the <em>smaller</em> ' + Ka + '.'
+        0: 'It is the other way round. The stronger the acid, the weaker its conjugate base, because ' + Ka + ' × ' + Kb + ' = ' + Kw + '.',
+        1: 'Weak acids differ in strength, so their conjugate bases differ too. Use p<i>K</i><sub>b</sub> = 14.00 − p<i>K</i><sub>a</sub>.',
+        2: 'The conclusion is right but the reason is wrong: ethanoic acid has the larger p<i>K</i><sub>a</sub>, so the <em>smaller</em> ' + Ka + '.'
       },
       hints: ['p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00 for a conjugate pair.'],
       solution: '<p>p<i>K</i><sub>b</sub>(HCOO<sup>−</sup>) = 14.00 − 3.75 = 10.25; p<i>K</i><sub>b</sub>(CH<sub>3</sub>COO<sup>−</sup>) = 14.00 − 4.76 = 9.24. The smaller p<i>K</i><sub>b</sub> belongs to ethanoate, so ethanoate is the stronger base. Ethanoic acid is the weaker acid, so its conjugate base is stronger.</p>'
@@ -150,12 +150,12 @@
     {
       id: 'r3-1h-q006', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.11',
       stem: '<p>The conjugate acid of a weak base B has ' + pKa + ' = 10.64 at 298 K. What is ' + pKb + ' of B?</p>',
-      options: ['3.36', '10.64', '24.64', E('2.3', -11)],
-      answer: 0,
+      options: ['10.64', '24.64', E('2.3', -11), '3.36'],
+      answer: 3,
       misconception: {
-        1: 'p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub> of a conjugate pair are only equal if both are 7.00. Here they add up to 14.00.',
-        2: 'p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00, so subtract from 14.00, do not add.',
-        3: 'That is ' + Ka + ' = 10<sup>−10.64</sup>, not a p<i>K</i><sub>b</sub>.'
+        0: 'p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub> of a conjugate pair are only equal if both are 7.00. Here they add up to 14.00.',
+        1: 'p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00, so subtract from 14.00, do not add.',
+        2: 'That is ' + Ka + ' = 10<sup>−10.64</sup>, not a p<i>K</i><sub>b</sub>.'
       },
       hints: ['For a conjugate pair at 298 K: p<i>K</i><sub>a</sub> + p<i>K</i><sub>b</sub> = 14.00.'],
       solution: m('p<i>K</i><sub>b</sub> = 14.00 − 10.64 = <b>3.36</b>')
@@ -186,16 +186,16 @@
       id: 'r3-1h-q008', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.12',
       stem: '<p>Which equation shows why a solution of ammonium chloride is acidic?</p>',
       options: [
-        c('NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)'),
         c('NH4Cl(aq) -> NH4+(aq) + Cl-(aq)'),
         c('Cl-(aq) + H2O(l) <=> HCl(aq) + OH-(aq)'),
-        c('NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)')
+        c('NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)'),
+        c('NH4+(aq) + H2O(l) <=> NH3(aq) + H3O+(aq)')
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'This only shows the salt dissolving into ions. It produces no H<sup>+</sup>, so it cannot explain the acidity.',
-        2: 'Cl<sup>−</sup> is the conjugate base of a strong acid. It is too weak a base to take a proton from water. (This equation would also make the solution alkaline.)',
-        3: 'This is ammonia acting as a base. It makes OH<sup>−</sup>, not H<sub>3</sub>O<sup>+</sup>.'
+        0: 'This only shows the salt dissolving into ions. It produces no H<sup>+</sup>, so it cannot explain the acidity.',
+        1: 'Cl<sup>−</sup> is the conjugate base of a strong acid. It is too weak a base to take a proton from water. (This equation would also make the solution alkaline.)',
+        2: 'This is ammonia acting as a base. It makes OH<sup>−</sup>, not H<sub>3</sub>O<sup>+</sup>.'
       },
       hints: ['Which ion is the conjugate of a weak species? That ion reacts with water.'],
       solution: '<p>NH<sub>4</sub><sup>+</sup> is the conjugate acid of the weak base NH<sub>3</sub>. It donates a proton to water: ' + c('NH4+ + H2O <=> NH3 + H3O+') + '. The H<sub>3</sub>O<sup>+</sup> lowers the pH below 7.</p>'
@@ -260,11 +260,11 @@
     {
       id: 'r3-1h-q021', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.13',
       stem: '<p>A pH curve starts at pH 1.0. The pH changes sharply from about 3 to about 7 at the equivalence point, which is at pH 5.3. After equivalence the pH levels off at about 9. Which titration does it show?</p>',
-      options: ['A weak base added to a strong acid', 'A strong base added to a strong acid', 'A strong base added to a weak acid', 'A weak base added to a weak acid'],
-      answer: 0,
+      options: ['A strong base added to a strong acid', 'A strong base added to a weak acid', 'A weak base added to a strong acid', 'A weak base added to a weak acid'],
+      answer: 2,
       misconception: {
-        1: 'With a strong base the equivalence point would be at pH 7 and the final pH would be about 12–13.',
-        2: 'A weak acid starts near pH 3, not pH 1, and its equivalence point is above 7.',
+        0: 'With a strong base the equivalence point would be at pH 7 and the final pH would be about 12–13.',
+        1: 'A weak acid starts near pH 3, not pH 1, and its equivalence point is above 7.',
         3: 'A weak acid would start near pH 3, and a weak acid–weak base curve has no sharp jump at all.'
       },
       hints: ['The start tells you about the acid in the flask. The level reached at the end tells you about the base.', 'Equivalence below 7 means the salt formed is acidic.'],
@@ -323,14 +323,14 @@
       id: 'r3-1h-q010', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.14',
       stem: '<p>Which statement about an acid–base indicator, HIn, is correct?</p>',
       options: [
-        'It is a weak acid, and HIn and In<sup>−</sup> have different colours.',
         'It is a strong acid that changes colour when it is neutralized.',
+        'It is a weak acid, and HIn and In<sup>−</sup> have different colours.',
         'It changes colour at pH 7 in every titration.',
         'Its colour depends on its own concentration, not on the pH.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'An indicator must be a weak acid, so that both HIn and In<sup>−</sup> are present in an equilibrium that shifts with pH.',
+        0: 'An indicator must be a weak acid, so that both HIn and In<sup>−</sup> are present in an equilibrium that shifts with pH.',
         2: 'Each indicator changes colour at a pH close to its own p<i>K</i><sub>a</sub>, which can be far from 7 (methyl orange about 3.7, phenolphthalein about 9.6).',
         3: 'The colour depends on the ratio [In<sup>−</sup>]/[HIn], which is set by [H<sup>+</sup>].'
       },
@@ -355,15 +355,15 @@
       id: 'r3-1h-q011', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.15',
       stem: '<p>Which statement best distinguishes the <strong>end point</strong> of a titration from its <strong>equivalence point</strong>?</p>',
       options: [
-        'The end point is where the indicator changes colour; the equivalence point is where the amounts of acid and base match the equation.',
         'They are two names for the same point.',
         'The end point is where the pH is 7; the equivalence point is where the indicator changes colour.',
+        'The end point is where the indicator changes colour; the equivalence point is where the amounts of acid and base match the equation.',
         'The end point is reached only when excess base has been added.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'They are different ideas. A good indicator makes them coincide, but a poor choice gives an end point far from equivalence.',
-        2: 'Neither point has to be at pH 7. Only a strong acid–strong base equivalence point is at pH 7.',
+        0: 'They are different ideas. A good indicator makes them coincide, but a poor choice gives an end point far from equivalence.',
+        1: 'Neither point has to be at pH 7. Only a strong acid–strong base equivalence point is at pH 7.',
         3: 'With a well-chosen indicator, the end point comes within a drop of equivalence, not with a large excess.'
       },
       hints: ['One point is about the indicator. The other is about the stoichiometry.'],
@@ -372,10 +372,10 @@
     {
       id: 'r3-1h-q024', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.15',
       stem: '<p>Aqueous ammonia is titrated with hydrochloric acid. The equivalence point is at pH 5.3 and the steep section runs from about pH 7 to pH 3.5. Which indicator is most suitable?</p>',
-      options: ['methyl red, range 4.4–6.2', 'phenolphthalein, range 8.3–10.0', 'phenol red, range 6.8–8.4', 'any indicator, because all of them change colour during the titration'],
-      answer: 0,
+      options: ['phenolphthalein, range 8.3–10.0', 'methyl red, range 4.4–6.2', 'phenol red, range 6.8–8.4', 'any indicator, because all of them change colour during the titration'],
+      answer: 1,
       misconception: {
-        1: 'Phenolphthalein changes colour in the buffer region, long before equivalence. It would give a titre that is far too small.',
+        0: 'Phenolphthalein changes colour in the buffer region, long before equivalence. It would give a titre that is far too small.',
         2: 'Most of the phenol red range lies above the steep section, so it would change colour before the equivalence point.',
         3: 'The colour must change exactly when the pH jumps at equivalence. An indicator that changes in the buffer region changes slowly and at the wrong volume.'
       },
@@ -385,11 +385,11 @@
     {
       id: 'r3-1h-q037', level: 'ahl', tier: 'challenge', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.15',
       stem: '<p>A student titrates 25.0 ' + u('cm3') + ' of hydrochloric acid with sodium hydroxide twice: first with both solutions at 0.100 ' + MD + ', then with both at 0.00100 ' + MD + '. In the dilute titration the pH changes only from about 5.4 to 8.6 within 0.2 ' + u('cm3') + ' of equivalence. Which indicator is suitable for <strong>both</strong> titrations?</p>',
-      options: ['bromothymol blue, p' + '<i>K</i><sub>a</sub> 7.0, range 6.0–7.6', 'methyl orange, p<i>K</i><sub>a</sub> 3.7, range 3.1–4.4', 'phenolphthalein, p<i>K</i><sub>a</sub> 9.6, range 8.3–10.0', 'none: an indicator cannot be used with dilute solutions'],
-      answer: 0,
+      options: ['methyl orange, p<i>K</i><sub>a</sub> 3.7, range 3.1–4.4', 'phenolphthalein, p<i>K</i><sub>a</sub> 9.6, range 8.3–10.0', 'bromothymol blue, p' + '<i>K</i><sub>a</sub> 7.0, range 6.0–7.6', 'none: an indicator cannot be used with dilute solutions'],
+      answer: 2,
       misconception: {
-        1: 'Methyl orange is fine for the 0.100 ' + MD + ' titration, but in the dilute one its p<i>K</i><sub>a</sub> (3.7) is below the steep section, so it changes too early.',
-        2: 'Phenolphthalein works at 0.100 ' + MD + ', but its p<i>K</i><sub>a</sub> (9.6) is above the narrower steep section of the dilute titration.',
+        0: 'Methyl orange is fine for the 0.100 ' + MD + ' titration, but in the dilute one its p<i>K</i><sub>a</sub> (3.7) is below the steep section, so it changes too early.',
+        1: 'Phenolphthalein works at 0.100 ' + MD + ', but its p<i>K</i><sub>a</sub> (9.6) is above the narrower steep section of the dilute titration.',
         3: 'The dilute titration still has a jump of about 3 pH units. An indicator with p<i>K</i><sub>a</sub> inside that jump works.'
       },
       hints: ['Dilution shortens the steep section at both ends, but it stays centred on pH 7.', 'Find the p<i>K</i><sub>a</sub> that lies inside 5.4–8.6.'],
@@ -400,12 +400,12 @@
     {
       id: 'r3-1h-q012', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.16',
       stem: '<p>Which mixture is an acidic buffer solution?</p>',
-      options: ['ethanoic acid and sodium ethanoate', 'hydrochloric acid and sodium chloride', 'ethanoic acid and sodium chloride', 'ammonia and ammonium chloride'],
-      answer: 0,
+      options: ['hydrochloric acid and sodium chloride', 'ethanoic acid and sodium chloride', 'ammonia and ammonium chloride', 'ethanoic acid and sodium ethanoate'],
+      answer: 3,
       misconception: {
-        1: 'HCl is a strong acid and Cl<sup>−</sup> is too weak a base to remove added H<sup>+</sup>. A buffer needs a weak acid and its conjugate base.',
-        2: 'Cl<sup>−</sup> is not the conjugate base of ethanoic acid, and it cannot react with added H<sup>+</sup>.',
-        3: 'This is a buffer, but a basic one (pH about 9). The question asks for an acidic buffer.'
+        0: 'HCl is a strong acid and Cl<sup>−</sup> is too weak a base to remove added H<sup>+</sup>. A buffer needs a weak acid and its conjugate base.',
+        1: 'Cl<sup>−</sup> is not the conjugate base of ethanoic acid, and it cannot react with added H<sup>+</sup>.',
+        2: 'This is a buffer, but a basic one (pH about 9). The question asks for an acidic buffer.'
       },
       hints: ['An acidic buffer contains a weak acid and its conjugate base, both in significant amounts.'],
       solution: '<p>Ethanoic acid (weak acid) with ethanoate ions (its conjugate base, from the salt) is an acidic buffer, pH around 4.8. NH<sub>3</sub>/NH<sub>4</sub>Cl is a basic buffer.</p>'
@@ -413,12 +413,12 @@
     {
       id: 'r3-1h-q032', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.16',
       stem: '<p>A buffer contains ammonia and ammonium chloride. A small amount of hydrochloric acid is added. Which equation shows how the buffer resists the change in pH?</p>',
-      options: [c('NH3 + H+ -> NH4+'), c('NH4+ + OH- -> NH3 + H2O'), c('NH4+ + H+ -> NH5^2+'), c('Cl- + H+ -> HCl')],
-      answer: 0,
+      options: [c('NH4+ + OH- -> NH3 + H2O'), c('NH4+ + H+ -> NH5^2+'), c('Cl- + H+ -> HCl'), c('NH3 + H+ -> NH4+')],
+      answer: 3,
       misconception: {
-        1: 'This is how the buffer removes added OH<sup>−</sup>, not added acid.',
-        2: 'NH<sub>4</sub><sup>+</sup> is already the acid form. It cannot accept another proton.',
-        3: 'Cl<sup>−</sup> is the conjugate base of a strong acid. HCl does not stay un-ionized in water, so this reaction does not remove H<sup>+</sup>.'
+        0: 'This is how the buffer removes added OH<sup>−</sup>, not added acid.',
+        1: 'NH<sub>4</sub><sup>+</sup> is already the acid form. It cannot accept another proton.',
+        2: 'Cl<sup>−</sup> is the conjugate base of a strong acid. HCl does not stay un-ionized in water, so this reaction does not remove H<sup>+</sup>.'
       },
       hints: ['Which component of the buffer is a base?'],
       solution: '<p>The base form, NH<sub>3</sub>, removes the added H<sup>+</sup>: ' + c('NH3 + H+ -> NH4+') + '. There is a large reservoir of NH<sub>3</sub>, so [H<sup>+</sup>] hardly changes.</p>'
@@ -476,12 +476,12 @@
     {
       id: 'r3-1h-q029', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.17',
       stem: '<p>A buffer of pH 4.64 is diluted with an equal volume of distilled water. What happens to its pH?</p>',
-      options: ['It stays almost the same.', 'It rises by about 0.30.', 'It falls by about 0.30.', 'It rises to 7.00.'],
-      answer: 0,
+      options: ['It rises by about 0.30.', 'It falls by about 0.30.', 'It rises to 7.00.', 'It stays almost the same.'],
+      answer: 3,
       misconception: {
-        1: 'That would be true for a strong acid, where [H<sup>+</sup>] halves. In a buffer, both [HA] and [A<sup>−</sup>] halve, so their ratio is unchanged.',
-        2: 'Adding water cannot make a solution more acidic. And the ratio of the buffer components does not change.',
-        3: 'Water does not neutralize the acid. The buffer keeps the ratio [A<sup>−</sup>]/[HA], which sets the pH.'
+        0: 'That would be true for a strong acid, where [H<sup>+</sup>] halves. In a buffer, both [HA] and [A<sup>−</sup>] halve, so their ratio is unchanged.',
+        1: 'Adding water cannot make a solution more acidic. And the ratio of the buffer components does not change.',
+        2: 'Water does not neutralize the acid. The buffer keeps the ratio [A<sup>−</sup>]/[HA], which sets the pH.'
       },
       hints: ['pH = p<i>K</i><sub>a</sub> + log([A<sup>−</sup>]/[HA]). What happens to the ratio when both are halved?'],
       solution: '<p>Dilution changes both concentrations by the same factor, so [A<sup>−</sup>]/[HA] and the pH stay (almost) the same. The diluted buffer can, however, neutralize less added acid or alkali before it is used up.</p>'
@@ -526,6 +526,56 @@
       ],
       hints: ['What sets the pH of a buffer: the concentrations, or their ratio?', 'What does a buffer use up when acid is added?'],
       solution: '<p>Ratio unchanged → pH unchanged (to a good approximation). Amount of base per cm<sup>3</sup> reduced → less acid can be absorbed before the buffer is overwhelmed.</p>'
+    },
+    /* ---------------------------------------------------------------- 3.1.14 indicators (added in the second pass) */
+    {
+      id: 'r3-1h-q042', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Bromothymol blue is an indicator with ' + pKa + ' = 7.0. Its acid form, HIn, is yellow and its conjugate base, In<sup>−</sup>, is blue. What colour does it show in a solution of pH 7.0?</p>',
+      options: ['yellow', 'blue', 'colourless', 'green, a mixture of the two colours'],
+      answer: 3,
+      misconception: {
+        0: 'Yellow is the colour of HIn alone. It is seen well below the ' + pKa + ', when HIn is at least ten times In<sup>−</sup>.',
+        1: 'Blue is the colour of In<sup>−</sup> alone. It is seen well above the ' + pKa + '.',
+        2: 'Both forms are coloured, so the mixture is never colourless. (Phenolphthalein, whose acid form is colourless, is a different case.)'
+      },
+      hints: ['When pH = ' + pKa + ', [H<sup>+</sup>] = ' + Ka + ' of the indicator. What does that say about the amounts of HIn and In<sup>−</sup>?'],
+      solution: '<p>At pH = ' + pKa + ' the two forms are present in equal amounts, [HIn] = [In<sup>−</sup>]. You see a mixture of yellow and blue: <strong>green</strong>.</p>'
+    },
+    {
+      id: 'r3-1h-q043', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Methyl red is a weak acid, HIn, with ' + pKa + ' = 5.1. Calculate the ratio [In<sup>−</sup>] / [HIn] in a solution of pH 4.50. Give your answer to 2 significant figures.</p>',
+      answer: 0.2512, tolerance: '2%', sigfigs: [2, 3],
+      hints: ['Rearrange ' + Ka + ' = [H<sup>+</sup>][In<sup>−</sup>] / [HIn] to give [In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>].', 'Or use log([In<sup>−</sup>] / [HIn]) = pH − ' + pKa + '.'],
+      solution: m('[In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>] = 10<sup>−5.1</sup> / 10<sup>−4.50</sup> = 10<sup>−0.60</sup> = <strong>0.25</strong>') +
+        '<p>The ratio is below 1, so more of the red acid form is present than of the yellow base form: the solution looks red-orange.</p>'
+    },
+    {
+      id: 'r3-1h-q044', level: 'ahl', tier: 'exam', type: 'short', marks: 2, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Only two or three drops of indicator are added to the flask in a titration. Explain why a large volume of indicator should not be used.</p>',
+      answer: '<p>An indicator is itself a weak acid (or base), so it reacts with the alkali (or acid) being added. A large amount would use up some of the titrant, so the volume at the end point would no longer match the equivalence point. A few drops contain a negligible amount.</p>',
+      markscheme: [
+        'The indicator is itself a weak acid / base, so it reacts with the titrant.',
+        'A large amount would change the volume of titrant needed, so the end point would not match the equivalence point (a few drops have a negligible effect).'
+      ],
+      hints: ['Remember what an indicator is chemically: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.'],
+      solution: '<p>Think of HIn as a very small extra amount of acid in the flask. A few drops contain a tiny amount, which is negligible. A large volume would not be.</p>'
+    },
+    {
+      id: 'r3-1h-q045', level: 'ahl', tier: 'exam', type: 'multi', marks: 1, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Which statements about an indicator HIn with ' + pKa + ' = 6.0 are correct? Select all that apply.</p>',
+      options: [
+        'At pH 6.0, [HIn] = [In<sup>−</sup>].',
+        'At pH 7.0, [In<sup>−</sup>] is ten times [HIn].',
+        'The colour changes sharply at exactly pH 6.0, with no mixed colour.',
+        'A strong acid would make a better indicator, because it ionizes completely.'
+      ],
+      answer: [0, 1],
+      misconception: {
+        2: 'Near the ' + pKa + ' both forms are present, so the colour passes through a mixed colour. The eye sees a change over about 2 pH units, around the ' + pKa + '.',
+        3: 'A strong acid is fully ionized, so there is no equilibrium between HIn and In<sup>−</sup> to respond to [H<sup>+</sup>]. An indicator must be a weak acid.'
+      },
+      hints: ['Use [In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>] = 10<sup>pH − ' + pKa + '</sup>.'],
+      solution: '<p>At pH = ' + pKa + ' the ratio is 10<sup>0</sup> = 1, so the amounts are equal. One pH unit higher, the ratio is 10<sup>1</sup> = 10.</p>'
     }
   ]);
 })();

@@ -52,11 +52,11 @@
       id: 'r3-2-q003', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.1',
       stem: '<p>Which statement describes an oxidizing agent?</p>',
-      options: ['It loses electrons and is oxidized.', 'It gains electrons and is reduced.', 'It gains electrons and is oxidized.', 'It always contains oxygen.'],
-      answer: 1,
+      options: ['It loses electrons and is oxidized.', 'It gains electrons and is oxidized.', 'It gains electrons and is reduced.', 'It always contains oxygen.'],
+      answer: 2,
       misconception: {
         0: 'That describes a reducing agent. An oxidizing agent takes electrons from another species.',
-        2: 'Gaining electrons is reduction, not oxidation (OIL RIG: oxidation is loss, reduction is gain).',
+        1: 'Gaining electrons is reduction, not oxidation (OIL RIG: oxidation is loss, reduction is gain).',
         3: 'Many oxidizing agents contain oxygen, but not all: chlorine and Fe<sup>3+</sup> are oxidizing agents too. The definition is about electrons.'
       },
       hints: ['An oxidizing agent oxidizes something else. What does it take from that species?'],
@@ -66,11 +66,11 @@
       id: 'r3-2-q004', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.1',
       stem: '<p>Iron is extracted in a blast furnace by this reaction:</p><p>' + c('Fe2O3 + 3CO -> 2Fe + 3CO2') + '</p><p>Which species is the reducing agent?</p>',
-      options: [c('Fe2O3'), c('CO'), c('Fe'), c('CO2')],
-      answer: 1,
+      options: [c('Fe2O3'), c('Fe'), c('CO'), c('CO2')],
+      answer: 2,
       misconception: {
         0: 'Iron in Fe<sub>2</sub>O<sub>3</sub> goes from +3 to 0. It is reduced, so Fe<sub>2</sub>O<sub>3</sub> is the oxidizing agent.',
-        2: 'Fe is a product. The agents are the reactants that cause the change.',
+        1: 'Fe is a product. The agents are the reactants that cause the change.',
         3: 'CO<sub>2</sub> is a product. Look at what the carbon was before the reaction.'
       },
       hints: ['Find the oxidation state of C in CO and in CO<sub>2</sub>.', 'The reducing agent is the reactant that is oxidized.'],
@@ -80,11 +80,11 @@
       id: 'r3-2-q005', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.1',
       stem: '<p>What is the name of ' + c('CuCl') + '?</p>',
-      options: ['copper(I) chloride', 'copper(II) chloride', 'copper chloride', 'copper(I) chlorine'],
-      answer: 0,
+      options: ['copper(II) chloride', 'copper chloride', 'copper(I) chloride', 'copper(I) chlorine'],
+      answer: 2,
       misconception: {
-        1: 'Copper(II) chloride is CuCl<sub>2</sub>. Here Cl is −1 and there is one Cl, so Cu is +1.',
-        2: 'Copper has more than one common oxidation state, so the name must show which one with a Roman numeral.',
+        0: 'Copper(II) chloride is CuCl<sub>2</sub>. Here Cl is −1 and there is one Cl, so Cu is +1.',
+        1: 'Copper has more than one common oxidation state, so the name must show which one with a Roman numeral.',
         3: 'The negative ion is chloride, not chlorine. Chlorine is the element, Cl<sub>2</sub>.'
       },
       hints: ['Chloride is −1. What must copper be for the total to be 0?'],
@@ -108,11 +108,11 @@
       id: 'r3-2-q007', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.3',
       stem: '<p>Which of these halogens is the strongest oxidizing agent?</p>',
-      options: ['chlorine', 'bromine', 'iodine', 'They are all equally strong, because they are in the same group.'],
-      answer: 0,
+      options: ['bromine', 'iodine', 'chlorine', 'They are all equally strong, because they are in the same group.'],
+      answer: 2,
       misconception: {
-        1: 'Bromine is below chlorine in group 17. Its atoms are larger, so they attract an extra electron less strongly.',
-        2: 'Iodine is the weakest of the three: the largest atom, with the incoming electron furthest from the nucleus.',
+        0: 'Bromine is below chlorine in group 17. Its atoms are larger, so they attract an extra electron less strongly.',
+        1: 'Iodine is the weakest of the three: the largest atom, with the incoming electron furthest from the nucleus.',
         3: 'Elements in a group react in a similar way, but the strength changes steadily down the group.'
       },
       hints: ['An oxidizing agent gains electrons. Which atom attracts an extra electron most strongly?'],
@@ -122,12 +122,12 @@
       id: 'r3-2-q008', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.3',
       stem: '<p>Which group 1 metal is oxidized most easily?</p>',
-      options: ['lithium', 'sodium', 'potassium', 'caesium'],
-      answer: 3,
+      options: ['caesium', 'lithium', 'sodium', 'potassium'],
+      answer: 0,
       misconception: {
-        0: 'Lithium has the smallest atom in the group. Its outer electron is held most strongly, so it is the hardest to oxidize.',
-        1: 'Sodium is easier to oxidize than lithium, but there are larger atoms further down the group.',
-        2: 'Potassium is not at the bottom of this list. Ease of oxidation keeps increasing down the group.'
+        1: 'Lithium has the smallest atom in the group. Its outer electron is held most strongly, so it is the hardest to oxidize.',
+        2: 'Sodium is easier to oxidize than lithium, but there are larger atoms further down the group.',
+        3: 'Potassium is not at the bottom of this list. Ease of oxidation keeps increasing down the group.'
       },
       hints: ['Oxidation of a group 1 metal: M → M<sup>+</sup> + e<sup>−</sup>. Where in the group is the outer electron held least strongly?'],
       solution: '<p>Down group 1 the outer electron is further from the nucleus and more shielded, so it is lost more easily. <strong>Caesium</strong> is the lowest in the group of those listed, so it is oxidized most easily.</p>'
@@ -149,10 +149,10 @@
       id: 'r3-2-q010', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.5',
       stem: '<p>In any electrochemical cell, voltaic or electrolytic, what happens at the anode?</p>',
-      options: ['oxidation', 'reduction', 'It is always the negative electrode.', 'It is always the positive electrode.'],
-      answer: 0,
+      options: ['reduction', 'oxidation', 'It is always the negative electrode.', 'It is always the positive electrode.'],
+      answer: 1,
       misconception: {
-        1: 'Reduction happens at the cathode.',
+        0: 'Reduction happens at the cathode.',
         2: 'The anode is negative in a voltaic cell but positive in an electrolytic cell. The sign changes; the process does not.',
         3: 'The anode is positive in an electrolytic cell, but negative in a voltaic cell.'
       },
@@ -163,12 +163,12 @@
       id: 'r3-2-q011', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.8',
       stem: '<p>Molten potassium bromide is electrolysed with inert electrodes. What is formed at each electrode?</p>',
-      options: ['cathode: potassium; anode: bromine', 'cathode: bromine; anode: potassium', 'cathode: hydrogen; anode: bromine', 'cathode: potassium; anode: oxygen'],
-      answer: 0,
+      options: ['cathode: bromine; anode: potassium', 'cathode: hydrogen; anode: bromine', 'cathode: potassium; anode: oxygen', 'cathode: potassium; anode: bromine'],
+      answer: 3,
       misconception: {
-        1: 'The cathode is negative, so it attracts the positive K<sup>+</sup> ions, which gain electrons there.',
-        2: 'There is no water in a molten salt, so there is nothing to form hydrogen. Only K<sup>+</sup> and Br<sup>−</sup> are present.',
-        3: 'A molten salt has no water, so oxygen cannot form. The only anions are Br<sup>−</sup>.'
+        0: 'The cathode is negative, so it attracts the positive K<sup>+</sup> ions, which gain electrons there.',
+        1: 'There is no water in a molten salt, so there is nothing to form hydrogen. Only K<sup>+</sup> and Br<sup>−</sup> are present.',
+        2: 'A molten salt has no water, so oxygen cannot form. The only anions are Br<sup>−</sup>.'
       },
       hints: ['A molten salt contains only its own ions. Which ion goes to the negative electrode?'],
       solution: '<p>K<sup>+</sup> ions move to the cathode (−) and are reduced: ' + c('K+ + e- -> K') + '. Br<sup>−</sup> ions move to the anode (+) and are oxidized: ' + c('2Br- -> Br2 + 2e-') + '. So <strong>potassium at the cathode and bromine at the anode</strong>.</p>'
@@ -177,10 +177,10 @@
       id: 'r3-2-q012', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.9',
       stem: '<p>Propan-2-ol is heated with acidified potassium dichromate(VI). What is the organic product?</p>',
-      options: ['propanone', 'propanal', 'propanoic acid', 'No reaction: propan-2-ol is not oxidized.'],
-      answer: 0,
+      options: ['propanal', 'propanone', 'propanoic acid', 'No reaction: propan-2-ol is not oxidized.'],
+      answer: 1,
       misconception: {
-        1: 'An aldehyde comes from a primary alcohol. Propan-2-ol is secondary: its OH is on the middle carbon.',
+        0: 'An aldehyde comes from a primary alcohol. Propan-2-ol is secondary: its OH is on the middle carbon.',
         2: 'A carboxylic acid comes from a primary alcohol heated under reflux. A secondary alcohol stops at the ketone.',
         3: 'Tertiary alcohols are not oxidized. Propan-2-ol is secondary: its C–OH carbon has one H atom, so it can be oxidized.'
       },
@@ -191,10 +191,10 @@
       id: 'r3-2-q013', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.11',
       stem: '<p>Ethene and hydrogen are passed over a heated nickel catalyst. What is the product?</p>',
-      options: ['ethane', 'ethanol', 'ethyne', 'poly(ethene)'],
-      answer: 0,
+      options: ['ethanol', 'ethane', 'ethyne', 'poly(ethene)'],
+      answer: 1,
       misconception: {
-        1: 'Ethanol forms when ethene reacts with water (steam), not with hydrogen.',
+        0: 'Ethanol forms when ethene reacts with water (steam), not with hydrogen.',
         2: 'Ethyne has a triple bond: it is more unsaturated than ethene. Adding hydrogen lowers the degree of unsaturation.',
         3: 'Poly(ethene) forms when ethene molecules add to each other. With hydrogen, H<sub>2</sub> adds across the double bond.'
       },
@@ -284,10 +284,10 @@
       id: 'r3-2-q020', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.2',
       stem: '<p>Which half-equation shows the oxidation of sulfur dioxide to sulfate ions in acidic solution?</p>',
-      options: [c('SO2 + 2H2O -> SO4^2- + 4H+ + 2e-'), c('SO2 + 2H2O + 2e- -> SO4^2- + 4H+'), c('SO2 + 2H2O -> SO4^2- + 4H+ + 4e-'), c('SO2 + 4OH- -> SO4^2- + 2H2O + 2e-')],
-      answer: 0,
+      options: [c('SO2 + 2H2O + 2e- -> SO4^2- + 4H+'), c('SO2 + 2H2O -> SO4^2- + 4H+ + 2e-'), c('SO2 + 2H2O -> SO4^2- + 4H+ + 4e-'), c('SO2 + 4OH- -> SO4^2- + 2H2O + 2e-')],
+      answer: 1,
       misconception: {
-        1: 'In an oxidation, electrons are lost, so they appear on the product side. Here the charge does not balance either: −2 on the left, +2 on the right.',
+        0: 'In an oxidation, electrons are lost, so they appear on the product side. Here the charge does not balance either: −2 on the left, +2 on the right.',
         2: 'Count the charge: 0 on the left, but −2 + 4 − 4 = −2 on the right. Only 2 electrons are needed.',
         3: 'This is balanced for alkaline solution, using OH<sup>−</sup>. The question says acidic solution, so use H<sub>2</sub>O and H<sup>+</sup>.'
       },
@@ -298,10 +298,10 @@
       id: 'r3-2-q021', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.3',
       stem: '<p>Four metals, W, X, Y and Z, were each added to solutions of the nitrates of the other three metals. The results were:</p><ul><li>Y reacted with all three solutions.</li><li>X reacted with the solutions of W and of Z.</li><li>W reacted only with the solution of Z.</li><li>Z did not react with any solution.</li></ul><p>What is the order of reactivity, most reactive first?</p>',
-      options: ['Y &gt; X &gt; W &gt; Z', 'Z &gt; W &gt; X &gt; Y', 'Y &gt; W &gt; X &gt; Z', 'X &gt; Y &gt; W &gt; Z'],
-      answer: 0,
+      options: ['Z &gt; W &gt; X &gt; Y', 'Y &gt; X &gt; W &gt; Z', 'Y &gt; W &gt; X &gt; Z', 'X &gt; Y &gt; W &gt; Z'],
+      answer: 1,
       misconception: {
-        1: 'This is the right sequence backwards. A metal that displaces many others is the most reactive, not the least.',
+        0: 'This is the right sequence backwards. A metal that displaces many others is the most reactive, not the least.',
         2: 'X displaces W, so X must be more reactive than W.',
         3: 'Y displaces X from its solution, so Y is more reactive than X.'
       },
@@ -312,10 +312,10 @@
       id: 'r3-2-q022', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.3',
       stem: '<p>Which mixture reacts?</p>',
-      options: ['bromine water and potassium iodide solution', 'iodine solution and potassium bromide solution', 'bromine water and potassium chloride solution', 'copper and zinc sulfate solution'],
-      answer: 0,
+      options: ['iodine solution and potassium bromide solution', 'bromine water and potassium iodide solution', 'bromine water and potassium chloride solution', 'copper and zinc sulfate solution'],
+      answer: 1,
       misconception: {
-        1: 'Iodine is lower in group 17 than bromine. It is the weaker oxidizing agent, so it cannot oxidize Br<sup>−</sup> ions.',
+        0: 'Iodine is lower in group 17 than bromine. It is the weaker oxidizing agent, so it cannot oxidize Br<sup>−</sup> ions.',
         2: 'Bromine is lower in group 17 than chlorine, so it cannot oxidize Cl<sup>−</sup> ions.',
         3: 'Copper is less reactive than zinc, so it cannot displace zinc from its solution.'
       },
@@ -346,11 +346,11 @@
       id: 'r3-2-q025', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.4',
       stem: '<p>Which is the ionic equation for the reaction of aluminium with dilute hydrochloric acid?</p>',
-      options: [c('2Al + 6H+ -> 2Al^3+ + 3H2'), c('Al + 3H+ -> Al^3+ + 3H'), c('Al + 2H+ -> Al^2+ + H2'), c('2Al + 6HCl -> 2AlCl3 + 3H2')],
-      answer: 0,
+      options: [c('Al + 3H+ -> Al^3+ + 3H'), c('Al + 2H+ -> Al^2+ + H2'), c('2Al + 6H+ -> 2Al^3+ + 3H2'), c('2Al + 6HCl -> 2AlCl3 + 3H2')],
+      answer: 2,
       misconception: {
-        1: 'Hydrogen is released as H<sub>2</sub> molecules, not as separate atoms.',
-        2: 'Aluminium is in group 13 and forms Al<sup>3+</sup> ions, not Al<sup>2+</sup>.',
+        0: 'Hydrogen is released as H<sub>2</sub> molecules, not as separate atoms.',
+        1: 'Aluminium is in group 13 and forms Al<sup>3+</sup> ions, not Al<sup>2+</sup>.',
         3: 'This is balanced, but it is the full equation. An ionic equation leaves out the spectator Cl<sup>−</sup> ions.'
       },
       hints: ['Aluminium forms Al<sup>3+</sup>. Chloride ions do not change, so leave them out.'],
@@ -360,10 +360,10 @@
       id: 'r3-2-q026', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.5',
       stem: '<p>What are the signs of the anode in a voltaic cell and in an electrolytic cell?</p>',
-      options: ['voltaic: negative; electrolytic: positive', 'voltaic: positive; electrolytic: negative', 'negative in both', 'positive in both'],
-      answer: 0,
+      options: ['voltaic: positive; electrolytic: negative', 'voltaic: negative; electrolytic: positive', 'negative in both', 'positive in both'],
+      answer: 1,
       misconception: {
-        1: 'This is the wrong way round. In a voltaic cell the anode releases electrons into the wire, so it is negative.',
+        0: 'This is the wrong way round. In a voltaic cell the anode releases electrons into the wire, so it is negative.',
         2: 'In an electrolytic cell the anode is connected to the positive terminal of the supply, to pull electrons from the anions.',
         3: 'In a voltaic cell, oxidation at the anode pushes electrons out into the wire, making it the negative electrode.'
       },
@@ -413,11 +413,11 @@
       id: 'r3-2-q030', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.7',
       stem: '<p>What is an advantage of a secondary (rechargeable) cell compared with a primary cell?</p>',
-      options: ['It can be recharged and used many times, so fewer cells are thrown away.', 'It produces electricity without a chemical reaction.', 'It never needs to be replaced.', 'It runs for as long as fuel is supplied to it.'],
-      answer: 0,
+      options: ['It produces electricity without a chemical reaction.', 'It never needs to be replaced.', 'It can be recharged and used many times, so fewer cells are thrown away.', 'It runs for as long as fuel is supplied to it.'],
+      answer: 2,
       misconception: {
-        1: 'Every cell, primary or secondary, produces electricity from a redox reaction.',
-        2: 'A secondary cell can be recharged many times, but its performance falls over many cycles and it is eventually replaced.',
+        0: 'Every cell, primary or secondary, produces electricity from a redox reaction.',
+        1: 'A secondary cell can be recharged many times, but its performance falls over many cycles and it is eventually replaced.',
         3: 'That describes a fuel cell, which uses a continuous supply of fuel.'
       },
       hints: ['What does "rechargeable" let you do?'],
@@ -427,12 +427,12 @@
       id: 'r3-2-q031', level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.8',
       stem: '<p>Why does molten sodium chloride conduct electricity although solid sodium chloride does not?</p>',
-      options: ['In the molten salt the ions are free to move.', 'In the molten salt the electrons are free to move.', 'Melting breaks the molecules into ions.', 'The solid contains no ions.'],
-      answer: 0,
+      options: ['In the molten salt the electrons are free to move.', 'Melting breaks the molecules into ions.', 'The solid contains no ions.', 'In the molten salt the ions are free to move.'],
+      answer: 3,
       misconception: {
-        1: 'Electrons do not travel through the melt. The current in a molten salt is carried by moving ions.',
-        2: 'Sodium chloride is ionic in the solid too. It has no molecules; melting only lets the ions move.',
-        3: 'Solid sodium chloride is made of ions, but they are held in fixed positions in the lattice.'
+        0: 'Electrons do not travel through the melt. The current in a molten salt is carried by moving ions.',
+        1: 'Sodium chloride is ionic in the solid too. It has no molecules; melting only lets the ions move.',
+        2: 'Solid sodium chloride is made of ions, but they are held in fixed positions in the lattice.'
       },
       hints: ['What carries the charge in the melt? What stops it moving in the solid?'],
       solution: '<p>Both the solid and the melt are made of Na<sup>+</sup> and Cl<sup>−</sup> ions. In the solid they are fixed in the lattice. In the melt the <strong>ions are mobile</strong>, so they move to the electrodes and carry the current.</p>'
@@ -528,10 +528,10 @@
       id: 'r3-2-q040', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.9',
       stem: '<p>Ethanol is oxidized to ethanoic acid by acidified dichromate(VI), which is reduced to ' + c('Cr^3+') + '. The half-equations are:</p><p>' + c('Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O') + '</p><p>' + c('CH3CH2OH + H2O -> CH3COOH + 4H+ + 4e-') + '</p><p>What is the mole ratio of dichromate(VI) ions to ethanol in the overall equation?</p>',
-      options: ['2 : 3', '3 : 2', '1 : 1', '1 : 3'],
-      answer: 0,
+      options: ['3 : 2', '2 : 3', '1 : 1', '1 : 3'],
+      answer: 1,
       misconception: {
-        1: 'This is the right pair of numbers the wrong way round. Dichromate takes 6 electrons each and ethanol gives 4, so fewer dichromate ions are needed.',
+        0: 'This is the right pair of numbers the wrong way round. Dichromate takes 6 electrons each and ethanol gives 4, so fewer dichromate ions are needed.',
         2: 'The two half-equations transfer different numbers of electrons, 6 and 4, so they cannot combine 1 : 1.',
         3: 'This is the ratio for an oxidation to ethanal (2 electrons per ethanol). Here ethanol releases 4 electrons.'
       },
@@ -584,10 +584,10 @@
       id: 'r3-2-q045', level: 'sl', tier: 'challenge', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 3.2.6',
       stem: '<p>A voltaic cell is made from copper in ' + c('Cu^2+(aq)') + ' and an unknown metal M in a solution of its ions. Electrons flow through the wire from the copper electrode to M. What can be deduced?</p>',
-      options: ['M is less reactive than copper and is the cathode.', 'M is more reactive than copper and is the anode.', 'M is the anode, because electrons flow towards it.', 'Cu<sup>2+</sup> ions are reduced at the copper electrode.'],
-      answer: 0,
+      options: ['M is more reactive than copper and is the anode.', 'M is less reactive than copper and is the cathode.', 'M is the anode, because electrons flow towards it.', 'Cu<sup>2+</sup> ions are reduced at the copper electrode.'],
+      answer: 1,
       misconception: {
-        1: 'Electrons leave the anode. They leave copper here, so copper is the anode and is the more reactive metal.',
+        0: 'Electrons leave the anode. They leave copper here, so copper is the anode and is the more reactive metal.',
         2: 'Electrons flow towards the cathode, where they are used in reduction.',
         3: 'Electrons leave the copper electrode, so copper is oxidized there: Cu → Cu<sup>2+</sup> + 2e<sup>−</sup>.'
       },
@@ -606,6 +606,96 @@
       ],
       hints: ['A fuel cell uses a continuous supply of fuel. A secondary cell stores its reactants inside and is recharged.'],
       solution: '<p>Good answers weigh both sides: the fuel cell refuels fast and emits only water, but hydrogen is difficult to store and is mainly made from fossil fuels at present. The secondary cell is recharged from the grid, but recharging is slow and the cell slowly loses capacity.</p>'
+    },
+    /* ------------------------------------------------------------------ added in the second pass: 3.2.5 and 3.2.10 */
+    {
+      id: 'r3-2-q047', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>A cell is made from a zinc electrode in ' + c('Zn^2+(aq)') + ' and a copper electrode in ' + c('Cu^2+(aq)') + ', joined by a wire and a salt bridge. In which direction do electrons flow?</p>',
+      options: [
+        'through the wire, from the copper electrode to the zinc electrode',
+        'through the wire, from the zinc electrode to the copper electrode',
+        'through the salt bridge, from the zinc half-cell to the copper half-cell',
+        'through the solutions, from the copper half-cell to the zinc half-cell'
+      ],
+      answer: 1,
+      misconception: {
+        0: 'Zinc is the more reactive metal, so it is oxidized: it releases electrons. They leave the zinc electrode.',
+        2: 'Electrons do not travel through the salt bridge. Ions carry the current there, and electrons only move in the metal wire.',
+        3: 'Electrons do not travel through solutions. They move in the wire, and the direction is from the metal that is oxidized.'
+      },
+      hints: ['Which metal is higher in the activity series, and so is oxidized?', 'Electrons flow in the wire from the anode to the cathode.'],
+      solution: '<p>Zinc is oxidized: ' + c('Zn -> Zn^2+ + 2e-') + ', so zinc is the anode. The electrons travel <strong>through the wire from zinc to copper</strong>, where ' + c('Cu^2+ + 2e- -> Cu') + ' takes place.</p>'
+    },
+    {
+      id: 'r3-2-q048', level: 'sl', tier: 'exam', type: 'multi', marks: 1,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>Which statements are true for <strong>both</strong> a voltaic cell and an electrolytic cell? Select all that apply.</p>',
+      options: [
+        'Oxidation takes place at the anode.',
+        'Reduction takes place at the cathode.',
+        'In the external circuit, electrons flow from the anode towards the cathode.',
+        'The anode is the negative electrode.',
+        'The overall reaction is spontaneous.'
+      ],
+      answer: [0, 1, 2],
+      misconception: {
+        3: 'The anode is negative in a voltaic cell but positive in an electrolytic cell, because it is joined to the positive terminal of the power supply.',
+        4: 'A voltaic cell uses a spontaneous reaction. An electrolytic cell is driven by a power supply because its reaction is not spontaneous.'
+      },
+      hints: ['The names anode and cathode depend on the process at the electrode. The signs depend on the kind of cell.'],
+      solution: '<p>The anode is always where oxidation happens and the cathode is where reduction happens. In both kinds of cell the electrons leave the anode and arrive at the cathode through the external circuit. The signs of the electrodes and whether the reaction is spontaneous are different.</p>'
+    },
+    {
+      id: 'r3-2-q049', level: 'sl', tier: 'exam', type: 'short', marks: 2,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>A voltaic cell is built from a magnesium electrode in ' + c('Mg^2+(aq)') + ' and a silver electrode in ' + c('Ag+(aq)') + '. Identify the electrode at which reduction takes place, give its sign, and state the direction of electron flow in the external circuit.</p>',
+      answer: '<p>Reduction takes place at the silver electrode, ' + c('Ag+ + e- -> Ag') + '. It is the cathode and is positive (+). Electrons flow through the external wire from the magnesium electrode (the anode) to the silver electrode.</p>',
+      markscheme: [
+        'Silver electrode is where reduction occurs (the cathode), and it is positive.',
+        'Electrons flow from the magnesium electrode (anode) to the silver electrode (cathode) through the external circuit.'
+      ],
+      hints: ['Which metal is more reactive? That one is oxidized, so it is the anode.'],
+      solution: '<p>Magnesium is above silver in the activity series, so Mg is oxidized (anode, negative). Silver ions are reduced at the other electrode (cathode, positive).</p>'
+    },
+    {
+      id: 'r3-2-q050', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Lithium aluminium hydride, ' + c('LiAlH4') + ', reduces carbonyl compounds. Which species attacks the partly positive carbon atom of the C=O group?</p>',
+      options: ['the hydrogen ion, ' + c('H+'), 'the hydroxide ion, ' + c('OH-'), 'a hydrogen radical, ' + c('H•'), 'the hydride ion, ' + c('H-')],
+      answer: 3,
+      misconception: {
+        0: 'A positive ion is repelled by the partly positive carbon. The attacking species has a pair of electrons to donate.',
+        1: 'Hydroxide would add an OH group, which is not what a reducing agent does. Reduction adds hydrogen.',
+        2: 'Radicals are not involved. The reducing agent donates an electron pair, as the hydride ion does.'
+      },
+      hints: ['The carbon of C=O is δ+. What kind of species is attracted to it?'],
+      solution: '<p>The hydride ion, ' + c('H-') + ', has a pair of electrons and is attracted to the δ+ carbon. It bonds to carbon. The oxygen then gains an H<sup>+</sup> to form the O–H bond of the alcohol.</p>'
+    },
+    {
+      id: 'r3-2-q051', level: 'sl', tier: 'exam', type: 'short', marks: 2,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Butanal, ' + c('CH3CH2CH2CHO') + ', is reduced by a hydride reducing agent. Write an equation for the reaction, using [H] for the reducing agent, and name the product. State whether the product is a primary, secondary or tertiary alcohol.</p>',
+      answer: '<p>' + c('CH3CH2CH2CHO + 2[H] -> CH3CH2CH2CH2OH') + '. The product is butan-1-ol, a primary alcohol.</p>',
+      markscheme: [
+        'CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CHO + 2[H] → CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH (balanced, with 2[H]).',
+        'Butan-1-ol, a primary alcohol.'
+      ],
+      hints: ['An aldehyde is reduced to the primary alcohol with the same carbon chain.'],
+      solution: '<p>The C=O of the aldehyde becomes a C–OH. Two hydrogen atoms are added: one to carbon and one to oxygen. The OH carbon is bonded to one other carbon, so it is primary.</p>'
+    },
+    {
+      id: 'r3-2-q052', level: 'sl', tier: 'exam', type: 'multi', marks: 1,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Which compounds give propan-1-ol when reduced with a suitable hydride reducing agent? Select all that apply.</p>',
+      options: ['propanal, ' + c('CH3CH2CHO'), 'propanoic acid, ' + c('CH3CH2COOH'), 'propanone, ' + c('CH3COCH3'), 'propene, ' + c('CH3CH=CH2')],
+      answer: [0, 1],
+      misconception: {
+        2: 'A ketone is reduced to a <em>secondary</em> alcohol: propanone gives propan-2-ol.',
+        3: 'Hydrogen adds across a C=C bond (hydrogenation) to give propane, not an alcohol.'
+      },
+      hints: ['The OH carbon of propan-1-ol is at the end of the chain. Which carbonyl groups sit at the end of a chain?'],
+      solution: '<p>An aldehyde is reduced to a primary alcohol, and so is a carboxylic acid (the aldehyde formed on the way reacts further). A ketone gives a secondary alcohol, and an alkene gives an alkane.</p>'
     }
   ]);
 })();

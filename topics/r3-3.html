@@ -37,6 +37,33 @@
 .r33-check { margin-top: 0.2rem; }
 .r33-cycle svg { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0.6rem 0 0; }
 .r33-cycle:empty, .r33-card:empty { display: none; }
+/* Added figures: tokens only. */
+.r33-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r33-svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.5rem 0.5rem 0; }
+.r33-svg text { font-family: var(--font-body); font-size: 15px; fill: var(--ink); text-anchor: middle; }
+.r33-svg .l { text-anchor: start; }
+.r33-svg .r { text-anchor: end; }
+.r33-svg .b { font-weight: 700; }
+.r33-svg .s { font-size: 13px; fill: var(--ink-2); }
+.r33-svg .a { fill: var(--accent-ink); }
+.r33-svg .big { font-size: 20px; font-weight: 700; }
+.r33-svg .ln { fill: none; stroke: var(--ink); stroke-width: 2; }
+.r33-svg .th { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.r33-svg .fat { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.r33-svg .ac { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.r33-svg .dash { stroke-dasharray: 5 4; }
+.r33-svg .bx { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r33-svg .bxa { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.r33-svg .bxo { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+.r33-svg .bxb { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 1.5; }
+.r33-svg .liq { fill: var(--accent-soft); stroke: none; }
+.r33-svg .glass { fill: none; stroke: var(--ink-2); stroke-width: 2.5; }
+.r33-svg .dotf { fill: var(--ink); }
+.r33-svg .afill { fill: var(--accent); }
+.r33-svg .kfill { fill: var(--ink-2); }
+.r33-svg .okt { fill: var(--ok); font-weight: 700; }
+.r33-svg .badt { fill: var(--bad); font-weight: 700; }
+.r33-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
 </style>
 </head>
 <body data-page="r3-3">
@@ -92,6 +119,62 @@
           <div class="r33-fig"><span data-s1-mol="lewis" data-spec='{"atoms":[{"el":"O","x":0,"y":0,"lone":[90,270],"radical":true},{"el":"H","x":-1,"y":0}],"bonds":[{"a":0,"b":1}],"label":"Lewis formula of a hydroxyl radical: oxygen bonded to hydrogen, with two lone pairs and one single dot"}'></span><p><span class="chem">•OH</span></p></div>
         </div>
         <p>The quickest test: count the valence electrons in the species. If the total is <strong>odd</strong>, one electron must be unpaired, so it is a radical. A chlorine atom has 7 valence electrons, so <span class="chem">Cl•</span> is a radical. The methyl radical has 4 + 3 = 7.</p>
+
+        <figure class="r33-figure" id="fig-dots">
+          <svg class="r33-svg" viewBox="0 0 440 215" role="img" aria-label="Three species made from chlorine, drawn with their valence electrons. A chlorine radical has three lone pairs and one single unpaired electron: seven valence electrons, an odd number, so it is a radical. A chloride ion has four lone pairs: eight valence electrons, all paired, so it is not a radical. A chlorine molecule has one shared pair and three lone pairs on each atom: all electrons paired, not a radical.">
+            <defs><marker id="r33-dots-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-dots-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-dots-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="8" y="12" width="124" height="190" rx="4" class="bx"/>
+            <rect x="158" y="12" width="124" height="190" rx="4" class="bx"/>
+            <rect x="308" y="12" width="124" height="190" rx="4" class="bx"/>
+            <text x="70" y="40" class="b" data-i18n="off">Cl• radical</text>
+            <text x="220" y="40" class="b" data-i18n="off">Cl⁻ ion</text>
+            <text x="370" y="40" class="b" data-i18n="off">Cl₂ molecule</text>
+            <text x="70" y="100" class="big" data-i18n="off">Cl</text>
+            <circle cx="65" cy="71" r="2.8" class="dotf"/>
+            <circle cx="75" cy="71" r="2.8" class="dotf"/>
+            <circle cx="65" cy="112" r="2.8" class="dotf"/>
+            <circle cx="75" cy="112" r="2.8" class="dotf"/>
+            <circle cx="45" cy="86" r="2.8" class="dotf"/>
+            <circle cx="45" cy="96" r="2.8" class="dotf"/>
+            <circle cx="95" cy="91" r="5" class="afill"/>
+            <text x="220" y="100" class="big" data-i18n="off">Cl</text>
+            <circle cx="215" cy="71" r="2.8" class="dotf"/>
+            <circle cx="225" cy="71" r="2.8" class="dotf"/>
+            <circle cx="215" cy="112" r="2.8" class="dotf"/>
+            <circle cx="225" cy="112" r="2.8" class="dotf"/>
+            <circle cx="195" cy="86" r="2.8" class="dotf"/>
+            <circle cx="195" cy="96" r="2.8" class="dotf"/>
+            <circle cx="245" cy="86" r="2.8" class="dotf"/>
+            <circle cx="245" cy="96" r="2.8" class="dotf"/>
+            <text x="252" y="76" class="b" data-i18n="off">−</text>
+            <text x="345" y="100" class="big" data-i18n="off">Cl</text>
+            <text x="395" y="100" class="big" data-i18n="off">Cl</text>
+            <circle cx="340" cy="71" r="2.8" class="dotf"/>
+            <circle cx="350" cy="71" r="2.8" class="dotf"/>
+            <circle cx="340" cy="112" r="2.8" class="dotf"/>
+            <circle cx="350" cy="112" r="2.8" class="dotf"/>
+            <circle cx="320" cy="86" r="2.8" class="dotf"/>
+            <circle cx="320" cy="96" r="2.8" class="dotf"/>
+            <circle cx="390" cy="71" r="2.8" class="dotf"/>
+            <circle cx="400" cy="71" r="2.8" class="dotf"/>
+            <circle cx="390" cy="112" r="2.8" class="dotf"/>
+            <circle cx="400" cy="112" r="2.8" class="dotf"/>
+            <circle cx="420" cy="86" r="2.8" class="dotf"/>
+            <circle cx="420" cy="96" r="2.8" class="dotf"/>
+            <circle cx="365" cy="89" r="2.8" class="dotf"/>
+            <circle cx="365" cy="99" r="2.8" class="dotf"/>
+            <text x="70" y="150" data-i18n="off">7 valence e⁻</text>
+            <text x="220" y="150" data-i18n="off">8 valence e⁻</text>
+            <text x="370" y="150" data-i18n="off">14 valence e⁻</text>
+            <text x="70" y="172" class="s">odd: one unpaired</text>
+            <text x="220" y="172" class="s">all paired</text>
+            <text x="370" y="172" class="s">all paired</text>
+            <text x="70" y="192" class="okt">radical</text>
+            <text x="220" y="192" class="badt">not a radical</text>
+            <text x="370" y="192" class="badt">not a radical</text>
+          </svg>
+          <figcaption>Count the electrons. An odd total means an unpaired electron, which makes a radical. Chloride has a charge but no unpaired electron; chlorine radical has an unpaired electron but no charge.</figcaption>
+        </figure>
 
         <div class="table-scroll">
           <table class="data">
@@ -170,12 +253,89 @@
           <p>Average bond enthalpies, including C–H, Cl–Cl and Br–Br, are in the data booklet. You will use them in Reactivity 1.2, and below to find the enthalpy change of each step.</p>
         </aside>
 
+        <figure class="r33-figure" id="fig-bde">
+          <svg class="r33-svg" viewBox="0 0 440 190" role="img" aria-label="A bar chart of average bond enthalpies in kilojoules per mole: bromine–bromine 193, chlorine–chlorine 242, carbon–hydrogen 414. The two halogen bars are highlighted because they are the bonds broken by ultraviolet light in initiation. The weaker the bond, the less energy is needed to break it.">
+            <defs><marker id="r33-bde-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-bde-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-bde-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="78" y="46" class="r b" data-i18n="off">Br–Br</text>
+            <rect x="88" y="20" width="135.1" height="36" rx="3" class="bxa"/>
+            <text x="231.1" y="45" class="l b" data-i18n="off">193</text>
+            <text x="78" y="92" class="r b" data-i18n="off">Cl–Cl</text>
+            <rect x="88" y="66" width="169.39999999999998" height="36" rx="3" class="bxa"/>
+            <text x="265.4" y="91" class="l b" data-i18n="off">242</text>
+            <text x="78" y="138" class="r b" data-i18n="off">C–H</text>
+            <rect x="88" y="112" width="289.79999999999995" height="36" rx="3" class="bx"/>
+            <text x="385.79999999999995" y="137" class="l b" data-i18n="off">414</text>
+            <path d="M88 10 V150" class="th"/>
+            <text x="250" y="176" class="s" data-i18n="off">bond enthalpy / kJ mol⁻¹</text>
+            <rect x="300" y="24" width="14" height="14" rx="2" class="bxa"/>
+            <text x="320" y="36" class="l s">broken in initiation</text>
+          </svg>
+          <figcaption>Why UV light breaks the halogen bond first: Br–Br and Cl–Cl are much weaker than C–H, so photons of lower energy are enough. Average bond enthalpies from the data booklet.</figcaption>
+        </figure>
+
         <h3>The other way to break a bond</h3>
         <p>A bond can also break <em>unevenly</em>, with one atom taking both electrons. That is <strong>heterolytic fission</strong>. It makes ions, not radicals, and it is drawn with one full curly arrow. You meet it in Reactivity 3.4. Use the next diagram to compare the two.</p>
+
+        <figure class="r33-figure" id="fig-compare">
+          <svg class="r33-svg" viewBox="0 0 440 350" role="img" aria-label="Two ways to break a bond, side by side. Homolytic fission of Cl–Cl: two single-barbed fishhook arrows start at the shared pair and curve one to each chlorine atom, so each atom keeps one electron and two chlorine radicals form. Heterolytic fission of H–Br: one full-headed curly arrow starts at the shared pair and ends on the bromine atom, which keeps both electrons, so a hydrogen ion and a bromide ion form.">
+            <defs><marker id="r33-compare-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-compare-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-compare-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="220" y="22" class="b">Homolytic fission</text>
+            <text x="220" y="190" class="b">Heterolytic fission</text>
+            <text x="60" y="100" class="big" data-i18n="off">Cl</text>
+            <text x="150" y="100" class="big" data-i18n="off">Cl</text>
+            <circle cx="99" cy="92" r="3.5" class="dotf"/>
+            <circle cx="111" cy="92" r="3.5" class="dotf"/>
+            <text x="60" y="270" class="big" data-i18n="off">H</text>
+            <text x="150" y="270" class="big" data-i18n="off">Br</text>
+            <circle cx="99" cy="262" r="3.5" class="dotf"/>
+            <circle cx="111" cy="262" r="3.5" class="dotf"/>
+            <path d="M99 88 C 95 40, 70 40, 62 70" class="ac" marker-end="url(#r33-compare-h)"/>
+            <path d="M111 88 C 115 40, 140 40, 148 70" class="ac" marker-end="url(#r33-compare-h)"/>
+            <path d="M108 258 C 118 208, 146 208, 150 240" class="ac" marker-end="url(#r33-compare-a)"/>
+            <path d="M200 92 H250" class="ln" marker-end="url(#r33-compare-k)"/>
+            <path d="M200 262 H250" class="ln" marker-end="url(#r33-compare-k)"/>
+            <text x="325" y="100" class="big" data-i18n="off">Cl• + •Cl</text>
+            <text x="325" y="270" class="big" data-i18n="off">H⁺ + Br⁻</text>
+            <text x="220" y="128" class="s">one electron to each atom: two radicals</text>
+            <text x="220" y="150" class="s">half-headed (fishhook) arrows</text>
+            <text x="220" y="298" class="s">both electrons to Br: two ions</text>
+            <text x="220" y="320" class="s">full-headed curly arrow</text>
+            <path d="M10 166 H430" class="th"/>
+          </svg>
+          <figcaption>Homolytic fission splits the shared pair one electron each (half-headed arrows, radicals). Heterolytic fission gives both electrons to one atom (a full-headed arrow, ions). Heterolytic fission is the start of the electron-pair reactions in Reactivity 3.4.</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-3.fission" data-title="Breaking a bond, step by step" data-start="cl2">
           <p class="widget__fallback">An interactive diagram appears here when JavaScript is on. It breaks a chosen bond one step at a time, homolytically or heterolytically, and draws the arrows.</p>
           <figcaption>Choose a bond and a type of fission, then press Next step. Compare the arrows (one barb or two), how many electrons each fragment takes, and whether radicals or ions form.</figcaption>
+        </figure>
+
+        <figure class="r33-figure" id="fig-term">
+          <svg class="r33-svg" viewBox="0 0 440 215" role="img" aria-label="Three ways two radicals can meet. Each radical has one unpaired electron, shown as a dot. The two dots pair up to form a new single bond and no radical is left. Chlorine plus chlorine gives Cl2. Methyl plus chlorine gives chloromethane. Methyl plus methyl gives ethane, which was not in the starting mixture.">
+            <defs><marker id="r33-term-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-term-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-term-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="52" y="40" class="big" data-i18n="off">Cl</text>
+            <circle cx="76" cy="33" r="5" class="afill"/>
+            <circle cx="120" cy="33" r="5" class="afill"/>
+            <text x="150" y="40" class="big" data-i18n="off">Cl</text>
+            <path d="M200 33 H245" class="ln" marker-end="url(#r33-term-k)"/>
+            <text x="320" y="40" class="big" data-i18n="off">Cl–Cl</text>
+            <text x="320" y="62" class="s">chain ends</text>
+            <text x="56" y="105" class="big" data-i18n="off">CH₃</text>
+            <circle cx="89" cy="98" r="5" class="afill"/>
+            <circle cx="120" cy="98" r="5" class="afill"/>
+            <text x="150" y="105" class="big" data-i18n="off">Cl</text>
+            <path d="M200 98 H245" class="ln" marker-end="url(#r33-term-k)"/>
+            <text x="320" y="105" class="big" data-i18n="off">CH₃–Cl</text>
+            <text x="320" y="127" class="s">chain ends</text>
+            <text x="56" y="170" class="big" data-i18n="off">CH₃</text>
+            <circle cx="89" cy="163" r="5" class="afill"/>
+            <circle cx="120" cy="163" r="5" class="afill"/>
+            <text x="150" y="170" class="big" data-i18n="off">CH₃</text>
+            <path d="M200 163 H245" class="ln" marker-end="url(#r33-term-k)"/>
+            <text x="320" y="170" class="big" data-i18n="off">CH₃–CH₃</text>
+            <text x="320" y="192" class="s">ethane: a by-product</text>
+          </svg>
+          <figcaption>Termination: the two unpaired electrons pair up. Count the radicals: two are used and none is made, so that chain ends. Ethane is a tell-tale by-product that shows termination happened.</figcaption>
         </figure>
 
         <div class="table-scroll">
@@ -216,6 +376,36 @@
         <p>The methyl radical takes a chlorine atom from a chlorine molecule. This makes the product, chloromethane, and a <strong>new</strong> chlorine radical.</p>
         <p class="r33-eq"><span class="chem">•CH3 + Cl2 -> CH3Cl + Cl•</span></p>
         <p>That new <span class="chem">Cl•</span> can start the first propagation step again. So the two steps repeat in a cycle, and one radical from initiation can make thousands of product molecules. That is why it is a chain reaction. Add the two propagation steps and cancel the radicals: you get the overall equation.</p>
+
+        <figure class="r33-figure" id="fig-cycle">
+          <svg class="r33-svg" viewBox="0 0 440 420" role="img" aria-label="The radical chain reaction of methane with chlorine as a cycle. At the top, initiation: UV light splits Cl2 into two Cl radicals, which enter the loop. In propagation step one, methane and a Cl radical give a methyl radical and HCl. The methyl radical passes down to propagation step two, where it reacts with Cl2 to give chloromethane and a new Cl radical. The new Cl radical returns up the left side to step one, so the loop repeats. Termination, at the bottom, happens when two radicals meet: Cl and Cl give Cl2, methyl and Cl give chloromethane, two methyls give ethane.">
+            <defs><marker id="r33-cycle-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-cycle-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-cycle-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="120" y="10" width="240" height="52" rx="4" class="bxa"/>
+            <text x="240" y="30" class="b">Initiation (UV light)</text>
+            <text x="240" y="52" data-i18n="off">Cl₂ → 2Cl•</text>
+            <path d="M240 62 V98" class="ac" marker-end="url(#r33-cycle-a)"/>
+            <text x="250" y="86" class="l a b" data-i18n="off">Cl•</text>
+            <rect x="90" y="100" width="300" height="58" rx="4" class="bx"/>
+            <text x="240" y="120" class="b">Propagation 1</text>
+            <text x="240" y="146" data-i18n="off">CH₄ + Cl• → •CH₃ + HCl</text>
+            <rect x="90" y="214" width="300" height="58" rx="4" class="bx"/>
+            <text x="240" y="234" class="b">Propagation 2</text>
+            <text x="240" y="260" data-i18n="off">•CH₃ + Cl₂ → CH₃Cl + Cl•</text>
+            <path d="M240 158 V210" class="ac" marker-end="url(#r33-cycle-a)"/>
+            <text x="250" y="190" class="l a b" data-i18n="off">•CH₃</text>
+            <path d="M90 245 H44 V129 H86" class="ac" marker-end="url(#r33-cycle-a)"/>
+            <text x="52" y="190" class="l a b" data-i18n="off">Cl•</text>
+            <text x="240" y="200" class="s"></text>
+            <path d="M240 272 V312" class="ac dash" marker-end="url(#r33-cycle-a)"/>
+            <text x="250" y="298" class="l s">two radicals meet</text>
+            <rect x="70" y="314" width="300" height="96" rx="4" class="bx"/>
+            <text x="220" y="334" class="b">Termination: no radical left</text>
+            <text x="220" y="358" data-i18n="off">Cl• + Cl• → Cl₂</text>
+            <text x="220" y="378" data-i18n="off">•CH₃ + Cl• → CH₃Cl</text>
+            <text x="220" y="398" data-i18n="off">•CH₃ + •CH₃ → C₂H₆</text>
+          </svg>
+          <figcaption>The chain as a cycle. Each trip round the loop makes one molecule of product and one new chlorine radical, so one initiation can drive thousands of trips. The chain only stops when termination removes radicals.</figcaption>
+        </figure>
 
         <h3>3. Termination: radicals are removed</h3>
         <p>When two radicals meet, their unpaired electrons pair up and form a bond. No radical is left, so that chain stops.</p>
@@ -281,8 +471,63 @@
           <div class="worked__answer"><p><span class="chem">Br2 -> 2Br•</span>; <span class="chem">C2H6 + Br• -> •C2H5 + HBr</span>; <span class="chem">•C2H5 + Br2 -> C2H5Br + Br•</span>; <span class="chem">•C2H5 + •C2H5 -> C4H10</span> (butane).</p></div>
         </div>
 
+        <figure class="r33-figure" id="fig-mix">
+          <svg class="r33-svg" viewBox="0 0 440 330" role="img" aria-label="A ladder of products from repeated chlorination of methane. Methane, CH4, goes to chloromethane CH3Cl, then dichloromethane CH2Cl2, then trichloromethane CHCl3, then tetrachloromethane CCl4. Each step down needs another chlorine molecule and gives HCl. Ethane, C2H6, can also appear from termination.">
+            <defs><marker id="r33-mix-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-mix-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-mix-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="60" y="12" width="110" height="32" rx="4" class="bx"/>
+            <text x="115" y="34" class="b" data-i18n="off">CH₄</text>
+            <text x="190" y="34" class="l">methane</text>
+            <path d="M115 46 V66" class="ac" marker-end="url(#r33-mix-a)"/>
+            <text x="128" y="61" class="l s" data-i18n="off">+ Cl₂ (UV), − HCl</text>
+            <rect x="60" y="68" width="110" height="32" rx="4" class="bxa"/>
+            <text x="115" y="90" class="b" data-i18n="off">CH₃Cl</text>
+            <text x="190" y="90" class="l">chloromethane</text>
+            <path d="M115 102 V122" class="ac" marker-end="url(#r33-mix-a)"/>
+            <text x="128" y="117" class="l s" data-i18n="off">+ Cl₂ (UV), − HCl</text>
+            <rect x="60" y="124" width="110" height="32" rx="4" class="bx"/>
+            <text x="115" y="146" class="b" data-i18n="off">CH₂Cl₂</text>
+            <text x="190" y="146" class="l">dichloromethane</text>
+            <path d="M115 158 V178" class="ac" marker-end="url(#r33-mix-a)"/>
+            <text x="128" y="173" class="l s" data-i18n="off">+ Cl₂ (UV), − HCl</text>
+            <rect x="60" y="180" width="110" height="32" rx="4" class="bx"/>
+            <text x="115" y="202" class="b" data-i18n="off">CHCl₃</text>
+            <text x="190" y="202" class="l">trichloromethane</text>
+            <path d="M115 214 V234" class="ac" marker-end="url(#r33-mix-a)"/>
+            <text x="128" y="229" class="l s" data-i18n="off">+ Cl₂ (UV), − HCl</text>
+            <rect x="60" y="236" width="110" height="32" rx="4" class="bx"/>
+            <text x="115" y="258" class="b" data-i18n="off">CCl₄</text>
+            <text x="190" y="258" class="l">tetrachloromethane</text>
+            <text x="220" y="312" class="s" data-i18n="off">also: •CH₃ + •CH₃ → C₂H₆ (termination)</text>
+          </svg>
+          <figcaption>Why radical substitution gives a mixture. A chlorine radical cannot tell chloromethane from methane, so substitution continues down the ladder. A large excess of alkane keeps the first product the main one.</figcaption>
+        </figure>
+
         <h3>Energy changes in the propagation steps</h3>
         <p>You can find the enthalpy change of each step from bond enthalpies (Reactivity 1.2): bonds broken minus bonds formed. A radical has no bond to break where its dot is, so only the bonds that change count.</p>
+        <figure class="r33-figure" id="fig-steps">
+          <svg class="r33-svg" viewBox="0 0 440 300" role="img" aria-label="An energy-level staircase for the two propagation steps of chlorination of methane. The start, CH4 plus Cl radical plus Cl2, is at zero. After step one, methyl radical plus HCl plus Cl2, the level is 17 kilojoules per mole lower. After step two, CH3Cl plus HCl plus a Cl radical, the level is a further 82 lower. The overall change is minus 99 kilojoules per mole.">
+            <defs><marker id="r33-steps-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r33-steps-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r33-steps-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="20" y="22" class="l s">enthalpy ↑</text>
+            <path d="M60 70.0 H150" class="fat"/>
+            <text x="105.0" y="60.0" class="s" data-i18n="off">CH₄ + Cl• + Cl₂</text>
+            <path d="M190 100.6 H280" class="fat"/>
+            <text x="235.0" y="90.6" class="s" data-i18n="off">•CH₃ + HCl + Cl₂</text>
+            <path d="M320 248.20000000000002 H410" class="fat"/>
+            <text x="365.0" y="238.20000000000002" class="s" data-i18n="off">CH₃Cl + HCl + Cl•</text>
+            <path d="M150 70.0 H190" class="th dash"/>
+            <path d="M280 100.6 H320" class="th dash"/>
+            <path d="M170 72.0 V98.6" class="ac" marker-end="url(#r33-steps-a)"/>
+            <path d="M300 102.6 V246.20000000000002" class="ac" marker-end="url(#r33-steps-a)"/>
+            <text x="235" y="126.6" class="s" data-i18n="off">step 1: −17</text>
+            <text x="310" y="150" class="l s" data-i18n="off">step 2: −82</text>
+            <path d="M44 70.0 V248.20000000000002" class="ln" marker-end="url(#r33-steps-k)"/>
+            <text x="22" y="156.0" class="s">overall</text>
+            <text x="22" y="176.0" class="b" data-i18n="off">−99</text>
+            <text x="240" y="278" class="s" data-i18n="off">values in kJ mol⁻¹: 414 − 431 = −17;  242 − 324 = −82</text>
+          </svg>
+          <figcaption>Both propagation steps are exothermic, so the chain keeps running once started. Bond enthalpies give ΔH = (bonds broken) − (bonds formed). Activation energies are not shown.</figcaption>
+        </figure>
+
         <div class="worked" data-s1-worked>
           <h3 class="worked__title">Enthalpy change of the propagation steps for chlorine</h3>
           <div class="worked__problem">

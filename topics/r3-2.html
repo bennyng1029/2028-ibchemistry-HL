@@ -66,6 +66,26 @@ table.r32-grid td { white-space: nowrap; }
 .r32-fig .mol__svg { margin-inline: 0; }
 .r32-fig > p { margin: 0.3rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: 14rem; }
 .r32-figure svg.r32-static { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.6rem 0.6rem 0; }
+/* Static explanatory figures (r32s-*) */
+.r32s-svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.6rem 0.6rem 0; }
+.r32s-svg--wide { max-width: 38rem; }
+.r32s-lab { fill: var(--ink-2); font-family: var(--font-body); font-size: 12px; }
+.r32s-labb { fill: var(--accent-ink); font-family: var(--font-body); font-size: 12px; font-weight: 700; }
+.r32s-sm { fill: var(--ink-2); font-family: var(--font-body); font-size: 11px; }
+.r32s-m { fill: var(--ink-2); font-family: var(--font-mono); font-size: 11px; }
+.r32s-mb { fill: var(--accent-ink); font-family: var(--font-mono); font-size: 11px; font-weight: 700; }
+.r32s-f { fill: var(--ink); font-family: var(--font-body); font-size: 14px; font-weight: 700; }
+.r32s-e { fill: var(--surface); font-family: var(--font-body); font-size: 8px; font-weight: 700; }
+.r32s-box { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r32s-box--key { fill: var(--accent-soft); stroke: var(--accent); }
+.r32s-ln { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.r32s-lnacc { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.r32s-lnthin { fill: none; stroke: var(--ink-2); stroke-width: 1; }
+.r32s-lndash { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 5 3; stroke-linecap: round; stroke-linejoin: round; }
+.r32s-fillacc { fill: var(--accent); stroke: none; }
+.r32s-liq { fill: var(--accent-soft); stroke: var(--ink); stroke-width: 1.6; }
+.r32s-ring { fill: none; stroke: var(--line-strong); stroke-width: 1; }
+.r32s-ringo { fill: none; stroke: var(--ink-2); stroke-width: 1.2; }
 </style>
 </head>
 <body data-page="r3-2">
@@ -119,6 +139,31 @@ table.r32-grid td { white-space: nowrap; }
         <p class="r32-bigeq"><span class="chem">Mg(s) + Cu^2+(aq) -> Mg^2+(aq) + Cu(s)</span></p>
         <p>One species loses electrons and another gains them, at the same time. That is a <dfn data-def="A reaction in which electrons are transferred: one species is oxidized while another is reduced.">redox reaction</dfn>. Oxidation and reduction always happen together, because the electrons have to go somewhere.</p>
 
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 420 272" role="img" aria-label="Magnesium, oxidation state 0, gives two electrons to a copper(II) ion, oxidation state plus 2. Magnesium becomes Mg 2 plus, state plus 2: it is oxidized, it lost electrons, and it is the reducing agent. The copper ion becomes copper metal, state 0: it is reduced, it gained electrons, and it is the oxidizing agent. OIL RIG: oxidation is loss, reduction is gain.">
+          <rect x="20" y="22" width="150" height="50" class="r32s-box"/>
+          <text x="95" y="44" text-anchor="middle" class="r32s-f" data-i18n="off">Mg</text><text x="95" y="62" text-anchor="middle" class="r32s-m">oxidation state 0</text>
+          <rect x="250" y="22" width="150" height="50" class="r32s-box"/>
+          <text x="325" y="44" text-anchor="middle" class="r32s-f" data-i18n="off">Cu²⁺</text><text x="325" y="62" text-anchor="middle" class="r32s-m">oxidation state +2</text>
+          <path d="M 176 47 L 244 47 M 237.7 50.0 L 244 47 L 237.7 44.0" class="r32s-lnacc"/>
+          <circle cx="198" cy="35" r="7" class="r32s-fillacc"/><circle cx="222" cy="35" r="7" class="r32s-fillacc"/>
+          <text x="198" y="39" text-anchor="middle" class="r32s-e" data-i18n="off">e⁻</text><text x="222" y="39" text-anchor="middle" class="r32s-e" data-i18n="off">e⁻</text>
+          <text x="210" y="70" text-anchor="middle" class="r32s-lab">2 electrons move</text>
+          <path d="M 95 76 L 95 128 M 92.0 121.7 L 95 128 L 98.0 121.7" class="r32s-ln"/>
+          <path d="M 325 76 L 325 128 M 322.0 121.7 L 325 128 L 328.0 121.7" class="r32s-ln"/>
+          <text x="101" y="102" text-anchor="start" class="r32s-sm">state goes up</text>
+          <text x="331" y="102" text-anchor="start" class="r32s-sm">state goes down</text>
+          <rect x="20" y="132" width="150" height="50" class="r32s-box r32s-box--key"/>
+          <text x="95" y="154" text-anchor="middle" class="r32s-f" data-i18n="off">Mg²⁺</text><text x="95" y="172" text-anchor="middle" class="r32s-m">oxidation state +2</text>
+          <rect x="250" y="132" width="150" height="50" class="r32s-box r32s-box--key"/>
+          <text x="325" y="154" text-anchor="middle" class="r32s-f" data-i18n="off">Cu</text><text x="325" y="172" text-anchor="middle" class="r32s-m">oxidation state 0</text>
+          <text x="95" y="204" text-anchor="middle" class="r32s-lab">OXIDATION</text><text x="95" y="220" text-anchor="middle" class="r32s-lab">loses electrons</text><text x="95" y="236" text-anchor="middle" class="r32s-sm">Mg is the reducing agent</text>
+          <text x="325" y="204" text-anchor="middle" class="r32s-lab">REDUCTION</text><text x="325" y="220" text-anchor="middle" class="r32s-lab">gains electrons</text><text x="325" y="236" text-anchor="middle" class="r32s-sm">Cu²⁺ is the oxidizing agent</text>
+          <text x="210" y="262" text-anchor="middle" class="r32s-labb">OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)</text>
+          </svg>
+          <figcaption><b>Figure.</b> Electron transfer in Mg + Cu²⁺. The electrons leave the magnesium (oxidation, state rises) and arrive at the copper ion (reduction, state falls).</figcaption>
+        </figure>
+
         <h3>Four ways to describe it</h3>
         <div class="table-scroll">
           <table class="data">
@@ -145,6 +190,29 @@ table.r32-grid td { white-space: nowrap; }
         <h3>Oxidizing agents and reducing agents</h3>
         <p>An <dfn data-def="A species that oxidizes another species. It gains electrons and is itself reduced.">oxidizing agent</dfn> oxidizes another species by taking electrons from it. So the oxidizing agent is itself <b>reduced</b>. A <dfn data-def="A species that reduces another species. It loses electrons and is itself oxidized.">reducing agent</dfn> gives electrons to another species, so it is itself <b>oxidized</b>.</p>
         <p>In the magnesium reaction, <span class="chem">Cu^2+</span> is the oxidizing agent and Mg is the reducing agent. Common oxidizing agents include <span class="chem">O2</span>, the halogens, acidified <span class="chem">MnO4-</span> and acidified <span class="chem">Cr2O7^2-</span>. Common reducing agents include reactive metals, <span class="chem">H2</span>, C and CO.</p>
+
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 444 248" role="img" aria-label="A staircase of oxidation states for sulfur. From the bottom step up: H2S, sulfur is minus 2; S, the element, 0; SO2, plus 4; sulfate SO4 2 minus, plus 6. Going up a step is oxidation: the state rises and electrons are lost. Going down is reduction: the state falls and electrons are gained.">
+          <rect x="48" y="200" width="80" height="15" class="r32s-box"/>
+          <text x="88" y="192" text-anchor="middle" class="r32s-f" data-i18n="off">H₂S</text>
+          <text x="88" y="218" text-anchor="middle" class="r32s-mb" data-i18n="off">−2</text>
+          <rect x="136" y="160" width="80" height="55" class="r32s-box"/>
+          <text x="176" y="152" text-anchor="middle" class="r32s-f" data-i18n="off">S</text>
+          <text x="176" y="178" text-anchor="middle" class="r32s-mb" data-i18n="off">0</text>
+          <rect x="224" y="80" width="80" height="135" class="r32s-box"/>
+          <text x="264" y="72" text-anchor="middle" class="r32s-f" data-i18n="off">SO₂</text>
+          <text x="264" y="98" text-anchor="middle" class="r32s-mb" data-i18n="off">+4</text>
+          <rect x="312" y="40" width="80" height="175" class="r32s-box"/>
+          <text x="352" y="32" text-anchor="middle" class="r32s-f" data-i18n="off">SO₄²⁻</text>
+          <text x="352" y="58" text-anchor="middle" class="r32s-mb" data-i18n="off">+6</text>
+          <path d="M 14 205 L 14 30 M 17.0 36.3 L 14 30 L 11.0 36.3" class="r32s-ln"/>
+          <text transform="translate(30 118) rotate(-90)" text-anchor="middle" class="r32s-lab">oxidation: state rises, electrons lost</text>
+          <path d="M 430 40 L 430 205 M 427.0 198.7 L 430 205 L 433.0 198.7" class="r32s-ln"/>
+          <text transform="translate(414 122) rotate(90)" text-anchor="middle" class="r32s-lab">reduction: state falls, electrons gained</text>
+          <text x="224" y="238" text-anchor="middle" class="r32s-sm">sulfur: the lowest state is −2 and the highest is +6 (its group number)</text>
+          </svg>
+          <figcaption><b>Figure.</b> Oxidation states of sulfur as a staircase. Each step up is oxidation (electrons lost); each step down is reduction (electrons gained).</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-2.oxstate" data-title="Who is oxidized? Who is reduced?">
           <p class="widget__fallback">An interactive equation explorer appears here when JavaScript is on. Example: in MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O, Mn falls from +7 to +2 and Fe rises from +2 to +3, so MnO<sub>4</sub><sup>−</sup> is the oxidizing agent and Fe<sup>2+</sup> the reducing agent.</p>
@@ -323,10 +391,96 @@ table.r32-grid td { white-space: nowrap; }
           <li><span class="chem">I2</span> with <span class="chem">Cl-</span> or <span class="chem">Br-</span>: no reaction.</li>
         </ul>
 
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 420 324" role="img" aria-label="Group trends. Top: lithium, sodium and potassium drawn with 2, 3 and 4 electron shells; the outer electron is further from the nucleus down the group, so it is lost more easily and the metals are stronger reducing agents. Bottom: chlorine, bromine and iodine drawn with 3, 4 and 5 shells; an incoming electron goes into a shell further from the nucleus, so it is gained less easily and the halogens are weaker oxidizing agents going down.">
+          <text x="210" y="14" text-anchor="middle" class="r32s-labb">Group 1: each atom loses its outer electron (oxidation)</text>
+          <circle cx="80" cy="66" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="80" cy="66" r="17" fill="none" class="r32s-ringo"/>
+          <circle cx="97" cy="66" r="4.5" class="r32s-fillacc"/>
+          <text x="80" y="70" text-anchor="middle" class="r32s-sm" data-i18n="off">Li</text>
+          <text x="80" y="99" text-anchor="middle" class="r32s-lab">lithium</text>
+          <circle cx="210" cy="66" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="210" cy="66" r="17" fill="none" class="r32s-ring"/>
+          <circle cx="210" cy="66" r="24" fill="none" class="r32s-ringo"/>
+          <circle cx="234" cy="66" r="4.5" class="r32s-fillacc"/>
+          <text x="210" y="70" text-anchor="middle" class="r32s-sm" data-i18n="off">Na</text>
+          <text x="210" y="106" text-anchor="middle" class="r32s-lab">sodium</text>
+          <circle cx="340" cy="66" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="66" r="17" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="66" r="24" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="66" r="31" fill="none" class="r32s-ringo"/>
+          <circle cx="371" cy="66" r="4.5" class="r32s-fillacc"/>
+          <text x="340" y="70" text-anchor="middle" class="r32s-sm" data-i18n="off">K</text>
+          <text x="340" y="113" text-anchor="middle" class="r32s-lab">potassium</text>
+          <path d="M 40 118 L 380 118 M 373.7 121.0 L 380 118 L 373.7 115.0" class="r32s-ln"/>
+          <text x="210" y="136" text-anchor="middle" class="r32s-sm">down the group: outer electron further away, more shielded, lost more easily</text>
+          <text x="210" y="166" text-anchor="middle" class="r32s-labb">Group 17: each atom gains an electron (reduction)</text>
+          <circle cx="80" cy="228" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="80" cy="228" r="17" fill="none" class="r32s-ring"/>
+          <circle cx="80" cy="228" r="24" fill="none" class="r32s-ringo"/>
+          <circle cx="104" cy="228" r="4.5" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+          <text x="80" y="232" text-anchor="middle" class="r32s-sm" data-i18n="off">Cl</text>
+          <text x="80" y="268" text-anchor="middle" class="r32s-lab">chlorine</text>
+          <circle cx="210" cy="228" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="210" cy="228" r="17" fill="none" class="r32s-ring"/>
+          <circle cx="210" cy="228" r="24" fill="none" class="r32s-ring"/>
+          <circle cx="210" cy="228" r="31" fill="none" class="r32s-ringo"/>
+          <circle cx="241" cy="228" r="4.5" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+          <text x="210" y="232" text-anchor="middle" class="r32s-sm" data-i18n="off">Br</text>
+          <text x="210" y="275" text-anchor="middle" class="r32s-lab">bromine</text>
+          <circle cx="340" cy="228" r="10" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="228" r="17" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="228" r="24" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="228" r="31" fill="none" class="r32s-ring"/>
+          <circle cx="340" cy="228" r="38" fill="none" class="r32s-ringo"/>
+          <circle cx="378" cy="228" r="4.5" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+          <text x="340" y="232" text-anchor="middle" class="r32s-sm" data-i18n="off">I</text>
+          <text x="340" y="282" text-anchor="middle" class="r32s-lab">iodine</text>
+          <path d="M 40 298 L 380 298 M 373.7 301.0 L 380 298 L 373.7 295.0" class="r32s-ln"/>
+          <text x="210" y="316" text-anchor="middle" class="r32s-sm">down the group: incoming electron further away, less attracted, harder to gain</text>
+          </svg>
+          <figcaption><b>Figure.</b> Why group 1 metals get better reducing agents and halogens get weaker oxidizing agents going down: the outer shell moves further from the nucleus.</figcaption>
+        </figure>
+
         <h3>The activity series of metals</h3>
         <p>An <dfn data-def="A list of metals in order of how easily they are oxidized, the most reactive first.">activity series</dfn> ranks metals by how easily they are oxidized. A metal higher in the series is a stronger reducing agent. It can reduce the ions of any metal below it, so it <b>displaces</b> that metal from a solution of its ions:</p>
         <p class="r32-bigeq"><span class="chem">Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)</span></p>
         <p>Part of the series, most reactive first: <span class="mono">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).</p>
+
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 420 326" role="img" aria-label="The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.">
+          <rect x="130" y="14" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="31" text-anchor="middle" class="r32s-f" data-i18n="off">Mg</text>
+          <rect x="130" y="42" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="59" text-anchor="middle" class="r32s-f" data-i18n="off">Al</text>
+          <rect x="130" y="70" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="87" text-anchor="middle" class="r32s-f" data-i18n="off">Zn</text>
+          <rect x="130" y="98" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="115" text-anchor="middle" class="r32s-f" data-i18n="off">Fe</text>
+          <rect x="130" y="126" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="143" text-anchor="middle" class="r32s-f" data-i18n="off">Ni</text>
+          <rect x="130" y="154" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="171" text-anchor="middle" class="r32s-f" data-i18n="off">Sn</text>
+          <rect x="130" y="182" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="199" text-anchor="middle" class="r32s-f" data-i18n="off">Pb</text>
+          <rect x="130" y="210" width="84" height="24" class="r32s-box r32s-box--key" stroke-dasharray="5 3"/>
+          <text x="172" y="227" text-anchor="middle" class="r32s-sm">H (hydrogen)</text>
+          <rect x="130" y="238" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="255" text-anchor="middle" class="r32s-f" data-i18n="off">Cu</text>
+          <rect x="130" y="266" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="283" text-anchor="middle" class="r32s-f" data-i18n="off">Ag</text>
+          <rect x="130" y="294" width="84" height="24" class="r32s-box"/>
+          <text x="172" y="311" text-anchor="middle" class="r32s-f" data-i18n="off">Au</text>
+          <path d="M 18 318 L 18 10 M 21.0 16.3 L 18 10 L 15.0 16.3" class="r32s-ln"/>
+          <text transform="translate(34 164) rotate(-90)" text-anchor="middle" class="r32s-lab">more easily oxidized: stronger reducing agent</text>
+          <path d="M 226 18 L 232 18 L 232 190 L 226 190" class="r32s-ln"/>
+          <text x="240" y="92" text-anchor="start" class="r32s-lab">react with dilute HCl</text><text x="240" y="108" text-anchor="start" class="r32s-lab">and H₂SO₄, giving H₂</text>
+          <path d="M 226 242 L 232 242 L 232 318 L 226 318" class="r32s-ln"/>
+          <text x="240" y="274" text-anchor="start" class="r32s-lab">no reaction with</text><text x="240" y="290" text-anchor="start" class="r32s-lab">dilute acids</text>
+          <text x="240" y="214" text-anchor="start" class="r32s-sm">a metal displaces the</text><text x="240" y="228" text-anchor="start" class="r32s-sm">ions of those below it</text>
+          </svg>
+          <figcaption><b>Figure.</b> The activity-series subset used on this page. A metal displaces the ions of any metal below it, and only metals above hydrogen give hydrogen with dilute acid. Check the order against your data booklet.</figcaption>
+        </figure>
 
         <aside class="callout callout--booklet">
           <p>The data booklet has an activity series. Use it in exams: you do not need to learn the order. Check the order of any metal you use against your copy of the booklet.</p>
@@ -483,6 +637,31 @@ table.r32-grid td { white-space: nowrap; }
           <li>overall: <span class="chem">Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)</span></li>
         </ul>
         <p>As the cell works, positive <span class="chem">Zn^2+</span> ions build up in one beaker and <span class="chem">Cu^2+</span> ions are removed from the other. The salt bridge stops this charge from building up. Its negative ions (for example <span class="chem">NO3-</span>) move towards the anode compartment and its positive ions (<span class="chem">K+</span>) towards the cathode compartment. This completes the circuit and keeps both solutions neutral.</p>
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 440 318" role="img" aria-label="A zinc copper voltaic cell. Zinc in zinc ion solution on the left is the anode, negative, where zinc is oxidized and gives electrons. Copper in copper ion solution on the right is the cathode, positive, where copper ions are reduced. Electrons flow through the external wire from zinc to copper, past a voltmeter. A salt bridge joins the solutions: nitrate anions move towards the zinc half-cell and potassium cations towards the copper half-cell.">
+          <text x="220" y="14" text-anchor="middle" class="r32s-labb">electrons flow in the wire from Zn to Cu</text>
+          <path d="M 98 80 L 98 44 L 338 44 L 338 80" class="r32s-ln"/>
+          <circle cx="218" cy="44" r="14" class="r32s-box"/><text x="218" y="49" text-anchor="middle" class="r32s-f" data-i18n="off">V</text>
+          <path d="M 118 44 L 160 44 M 153.7 47.0 L 160 44 L 153.7 41.0" class="r32s-lnacc"/>
+          <path d="M 280 44 L 322 44 M 315.7 47.0 L 322 44 L 315.7 41.0" class="r32s-lnacc"/>
+          <text x="139" y="36" text-anchor="middle" class="r32s-m" data-i18n="off">e⁻</text><text x="301" y="36" text-anchor="middle" class="r32s-m" data-i18n="off">e⁻</text>
+          <path d="M 20 155 L 20 275 L 175 275 L 175 155" class="r32s-ln"/><path d="M 265 155 L 265 275 L 420 275 L 420 155" class="r32s-ln"/>
+          <rect x="21" y="180" width="153" height="94" class="r32s-liq"/><rect x="266" y="180" width="153" height="94" class="r32s-liq"/>
+          <rect x="90" y="80" width="16" height="170" class="r32s-box r32s-box--key"/><rect x="330" y="80" width="16" height="170" class="r32s-box r32s-box--key"/>
+          <path d="M 150 200 L 150 124 L 290 124 L 290 200" fill="none" stroke="var(--line-strong)" stroke-width="12"/><path d="M 150 200 L 150 124 L 290 124 L 290 200" fill="none" stroke="var(--surface)" stroke-width="7"/>
+          <text x="220" y="112" text-anchor="middle" class="r32s-lab">salt bridge</text>
+          <text x="220" y="150" text-anchor="middle" class="r32s-sm">← NO₃⁻ (anions)</text>
+          <text x="220" y="166" text-anchor="middle" class="r32s-sm">K⁺ (cations) →</text>
+          <text x="50" y="70" text-anchor="middle" class="r32s-labb">zinc anode (−)</text>
+          <text x="356" y="70" class="r32s-labb">copper cathode (+)</text>
+          <text x="97" y="296" text-anchor="middle" class="r32s-m" data-i18n="off">Zn → Zn²⁺ + 2e⁻</text><text x="97" y="310" text-anchor="middle" class="r32s-sm">oxidation</text>
+          <text x="338" y="296" text-anchor="middle" class="r32s-m" data-i18n="off">Cu²⁺ + 2e⁻ → Cu</text><text x="338" y="310" text-anchor="middle" class="r32s-sm">reduction</text>
+          <text x="60" y="198" text-anchor="middle" class="r32s-sm" data-i18n="off">Zn²⁺(aq)</text>
+          <text x="380" y="198" text-anchor="middle" class="r32s-sm" data-i18n="off">Cu²⁺(aq)</text>
+          </svg>
+          <figcaption><b>Figure.</b> A zinc–copper voltaic cell. The anode is negative, the cathode is positive, electrons go through the wire from anode to cathode, and ions move through the salt bridge to keep each half-cell neutral.</figcaption>
+        </figure>
+
 
         <figure data-s1-widget="r3-2.voltaic" data-title="Build a voltaic cell">
           <p class="widget__fallback">An interactive voltaic cell appears here when JavaScript is on. Example: in a Zn/Cu cell, zinc is the anode (−) and copper the cathode (+). Electrons flow through the wire from Zn to Cu; nitrate ions in the salt bridge move towards the zinc half-cell.</p>
@@ -522,7 +701,7 @@ table.r32-grid td { white-space: nowrap; }
           <p>At SL, cells are qualitative. Cell voltages, standard electrode potentials and the standard hydrogen electrode are Additional HL, on the <a href="r3-2h.html">3.2 Additional HL page</a>.</p>
         </aside>
 
-        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.5, Reactivity 3.2.6" data-count="4" data-title="Electrodes and voltaic cells: quick check"></div>
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.5, Reactivity 3.2.6" data-count="5" data-title="Electrodes and voltaic cells: quick check"></div>
       </section>
 
       <!-- ============================================================ 3.2.7 -->
@@ -543,6 +722,34 @@ table.r32-grid td { white-space: nowrap; }
           <li>at the lead plate (anode): <span class="chem">Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-</span></li>
           <li>at the lead(IV) oxide plate (cathode): <span class="chem">PbO2(s) + 4H+(aq) + SO4^2-(aq) + 2e- -> PbSO4(s) + 2H2O(l)</span></li>
         </ul>
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 440 292" role="img" aria-label="Two panels for a rechargeable lead acid cell. Discharging, left: the cell is a voltaic cell driving a lamp. The lead plate is the anode, negative, where lead is oxidized; the lead oxide plate is the cathode, positive, where it is reduced. Electrons flow through the wire from lead to the lamp to lead oxide. Charging, right: a power supply drives the reaction backwards. The lead plate becomes the cathode, still joined to the negative terminal, where reduction happens; the lead oxide plate becomes the anode, positive, where oxidation happens. Electrons now flow from the lead oxide plate through the supply to the lead plate.">
+          <text x="105" y="14" text-anchor="middle" class="r32s-labb">discharging (voltaic cell)</text>
+          <path d="M 10 110 L 10 210 L 200 210 L 200 110" class="r32s-ln"/><rect x="11" y="130" width="188" height="79" class="r32s-liq"/>
+          <rect x="45" y="70" width="16" height="125" class="r32s-box r32s-box--key"/><rect x="149" y="70" width="16" height="125" class="r32s-box r32s-box--key"/>
+          <path d="M 53 70 L 53 44 L 157 44 L 157 70" class="r32s-ln"/>
+          <circle cx="105" cy="44" r="14" class="r32s-box"/><path d="M 96 35 L 114 53 M 114 35 L 96 53" class="r32s-lnthin"/>
+          <path d="M 60 44 L 86 44 M 79.7 47.0 L 86 44 L 79.7 41.0" class="r32s-lnacc"/>
+          <path d="M 124 44 L 150 44 M 143.7 47.0 L 150 44 L 143.7 41.0" class="r32s-lnacc"/>
+          <text x="105" y="86" text-anchor="middle" class="r32s-sm">lamp</text>
+          <text x="335" y="14" text-anchor="middle" class="r32s-labb">charging (electrolytic cell)</text>
+          <path d="M 240 110 L 240 210 L 430 210 L 430 110" class="r32s-ln"/><rect x="241" y="130" width="188" height="79" class="r32s-liq"/>
+          <rect x="275" y="70" width="16" height="125" class="r32s-box r32s-box--key"/><rect x="379" y="70" width="16" height="125" class="r32s-box r32s-box--key"/>
+          <path d="M 283 70 L 283 44 L 387 44 L 387 70" class="r32s-ln"/>
+          <rect x="300" y="30" width="70" height="28" class="r32s-box"/>
+          <text x="335" y="48" text-anchor="middle" class="r32s-sm">supply</text><text x="292" y="38" text-anchor="middle" class="r32s-sm" data-i18n="off">−</text><text x="378" y="38" text-anchor="middle" class="r32s-sm" data-i18n="off">+</text>
+          <path d="M 380 44 L 374 44 M 374.9 43.6 L 374 44 L 374.9 44.4" class="r32s-lnacc"/>
+          <path d="M 300 44 L 290 44 M 296.3 41.0 L 290 44 L 296.3 47.0" class="r32s-lnacc"/>
+          <path d="M 380 62 L 380 66 M 379.6 65.1 L 380 66 L 380.4 65.1" class="r32s-lnacc"/>
+          <text x="53" y="228" text-anchor="middle" class="r32s-f" data-i18n="off">Pb</text><text x="53" y="244" text-anchor="middle" class="r32s-labb">anode (−)</text><text x="53" y="259" text-anchor="middle" class="r32s-sm">oxidation</text>
+          <text x="157" y="228" text-anchor="middle" class="r32s-f" data-i18n="off">PbO₂</text><text x="157" y="244" text-anchor="middle" class="r32s-labb">cathode (+)</text><text x="157" y="259" text-anchor="middle" class="r32s-sm">reduction</text>
+          <text x="283" y="228" text-anchor="middle" class="r32s-f" data-i18n="off">Pb</text><text x="283" y="244" text-anchor="middle" class="r32s-labb">cathode (−)</text><text x="283" y="259" text-anchor="middle" class="r32s-sm">reduction</text>
+          <text x="387" y="228" text-anchor="middle" class="r32s-f" data-i18n="off">PbO₂</text><text x="387" y="244" text-anchor="middle" class="r32s-labb">anode (+)</text><text x="387" y="259" text-anchor="middle" class="r32s-sm">oxidation</text>
+          <text x="220" y="282" text-anchor="middle" class="r32s-sm">charging reverses each electrode reaction, so the anode and cathode swap roles</text>
+          </svg>
+          <figcaption><b>Figure.</b> A lead–acid cell on discharge (voltaic, left) and on charge (electrolytic, right). The same plate keeps its terminal connection, but its role as anode or cathode swaps.</figcaption>
+        </figure>
+
         <p>Other secondary cells, such as the lithium-ion cells in phones and electric cars, follow the same idea. In the exam the electrode equations are given to you.</p>
 
         <div class="worked" data-s1-worked data-kicker="Worked example 7">
@@ -595,6 +802,34 @@ table.r32-grid td { white-space: nowrap; }
 
         <p>An <dfn data-def="An electrochemical cell that uses electrical energy to bring about a non-spontaneous redox reaction.">electrolytic cell</dfn> does the opposite of a voltaic cell. It converts electrical energy into chemical energy, to bring about a redox reaction that would not happen by itself. Breaking down a compound this way is <dfn data-def="The decomposition of a compound, molten or in solution, by passing an electric current through it.">electrolysis</dfn>.</p>
         <p>The cell needs a direct current power supply, two inert electrodes (usually graphite) and an <dfn data-def="A molten ionic compound or a solution that conducts electricity because it contains mobile ions.">electrolyte</dfn>. Here the electrolyte is a molten ionic compound.</p>
+
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 440 304" role="img" aria-label="An electrolytic cell for molten sodium chloride. The negative terminal of the d.c. supply is joined to the cathode on the left, where sodium ions move, gain electrons and form sodium: reduction. The positive terminal is joined to the anode on the right, where chloride ions move, lose electrons and form chlorine: oxidation. Electrons flow in the wires, and ions move in the melt.">
+          <rect x="172" y="26" width="96" height="34" class="r32s-box"/>
+          <text x="220" y="47" text-anchor="middle" class="r32s-sm">d.c. supply</text>
+          <text x="160" y="40" text-anchor="middle" class="r32s-f" data-i18n="off">−</text><text x="280" y="40" text-anchor="middle" class="r32s-f" data-i18n="off">+</text>
+          <path d="M 172 43 L 158 43 L 158 96 M 268 43 L 282 43 L 282 96" class="r32s-ln"/>
+          <path d="M 158 62 L 158 86 M 155.0 79.7 L 158 86 L 161.0 79.7" class="r32s-lnacc"/>
+          <path d="M 282 86 L 282 62 M 285.0 68.3 L 282 62 L 279.0 68.3" class="r32s-lnacc"/>
+          <text x="142" y="76" text-anchor="middle" class="r32s-m" data-i18n="off">e⁻</text><text x="298" y="76" text-anchor="middle" class="r32s-m" data-i18n="off">e⁻</text>
+          <path d="M 100 120 L 100 250 L 340 250 L 340 120" class="r32s-ln"/><rect x="101" y="148" width="238" height="101" class="r32s-liq"/>
+          <rect x="150" y="96" width="16" height="130" class="r32s-box r32s-box--key"/><rect x="274" y="96" width="16" height="130" class="r32s-box r32s-box--key"/>
+          <ellipse cx="200" cy="172" rx="15" ry="11" class="r32s-box"/><text x="200" y="175" text-anchor="middle" class="r32s-sm" data-i18n="off">Na⁺</text>
+          <path d="M 182 172 L 162 172 M 167.4 169.4 L 162 172 L 167.4 174.6" class="r32s-ln"/>
+          <ellipse cx="196" cy="208" rx="15" ry="11" class="r32s-box"/><text x="196" y="211" text-anchor="middle" class="r32s-sm" data-i18n="off">Na⁺</text>
+          <path d="M 178 208 L 158 208 M 163.4 205.4 L 158 208 L 163.4 210.6" class="r32s-ln"/>
+          <ellipse cx="242" cy="190" rx="15" ry="11" class="r32s-box"/><text x="242" y="193" text-anchor="middle" class="r32s-sm" data-i18n="off">Cl⁻</text>
+          <path d="M 260 190 L 280 190 M 274.6 192.6 L 280 190 L 274.6 187.4" class="r32s-ln"/>
+          <ellipse cx="246" cy="226" rx="15" ry="11" class="r32s-box"/><text x="246" y="229" text-anchor="middle" class="r32s-sm" data-i18n="off">Cl⁻</text>
+          <path d="M 264 226 L 284 226 M 278.6 228.6 L 284 226 L 278.6 223.4" class="r32s-ln"/>
+          <text x="220" y="244" text-anchor="middle" class="r32s-sm">molten NaCl</text>
+          <text x="108" y="118" text-anchor="start" class="r32s-labb">cathode (−)</text>
+          <text x="332" y="118" text-anchor="end" class="r32s-labb">anode (+)</text>
+          <text x="110" y="278" text-anchor="start" class="r32s-lab">reduction</text><text x="110" y="294" text-anchor="start" class="r32s-m" data-i18n="off">Na⁺ + e⁻ → Na</text>
+          <text x="330" y="278" text-anchor="end" class="r32s-lab">oxidation</text><text x="330" y="294" text-anchor="end" class="r32s-m" data-i18n="off">2Cl⁻ → Cl₂ + 2e⁻</text>
+          </svg>
+          <figcaption><b>Figure.</b> An electrolytic cell for molten sodium chloride. The cathode is negative and the anode is positive, the opposite of a voltaic cell, but reduction is still at the cathode and oxidation at the anode.</figcaption>
+        </figure>
 
         <h3>How the current flows</h3>
         <ul>
@@ -674,12 +909,73 @@ table.r32-grid td { white-space: nowrap; }
           <li>A <b>tertiary alcohol</b> is not oxidized under these conditions. The dichromate stays orange.</li>
         </ul>
 
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 440 316" role="img" aria-label="A map of alcohol oxidation. A primary alcohol is oxidized to an aldehyde by acidified dichromate with distillation, and the aldehyde is oxidized on to a carboxylic acid by heating under reflux. A secondary alcohol is oxidized to a ketone, which is not oxidized further. A tertiary alcohol does not react, because there is no hydrogen on the carbon bearing the OH, and the dichromate stays orange. Dashed arrows going backwards show reduction with H back to the alcohol or aldehyde.">
+          <rect x="8" y="24" width="96" height="46" class="r32s-box"/><text x="56.0" y="44" text-anchor="middle" class="r32s-f" data-i18n="off">RCH₂OH</text><text x="56.0" y="61" text-anchor="middle" class="r32s-sm">primary alcohol</text>
+          <rect x="172" y="24" width="96" height="46" class="r32s-box"/><text x="220.0" y="44" text-anchor="middle" class="r32s-f" data-i18n="off">RCHO</text><text x="220.0" y="61" text-anchor="middle" class="r32s-sm">aldehyde</text>
+          <rect x="336" y="24" width="96" height="46" class="r32s-box"/><text x="384.0" y="44" text-anchor="middle" class="r32s-f" data-i18n="off">RCOOH</text><text x="384.0" y="61" text-anchor="middle" class="r32s-sm">carboxylic acid</text>
+          <text x="138.0" y="37" text-anchor="middle" class="r32s-sm" data-i18n="off">[O], distil</text>
+          <path d="M 108 43 L 168 43 M 161.7 46.0 L 168 43 L 161.7 40.0" class="r32s-ln"/>
+          <path d="M 168 57 L 108 57 M 114.3 54.0 L 108 57 L 114.3 60.0" class="r32s-lndash"/>
+          <text x="138.0" y="70" text-anchor="middle" class="r32s-sm" data-i18n="off">[H]</text>
+          <text x="302.0" y="37" text-anchor="middle" class="r32s-sm" data-i18n="off">[O], reflux</text>
+          <path d="M 272 43 L 332 43 M 325.7 46.0 L 332 43 L 325.7 40.0" class="r32s-ln"/>
+          <path d="M 332 57 L 272 57 M 278.3 54.0 L 272 57 L 278.3 60.0" class="r32s-lndash"/>
+          <text x="302.0" y="70" text-anchor="middle" class="r32s-sm" data-i18n="off">[H]</text>
+          <rect x="8" y="124" width="96" height="46" class="r32s-box"/><text x="56.0" y="144" text-anchor="middle" class="r32s-f" data-i18n="off">R₂CHOH</text><text x="56.0" y="161" text-anchor="middle" class="r32s-sm">secondary alcohol</text>
+          <rect x="172" y="124" width="96" height="46" class="r32s-box"/><text x="220.0" y="144" text-anchor="middle" class="r32s-f" data-i18n="off">R₂C=O</text><text x="220.0" y="161" text-anchor="middle" class="r32s-sm">ketone</text>
+          <text x="138.0" y="137" text-anchor="middle" class="r32s-sm" data-i18n="off">[O], heat</text>
+          <path d="M 108 143 L 168 143 M 161.7 146.0 L 168 143 L 161.7 140.0" class="r32s-ln"/>
+          <path d="M 168 157 L 108 157 M 114.3 154.0 L 108 157 L 114.3 160.0" class="r32s-lndash"/>
+          <text x="138.0" y="170" text-anchor="middle" class="r32s-sm" data-i18n="off">[H]</text>
+          <rect x="336" y="124" width="96" height="46" fill="none" stroke="var(--line-strong)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <text x="384" y="144" text-anchor="middle" class="r32s-sm">not oxidized</text><text x="384" y="159" text-anchor="middle" class="r32s-sm">any further</text>
+          <rect x="8" y="224" width="96" height="46" class="r32s-box"/><text x="56.0" y="244" text-anchor="middle" class="r32s-f" data-i18n="off">R₃COH</text><text x="56.0" y="261" text-anchor="middle" class="r32s-sm">tertiary alcohol</text>
+          <text x="138" y="236" text-anchor="middle" class="r32s-sm" data-i18n="off">[O], heat</text><path d="M 108 244 L 168 244 M 161.7 247.0 L 168 244 L 161.7 241.0" class="r32s-ln"/><text x="138" y="262" text-anchor="middle" class="r32s-sm">no reaction</text>
+          <rect x="172" y="224" width="260" height="46" fill="none" stroke="var(--line-strong)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <text x="302" y="244" text-anchor="middle" class="r32s-sm">no H on the C–OH carbon,</text><text x="302" y="259" text-anchor="middle" class="r32s-sm">so the dichromate stays orange</text>
+          <text x="220" y="292" text-anchor="middle" class="r32s-sm">acidified dichromate(VI): orange Cr₂O₇²⁻ turns green (Cr³⁺) when oxidation happens</text>
+          <text x="220" y="308" text-anchor="middle" class="r32s-sm">solid arrow: oxidation with [O]. dashed arrow: reduction with [H]</text>
+          </svg>
+          <figcaption><b>Figure.</b> Oxidation of alcohols with acidified dichromate(VI), and the reverse reduction with [H]. Only primary and secondary alcohols react.</figcaption>
+        </figure>
+
         <h3>Distillation or reflux?</h3>
         <p>An aldehyde has a lower boiling point than the alcohol it came from, because it cannot hydrogen-bond with itself. You can use that:</p>
         <ul>
           <li><b>Distillation</b>: heat gently and distil the aldehyde off as soon as it forms. It leaves the flask before it can be oxidized further, so you collect the <b>aldehyde</b>.</li>
           <li><b>Reflux</b>: heat with a vertical condenser, so vapour condenses and runs back into the flask. Everything stays in contact with the oxidizing agent, so the aldehyde is oxidized on to the <b>carboxylic acid</b>.</li>
         </ul>
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 440 336" role="img" aria-label="Two sets of apparatus. Left, heating under reflux: a flask with a vertical condenser above it, cold water in at the bottom and out at the top, so vapour condenses and runs back into the flask and a primary alcohol is oxidized all the way to the carboxylic acid. Right, distillation: a flask with a sloping condenser leading to a receiver, so the aldehyde boils off as it forms and is collected before it can be oxidized further.">
+          <text x="105" y="14" text-anchor="middle" class="r32s-labb">heat under reflux</text>
+          <text x="325" y="14" text-anchor="middle" class="r32s-labb">distillation</text>
+          <rect x="92" y="34" width="26" height="116" class="r32s-box"/>
+          <rect x="99" y="150" width="12" height="26" class="r32s-box"/>
+          <circle cx="105" cy="208" r="34" fill="none" class="r32s-ln"/><path d="M 73 210 A 34 34 0 0 0 137 210 Z" class="r32s-liq"/>
+          <path d="M 60 140 L 90 140 M 83.7 143.0 L 90 140 L 83.7 137.0" class="r32s-lnacc"/>
+          <text x="56" y="144" text-anchor="end" class="r32s-sm">water in</text>
+          <path d="M 120 48 L 150 48 M 143.7 51.0 L 150 48 L 143.7 45.0" class="r32s-lnacc"/>
+          <text x="154" y="52" text-anchor="start" class="r32s-sm">water out</text>
+          <path d="M 105 262 L 105 248 M 108.0 254.3 L 105 248 L 102.0 254.3" class="r32s-lnacc"/>
+          <text x="105" y="274" text-anchor="middle" class="r32s-sm">heat</text>
+          <text x="128" y="100" text-anchor="start" class="r32s-sm">vapour condenses</text><text x="128" y="114" text-anchor="start" class="r32s-sm">and runs back</text>
+          <text x="105" y="300" text-anchor="middle" class="r32s-sm">everything stays in the flask:</text><text x="105" y="314" text-anchor="middle" class="r32s-sm">a primary alcohol goes on</text><text x="105" y="328" text-anchor="middle" class="r32s-sm">to the carboxylic acid</text>
+          <circle cx="270" cy="208" r="34" fill="none" class="r32s-ln"/><path d="M 238 210 A 34 34 0 0 0 302 210 Z" class="r32s-liq"/>
+          <rect x="264" y="150" width="12" height="26" class="r32s-box"/>
+          <rect x="264" y="118" width="12" height="32" class="r32s-box"/><polygon points="273,113 383,161 377,175 267,127" class="r32s-box"/>
+          <path d="M 380 172 L 380 200 M 377.0 193.7 L 380 200 L 383.0 193.7" class="r32s-lnacc"/>
+          <path d="M 350 205 L 350 245 L 400 245 L 400 205" class="r32s-ln"/><path d="M 351 232 L 399 232 L 399 244 L 351 244 Z" class="r32s-liq"/>
+          <text x="300" y="100" text-anchor="start" class="r32s-sm">condenser</text>
+          <text x="375" y="262" text-anchor="middle" class="r32s-sm">receiver</text>
+          <text x="375" y="276" text-anchor="middle" class="r32s-sm">collects the aldehyde</text>
+          <path d="M 270 262 L 270 248 M 273.0 254.3 L 270 248 L 267.0 254.3" class="r32s-lnacc"/>
+          <text x="270" y="274" text-anchor="middle" class="r32s-sm">heat gently</text>
+          <text x="325" y="304" text-anchor="middle" class="r32s-sm">the aldehyde boils off as it forms,</text><text x="325" y="318" text-anchor="middle" class="r32s-sm">before it can be oxidized further</text>
+          </svg>
+          <figcaption><b>Figure.</b> Reflux keeps everything in the flask, so a primary alcohol is oxidized to the acid. Distillation removes the aldehyde as it forms.</figcaption>
+        </figure>
+
         <div class="table-scroll">
           <table class="data">
             <caption>Oxidation of alcohols with acidified dichromate(VI)</caption>
@@ -771,7 +1067,7 @@ table.r32-grid td { white-space: nowrap; }
           <p>The guide asks for the role of the hydride ion. You do not need to learn the names or conditions of particular reducing agents, or a reduction mechanism.</p>
         </aside>
 
-        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.10" data-count="2" data-title="Reduction: quick check"></div>
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.10" data-count="4" data-title="Reduction: quick check"></div>
       </section>
 
       <!-- ============================================================ 3.2.11 -->
@@ -786,6 +1082,18 @@ table.r32-grid td { white-space: nowrap; }
           <li>alkyne to alkane: <span class="chem">HC≡CH + 2H2 -> CH3CH3</span></li>
         </ul>
         <p>Each double bond has one π bond and each triple bond has two. The <dfn data-def="A measure of how unsaturated a molecule is: the number of π bonds plus the number of rings.">degree of unsaturation</dfn> counts them (plus any rings). Each mole of <span class="chem">H2</span> that adds removes one π bond, so hydrogenation lowers the degree of unsaturation by one per mole of <span class="chem">H2</span>. Hydrogenation is used to turn liquid vegetable oils into solid spreads.</p>
+
+        <figure class="r32-figure">
+          <svg class="r32s-svg r32s-svg--wide" viewBox="0 0 420 116" role="img" aria-label="Hydrogenation: ethyne, an alkyne with two pi bonds, adds one mole of hydrogen with a nickel catalyst to give ethene, an alkene with one pi bond. Ethene adds a second mole of hydrogen to give ethane, an alkane with no pi bonds. Each mole of hydrogen removes one pi bond.">
+          <text x="60" y="40" text-anchor="middle" class="r32s-f" data-i18n="off">HC≡CH</text><text x="210" y="40" text-anchor="middle" class="r32s-f" data-i18n="off">H₂C=CH₂</text><text x="360" y="40" text-anchor="middle" class="r32s-f" data-i18n="off">H₃C–CH₃</text>
+          <text x="60" y="60" text-anchor="middle" class="r32s-sm">alkyne</text><text x="210" y="60" text-anchor="middle" class="r32s-sm">alkene</text><text x="360" y="60" text-anchor="middle" class="r32s-sm">alkane</text>
+          <text x="60" y="78" text-anchor="middle" class="r32s-sm">2 π bonds</text><text x="210" y="78" text-anchor="middle" class="r32s-sm">1 π bond</text><text x="360" y="78" text-anchor="middle" class="r32s-sm">0 π bonds</text>
+          <path d="M 110 34 L 160 34 M 153.7 37.0 L 160 34 L 153.7 31.0" class="r32s-ln"/><text x="135" y="26" text-anchor="middle" class="r32s-sm" data-i18n="off">+ H₂, Ni</text>
+          <path d="M 260 34 L 310 34 M 303.7 37.0 L 310 34 L 303.7 31.0" class="r32s-ln"/><text x="285" y="26" text-anchor="middle" class="r32s-sm" data-i18n="off">+ H₂, Ni</text>
+          <text x="210" y="106" text-anchor="middle" class="r32s-sm">each mole of H₂ removes one π bond: reduction (hydrogen is gained)</text>
+          </svg>
+          <figcaption><b>Figure.</b> Stepwise hydrogenation with a nickel catalyst. Count the π bonds: each H₂ added removes one.</figcaption>
+        </figure>
 
         <div class="worked" data-s1-worked data-kicker="Worked example 10">
           <h3 class="worked__title">How much hydrogen?</h3>

@@ -35,6 +35,33 @@
 .r32h-checklist li[data-tone="warn"] { border-color: var(--amber-line); background: var(--amber-soft); }
 .r32h-mark { font-weight: 700; margin-right: 0.25rem; }
 .widget .control[hidden] { display: none; }
+/* Added figures: tokens only. */
+.r32h-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r32h-svg { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.5rem 0.5rem 0; }
+.r32h-svg text { font-family: var(--font-body); font-size: 15px; fill: var(--ink); text-anchor: middle; }
+.r32h-svg .l { text-anchor: start; }
+.r32h-svg .r { text-anchor: end; }
+.r32h-svg .b { font-weight: 700; }
+.r32h-svg .s { font-size: 13px; fill: var(--ink-2); }
+.r32h-svg .a { fill: var(--accent-ink); }
+.r32h-svg .big { font-size: 20px; font-weight: 700; }
+.r32h-svg .ln { fill: none; stroke: var(--ink); stroke-width: 2; }
+.r32h-svg .th { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.r32h-svg .fat { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.r32h-svg .ac { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.r32h-svg .dash { stroke-dasharray: 5 4; }
+.r32h-svg .bx { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r32h-svg .bxa { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.r32h-svg .bxo { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+.r32h-svg .bxb { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 1.5; }
+.r32h-svg .liq { fill: var(--accent-soft); stroke: none; }
+.r32h-svg .glass { fill: none; stroke: var(--ink-2); stroke-width: 2.5; }
+.r32h-svg .dotf { fill: var(--ink); }
+.r32h-svg .afill { fill: var(--accent); }
+.r32h-svg .kfill { fill: var(--ink-2); }
+.r32h-svg .okt { fill: var(--ok); font-weight: 700; }
+.r32h-svg .badt { fill: var(--bad); font-weight: 700; }
+.r32h-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
 </style>
 </head>
 <body data-page="r3-2h">
@@ -99,9 +126,72 @@
         <p>So chemists choose one half-cell as a fixed reference. This is the <dfn data-def="The reference half-cell, H+(aq) / H2(g) on platinum under standard conditions. Its electrode potential is 0.00 V by convention.">standard hydrogen electrode</dfn> (SHE). By convention its electrode potential is exactly <strong>0.00 V</strong>. Every other half-cell is measured against it.</p>
         <p>The <dfn data-def="The potential of a half-cell measured against the standard hydrogen electrode, under standard conditions (298 K, 100 kPa, 1.00 mol dm−3).">standard electrode potential</dfn>, <i>E</i><sup>⦵</sup>, is the potential of a half-cell measured against the standard hydrogen electrode under standard conditions: 298 K, 100 kPa for any gas, and 1.00 <span class="unit">mol dm-3</span> for the ions in solution.</p>
 
+        <figure class="r32h-figure" id="fig-she">
+          <svg class="r32h-svg" viewBox="0 0 440 300" role="img" aria-label="The standard hydrogen electrode. A beaker holds hydrogen ions at 1.00 mol per cubic decimetre. A platinum electrode dips into the solution. Hydrogen gas at 100 kilopascals is bubbled over the electrode through a glass tube. The temperature is 298 kelvin. The half-equation is two hydrogen ions plus two electrons in equilibrium with hydrogen gas, with an electrode potential of exactly 0.00 volts. A wire runs from the electrode to the voltmeter and a salt bridge runs to the other half-cell.">
+            <defs><marker id="r32h-she-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-she-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-she-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="112" y="140" width="136" height="103" class="liq"/>
+            <rect x="110" y="110" width="140" height="135" rx="6" class="glass"/>
+            <rect x="145" y="50" width="30" height="100" rx="4" class="glass"/>
+            <path d="M160 30 V215" class="fat"/>
+            <circle cx="200" cy="190" r="4" class="th"/>
+            <circle cx="214" cy="170" r="4" class="th"/>
+            <circle cx="224" cy="210" r="4" class="th"/>
+            <circle cx="204" cy="150" r="4" class="th"/>
+            <circle cx="190" cy="128" r="4" class="th"/>
+            <path d="M160 30 H300" class="ln"/>
+            <text x="310" y="34" class="l s">to voltmeter</text>
+            <path d="M235 132 V98 H300" class="glass"/>
+            <text x="310" y="96" class="l s">salt bridge to</text>
+            <text x="310" y="114" class="l s">other half-cell</text>
+            <text x="60" y="64" class="b" data-i18n="off">H₂(g)</text>
+            <text x="60" y="82" data-i18n="off">100 kPa</text>
+            <path d="M98 72 H143" class="th dash"/>
+            <text x="60" y="215" class="b" data-i18n="off">Pt</text>
+            <text x="60" y="233" class="s">electrode</text>
+            <path d="M98 222 H158" class="th dash"/>
+            <text x="60" y="135" class="b" data-i18n="off">298 K</text>
+            <text x="262" y="200" class="l b" data-i18n="off">H⁺(aq)</text>
+            <text x="262" y="218" class="l" data-i18n="off">1.00 mol dm⁻³</text>
+            <path d="M218 208 H258" class="th dash"/>
+            <rect x="40" y="258" width="360" height="34" rx="4" class="bxa"/>
+            <text x="220" y="280" class="b" data-i18n="off">2H⁺(aq) + 2e⁻ ⇌ H₂(g)     E⦵ = 0.00 V</text>
+          </svg>
+          <figcaption>The hydrogen electrode, the reference half-cell. The part to know is that it is the reference, set at 0.00 V. A platinum electrode is surrounded by 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with H<sub>2</sub> gas at 100 kPa bubbling over it at 298 K.</figcaption>
+        </figure>
+
         <figure data-s1-widget="r3-2h.she" data-title="Measuring against the hydrogen electrode" data-start="zn">
           <p class="widget__fallback">A zinc half-cell joined to the standard hydrogen electrode gives a reading of 0.76 V, with zinc as the negative electrode, so E⦵(Zn2+/Zn) = −0.76 V. A copper half-cell gives 0.34 V with copper positive, so E⦵(Cu2+/Cu) = +0.34 V.</p>
           <figcaption>Choose a half-cell to measure. The reading gives the size of E<sup>⦵</sup>. The sign is the sign of the measured electrode: negative if electrons leave it, positive if they arrive.</figcaption>
+        </figure>
+
+        <figure class="r32h-figure" id="fig-scale">
+          <svg class="r32h-svg" viewBox="0 0 440 330" role="img" aria-label="A vertical axis of standard electrode potential from about minus 2.4 volts at the bottom to plus 1.5 volts at the top. Marked on it, from top to bottom: chlorine and chloride at plus 1.36, silver ion and silver at plus 0.80, copper(II) ion and copper at plus 0.34, the hydrogen electrode at 0.00, zinc ion and zinc at minus 0.76, and magnesium ion and magnesium at minus 2.37. Higher up means the oxidised form is a stronger oxidising agent; lower down means the reduced form is a stronger reducing agent.">
+            <defs><marker id="r32h-scale-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-scale-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-scale-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M150 322 V26" class="ln" marker-end="url(#r32h-scale-k)"/>
+            <text x="150" y="16" class="b" data-i18n="off">E⦵ / V</text>
+            <path d="M140 56.8 H160" class="ln"/>
+            <text x="130" y="61.8" class="r" data-i18n="off">+1.36</text>
+            <text x="170" y="61.8" class="l" data-i18n="off">Cl₂ + 2e⁻ ⇌ 2Cl⁻</text>
+            <path d="M140 96.0 H160" class="ln"/>
+            <text x="130" y="101.0" class="r" data-i18n="off">+0.80</text>
+            <text x="170" y="101.0" class="l" data-i18n="off">Ag⁺ + e⁻ ⇌ Ag</text>
+            <path d="M140 128.2 H160" class="ln"/>
+            <text x="130" y="133.2" class="r" data-i18n="off">+0.34</text>
+            <text x="170" y="133.2" class="l" data-i18n="off">Cu²⁺ + 2e⁻ ⇌ Cu</text>
+            <path d="M140 152.0 H160" class="ac"/>
+            <text x="130" y="157.0" class="r b" data-i18n="off">0.00</text>
+            <text x="170" y="157.0" class="l b a" data-i18n="off">2H⁺ + 2e⁻ ⇌ H₂</text>
+            <path d="M140 205.20000000000002 H160" class="ln"/>
+            <text x="130" y="210.20000000000002" class="r" data-i18n="off">−0.76</text>
+            <text x="170" y="210.20000000000002" class="l" data-i18n="off">Zn²⁺ + 2e⁻ ⇌ Zn</text>
+            <path d="M140 317.90000000000003 H160" class="ln"/>
+            <text x="130" y="322.90000000000003" class="r" data-i18n="off">−2.37</text>
+            <text x="170" y="322.90000000000003" class="l" data-i18n="off">Mg²⁺ + 2e⁻ ⇌ Mg</text>
+            <text x="170" y="174.0" class="l s">reference: 0.00 V by definition</text>
+            <text x="436" y="38.8" class="r s">stronger oxidizing agents above</text>
+            <text x="436" y="295.90000000000003" class="r s">stronger reducing agents below</text>
+          </svg>
+          <figcaption>The E<sup>⦵</sup> number line. Every half-cell sits at its potential relative to the hydrogen electrode. Going up, the oxidized form (left of the arrow) is a stronger oxidizing agent. Going down, the reduced form (right of the arrow) is a stronger reducing agent.</figcaption>
         </figure>
 
         <h3>Reading the table of E<sup>⦵</sup> values</h3>
@@ -158,7 +248,7 @@
         </aside>
 
         <aside class="callout callout--scope">
-          <p>Sources disagree on whether the set-up of the standard hydrogen electrode is assessed, and one revision site reports that its details are not required. Know that it is the reference half-cell at 0.00 V. As background only: it is a platinum electrode in 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with hydrogen gas at 100 kPa bubbling over it, at 298 K.</p>
+          <p>Know that the standard hydrogen electrode is the reference half-cell, set at 0.00 V. Exam-style questions can also ask you to describe it, so learn the set-up: a platinum electrode in 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with hydrogen gas at 100 kPa bubbling over it, at 298 K.</p>
         </aside>
 
         <div data-s1-quiz data-topic="r3-2h" data-syllabus="Reactivity 3.2.12" data-count="4" data-title="Electrode potentials: quick check"></div>
@@ -182,6 +272,44 @@
         </div>
 
         <p>Both values are used exactly as printed in the table, with their signs. You do not change the sign of the anode value yourself: the subtraction does that for you.</p>
+
+        <figure class="r32h-figure" id="fig-cellcalc">
+          <svg class="r32h-svg" viewBox="0 0 440 440" role="img" aria-label="A zinc–copper voltaic cell. On the left a zinc electrode in zinc sulfate is the negative anode where zinc is oxidised. On the right a copper electrode in copper sulfate is the positive cathode where copper ions are reduced. Electrons flow through the wire and voltmeter from zinc to copper. A salt bridge joins the two beakers. The voltmeter reads 1.10 volts. Below, the calculation: E cell equals E of the cathode minus E of the anode, which is plus 0.34 minus minus 0.76, which is plus 1.10 volts.">
+            <defs><marker id="r32h-cellcalc-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-cellcalc-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-cellcalc-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M103 140 V62 H192" class="ln"/>
+            <path d="M238 62 H337 V140" class="ln"/>
+            <circle cx="215" cy="62" r="23" class="bx"/>
+            <text x="215" y="68" class="b big" data-i18n="off">V</text>
+            <text x="215" y="22" class="b" data-i18n="off">1.10 V</text>
+            <path d="M118 50 H156" class="ac" marker-end="url(#r32h-cellcalc-a)"/>
+            <text x="137" y="40" class="a b" data-i18n="off">e⁻</text>
+            <rect x="40" y="170" width="110" height="100" rx="4" class="glass"/>
+            <rect x="42" y="195" width="106" height="73" class="liq"/>
+            <rect x="290" y="170" width="110" height="100" rx="4" class="glass"/>
+            <rect x="292" y="195" width="106" height="73" class="liq"/>
+            <rect x="95" y="140" width="16" height="110" rx="2" class="bx"/>
+            <rect x="329" y="140" width="16" height="110" rx="2" class="bx"/>
+            <text x="76" y="135" class="b" data-i18n="off">Zn</text>
+            <text x="364" y="135" class="b" data-i18n="off">Cu</text>
+            <path d="M138 215 V165 H302 V215" class="glass"/>
+            <text x="220" y="157" class="s">salt bridge</text>
+            <path d="M208 200 H166" class="ac" marker-end="url(#r32h-cellcalc-a)"/>
+            <text x="187" y="190" class="s">anions</text>
+            <path d="M232 200 H274" class="ac" marker-end="url(#r32h-cellcalc-a)"/>
+            <text x="253" y="190" class="s">cations</text>
+            <text x="95" y="290" class="b">Anode (−)</text>
+            <text x="95" y="308" class="s">oxidation</text>
+            <text x="95" y="328" data-i18n="off">Zn → Zn²⁺ + 2e⁻</text>
+            <text x="345" y="290" class="b">Cathode (+)</text>
+            <text x="345" y="308" class="s">reduction</text>
+            <text x="345" y="328" data-i18n="off">Cu²⁺ + 2e⁻ → Cu</text>
+            <rect x="60" y="345" width="320" height="80" rx="4" class="bxa"/>
+            <text x="220" y="368" class="b" data-i18n="off">E⦵cell = E⦵(cathode) − E⦵(anode)</text>
+            <text x="220" y="391" data-i18n="off">= (+0.34 V) − (−0.76 V)</text>
+            <text x="220" y="414" class="b" data-i18n="off">= +1.10 V  (positive: spontaneous)</text>
+          </svg>
+          <figcaption>A labelled zinc–copper cell with the calculation beside it. Electrons leave the anode (oxidation, negative) and arrive at the cathode (reduction, positive). E<sup>⦵</sup>(anode) is used with its own printed sign: the subtraction does the sign change.</figcaption>
+        </figure>
 
         <figure data-s1-widget="r3-2h.cell" data-title="Cell builder" data-left="zn" data-right="cu">
           <p class="widget__fallback">A zinc half-cell (E⦵ = −0.76 V) and a copper half-cell (E⦵ = +0.34 V): copper is the cathode (+), zinc the anode (−). Electrons flow from zinc to copper in the wire. Zn + Cu2+ → Zn2+ + Cu; E⦵cell = +0.34 − (−0.76) = +1.10 V; ΔG⦵ = −212 kJ mol−1.</p>
@@ -228,6 +356,24 @@
         <aside class="callout callout--mistake">
           <p>Wrong idea: “there are three copper ions, so use 3 × 0.34 V.” An electrode potential does not depend on how much substance reacts. Never multiply E<sup>⦵</sup> by the coefficients in the equation.</p>
         </aside>
+
+        <figure class="r32h-figure" id="fig-gap">
+          <svg class="r32h-svg" viewBox="0 0 440 170" role="img" aria-label="A horizontal voltage axis. Zinc at minus 0.76 volts is marked at the left and copper at plus 0.34 volts at the right. A bracket between them spans 1.10 volts, which is the standard cell potential. The half-cell on the right is the more positive one, so it is the cathode. The half-cell on the left is the anode.">
+            <defs><marker id="r32h-gap-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-gap-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-gap-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <path d="M30 70 H420" class="ln" marker-end="url(#r32h-gap-k)"/>
+            <path d="M120.0 58 V82" class="ln"/>
+            <text x="120.0" y="100" class="b" data-i18n="off">Zn²⁺/Zn</text>
+            <text x="120.0" y="120" data-i18n="off">−0.76 V</text>
+            <text x="120.0" y="140" class="s">anode (−)</text>
+            <path d="M395.0 58 V82" class="ln"/>
+            <text x="395.0" y="100" class="b" data-i18n="off">Cu²⁺/Cu</text>
+            <text x="395.0" y="120" data-i18n="off">+0.34 V</text>
+            <text x="395.0" y="140" class="s">cathode (+)</text>
+            <path d="M120.0 40 V28 H395.0 V40" class="ac"/>
+            <text x="257.5" y="20" class="b a" data-i18n="off">E⦵cell = 1.10 V</text>
+          </svg>
+          <figcaption>E<sup>⦵</sup><sub>cell</sub> is the gap between the two half-cells on the number line. The more positive half-cell is the cathode, so the subtraction (cathode minus anode) is always positive for a spontaneous cell.</figcaption>
+        </figure>
 
         <h3>Will a reaction happen? Predicting from E<sup>⦵</sup><sub>cell</sub></h3>
         <p>The same idea works for any redox reaction, in a cell or in a test tube. Decide which species would be reduced and which would be oxidized, then calculate E<sup>⦵</sup><sub>cell</sub>:</p>
@@ -300,6 +446,70 @@
         <p>Because of the minus sign, a positive E<sup>⦵</sup><sub>cell</sub> always gives a negative ΔG<sup>⦵</sup>. Coulombs × volts = joules, so the answer comes out in J mol<sup>−1</sup>. Divide by 1000 to give kJ mol<sup>−1</sup>.</p>
         <p>Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.</p>
 
+        <figure class="r32h-figure" id="fig-signs">
+          <svg class="r32h-svg" viewBox="0 0 440 260" role="img" aria-label="Three rows linking the sign of the standard cell potential to the sign of delta G and the spontaneity. A positive cell potential gives a negative delta G, so the reaction is spontaneous under standard conditions and K is greater than 1. A negative cell potential gives a positive delta G, so it is not spontaneous and K is less than 1. A cell potential of zero gives delta G of zero and K equal to 1.">
+            <defs><marker id="r32h-signs-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-signs-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-signs-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="10" y="20" width="125" height="44" rx="4" class="bxo"/>
+            <rect x="165" y="20" width="125" height="44" rx="4" class="bxo"/>
+            <rect x="320" y="20" width="110" height="44" rx="4" class="bxo"/>
+            <text x="72" y="48" class="b" data-i18n="off">E⦵cell &gt; 0</text>
+            <text x="227" y="48" class="b" data-i18n="off">ΔG⦵ &lt; 0</text>
+            <text x="375" y="39" class="s">spontaneous</text>
+            <text x="375" y="56" data-i18n="off">K &gt; 1</text>
+            <path d="M137 42 H161" class="ln" marker-end="url(#r32h-signs-k)"/>
+            <path d="M292 42 H316" class="ln" marker-end="url(#r32h-signs-k)"/>
+            <text x="220" y="82" class="s" data-i18n="off">Zn/Cu: +1.10 V, −212 kJ mol⁻¹</text>
+            <rect x="10" y="100" width="125" height="44" rx="4" class="bxb"/>
+            <rect x="165" y="100" width="125" height="44" rx="4" class="bxb"/>
+            <rect x="320" y="100" width="110" height="44" rx="4" class="bxb"/>
+            <text x="72" y="128" class="b" data-i18n="off">E⦵cell &lt; 0</text>
+            <text x="227" y="128" class="b" data-i18n="off">ΔG⦵ &gt; 0</text>
+            <text x="375" y="119" class="s">not spontaneous</text>
+            <text x="375" y="136" data-i18n="off">K &lt; 1</text>
+            <path d="M137 122 H161" class="ln" marker-end="url(#r32h-signs-k)"/>
+            <path d="M292 122 H316" class="ln" marker-end="url(#r32h-signs-k)"/>
+            <text x="220" y="162" class="s" data-i18n="off">Cu + Zn²⁺: −1.10 V, +212 kJ mol⁻¹</text>
+            <rect x="10" y="180" width="125" height="44" rx="4" class="bx"/>
+            <rect x="165" y="180" width="125" height="44" rx="4" class="bx"/>
+            <rect x="320" y="180" width="110" height="44" rx="4" class="bx"/>
+            <text x="72" y="208" class="b" data-i18n="off">E⦵cell = 0</text>
+            <text x="227" y="208" class="b" data-i18n="off">ΔG⦵ = 0</text>
+            <text x="375" y="199" class="s">at equilibrium</text>
+            <text x="375" y="216" data-i18n="off">K = 1</text>
+            <path d="M137 202 H161" class="ln" marker-end="url(#r32h-signs-k)"/>
+            <path d="M292 202 H316" class="ln" marker-end="url(#r32h-signs-k)"/>
+          </svg>
+          <figcaption>One sign decides all three. Because ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>, the signs of <i>E</i><sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> are always opposite. The zinc–copper cell gives ΔG<sup>⦵</sup> = −212 kJ mol<sup>−1</sup>.</figcaption>
+        </figure>
+
+        <figure class="r32h-figure" id="fig-units">
+          <svg class="r32h-svg" viewBox="0 0 440 300" role="img" aria-label="A unit trace for delta G equals minus n F E using the zinc–copper cell. Two moles of electrons times 96500 coulombs per mole times 1.10 volts. One volt is one joule per coulomb, so the coulombs cancel and the answer is in joules per mole: minus 212300 joules per mole, which is minus 212 kilojoules per mole after dividing by 1000.">
+            <defs><marker id="r32h-units-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-units-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-units-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="220" y="28" class="b big" data-i18n="off">ΔG⦵ = −n × F × E⦵</text>
+            <rect x="13" y="50" width="124" height="84" rx="4" class="bx"/>
+            <text x="75" y="72" class="b" data-i18n="off">n</text>
+            <text x="75" y="100" class="b big" data-i18n="off">2</text>
+            <text x="75" y="124" class="s" data-i18n="off">mol e⁻</text>
+            <rect x="158" y="50" width="124" height="84" rx="4" class="bx"/>
+            <text x="220" y="72" class="b" data-i18n="off">F</text>
+            <text x="220" y="100" class="b big" data-i18n="off">9.65 × 10⁴</text>
+            <text x="220" y="124" class="s" data-i18n="off">C mol⁻¹</text>
+            <rect x="303" y="50" width="124" height="84" rx="4" class="bx"/>
+            <text x="365" y="72" class="b" data-i18n="off">E⦵</text>
+            <text x="365" y="100" class="b big" data-i18n="off">1.10</text>
+            <text x="365" y="124" class="s" data-i18n="off">V = J C⁻¹</text>
+            <text x="147" y="98" class="b big" data-i18n="off">×</text>
+            <text x="292" y="98" class="b big" data-i18n="off">×</text>
+            <path d="M220 140 V168" class="ac" marker-end="url(#r32h-units-a)"/>
+            <text x="220" y="190" data-i18n="off">C mol⁻¹ × J C⁻¹ = J mol⁻¹   (C cancels)</text>
+            <rect x="40" y="205" width="360" height="40" rx="4" class="bxa"/>
+            <text x="220" y="230" class="b" data-i18n="off">−(2)(96 500)(1.10) = −212 300 J mol⁻¹</text>
+            <path d="M220 250 V268" class="ac" marker-end="url(#r32h-units-a)"/>
+            <text x="220" y="290" class="b" data-i18n="off">÷ 1000  →  ΔG⦵ = −212 kJ mol⁻¹</text>
+          </svg>
+          <figcaption>Following the units through ΔG<sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>. Volts are joules per coulomb, so the coulombs cancel and the result is in J mol<sup>−1</sup>. Divide by 1000 for kJ mol<sup>−1</sup>.</figcaption>
+        </figure>
+
         <div class="worked" data-s1-worked data-kicker="Worked example 4">
           <h3 class="worked__title">ΔG<sup>⦵</sup> for an aluminium–copper cell</h3>
           <div class="worked__problem">
@@ -365,6 +575,55 @@
           </table>
         </div>
         <p>The anode value is the one printed for <span class="chem">O2 + 4H^+ + 4e- <=> 2H2O</span>. At the anode this half-equation runs backwards.</p>
+
+        <figure class="r32h-figure" id="fig-tree">
+          <svg class="r32h-svg" viewBox="0 0 440 470" role="img" aria-label="A decision tree for electrolysing an aqueous solution. Cathode: if the metal ion has an electrode potential more positive than minus 0.83 volts, the metal is deposited, for example copper or silver; otherwise hydrogen forms from water, for example with sodium or potassium ions. Anode: if the anode is copper, it dissolves. If not, and the anion is iodide, bromide or concentrated chloride, the halogen forms. Otherwise oxygen forms from water, for example from sulfate, nitrate or dilute chloride.">
+            <defs><marker id="r32h-tree-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-tree-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-tree-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <text x="220" y="20" class="b">Cathode (−): reduction</text>
+            <rect x="70" y="30" width="300" height="46" rx="4" class="bx"/>
+            <text x="220" y="50" data-i18n="off">Is E⦵ of the metal ion more positive</text>
+            <text x="220" y="68" data-i18n="off">than −0.83 V (the value for water)?</text>
+            <path d="M150 76 L110 112" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <path d="M290 76 L330 112" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <text x="112" y="98" class="r b" data-i18n="off">yes</text>
+            <text x="330" y="98" class="l b" data-i18n="off">no</text>
+            <rect x="10" y="114" width="200" height="76" rx="4" class="bxo"/>
+            <text x="110" y="134" class="b">Metal is deposited</text>
+            <text x="110" y="155" data-i18n="off">Cu²⁺ + 2e⁻ → Cu</text>
+            <text x="110" y="176" class="s" data-i18n="off">(Cu²⁺, Ag⁺)</text>
+            <rect x="230" y="114" width="200" height="76" rx="4" class="bx"/>
+            <text x="330" y="134" class="b">Hydrogen forms</text>
+            <text x="330" y="155" data-i18n="off">2H₂O + 2e⁻ → H₂ + 2OH⁻</text>
+            <text x="330" y="176" class="s" data-i18n="off">(Na⁺, K⁺, Mg²⁺)</text>
+            <path d="M10 206 H430" class="th"/>
+            <text x="220" y="230" class="b">Anode (+): oxidation</text>
+            <rect x="10" y="242" width="230" height="46" rx="4" class="bx"/>
+            <text x="125" y="262" data-i18n="off">Is the anode made of copper</text>
+            <text x="125" y="280" data-i18n="off">(not graphite or platinum)?</text>
+            <path d="M240 265 H285" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <text x="262" y="257" class="b" data-i18n="off">yes</text>
+            <rect x="290" y="242" width="140" height="46" rx="4" class="bxo"/>
+            <text x="360" y="262" class="b">Anode dissolves</text>
+            <text x="360" y="280" data-i18n="off">Cu → Cu²⁺ + 2e⁻</text>
+            <path d="M125 288 V312" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <text x="135" y="305" class="l b" data-i18n="off">no</text>
+            <rect x="10" y="312" width="230" height="46" rx="4" class="bx"/>
+            <text x="125" y="332" data-i18n="off">Is the anion I⁻, Br⁻ or</text>
+            <text x="125" y="350" data-i18n="off">concentrated Cl⁻?</text>
+            <path d="M240 335 H285" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <text x="262" y="327" class="b" data-i18n="off">yes</text>
+            <rect x="290" y="312" width="140" height="46" rx="4" class="bx"/>
+            <text x="360" y="332" class="b">Halogen forms</text>
+            <text x="360" y="350" data-i18n="off">2X⁻ → X₂ + 2e⁻</text>
+            <path d="M125 358 V382" class="ln" marker-end="url(#r32h-tree-k)"/>
+            <text x="135" y="375" class="l b" data-i18n="off">no</text>
+            <rect x="10" y="382" width="420" height="76" rx="4" class="bx"/>
+            <text x="220" y="404" class="b">Oxygen forms</text>
+            <text x="220" y="425" data-i18n="off">2H₂O → O₂ + 4H⁺ + 4e⁻</text>
+            <text x="220" y="446" class="s" data-i18n="off">(SO₄²⁻, NO₃⁻, dilute Cl⁻)</text>
+          </svg>
+          <figcaption>Decision tree for the products of electrolysis in aqueous solution. Work down each side separately: the cathode and the anode do not affect each other.</figcaption>
+        </figure>
 
         <h3>The rules</h3>
         <ul>
@@ -452,6 +711,38 @@
         <figure data-s1-widget="r3-2h.plating" data-title="Electroplating set-up" data-term="pos" data-elyte="cuso4">
           <p class="widget__fallback">To silver-plate a key: connect the key to the negative terminal (cathode), a silver bar to the positive terminal (anode), and use AgNO3(aq) as the electrolyte. Cathode: Ag+ + e− → Ag. Anode: Ag → Ag+ + e−.</p>
           <figcaption>The set-up starts with two mistakes. Change the connections, the other electrode and the electrolyte until the key is plated with the metal you chose. The time slider shows the coating grow.</figcaption>
+        </figure>
+
+        <figure class="r32h-figure" id="fig-plate">
+          <svg class="r32h-svg" viewBox="0 0 440 350" role="img" aria-label="An electroplating cell. A direct-current supply is connected by wires. The negative terminal goes to the object being plated, which is the cathode on the left. The positive terminal goes to a copper bar, the anode on the right. Both dip into copper(II) sulfate solution. Electrons travel round the wire from the anode to the cathode. At the cathode copper ions are reduced and copper deposits on the object. At the anode copper dissolves as copper ions. Copper ions move through the solution towards the cathode.">
+            <defs><marker id="r32h-plate-a" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="afill"/></marker><marker id="r32h-plate-k" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" class="kfill"/></marker><marker id="r32h-plate-h" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L1 6 Z" class="afill"/></marker></defs>
+            <rect x="165" y="16" width="110" height="44" rx="4" class="bx"/>
+            <text x="220" y="36" class="b">DC supply</text>
+            <text x="182" y="52" class="b" data-i18n="off">−</text>
+            <text x="258" y="52" class="b" data-i18n="off">+</text>
+            <path d="M165 38 H110 V150" class="ln"/>
+            <path d="M275 38 H330 V150" class="ln"/>
+            <path d="M110 80 V108" class="ac" marker-end="url(#r32h-plate-a)"/>
+            <text x="94" y="100" class="r a b" data-i18n="off">e⁻</text>
+            <path d="M330 108 V80" class="ac" marker-end="url(#r32h-plate-a)"/>
+            <text x="346" y="100" class="l a b" data-i18n="off">e⁻</text>
+            <rect x="50" y="120" width="340" height="150" rx="6" class="glass"/>
+            <rect x="52" y="152" width="336" height="116" class="liq"/>
+            <rect x="95" y="130" width="30" height="100" rx="2" class="bx"/>
+            <rect x="315" y="130" width="30" height="100" rx="2" class="bx"/>
+            <text x="110" y="250" class="s">object</text>
+            <text x="330" y="250" class="s">Cu bar</text>
+            <path d="M290 200 H150" class="ac" marker-end="url(#r32h-plate-a)"/>
+            <text x="220" y="192" class="s">Cu²⁺ move to the cathode</text>
+            <text x="220" y="262" class="b" data-i18n="off">CuSO₄(aq)</text>
+            <text x="110" y="296" class="b">Cathode (−): reduction</text>
+            <text x="110" y="316" data-i18n="off">Cu²⁺ + 2e⁻ → Cu</text>
+            <text x="110" y="336" class="s">copper plates the object</text>
+            <text x="330" y="296" class="b">Anode (+): oxidation</text>
+            <text x="330" y="316" data-i18n="off">Cu → Cu²⁺ + 2e⁻</text>
+            <text x="330" y="336" class="s">the bar dissolves</text>
+          </svg>
+          <figcaption>An electroplating cell. The object is the cathode, the plating metal is the anode, and the electrolyte contains ions of the plating metal. The anode replaces the ions the cathode uses, so the concentration stays constant.</figcaption>
         </figure>
 
         <div class="worked" data-s1-worked data-kicker="Worked example 6">

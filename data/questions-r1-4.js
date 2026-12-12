@@ -56,15 +56,15 @@
       syllabus: 'Reactivity 1.4.1',
       stem: '<p>Which change has a <strong>negative</strong> entropy change, ΔS?</p>',
       options: [
+        C('2NO2(g) -> N2O4(g)'),
         C('NH4Cl(s) -> NH4+(aq) + Cl-(aq)'),
         C('C2H5OH(l) -> C2H5OH(g)'),
-        C('2NO2(g) -> N2O4(g)'),
         C('CaCO3(s) -> CaO(s) + CO2(g)')
       ],
-      answer: 2,
+      answer: 0,
       misconception: {
-        0: 'Dissolving spreads ions from a fixed lattice through the solution, so entropy usually increases.',
-        1: 'Evaporation turns a liquid into a gas, which is a large increase in entropy.',
+        1: 'Dissolving spreads ions from a fixed lattice through the solution, so entropy usually increases.',
+        2: 'Evaporation turns a liquid into a gas, which is a large increase in entropy.',
         3: 'A gas is produced from a solid (0 → 1 mol of gas), so entropy increases.'
       },
       hints: ['Count the moles of gas on each side of each equation.', 'Look for the change where the moles of gas go down.'],
@@ -106,14 +106,14 @@
       syllabus: 'Reactivity 1.4.1',
       stem: '<p>Which reaction has the largest <strong>increase</strong> in entropy?</p>',
       options: [
-        C('2H2O2(l) -> 2H2O(l) + O2(g)'),
         C('NH4Cl(s) -> NH3(g) + HCl(g)'),
+        C('2H2O2(l) -> 2H2O(l) + O2(g)'),
         C('H2(g) + Cl2(g) -> 2HCl(g)'),
         C('C(s) + O2(g) -> CO2(g)')
       ],
-      answer: 1,
+      answer: 0,
       misconception: {
-        0: 'This does increase entropy, but only 1 mol of gas forms. Another reaction makes more gas from a solid.',
+        1: 'This does increase entropy, but only 1 mol of gas forms. Another reaction makes more gas from a solid.',
         2: 'There are 2 mol of gas on each side, so the entropy change is small.',
         3: '1 mol of gas becomes 1 mol of gas. The entropy change is close to zero.'
       },
@@ -151,14 +151,14 @@
       syllabus: 'Reactivity 1.4.1',
       stem: '<p>Why is the entropy of a perfect crystal at 0 K predicted to be zero?</p>',
       options: [
-        'There is only one possible arrangement of the particles and their energy.',
         'The enthalpy of formation of every substance is zero at 0 K.',
+        'There is only one possible arrangement of the particles and their energy.',
         'All the particles have turned into a gas of zero volume.',
         'Entropy is only defined at 298 K, so it is taken as zero at any other temperature.'
       ],
-      answer: 0,
+      answer: 1,
       misconception: {
-        1: 'Enthalpy and entropy are different quantities. A zero ΔH<sub>f</sub> is a convention for elements; it says nothing about dispersal.',
+        0: 'Enthalpy and entropy are different quantities. A zero ΔH<sub>f</sub> is a convention for elements; it says nothing about dispersal.',
         2: 'At 0 K a substance is a solid with its particles fixed in place, not a gas.',
         3: 'Entropy has a value at every temperature. Tables use 298 K as a standard temperature, but entropy is not defined only there.'
       },
@@ -171,14 +171,14 @@
       stem: '<p>A student says: “The standard entropy of ' + C('O2(g)') + ' is zero, because it is an element in its standard state.” Which statement correctly answers the student?</p>',
       options: [
         'The student is right: elements in their standard states have S<sup>⦵</sup> = 0 and ΔH<sub>f</sub><sup>⦵</sup> = 0.',
-        'The student is wrong: S<sup>⦵</sup> is an absolute value for the substance itself and is positive for every substance at 298 K.',
         'The student is wrong: only solid elements have S<sup>⦵</sup> = 0.',
+        'The student is wrong: S<sup>⦵</sup> is an absolute value for the substance itself and is positive for every substance at 298 K.',
         'The student is right for gases, because gas molecules are already fully dispersed.'
       ],
-      answer: 1,
+      answer: 2,
       misconception: {
         0: 'ΔH<sub>f</sub><sup>⦵</sup> is a change measured from the elements, so it is zero for them. S<sup>⦵</sup> is not a change: it measures the dispersal in the substance itself.',
-        2: 'Solid elements also have positive standard entropies at 298 K (for example graphite, 5.7 ' + JK + '). Only a perfect crystal at 0 K has zero entropy.',
+        1: 'Solid elements also have positive standard entropies at 298 K (for example graphite, 5.7 ' + JK + '). Only a perfect crystal at 0 K has zero entropy.',
         3: 'Gases have the <em>highest</em> entropies, not zero. Being dispersed means high entropy.'
       },
       hints: ['Is S<sup>⦵</sup> a change, like ΔH<sub>f</sub><sup>⦵</sup>, or a value for the substance itself?', 'When would a substance have zero entropy?'],
@@ -288,16 +288,16 @@
       syllabus: 'Reactivity 1.4.2',
       stem: '<p>A student is using Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup> with ΔH<sup>⦵</sup> in ' + KJ + ' and ΔS<sup>⦵</sup> in ' + JK + '. What must the student do to get ΔG<sup>⦵</sup> in ' + KJ + '?</p>',
       options: [
-        'Divide ΔS<sup>⦵</sup> by 1000 before multiplying by T.',
         'Multiply ΔS<sup>⦵</sup> by 1000 before multiplying by T.',
         'Use the temperature in °C instead of K.',
-        'Nothing: the units already match.'
+        'Nothing: the units already match.',
+        'Divide ΔS<sup>⦵</sup> by 1000 before multiplying by T.'
       ],
-      answer: 0,
+      answer: 3,
       misconception: {
-        1: 'That makes the mismatch worse. 1 J = 0.001 kJ, so a value in J becomes smaller when converted to kJ.',
-        2: 'T must be the absolute temperature in kelvin. Using °C gives a wrong value of TΔS.',
-        3: 'ΔH is in kJ but ΔS is in J. Without converting, TΔS is 1000 times too big.'
+        0: 'That makes the mismatch worse. 1 J = 0.001 kJ, so a value in J becomes smaller when converted to kJ.',
+        1: 'T must be the absolute temperature in kelvin. Using °C gives a wrong value of TΔS.',
+        2: 'ΔH is in kJ but ΔS is in J. Without converting, TΔS is 1000 times too big.'
       },
       hints: ['How many J are in 1 kJ?', 'Change the J in ΔS to kJ so that TΔS and ΔH have the same unit.'],
       solution: P('ΔS<sup>⦵</sup> in J K<sup>−1</sup> mol<sup>−1</sup> ÷ 1000 gives kJ K<sup>−1</sup> mol<sup>−1</sup>. Then TΔS<sup>⦵</sup> is in kJ mol<sup>−1</sup>, the same unit as ΔH<sup>⦵</sup>. T is always in kelvin.')
@@ -465,15 +465,15 @@
       syllabus: 'Reactivity 1.4.3',
       stem: '<p>Solid ammonium nitrate dissolves in water at room temperature, and the temperature of the solution falls. Which statement explains why it dissolves?</p>',
       options: [
-        'ΔS is positive, and TΔS is larger than ΔH, so ΔG is negative.',
         'ΔH is negative, so the change is spontaneous.',
         'The entropy of the system decreases, so ΔG is negative.',
+        'ΔS is positive, and TΔS is larger than ΔH, so ΔG is negative.',
         'Endothermic changes are always spontaneous at room temperature.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'The solution gets colder, so the change is endothermic: ΔH is positive.',
-        2: 'Dissolving spreads the ions through the water, so the entropy of the system increases. A decrease would make ΔG more positive.',
+        0: 'The solution gets colder, so the change is endothermic: ΔH is positive.',
+        1: 'Dissolving spreads the ions through the water, so the entropy of the system increases. A decrease would make ΔG more positive.',
         3: 'Many endothermic changes are not spontaneous at room temperature (for example decomposing limestone). It depends on ΔS and T.'
       },
       hints: ['The solution cools: what is the sign of ΔH?', 'For an endothermic change to be spontaneous, which term must be large?'],
@@ -497,11 +497,11 @@
       id: 'r1-4-q032', level: 'ahl', tier: 'challenge', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.4.3',
       stem: '<p>A graph of ΔG<sup>⦵</sup> (in ' + KJ + ') against T (in K) for a reaction is a straight line. It meets the ΔG<sup>⦵</sup> axis at +120 ' + KJ + ' when T = 0 K, and crosses ΔG<sup>⦵</sup> = 0 at T = 800 K.</p><p>What is ΔS<sup>⦵</sup> for the reaction?</p>',
-      options: ['+150 ' + JK, '−150 ' + JK, '+0.150 ' + JK, '+6.67 ' + JK],
-      answer: 0,
+      options: ['−150 ' + JK, '+0.150 ' + JK, '+150 ' + JK, '+6.67 ' + JK],
+      answer: 2,
       misconception: {
-        1: 'The gradient of the line is −ΔS. The line goes down (gradient −0.150 kJ K<sup>−1</sup> mol<sup>−1</sup>), so ΔS is positive.',
-        2: 'The number is right in kJ K<sup>−1</sup> mol<sup>−1</sup>, but the unit given is J. Multiply by 1000.',
+        0: 'The gradient of the line is −ΔS. The line goes down (gradient −0.150 kJ K<sup>−1</sup> mol<sup>−1</sup>), so ΔS is positive.',
+        1: 'The number is right in kJ K<sup>−1</sup> mol<sup>−1</sup>, but the unit given is J. Multiply by 1000.',
         3: 'You divided T by ΔH. At ΔG = 0, ΔS = ΔH ÷ T.'
       },
       hints: ['At T = 0, ΔG = ΔH, so ΔH = +120 kJ mol<sup>−1</sup>.', 'At the crossing, ΔH = TΔS, so ΔS = ΔH ÷ T.'],
@@ -538,10 +538,10 @@
       id: 'r1-4-q035', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.4.4',
       stem: '<p>Which statement is correct for a reaction mixture <strong>at equilibrium</strong>?</p>',
-      options: ['ΔG = 0', 'ΔG<sup>⦵</sup> = 0', 'K = 0', 'Q = 0'],
-      answer: 0,
+      options: ['ΔG<sup>⦵</sup> = 0', 'ΔG = 0', 'K = 0', 'Q = 0'],
+      answer: 1,
       misconception: {
-        1: 'ΔG<sup>⦵</sup> is a fixed value for the reaction at a given temperature. It is zero only if K = 1. It is ΔG for the actual mixture that becomes zero.',
+        0: 'ΔG<sup>⦵</sup> is a fixed value for the reaction at a given temperature. It is zero only if K = 1. It is ΔG for the actual mixture that becomes zero.',
         2: 'K is never zero. At equilibrium Q equals K, which can be large or small.',
         3: 'Q = 0 would mean no products at all. At equilibrium, Q = K.'
       },
@@ -552,11 +552,11 @@
       id: 'r1-4-q036', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 1.4.4',
       stem: '<p>A reaction has a negative ΔG<sup>⦵</sup> at 298 K. What can be deduced about its equilibrium constant, K, at 298 K?</p>',
-      options: ['K &gt; 1', 'K &lt; 1', 'K = 1', 'K is negative'],
-      answer: 0,
+      options: ['K &lt; 1', 'K = 1', 'K &gt; 1', 'K is negative'],
+      answer: 2,
       misconception: {
-        1: 'K &lt; 1 goes with a positive ΔG<sup>⦵</sup>. With ΔG<sup>⦵</sup> = −RT ln K, a negative ΔG<sup>⦵</sup> needs a positive ln K.',
-        2: 'K = 1 means ln K = 0, so ΔG<sup>⦵</sup> = 0.',
+        0: 'K &lt; 1 goes with a positive ΔG<sup>⦵</sup>. With ΔG<sup>⦵</sup> = −RT ln K, a negative ΔG<sup>⦵</sup> needs a positive ln K.',
+        1: 'K = 1 means ln K = 0, so ΔG<sup>⦵</sup> = 0.',
         3: 'K is a ratio of concentrations and is always positive. It is ln K that can be negative.'
       },
       hints: ['Use ΔG<sup>⦵</sup> = −RT ln K.', 'If ΔG<sup>⦵</sup> is negative, what is the sign of ln K?'],
@@ -626,15 +626,15 @@
       syllabus: 'Reactivity 1.4.4',
       stem: '<p>The equation for a reaction is doubled: every coefficient is multiplied by 2. How do ΔG<sup>⦵</sup> and K change for the doubled equation?</p>',
       options: [
-        'ΔG<sup>⦵</sup> doubles and K is squared.',
         'ΔG<sup>⦵</sup> doubles and K doubles.',
         'ΔG<sup>⦵</sup> stays the same and K is squared.',
+        'ΔG<sup>⦵</sup> doubles and K is squared.',
         'Both stay the same, because the chemistry has not changed.'
       ],
-      answer: 0,
+      answer: 2,
       misconception: {
-        1: 'ΔG<sup>⦵</sup> = −RT ln K. Doubling ΔG<sup>⦵</sup> doubles ln K, and 2 ln K = ln(K<sup>2</sup>), so K is squared, not doubled.',
-        2: 'ΔG<sup>⦵</sup> is per mole of the equation as written, like ΔH. Twice as many moles react, so it doubles.',
+        0: 'ΔG<sup>⦵</sup> = −RT ln K. Doubling ΔG<sup>⦵</sup> doubles ln K, and 2 ln K = ln(K<sup>2</sup>), so K is squared, not doubled.',
+        1: 'ΔG<sup>⦵</sup> is per mole of the equation as written, like ΔH. Twice as many moles react, so it doubles.',
         3: 'The values are tied to the equation as written. Doubling the amounts doubles ΔG<sup>⦵</sup> and changes the K expression (every power doubles).'
       },
       hints: ['ΔG<sup>⦵</sup> behaves like ΔH when you multiply an equation.', 'If ΔG<sup>⦵</sup> doubles, what happens to ln K? What is 2 ln K?'],
