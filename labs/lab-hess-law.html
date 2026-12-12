@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 12 Verifying Hess’s law by experiment | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 1.2: measure the enthalpy changes of magnesium and magnesium oxide with hydrochloric acid, check the limiting reagent, extrapolate the cooling line, and use Hess’s law to find the enthalpy change for making magnesium oxide.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 12. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.hs-chart { margin-top: 0.75rem; }
+.hs-table { margin: 0.75rem 0 0; max-height: 18rem; overflow-y: auto; }
+.hs-table table, .hs-proc table { margin: 0; }
+.hs-table .data th, .hs-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+.hs-proc { margin: 0.75rem 0 0; }
+.hs-proc[hidden] { display: none; }
+.hs-calc th[scope="row"] { font-weight: 400; text-align: left; }
+.hs-calc td { text-align: right; }
+.hs-status, .hs-note { margin: 0.6rem 0 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.hs-status:empty { display: none; }
+.hs-svg { display: block; width: 100%; max-width: 34rem; height: auto; margin-inline: auto; }
+.hs-svg text { font-family: var(--font-body); font-size: 12px; fill: var(--ink); }
+.hs-svg .hs-svg__label { font-size: 11.5px; }
+.hs-svg .hs-svg__small { font-size: 11px; fill: var(--ink-2); }
+.hs-svg .hs-svg__num { font-family: var(--font-mono); font-size: 11px; font-weight: 600; }
+.hs-svg .hs-svg__num--accent, .hs-svg .hs-svg__strong { fill: var(--accent-ink); }
+.hs-svg .hs-svg__strong { font-family: var(--font-mono); font-size: 12px; font-weight: 600; }
+.hs-fig { max-width: 34rem; margin: 1rem 0; }
+</style>
+</head>
+<body data-page="lab-hess-law">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-hess-law"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 12 · Reactivity 1.2</p>
+      <h1>Verifying Hess’s law by experiment</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can two reactions you can measure be combined to give the enthalpy change of a reaction you cannot?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab practises the skills behind Reactivity 1.2.2 (Hess’s law), using the calorimetry from Reactivity 1.1. All of it is SL and HL core, apart from the one block marked Additional HL. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-hess-law">
+          <li data-id="plan" data-level="sl">Plan a calorimetry experiment: name the independent, dependent and controlled variables, and give real safety precautions.</li>
+          <li data-id="limiting" data-level="sl">Show by calculation which reactant is limiting, and use the amount of that reactant to find ΔH per mole.</li>
+          <li data-id="plot" data-level="sl">Plot temperature against time, and extrapolate the cooling line back to the time of mixing to find the temperature change.</li>
+          <li data-id="calc" data-level="sl">Calculate q = mcΔT and then ΔH = −q ÷ n, with the correct sign, units and significant figures.</li>
+          <li data-id="cycle" data-level="sl">Combine three equations in an energy cycle, reversing and adding the ΔH values, to find an enthalpy change that cannot be measured directly.</li>
+          <li data-id="uncertainty" data-level="sl">Propagate uncertainties: add percentage uncertainties for a quotient, add absolute uncertainties for a sum or difference.</li>
+          <li data-id="error" data-level="sl">Calculate a percentage error against a literature value and compare it with the percentage uncertainty.</li>
+          <li data-id="evaluate" data-level="sl">Identify random and systematic errors (heat loss, heat absorbed by the cup, impure solids) and say which way each moves the result.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 1.2.2</span>
+        <h2>The chemistry behind it</h2>
+        <p>Burning magnesium in oxygen to make magnesium oxide releases a lot of energy, but you cannot measure it in a school calorimeter: the reaction is far too hot and fast, and some of the product is lost as smoke. <dfn data-def="The enthalpy change for a reaction is independent of the pathway between the initial and final states.">Hess’s law</dfn> gets round this. Both magnesium and magnesium oxide react with hydrochloric acid, gently enough to measure the temperature rise. Each reaction ends in the same solution, magnesium chloride in water, so the two can be joined in a cycle.</p>
+
+        <div class="eq">
+          <div class="eq__formula"><i>q</i> = <i>mc</i>Δ<i>T</i> &nbsp;&nbsp; Δ<i>H</i> = −<i>q</i> ÷ <i>n</i></div>
+          <dl class="eq__legend">
+            <div><dt>m</dt><dd>mass of the solution (volume × 1.00 g cm<sup>−3</sup>) <span class="unit">g</span></dd></div>
+            <div><dt>c</dt><dd>specific heat capacity of water, 4.18 <span class="unit">J g<sup>−1</sup> K<sup>−1</sup></span></dd></div>
+            <div><dt>ΔT</dt><dd>temperature rise <span class="unit">K</span> (the same number in °C)</dd></div>
+            <div><dt>n</dt><dd>amount of the limiting reactant <span class="unit">mol</span></dd></div>
+          </dl>
+        </div>
+        <p>Divide <i>q</i> in joules by 1000 to get kilojoules. The temperature rises, so the reaction releases energy to the solution: it is exothermic, and Δ<i>H</i> is negative.</p>
+
+        <h3>The three equations</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Equations to combine</caption>
+            <thead><tr><th scope="col">Equation</th><th scope="col">Δ<i>H</i></th><th scope="col">Where it comes from</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">(1) <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></th><td>Δ<i>H</i><sub>1</sub></td><td>Experiment 1</td></tr>
+              <tr><th scope="row">(2) <span class="chem">MgO(s) + 2HCl(aq) -> MgCl2(aq) + H2O(l)</span></th><td>Δ<i>H</i><sub>2</sub></td><td>Experiment 2</td></tr>
+              <tr><th scope="row">(3) <span class="chem">H2(g) + ½O2(g) -> H2O(l)</span></th><td>−286 kJ mol<sup>−1</sup></td><td>textbook value, not measured here</td></tr>
+              <tr><th scope="row">Target: <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span></th><td>Δ<i>H</i> = ?</td><td>equation (1) − (2) + (3)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To build the target, keep (1) because Mg is a reactant. Reverse (2), because MgO is a product in the target but a reactant in (2), so its Δ<i>H</i> changes sign. Keep (3) to put ½O<sub>2</sub> on the left. Add them, and <span class="chem">MgCl2(aq)</span>, <span class="chem">H2(g)</span>, <span class="chem">H2O(l)</span> and <span class="chem">2HCl(aq)</span> all cancel:</p>
+        <div class="eq">
+          <div class="eq__formula">Δ<i>H</i> = Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub> + Δ<i>H</i>(3)</div>
+        </div>
+
+        <figure class="hs-fig">
+          <svg class="hs-svg" viewBox="0 0 360 232" role="img" aria-label="Energy cycle. Top left: magnesium, half an oxygen and hydrochloric acid. Top right: magnesium oxide and hydrochloric acid. The arrow along the top is the unknown enthalpy change of formation of magnesium oxide. Below left: magnesium chloride solution, hydrogen and half an oxygen, reached by delta H 1. Bottom: magnesium chloride solution and water, reached from the left box by minus 286 and from the top right box by delta H 2.">
+            <rect x="6" y="8" width="140" height="40" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="76" y="25" text-anchor="middle" class="hs-svg__label" data-i18n="off">Mg(s) + ½O₂(g)</text>
+            <text x="76" y="40" text-anchor="middle" class="hs-svg__label" data-i18n="off">+ 2HCl(aq)</text>
+            <rect x="214" y="8" width="140" height="40" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="284" y="25" text-anchor="middle" class="hs-svg__label" data-i18n="off">MgO(s)</text>
+            <text x="284" y="40" text-anchor="middle" class="hs-svg__label" data-i18n="off">+ 2HCl(aq)</text>
+            <rect x="6" y="96" width="140" height="40" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="76" y="113" text-anchor="middle" class="hs-svg__label" data-i18n="off">MgCl₂(aq) + H₂(g)</text>
+            <text x="76" y="128" text-anchor="middle" class="hs-svg__label" data-i18n="off">+ ½O₂(g)</text>
+            <rect x="110" y="182" width="140" height="40" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
+            <text x="180" y="206" text-anchor="middle" class="hs-svg__label" data-i18n="off">MgCl₂(aq) + H₂O(l)</text>
+            <line x1="146" y1="28" x2="206" y2="28" stroke="var(--accent)" stroke-width="3"/>
+            <polygon points="214,28 206,23.5 206,32.5" fill="var(--accent)"/>
+            <text x="180" y="20" text-anchor="middle" class="hs-svg__num hs-svg__num--accent" data-i18n="off">ΔH = ?</text>
+            <line x1="76" y1="48" x2="76" y2="84" stroke="var(--ink)" stroke-width="2"/>
+            <polygon points="76,94 71.5,84 80.5,84" fill="var(--ink)"/>
+            <text x="84" y="76" class="hs-svg__num" data-i18n="off">ΔH₁</text>
+            <line x1="76" y1="136" x2="129" y2="168" stroke="var(--ink)" stroke-width="2"/>
+            <polygon points="136,172 127,171.5 131,164.5" fill="var(--ink)"/>
+            <text x="98" y="160" text-anchor="end" class="hs-svg__num" data-i18n="off">−286</text>
+            <line x1="284" y1="48" x2="231" y2="165" stroke="var(--ink)" stroke-width="2"/>
+            <polygon points="228,172 227.7,163.1 234.9,166.3" fill="var(--ink)"/>
+            <text x="262" y="112" class="hs-svg__num" data-i18n="off">ΔH₂</text>
+          </svg>
+          <figcaption>The cycle. Route one, the direct route: Mg and O<sub>2</sub> make MgO (the unknown Δ<i>H</i>), then MgO reacts with acid (Δ<i>H</i><sub>2</sub>). Route two: Mg reacts with acid (Δ<i>H</i><sub>1</sub>), then the hydrogen burns to water (−286). Both routes start and end at the same place, so Δ<i>H</i> + Δ<i>H</i><sub>2</sub> = Δ<i>H</i><sub>1</sub> + (−286). The distances here are not to scale; the widget in the processing section draws them to scale.</figcaption>
+        </figure>
+
+        <p>For the full story see <a href="../topics/r1-2.html#hess">Hess’s law</a> in Reactivity 1.2, and <a href="../topics/r1-1.html">measuring energy changes</a> in Reactivity 1.1.</p>
+
+        <aside class="callout callout--key" data-level="ahl">
+          <p>The target equation, <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span>, makes one mole of the compound from its elements in their standard states. Its Δ<i>H</i> is therefore the standard enthalpy of formation of magnesium oxide, and equation (3) is the enthalpy of formation of liquid water. At HL you use data like these in Reactivity 1.2.3 and 1.2.4. In this lab the textbook values are about −602 kJ mol<sup>−1</sup> for MgO and −286 kJ mol<sup>−1</sup> for H<sub>2</sub>O(l). At SL you only need to treat (3) as a given equation.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to find the enthalpy change for <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span> by measuring the enthalpy changes of magnesium and of magnesium oxide with hydrochloric acid, and combining them with the textbook enthalpy of formation of water, and to compare it with the textbook value of about −602 kJ mol<sup>−1</sup>.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables (for each of the two experiments)</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>time (and which solid is added)</td><td>stopwatch, reading every 30 s; Experiment 1 uses Mg, Experiment 2 uses MgO</td></tr>
+              <tr><th scope="row">Dependent</th><td>temperature of the solution</td><td>digital probe or thermometer with the bulb in the solution, not touching the cup</td></tr>
+              <tr><th scope="row">Controlled</th><td>volume and concentration of acid</td><td>the same measuring cylinder; acid from the same stock bottle</td></tr>
+              <tr><th scope="row">Controlled</th><td>starting temperature</td><td>acid at room temperature; the same time (150 s) before adding the solid</td></tr>
+              <tr><th scope="row">Controlled</th><td>the vessel</td><td>the same polystyrene cup and lid, stirring in the same way</td></tr>
+              <tr><th scope="row">Controlled</th><td>form of the solid</td><td>Mg ribbon cleaned and cut in short pieces; MgO as a fresh fine powder</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The mass of solid is not a variable to keep fixed between the two experiments, because the two solids have different molar masses. What matters is that each is <em>weighed</em> accurately and that the acid is in excess.</p>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Polystyrene cup in a 250 cm<sup>3</sup> beaker (for support), with a lid with a hole for the thermometer</li>
+          <li>Digital temperature probe (±0.1 °C) or a thermometer with 1 °C divisions (±0.5 °C), stopwatch</li>
+          <li>50 cm<sup>3</sup> measuring cylinder, balance (±0.01 g), weighing boat</li>
+          <li>1.00 mol dm<sup>−3</sup> hydrochloric acid, magnesium ribbon (and fine sandpaper), magnesium oxide powder</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection throughout. Dilute hydrochloric acid at these concentrations is a low hazard but can irritate the eyes and skin: rinse any splash with plenty of water. The reaction of magnesium with the acid makes hydrogen, which is flammable, so keep naked flames away and work in a ventilated room. Magnesium ribbon is a flammable solid: do not hold it near a flame. Magnesium oxide powder is an irritant if the dust gets in the eyes or is breathed in, so pour it gently and do not blow it. The solution warms by up to about 30 °C and can splash while it fizzes, so keep the lid on and do not lean over the cup.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method" data-toc="Method">
+        <h2>Method</h2>
+        <h3>For each experiment (do Experiment 1 and Experiment 2 the same way)</h3>
+        <ol>
+          <li>Measure 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> hydrochloric acid in the measuring cylinder and pour it into the polystyrene cup, standing in a beaker. <em>Why:</em> polystyrene is a good insulator and the beaker stops the cup tipping over.</li>
+          <li>Weigh the solid in a boat: about 0.20 g of cleaned magnesium ribbon (cut in short pieces) or about 0.60 g of magnesium oxide powder. Record the mass to ±0.01 g. <em>Why:</em> these amounts give a temperature rise of about 10–20 °C, so the uncertainty of the thermometer is small compared with it. The acid must be in excess (check this by calculation).</li>
+          <li>Put on the lid, place the thermometer in the acid and stir gently. Record the temperature every 30 s for 2 minutes (0, 30, 60, 90, 120 s). <em>Why:</em> this gives the starting temperature, and shows whether it is steady.</li>
+          <li>At 150 s, tip the solid into the cup, replace the lid at once and stir gently. Do not record a reading at 150 s. <em>Why:</em> the temperature is changing too fast to read, and you will find the temperature change from the graph instead.</li>
+          <li>Keep stirring and record the temperature every 30 s until 600 s. Note what you see: bubbles, any solid left at the end. <em>Why:</em> leftover solid shows which reactant ran out.</li>
+          <li>Plot temperature (y-axis) against time (x-axis). Draw a straight line of best fit through the cooling readings after the peak and extend it back to 150 s. The difference between that temperature and the starting temperature is ΔT. <em>Why:</em> the solution was losing heat to the room while it warmed up, and the extended line estimates the temperature it would have reached if the reaction had been instant and there had been no heat loss.</li>
+          <li>Calculate <i>q</i> = <i>mc</i>Δ<i>T</i>, the amount of the limiting reactant, and Δ<i>H</i> = −<i>q</i> ÷ <i>n</i>.</li>
+        </ol>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Choose the reaction, the amount of acid, the mass of solid, the vessel and the thermometer, then press Start. The stopwatch runs faster than real time. The solid is added at 150 s. Readings go into the table and the graph. Every new run gives slightly different results, just as in a real lab: the starting temperature, the heat loss, the purity of the solid and the thermometer readings all change.</p>
+
+        <figure data-s1-widget="lab-hess-law.rig" data-title="Calorimetry rig" data-reaction="mg">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It adds magnesium or magnesium oxide to hydrochloric acid in a cup, records the temperature every 30 seconds, plots a temperature–time graph, and then lets you extrapolate the cooling line and calculate the enthalpy change.</p>
+          <figcaption>The drawing shows the cup, the thermometer, the bubbles of hydrogen (for Mg) and any solid that is left. After the run, “Process the data” fits a straight line through the cooling readings from the time you choose, extends it back to 150 s and works through the calculation, including the limiting reagent. Try your own calculation first, and then check it. “Keep this result” stores the answer for the energy cycle further down the page. The model is simplified: heat loss, heat taken up by the vessel, the real heat capacity of the solution and the purity of the solid are all built in, but you are not told their values.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>Experiment 1, defaults (0.20 g Mg, 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> acid, cup with lid). Process the data and note the temperature change and Δ<i>H</i><sub>1</sub>.</li>
+          <li>Repeat with 25.0 cm<sup>3</sup> of 0.50 mol dm<sup>−3</sup> acid and 0.20 g of Mg. Which reactant is limiting now? What do you see at the end of the run, and which amount must you use for <i>n</i>?</li>
+          <li>Change the vessel to a glass beaker. Compare the simple ΔT (highest reading minus start) with the extrapolated ΔT, and the Δ<i>H</i> you get.</li>
+          <li>Experiment 2 with the defaults (0.60 g MgO). Process the data and keep both results.</li>
+          <li>Switch to old MgO powder, or uncleaned Mg ribbon. Which way does each move your Δ<i>H</i>, and why?</li>
+          <li>Use the glass thermometer and compare the total percentage uncertainty with the digital probe.</li>
+        </ol>
+
+        <aside class="callout callout--key">
+          <p>Put the acid in excess. If the acid runs out, solid is left over at the end and only part of it has reacted. The enthalpy change is per mole of the reactant that is used up, so you must work from the amount of the limiting reactant, not from the mass you weighed.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+        <p>Here is a full set of data for Experiment 1. A student measured 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> hydrochloric acid with a measuring cylinder (±0.5 cm<sup>3</sup>), and weighed 0.20 g of cleaned magnesium ribbon on a balance (±0.01 g). A digital probe (±0.1 °C) recorded the temperature. The magnesium was added at 150 s.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Experiment 1: magnesium with hydrochloric acid (readings every 30 s, probe ±0.1 °C)</caption>
+            <thead><tr><th scope="col" class="num">Time / s</th><th scope="col" class="num">Temperature / °C</th><th scope="col">What you see</th></tr></thead>
+            <tbody>
+              <tr><td class="num">0</td><td class="num">21.0</td><td>acid only</td></tr>
+              <tr><td class="num">30</td><td class="num">21.1</td><td>acid only</td></tr>
+              <tr><td class="num">60</td><td class="num">21.0</td><td>acid only</td></tr>
+              <tr><td class="num">90</td><td class="num">21.0</td><td>acid only</td></tr>
+              <tr><td class="num">120</td><td class="num">21.1</td><td>acid only</td></tr>
+              <tr><td class="num">150</td><td class="num">–</td><td>magnesium added; no reading</td></tr>
+              <tr><td class="num">180</td><td class="num">33.9</td><td>vigorous bubbles</td></tr>
+              <tr><td class="num">210</td><td class="num">37.5</td><td>bubbles slowing</td></tr>
+              <tr><td class="num">240</td><td class="num">38.3</td><td>bubbles slowing</td></tr>
+              <tr><td class="num">270</td><td class="num">38.4</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">300</td><td class="num">38.3</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">330</td><td class="num">38.2</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">360</td><td class="num">38.1</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">390</td><td class="num">37.9</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">420</td><td class="num">37.8</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">450</td><td class="num">37.7</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">480</td><td class="num">37.5</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">510</td><td class="num">37.4</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">540</td><td class="num">37.2</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">570</td><td class="num">37.1</td><td>no bubbles, no solid left</td></tr>
+              <tr><td class="num">600</td><td class="num">36.9</td><td>no bubbles, no solid left</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Δ<i>H</i><sub>1</sub> for magnesium and hydrochloric acid</h3>
+          <div class="worked__problem">
+            <p>Use the table above to find the enthalpy change, in kJ mol<sup>−1</sup>, for <span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span>. <i>A</i><sub>r</sub>(Mg) = 24.31. Take <i>c</i> = 4.18 J g<sup>−1</sup> K<sup>−1</sup> and a solution density of 1.00 g cm<sup>−3</sup>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Check the limiting reagent">
+              <p class="worked__why">The enthalpy change is per mole of the reactant that is used up. From the equation, 1 mol Mg needs 2 mol HCl.</p>
+              <div class="worked__math"><i>n</i>(Mg) = 0.20 ÷ 24.31 = 0.008227 mol</div>
+              <div class="worked__math"><i>n</i>(HCl) = 1.00 × 0.0500 = 0.0500 mol; needed = 2 × 0.008227 = 0.01645 mol</div>
+              <div class="worked__math">0.0500 &gt; 0.01645, so HCl is in excess and Mg is limiting. This agrees with “no solid left”.</div>
+            </li>
+            <li data-title="Find the starting temperature">
+              <p class="worked__why">Use the mean of the readings before the solid was added, not a single reading.</p>
+              <div class="worked__math">(21.0 + 21.1 + 21.0 + 21.0 + 21.1) ÷ 5 = 21.04 °C</div>
+            </li>
+            <li data-title="Extrapolate the cooling line">
+              <p class="worked__why">Plot all the readings. The solution warms for about 100 s, then cools slowly as it loses heat. Fit a straight line to the cooling readings from 300 s to 600 s and extend it back to 150 s, the time of mixing.</p>
+              <div class="worked__math">line of best fit (11 points): <i>T</i> = 39.75 − 0.00467 <i>t</i></div>
+              <div class="worked__math">at <i>t</i> = 150 s: <i>T</i> = 39.75 − 0.70 = 39.05 °C</div>
+            </li>
+            <li data-title="Find ΔT">
+              <p class="worked__why">Subtract the starting temperature from the extrapolated temperature. A change of 1 °C is a change of 1 K.</p>
+              <div class="worked__math">Δ<i>T</i> = 39.05 − 21.04 = 18.0 K</div>
+              <div class="worked__math">(The highest reading, 38.4 °C, would give only 17.4 K: it ignores the heat lost before the peak.)</div>
+            </li>
+            <li data-title="Calculate q and n">
+              <p class="worked__why">The mass of solution is 50.0 cm<sup>3</sup> × 1.00 g cm<sup>−3</sup> = 50.0 g. Use the limiting reactant for <i>n</i>.</p>
+              <div class="worked__math"><i>q</i> = 50.0 × 4.18 × 18.0 = 3762 J = 3.762 kJ</div>
+            </li>
+            <li data-title="Calculate ΔH and round">
+              <p class="worked__why">Energy is released, so the sign is negative. Give 3 significant figures, as in the data.</p>
+              <div class="worked__math">Δ<i>H</i><sub>1</sub> = −3.762 ÷ 0.008227 = −457.3 kJ mol<sup>−1</sup></div>
+              <div class="worked__math">Δ<i>H</i><sub>1</sub> = <b>−457 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i><sub>1</sub> = −457 kJ mol<sup>−1</sup>. Magnesium is limiting; ΔT = 18.0 K.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Using the highest temperature minus the starting temperature gives a ΔT that is too small, because some heat has already been lost to the room. In the worked example that error is 0.6 K, which is 3 %. Extrapolating the cooling line back to the time of mixing corrects for it. Do not extrapolate from the first few readings after mixing, when the solution is still warming.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="-148.8" data-tolerance="1.5%" data-sigfigs="2-4" data-unit="kJ mol-1">
+          <div class="tryit__q">
+            <p>In Experiment 2, 0.600 g of magnesium oxide (<i>M</i> = 40.30 g mol<sup>−1</sup>) is added to 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> hydrochloric acid. The extrapolated temperature change is 10.6 °C. Calculate Δ<i>H</i><sub>2</sub> for <span class="chem">MgO(s) + 2HCl(aq) -> MgCl2(aq) + H2O(l)</span>, in kJ mol<sup>−1</sup>. Take <i>c</i> = 4.18 J g<sup>−1</sup> K<sup>−1</sup> and 1.00 g cm<sup>−3</sup>.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Check the limiting reagent first: <i>n</i>(MgO) = 0.600 ÷ 40.30, and the acid needed is twice that.</li>
+            <li><i>q</i> = 50.0 × 4.18 × 10.6 in joules; then Δ<i>H</i> = −<i>q</i> ÷ <i>n</i>(MgO), converted to kJ.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(MgO) = 0.600 ÷ 40.30 = 0.01489 mol; HCl needed = 0.02978 mol &lt; 0.0500 mol, so MgO is limiting</div>
+            <div class="worked__math"><i>q</i> = 50.0 × 4.18 × 10.6 = 2215 J = 2.215 kJ</div>
+            <div class="worked__math">Δ<i>H</i><sub>2</sub> = −2.215 ÷ 0.01489 = −148.8 kJ mol<sup>−1</sup> = <b>−149 kJ mol<sup>−1</sup></b></div>
+          </div>
+        </div>
+
+        <figure data-s1-widget="lab-hess-law.cycle" data-title="Energy cycle for MgO">
+          <p class="widget__fallback">The energy cycle appears here when JavaScript is on. In words: Δ<i>H</i> for Mg + ½O₂ → MgO equals Δ<i>H</i><sub>1</sub> (Mg + 2HCl) minus Δ<i>H</i><sub>2</sub> (MgO + 2HCl) plus Δ<i>H</i> for H₂ + ½O₂ → H₂O, which is −286 kJ mol⁻¹ (textbook value). With −457, −149 and −286 the answer is −594 kJ mol⁻¹; the textbook value is about −602.</p>
+          <figcaption>The cycle is drawn to scale for the numbers you choose: the vertical distance between levels is proportional to the enthalpy change. Move the sliders, or load the results you kept from the rig. The result, its uncertainty and the percentage error against the textbook value update as you go. The value for water, −286 kJ mol<sup>−1</sup>, is a textbook value and is taken as exact here.</figcaption>
+        </figure>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties and percentage error</h2>
+        <p>Every measurement in a ΔH calculation has an uncertainty. For Experiment 1 in the worked example:</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Percentage uncertainties for Δ<i>H</i><sub>1</sub></caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Value and uncertainty</th><th scope="col">Percentage uncertainty</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Temperature change ΔT (a difference of two readings)</th><td><span class="mono">18.0 ± 0.2 °C</span> (0.1 + 0.1)</td><td><span class="mono">0.2 ÷ 18.0 × 100 = 1.1 %</span></td></tr>
+              <tr><th scope="row">Volume of acid (mass of solution)</th><td><span class="mono">50.0 ± 0.5 cm³</span></td><td><span class="mono">0.5 ÷ 50.0 × 100 = 1.0 %</span></td></tr>
+              <tr><th scope="row">Mass of Mg (so the amount, <i>n</i>)</th><td><span class="mono">0.20 ± 0.01 g</span></td><td><span class="mono">0.01 ÷ 0.20 × 100 = 5.0 %</span></td></tr>
+              <tr><th scope="row">Δ<i>H</i><sub>1</sub> = −<i>mc</i>Δ<i>T</i> ÷ <i>n</i> (product and quotient: add the percentages; <i>c</i> is taken as exact)</th><td><span class="mono">−457 ± 32 kJ mol⁻¹</span></td><td><span class="mono">1.1 + 1.0 + 5.0 = 7.1 %</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The mass of magnesium dominates: 0.20 g on a balance reading to 0.01 g is a 5 % uncertainty. Using 0.40 g would halve it. A larger mass also gives a larger ΔT, which reduces its percentage uncertainty too. The limit is the acid: it must stay in excess, and the solution must not get too hot.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Combining the results: ΔH for Mg + ½O<sub>2</sub> → MgO</h3>
+          <div class="worked__problem">
+            <p>Use Δ<i>H</i><sub>1</sub> = −457 ± 32 kJ mol<sup>−1</sup> (worked example) and Δ<i>H</i><sub>2</sub> = −149 ± 7 kJ mol<sup>−1</sup> (Try it), with Δ<i>H</i> for <span class="chem">H2(g) + ½O2(g) -> H2O(l)</span> = −286 kJ mol<sup>−1</sup> (textbook value). Find Δ<i>H</i> for <span class="chem">Mg(s) + ½O2(g) -> MgO(s)</span>, its uncertainty, and the percentage error against the textbook value of −602 kJ mol<sup>−1</sup>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Combine the equations">
+              <p class="worked__why">Keep (1); reverse (2), which changes the sign of its Δ<i>H</i>; keep (3). Then add.</p>
+              <div class="worked__math">Δ<i>H</i> = Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub> + Δ<i>H</i>(3) = (−457) − (−149) + (−286)</div>
+              <div class="worked__math">Δ<i>H</i> = −457 + 149 − 286 = <b>−594 kJ mol<sup>−1</sup></b></div>
+            </li>
+            <li data-title="Add the absolute uncertainties">
+              <p class="worked__why">This is a sum and a difference, so the absolute uncertainties add, even for the term that is subtracted. The value for water is a textbook value, which we treat as exact.</p>
+              <div class="worked__math">uncertainty = 32 + 7 = ±39 kJ mol<sup>−1</sup></div>
+              <div class="worked__math">percentage uncertainty = 39 ÷ 594 × 100 = 6.6 %</div>
+            </li>
+            <li data-title="Percentage error">
+              <p class="worked__why">Compare with the textbook value: |experimental − textbook| ÷ |textbook| × 100.</p>
+              <div class="worked__math">% error = |−594 − (−602)| ÷ 602 × 100 = 8 ÷ 602 × 100 = 1.3 %</div>
+            </li>
+            <li data-title="Compare the error with the uncertainty">
+              <p class="worked__why">If the percentage error is smaller than the percentage uncertainty, random uncertainty can explain the difference.</p>
+              <div class="worked__math">1.3 % &lt; 6.6 %, so the result agrees with the textbook value within the uncertainty.</div>
+              <div class="worked__math">Result: Δ<i>H</i> = <b>−590 ± 40 kJ mol<sup>−1</sup></b> (uncertainty to 1 s.f., value to the same place)</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Δ<i>H</i> = −594 kJ mol<sup>−1</sup> (reported as −590 ± 40); percentage error 1.3 %, smaller than the 6.6 % uncertainty.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="1.495" data-tolerance="3%" data-sigfigs="1-3" data-unit="%">
+          <div class="tryit__q">
+            <p>Another student finds Δ<i>H</i><sub>1</sub> = −462 kJ mol<sup>−1</sup> and Δ<i>H</i><sub>2</sub> = −155 kJ mol<sup>−1</sup>. Use −286 kJ mol<sup>−1</sup> for the enthalpy change of H<sub>2</sub> + ½O<sub>2</sub> → H<sub>2</sub>O(l). Calculate Δ<i>H</i> for Mg + ½O<sub>2</sub> → MgO, then its percentage error against −602 kJ mol<sup>−1</sup>.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Δ<i>H</i> = Δ<i>H</i><sub>1</sub> − Δ<i>H</i><sub>2</sub> + (−286).</li>
+            <li>Δ<i>H</i> = −462 + 155 − 286 = −593. Now use |−593 − (−602)| ÷ 602 × 100.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>H</i> = −462 − (−155) + (−286) = −593 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">% error = |−593 − (−602)| ÷ 602 × 100 = 9 ÷ 602 × 100 = 1.5 %</div>
+            <p>About 1.5 %. Note that a −593 that looks close hides two measurements, each with its own uncertainty: the two uncertainties add.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>Give the absolute uncertainty to one significant figure and the value to the same decimal place. For a sum or difference add the <em>absolute</em> uncertainties; for a product or quotient add the <em>percentage</em> uncertainties. When asked whether the result is consistent with the literature value, compare the percentage error with the percentage uncertainty, and say which is larger.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter readings both ways, so repeating and taking a mean reduces them. <dfn data-def="Errors that shift every reading in the same direction, for example a thermometer that always reads 0.5 °C low. Repeating does not reduce them.">Systematic errors</dfn> push every result the same way, so repeats do not help. In this lab several systematic errors push Δ<i>H</i><sub>1</sub> and Δ<i>H</i><sub>2</sub> towards zero (the size of each is too small), and one pushes them the other way. Because Δ<i>H</i><sub>2</sub> is subtracted, errors in the two experiments partly cancel in the final answer.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Heat lost to the room while the solution warms and afterwards</td><td>Systematic. The highest temperature is too low, so ΔT and the size of Δ<i>H</i> are too small. Larger with no lid or a glass beaker.</td><td>Use a polystyrene cup with a lid, stir, and extrapolate the cooling line back to 150 s (or use a data logger to get more points).</td></tr>
+              <tr><td>Heat absorbed by the cup and the thermometer, which the calculation ignores</td><td>Systematic. Some energy warms the cup, so ΔT is too small and the size of Δ<i>H</i> is too small. Much worse for a glass beaker.</td><td>Use a polystyrene cup (small heat capacity), or find the heat capacity of the calorimeter in a separate experiment and include it.</td></tr>
+              <tr><td>The solution’s specific heat capacity is a little below 4.18 J g<sup>−1</sup> K<sup>−1</sup>, and its density is not exactly 1.00 g cm<sup>−3</sup></td><td>Systematic. The value of <i>mc</i> is not exactly right, so the calculated <i>q</i> is slightly off (here too large).</td><td>Use data for the actual solution, or accept this as a limit of the method and state it.</td></tr>
+              <tr><td>Magnesium ribbon with an oxide coat</td><td>Systematic. Some of the weighed mass is MgO, not Mg, so <i>n</i>(Mg) is too large and less heat is released per gram: the size of Δ<i>H</i><sub>1</sub> is too small.</td><td>Clean the ribbon with fine sandpaper just before weighing.</td></tr>
+              <tr><td>Magnesium oxide powder that has taken up water and carbon dioxide from the air</td><td>Systematic. Part of the sample is magnesium hydroxide or carbonate, so less heat per gram: the size of Δ<i>H</i><sub>2</sub> is too small.</td><td>Use a fresh sample from a sealed bottle, kept closed.</td></tr>
+              <tr><td>MgO does not all react in the time (lumps, slow dissolving)</td><td>Systematic. The temperature rise is too small and still creeping up at the end.</td><td>Use a fine powder, stir well, and wait until the temperature has clearly peaked.</td></tr>
+              <tr><td>Acid not in excess</td><td>Systematic if you use the mass of solid for <i>n</i>: too much <i>n</i>, so the size of Δ<i>H</i> is too small. Solid is left at the end.</td><td>Calculate the amounts before starting; use the limiting reactant for <i>n</i>.</td></tr>
+              <tr><td>Reading the cylinder, the thermometer and the balance; the balance reads only to ±0.01 g</td><td>Random. The largest percentage uncertainty is usually the mass of Mg (5 % for 0.20 g).</td><td>Use a larger mass of solid, or a balance reading to 0.001 g; repeat and take a mean.</td></tr>
+              <tr><td>Hydrogen gas leaving carries a little energy away; some spray escapes</td><td>Small and systematic. The size of Δ<i>H</i><sub>1</sub> is slightly too small.</td><td>Keep the lid on and add the solid in small pieces.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Notice that the final answer depends on <em>two</em> measurements, each with its own random and systematic errors. A result that is within about 1 to 2 % of −602 kJ mol<sup>−1</sup> can still have a total uncertainty of 5 % to 7 %, so an agreement can be partly luck, and a disagreement of a few percent is not a surprise. Δ<i>H</i><sub>1</sub> (about −460) matters more than Δ<i>H</i><sub>2</sub> (about −150) because its absolute uncertainty is larger.</p>
+
+        <aside class="callout callout--mistake">
+          <p>“Heat loss” on its own is not enough. Say which way it moves the result: the temperature rise is too small, so the size of Δ<i>H</i> is too small (the value is less negative). Then give an improvement that deals with that error, such as an insulating lid or extrapolating the cooling line.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiment you have just done. Work on paper first, then check.</p>
+        <div data-s1-quiz data-topic="lab-hess-law" data-count="0" data-title="Lab 12 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>In this lab the energy is assumed to go into the solution only, and the heat absorbed by the cup is discussed as an error, not corrected for. Using enthalpies of formation and combustion in calculations, and Born–Haber cycles, are Additional HL topics (Reactivity 1.2.3 to 1.2.5). The values of about −286 and −602 kJ mol<sup>−1</sup> used here are textbook values for the enthalpies of formation of water and magnesium oxide; the enthalpy changes of the two acid reactions in the virtual rig are model values for this lab. None of them is for memorizing.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-hess-law.js"></script>
+<script src="../assets/js/widgets-lab-hess-law.js"></script>
+</body>
+</html>

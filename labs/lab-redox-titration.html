@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 17 Redox titration with manganate(VII) | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 3.2: titrate iron(II) with potassium manganate(VII) in acid, find the end point from the colour, use the 1:5 mole ratio to find the percentage of iron in a tablet, and evaluate the uncertainties and errors.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 17. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.rt-chart { margin-top: 0.75rem; }
+.rt-table { margin: 0.75rem 0 0; max-height: 18rem; overflow-y: auto; }
+.rt-table table { margin: 0; }
+.rt-table .data th, .rt-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+</style>
+</head>
+<body data-page="lab-redox-titration">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-redox-titration"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 17 · Reactivity 3.2</p>
+      <h1>Redox titration with manganate(VII)</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can the colour of one reagent be used to count the iron(II) ions in a sample, with no indicator at all?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab practises the skills behind Reactivity 3.2.2 (half-equations and redox equations in acid), together with the mole calculations from Structure 1.4.5 and the titration technique. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-redox-titration">
+          <li data-id="half-eq" data-level="sl">Write the half-equations for manganate(VII) in acid and for iron(II), and combine them into the overall equation with the mole ratio 1 : 5.</li>
+          <li data-id="why-acid" data-level="sl">Explain why dilute sulfuric acid is used in excess, and why hydrochloric acid and nitric acid are not.</li>
+          <li data-id="self-ind" data-level="sl">Explain why the titration is self-indicating, and describe the end point.</li>
+          <li data-id="technique" data-level="sl">Describe good titration technique: rinsing, filling, removing the funnel, reading the upper meniscus, a rough titration, then drop-by-drop near the end point.</li>
+          <li data-id="concordant" data-level="sl">Record burette readings correctly, choose the concordant titres and find their mean.</li>
+          <li data-id="calc" data-level="sl">Calculate the concentration of iron(II), or the mass and percentage by mass of iron in a tablet, from the mean titre.</li>
+          <li data-id="uncertainty" data-level="sl">Find the uncertainty of a titre and of the result, and compare the percentage error with the percentage uncertainty.</li>
+          <li data-id="evaluate" data-level="sl">Name the main random and systematic errors, say which way each moves the result, and suggest realistic improvements.</li>
+          <li data-id="eo-hcl" data-level="ahl">Use standard electrode potentials to show why manganate(VII) can oxidize chloride ions.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 3.2.2</span>
+        <h2>The chemistry behind it</h2>
+        <p>Many iron supplement tablets contain iron(II) sulfate. A <dfn data-def="A method of finding the amount of a substance in solution by adding a reagent of known concentration from a burette until the reaction is just complete.">titration</dfn> can find how much iron(II) is in a tablet, as long as we can tell when the reaction is just complete. Acidified potassium manganate(VII) does the job: it oxidizes iron(II) ions to iron(III) ions, and it changes colour by itself when all the iron(II) has gone.</p>
+
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O</span></div>
+          <dl class="eq__legend">
+            <div><dt>reduction</dt><dd>manganese goes from +7 to +2: five electrons are gained</dd></div>
+          </dl>
+        </div>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">Fe^2+ -> Fe^3+ + e-</span></div>
+          <dl class="eq__legend">
+            <div><dt>oxidation</dt><dd>iron goes from +2 to +3: one electron is lost</dd></div>
+          </dl>
+        </div>
+        <p>Five electrons are gained by each manganate(VII) ion, and each iron(II) ion loses one. So five iron(II) ions are needed to match one manganate(VII) ion. Multiply the oxidation half-equation by 5 and add:</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">MnO4- + 8H+ + 5Fe^2+ -> Mn^2+ + 5Fe^3+ + 4H2O</span></div>
+          <dl class="eq__legend">
+            <div><dt>mole ratio</dt><dd><i>n</i>(MnO<sub>4</sub><sup>−</sup>) : <i>n</i>(Fe<sup>2+</sup>) = 1 : 5</dd></div>
+          </dl>
+        </div>
+        <p>Half-equations are built step by step on the topic page: <a href="../topics/r3-2.html#half-equations">half-equations</a>. The mole calculation uses <i>n</i> = <i>CV</i> from <a href="../topics/s1-4.html#concentration">Structure 1.4.5</a>.</p>
+
+        <h3>Why no indicator is needed</h3>
+        <p>Manganate(VII) ions are an intense purple. The product, manganese(II), is almost colourless. While iron(II) is left in the flask, every drop of purple is decolourized as soon as it mixes in. At the <dfn data-def="The point in a titration where the reaction is just complete. It is shown by a colour change, here the first faint pink that stays.">end point</dfn> there is no iron(II) left to react with, so the next drop of manganate(VII) is not decolourized. The solution turns <b>faint pink</b> and stays that way for about 30 s. The reagent is its own indicator: the titration is <dfn data-def="A titration in which one of the reagents changes colour at the end point, so that no separate indicator is added.">self-indicating</dfn>.</p>
+
+        <h3>Why dilute sulfuric acid, and why in excess</h3>
+        <ul>
+          <li><strong>The half-equation needs H<sup>+</sup>.</strong> Each manganate(VII) ion uses 8 H<sup>+</sup>. If there is not enough acid, a brown precipitate of manganese(IV) oxide, <span class="chem">MnO2</span>, can form instead of colourless <span class="chem">Mn^2+</span>. Then the 1 : 5 ratio no longer holds and the end point is hidden by the brown solid.</li>
+          <li><strong>Sulfate is a safe choice.</strong> Sulfate ions do not react with manganate(VII) or with iron(II), so they do not change the amount of manganate(VII) used.</li>
+          <li><strong>Not hydrochloric acid.</strong> Manganate(VII) can oxidize chloride ions to chlorine. The manganate(VII) used up in this side reaction is counted as if it had reacted with iron(II), so the titre is too large and the iron is overestimated. You may notice a smell of chlorine.</li>
+          <li><strong>Not nitric acid.</strong> Nitric acid is itself an oxidizing agent. It can oxidize iron(II), so it competes with the manganate(VII).</li>
+        </ul>
+
+        <div data-level="ahl">
+          <h3>Using electrode potentials to see why chloride is a problem</h3>
+          <p>Standard electrode potentials (these are the data booklet values; check them against your own copy):</p>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Electrode potentials used in this lab</caption>
+              <thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i>° / V</th></tr></thead>
+              <tbody>
+                <tr><td><span class="chem">MnO4- + 8H+ + 5e- <=> Mn^2+ + 4H2O</span></td><td class="num">+1.51</td></tr>
+                <tr><td><span class="chem">Cl2 + 2e- <=> 2Cl-</span></td><td class="num">+1.36</td></tr>
+                <tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Manganate(VII) is the more positive couple, so it is the oxidizing agent in both reactions. For iron(II): <i>E</i>°<sub>cell</sub> = +1.51 − (+0.77) = +0.74 V. For chloride: <i>E</i>°<sub>cell</sub> = +1.51 − (+1.36) = +0.15 V. Both are positive, so both reactions are feasible under standard conditions. The iron reaction is the one we want. The chloride reaction is the unwanted one, and its potential tells you that hydrochloric acid cannot be ignored as a possible oxidizable species. A positive <i>E</i>°<sub>cell</sub> says a reaction is feasible, not how fast it is.</p>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>You are not asked to memorize how fast the side reaction with chloride goes, or any special reagent used to avoid it. The point for this lab is to name the problem and the effect on the titre: too large, so too much iron.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to find the mass of iron in an iron(II) sulfate tablet, and its percentage by mass, by titrating a solution of the tablets with 0.0100 mol dm<sup>−3</sup> potassium manganate(VII). The second sample in the experiment is an iron(II) solution of unknown concentration, to be found the same way. These are typical school practicals; the quantities below are one workable choice.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>volume of manganate(VII) added</td><td>burette, readings to ±0.05 cm<sup>3</sup>; drop by drop near the end point</td></tr>
+              <tr><th scope="row">Dependent</th><td>colour of the solution (the end point)</td><td>first faint pink that lasts 30 s, judged against a white tile</td></tr>
+              <tr><th scope="row">Controlled</th><td>volume of the iron(II) sample in each flask</td><td>25.00 cm<sup>3</sup> from the same pipette every time</td></tr>
+              <tr><th scope="row">Controlled</th><td>concentration of the manganate(VII)</td><td>one solution for all titrations; keep the bottle stoppered</td></tr>
+              <tr><th scope="row">Controlled</th><td>acid in the flask</td><td>the same excess volume of dilute sulfuric acid each time</td></tr>
+              <tr><th scope="row">Controlled</th><td>how the end point is judged</td><td>same tile, same lighting, same rule (pink for 30 s), swirling all the time</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Iron(II) sulfate tablets (the label of the virtual tablets says 65 mg of iron per tablet), balance reading to 0.01 g, mortar and pestle</li>
+          <li>100.0 cm<sup>3</sup> volumetric flask (±0.2 cm<sup>3</sup>), funnel, beaker, wash bottle of distilled water</li>
+          <li>25.00 cm<sup>3</sup> pipette (±0.06 cm<sup>3</sup>) and pipette filler, 250 cm<sup>3</sup> conical flasks, white tile</li>
+          <li>50 cm<sup>3</sup> burette (±0.05 cm<sup>3</sup> per reading) and a small funnel</li>
+          <li>0.0100 mol dm<sup>−3</sup> potassium manganate(VII) solution, 1 mol dm<sup>−3</sup> sulfuric acid, measuring cylinder</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection and a lab coat. Potassium manganate(VII) is an oxidizing agent. The solution stains skin, clothing and benches brown, so wipe spills straight away and wash stained skin. The 1 mol dm<sup>−3</sup> sulfuric acid is irritating to the eyes and skin: rinse any splash with plenty of water. Iron(II) sulfate is harmful if swallowed, and iron tablets are dangerous for children, so never taste or take tablets from the lab and keep them away from food. Fill the burette below eye level and remove the funnel before you start. Do not pour leftover solutions down the sink: collect them in the labelled waste container.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method">
+        <h2>Method</h2>
+        <h3>Part A: the tablet solution</h3>
+        <ol>
+          <li>Weigh four tablets together on the balance and record the mass. <em>Why:</em> the percentage by mass needs the mass of the whole sample.</li>
+          <li>Crush them in a mortar and tip the powder into a beaker. Rinse the mortar into the beaker with dilute sulfuric acid. <em>Why:</em> none of the iron must be lost.</li>
+          <li>Stir with about 50 cm<sup>3</sup> of dilute sulfuric acid until dissolved. Some white binder may stay undissolved. <em>Why:</em> iron(II) is oxidized by air more slowly in acid than in neutral solution, so it should be dissolved in acid and then used soon.</li>
+          <li>Pour the solution through a funnel into the 100.0 cm<sup>3</sup> volumetric flask. Rinse the beaker, the stirring rod and the funnel into the flask with distilled water, make up to the mark, stopper and invert several times. <em>Why:</em> the rinsings carry over every drop of iron.</li>
+        </ol>
+        <h3>Part B: the titration</h3>
+        <ol>
+          <li>Rinse the burette with a little manganate(VII) solution (not with water), then fill it. Remove the funnel, run some solution through the tap so that the tip is full of liquid, and take the starting reading at the <em>top</em> of the meniscus. <em>Why:</em> water would dilute the solution, and an air bubble in the tip would be pushed out later and counted as solution used. The purple is too dark to see the bottom of the meniscus, so the top edge is read, at eye level, every time.</li>
+          <li>Rinse the pipette with the iron(II) solution, then pipette 25.00 cm<sup>3</sup> into a conical flask. A flask rinsed with distilled water is fine, because water does not change the amount of iron in it. <em>Why:</em> the pipette must not dilute the sample, but the flask only holds it.</li>
+          <li>Add about 20 cm<sup>3</sup> of 1 mol dm<sup>−3</sup> sulfuric acid from a measuring cylinder and stand the flask on the white tile. <em>Why:</em> the acid is in excess, so its exact volume does not matter.</li>
+          <li><strong>Rough titration.</strong> Run in manganate(VII) 1 cm<sup>3</sup> at a time, swirling all the time, until a faint pink lasts. Record it. <em>Why:</em> it only finds the approximate end point, so you know where to slow down.</li>
+          <li><strong>Accurate titrations.</strong> Refill the burette and read it again. Add the manganate(VII) quickly to within about 2 cm<sup>3</sup> of the rough titre, then drop by drop, swirling after each drop, until one drop gives a faint pink that lasts 30 s. Record the final reading. <em>Why:</em> a drop is about 0.05 cm<sup>3</sup>, so the end point can be found to within one drop.</li>
+          <li>Repeat until you have two or three titres that agree within 0.10 cm<sup>3</sup> (concordant titres). Calculate the titre for each by subtracting the initial reading from the final reading, and find the mean of the concordant ones.</li>
+        </ol>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Choose a sample and the acid in the flask. Add manganate(VII) from the burette in steps of 5 cm<sup>3</sup>, 1 cm<sup>3</sup>, 0.1 cm<sup>3</sup> or one drop, and watch the flask. Press “Record titration” when you judge that you have reached the end point. The first titration is the rough one. Every new run has slightly different hidden values, as in a real lab.</p>
+
+        <figure data-s1-widget="lab-redox-titration.rig" data-title="Redox titration rig" data-sample="tablet">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It titrates iron(II) in acid with potassium manganate(VII), records burette readings in a raw-data table, picks the concordant titres and plots them.</p>
+          <figcaption>The drawing shows the burette with its level marked, and the flask on a white tile. The burette reading is made to 0.05 cm<sup>3</sup>. The table takes the final reading minus the initial reading as the titre. “Add one careful titration” records a titration done by a skilled worker, for when you want more data without doing it by hand. The model is simplified: the manganate(VII) is a little weaker than its label, a little iron is oxidized by air, and a drop is about 0.05 cm<sup>3</sup>.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>Iron tablets with sulfuric acid. Do a rough titration, then three careful ones. Which titres are concordant?</li>
+          <li>Press “Show the calculation”, then “Reveal the accepted value”. Is the percentage error smaller or larger than the percentage uncertainty?</li>
+          <li>Press “New run” and add a few drops past the end point in one of the accurate titrations. How does the table and the mean change?</li>
+          <li>Change the acid to hydrochloric acid and repeat. Is the end point as clear? Is the titre larger or smaller than with sulfuric acid?</li>
+          <li>Change the sample to the iron(II) solution and find its concentration.</li>
+        </ol>
+
+        <aside class="callout callout--key">
+          <p>Near the end point, one drop of purple takes longer and longer to fade. That is your warning to go drop by drop. The end point is the first faint pink that stays for 30 s. A deep pink means you are past it.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+        <p>Subtract each initial reading from its final reading to find the titre. Ignore the rough titre. Choose the accurate titres that agree within 0.10 cm<sup>3</sup>, and take the mean of those. Do not average a titre that is clearly different: it was probably an overshoot.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Titration of 25.00 cm<sup>3</sup> portions of a solution of 4 tablets (total mass 1.36 g, made up to 100.0 cm<sup>3</sup>) with 0.0100 mol dm<sup>−3</sup> potassium manganate(VII)</caption>
+            <thead><tr><th scope="col">Titration</th><th scope="col" class="num">Initial reading / cm<sup>3</sup> ±0.05</th><th scope="col" class="num">Final reading / cm<sup>3</sup> ±0.05</th><th scope="col" class="num">Titre / cm<sup>3</sup> ±0.10</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">rough</th><td class="num">0.00</td><td class="num">24.80</td><td class="num">24.80</td></tr>
+              <tr><th scope="row">1</th><td class="num">0.45</td><td class="num">24.05</td><td class="num">23.60</td></tr>
+              <tr><th scope="row">2</th><td class="num">0.30</td><td class="num">23.85</td><td class="num">23.55</td></tr>
+              <tr><th scope="row">3</th><td class="num">1.10</td><td class="num">24.70</td><td class="num">23.60</td></tr>
+              <tr><th scope="row">4</th><td class="num">0.65</td><td class="num">24.65</td><td class="num">24.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Iron in a tablet</h3>
+          <div class="worked__problem">
+            <p>Use the table above. Find the mean titre, then the mass of iron per tablet and the percentage of iron by mass in the tablets. <i>A</i><sub>r</sub>(Fe) = 55.85. The label says 65 mg of iron per tablet: calculate the percentage error.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Choose the concordant titres">
+              <p class="worked__why">The rough titre is not used. Titres 1, 2 and 3 are within 0.10 cm³ of each other. Titre 4 is 0.40 cm³ higher, so it is probably an overshoot and is left out.</p>
+              <div class="worked__math">23.60, 23.55, 23.60 cm³</div>
+            </li>
+            <li data-title="Take the mean titre">
+              <p class="worked__why">Keep two decimal places, like the burette readings.</p>
+              <div class="worked__math">mean = (23.60 + 23.55 + 23.60) ÷ 3 = <b>23.58 cm³</b></div>
+            </li>
+            <li data-title="Moles of manganate(VII)">
+              <p class="worked__why">Use <i>n</i> = <i>CV</i>, with the volume in dm³.</p>
+              <div class="worked__math"><i>n</i>(MnO<sub>4</sub><sup>−</sup>) = 0.0100 mol dm<sup>−3</sup> × 0.02358 dm³ = 2.358 × 10<sup>−4</sup> mol</div>
+            </li>
+            <li data-title="Moles of iron(II) in the 25.00 cm³">
+              <p class="worked__why">The equation gives 1 MnO<sub>4</sub><sup>−</sup> to 5 Fe<sup>2+</sup>, so multiply by 5.</p>
+              <div class="worked__math"><i>n</i>(Fe<sup>2+</sup>) = 5 × 2.358 × 10<sup>−4</sup> = 1.179 × 10<sup>−3</sup> mol</div>
+            </li>
+            <li data-title="Scale up to the whole flask">
+              <p class="worked__why">The 25.00 cm³ portion is one quarter of the 100.0 cm³ in the volumetric flask, and all the iron from the tablets is in that flask.</p>
+              <div class="worked__math"><i>n</i>(Fe<sup>2+</sup>) in the flask = 4 × 1.179 × 10<sup>−3</sup> = 4.716 × 10<sup>−3</sup> mol</div>
+            </li>
+            <li data-title="Mass of iron">
+              <p class="worked__why">Use <i>m</i> = <i>nM</i>. The molar mass of iron is 55.85 g mol⁻¹.</p>
+              <div class="worked__math"><i>m</i>(Fe) = 4.716 × 10<sup>−3</sup> × 55.85 = 0.2634 g, so 0.2634 ÷ 4 = 0.06585 g = <b>65.8 mg per tablet</b></div>
+            </li>
+            <li data-title="Percentage of iron by mass">
+              <p class="worked__why">Divide the mass of iron by the mass of the four tablets, which is the mass that was weighed.</p>
+              <div class="worked__math">% Fe by mass = 0.2634 ÷ 1.36 × 100 = <b>19.4 %</b></div>
+            </li>
+            <li data-title="Percentage error">
+              <p class="worked__why">Compare the mass per tablet with the label: |experimental − label| ÷ label × 100.</p>
+              <div class="worked__math">% error = (65.85 − 65.0) ÷ 65.0 × 100 = <b>1.3 %</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Mean titre 23.58 cm³; 65.8 mg of iron per tablet; 19.4 % iron by mass; 1.3 % above the label value.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Three common slips: using the rough titre in the mean; forgetting the factor of 5 from the mole ratio; and forgetting to scale up from the 25.00 cm³ portion to the whole 100.0 cm³. A last one: dividing by the mass of one tablet when the iron came from four.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="0.0858" data-tolerance="1%" data-sigfigs="3" data-unit="mol dm-3">
+          <div class="tryit__q">
+            <p>A 25.00 cm<sup>3</sup> sample of an iron(II) solution is titrated with 0.0200 mol dm<sup>−3</sup> potassium manganate(VII) in excess dilute sulfuric acid. The mean titre is 21.45 cm<sup>3</sup>. Calculate the concentration of iron(II) ions, in mol dm<sup>−3</sup>.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>First find <i>n</i>(MnO<sub>4</sub><sup>−</sup>) = <i>CV</i>, with <i>V</i> in dm³.</li>
+            <li>The mole ratio is 1 : 5. Then divide <i>n</i>(Fe<sup>2+</sup>) by 0.02500 dm³.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(MnO<sub>4</sub><sup>−</sup>) = 0.0200 × 0.02145 = 4.290 × 10<sup>−4</sup> mol</div>
+            <div class="worked__math"><i>n</i>(Fe<sup>2+</sup>) = 5 × 4.290 × 10<sup>−4</sup> = 2.145 × 10<sup>−3</sup> mol</div>
+            <div class="worked__math">[Fe<sup>2+</sup>] = 2.145 × 10<sup>−3</sup> ÷ 0.02500 = 0.0858 mol dm<sup>−3</sup></div>
+            <p>The answer has three significant figures, like the data.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>Each burette reading is ±0.05 cm<sup>3</sup>. A titre is the difference between two readings, so add the absolute uncertainties: 0.05 + 0.05 = ±0.10 cm<sup>3</sup>. The other glassware has the uncertainty marked on it or in its specification: here the pipette is ±0.06 cm<sup>3</sup>, the flask ±0.2 cm<sup>3</sup> and the balance ±0.01 g.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Uncertainties for the tablet result (mean titre 23.58 cm<sup>3</sup>, 4 tablets of mass 1.36 g)</caption>
+            <thead><tr><th scope="col">Measurement</th><th scope="col">Value</th><th scope="col" class="num">Percentage uncertainty</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">titre</th><td><span class="mono">23.58 ± 0.10 cm³</span></td><td class="num"><span class="mono">0.10 ÷ 23.58 × 100 = 0.42 %</span></td></tr>
+              <tr><th scope="row">pipette</th><td><span class="mono">25.00 ± 0.06 cm³</span></td><td class="num"><span class="mono">0.06 ÷ 25.00 × 100 = 0.24 %</span></td></tr>
+              <tr><th scope="row">volumetric flask</th><td><span class="mono">100.0 ± 0.2 cm³</span></td><td class="num"><span class="mono">0.2 ÷ 100.0 × 100 = 0.20 %</span></td></tr>
+              <tr><th scope="row">mass of tablets</th><td><span class="mono">1.36 ± 0.01 g</span></td><td class="num"><span class="mono">0.01 ÷ 1.36 × 100 = 0.74 %</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The mass of iron comes from the titre, the pipette and the flask, by multiplying and dividing, so add their percentage uncertainties: 0.42 + 0.24 + 0.20 = 0.86 %. For the percentage of iron by mass, add the balance too: 0.86 + 0.74 = 1.60 %, which is about <b>1.6 %</b>. So the mass of iron per tablet is 65.8 ± 0.6 mg, because 0.86 % of 65.8 is 0.57 mg.</p>
+        <p>The uncertainty in the concentration of the manganate(VII) is not included, because it is given to three significant figures and its uncertainty was not stated. This is a simplification: say so in your evaluation.</p>
+
+        <figure data-s1-widget="lab-redox-titration.budget" data-title="Uncertainty budget">
+          <p class="widget__fallback">An interactive uncertainty budget appears here when JavaScript is on. It shows the percentage uncertainty from the titre, pipette, flask and balance, and which one is largest.</p>
+          <figcaption>Change the glassware and the balance. Which measurement dominates? A better balance helps a lot here; a better pipette would not.</figcaption>
+        </figure>
+
+        <h3>Is the difference from the accepted value real?</h3>
+        <p>Compare the percentage error with the percentage uncertainty. In the worked example the percentage error in the mass of iron per tablet is 1.3 %, which is larger than the 0.86 % uncertainty. Random reading errors alone cannot explain the difference, so there is probably a systematic error as well. The label itself is only a nominal value, and a tablet can differ from it a little. If the error were smaller than the uncertainty, you would say the result agrees with the accepted value within the uncertainty.</p>
+
+        <aside class="callout callout--exam">
+          <p>Give an absolute uncertainty to one significant figure and quote the value to the same decimal place. Say how you found the uncertainty of the titre (two readings, so add them). When asked whether random error explains a difference from the accepted value, compare the percentage error with the percentage uncertainty and say which is larger.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter the titres both ways. They show up as the spread of the concordant titres. <dfn data-def="Errors that shift every result in the same direction, for example a solution whose concentration is lower than its label. Repeating does not reduce them.">Systematic errors</dfn> move every titre the same way, so they do not show up as scatter and repeating does not remove them.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>The manganate(VII) is weaker than its label (it slowly decomposes, and the brown solid speeds this up)</td><td>Systematic. More solution is needed for the same iron, so the titre is too large and the iron is too high.</td><td>Standardize the solution just before use against a solution of known iron(II) concentration, such as one made from iron(II) ammonium sulfate. Store it in a dark bottle, and filter it if there is a brown solid.</td></tr>
+              <tr><td>Some iron(II) is oxidized by air to iron(III) while the tablets dissolve</td><td>Systematic. Iron(III) does not react, so the titre is too small and the iron is too low.</td><td>Dissolve in acid, work quickly, and titrate soon after making up the solution.</td></tr>
+              <tr><td>Hydrochloric acid used instead of sulfuric acid</td><td>Systematic. Chloride ions use up manganate(VII), so the titre is too large.</td><td>Use dilute sulfuric acid.</td></tr>
+              <tr><td>Not enough acid</td><td>Systematic. Brown manganese(IV) oxide forms, the 1 : 5 ratio no longer applies and the end point is unclear.</td><td>Add a clear excess of acid and check that the solution stays colourless or pale yellow until the end point.</td></tr>
+              <tr><td>Burette rinsed with water, not manganate(VII), or the funnel left in</td><td>Systematic. Diluted solution means a larger titre. A drip from the funnel makes the titre larger.</td><td>Rinse with the solution, and remove the funnel before the start reading.</td></tr>
+              <tr><td>Air bubble in the burette tip that comes out during the titration</td><td>Systematic. The volume read is larger than the volume delivered, so the titre is too large.</td><td>Run solution through the tap before the first reading until the tip is full.</td></tr>
+              <tr><td>Going past the end point by an extra drop or more</td><td>Random in size but always in one direction: the titre is a little too large. One drop is about 0.05 cm³, about 0.2 % here.</td><td>Add single drops near the end point, with a white tile, and repeat until the titres are concordant.</td></tr>
+              <tr><td>Judging the faint pink, and reading the burette scale</td><td>Random. Titres scatter by about ±0.05 cm³.</td><td>Read at eye level from the top of the meniscus, use the same lighting, and take the mean of concordant titres.</td></tr>
+              <tr><td>Binder left undissolved, and iron left on the glassware</td><td>Systematic. Some iron is lost, so the result is too low.</td><td>Rinse the beaker, the rod and the funnel into the flask several times.</td></tr>
+              <tr><td>Pipette not rinsed with the sample</td><td>Systematic. Water left in the pipette dilutes the sample, so the titre is too small.</td><td>Rinse the pipette with a little of the solution to be measured.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Rinsing the <em>conical flask</em> with distilled water is not an error: the water does not change the amount of iron(II) that you pipetted in. Rinsing the <em>burette</em> or <em>pipette</em> with water is an error, because the solution they hold would be diluted. Do not write “human error”. Name the error, say whether the result is too high or too low, and give an improvement that fixes it.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiment you have just done. Work on paper first, then check. The last question uses a different titration, iodine and thiosulfate, with the equation given, to practise the same mole-ratio method.</p>
+        <div data-s1-quiz data-topic="lab-redox-titration" data-count="0" data-title="Lab 17 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>For this lab you need the manganate(VII) and iron(II) system. For any other redox titration, expect to be given the equation (or to deduce it from half-equations), and to use the same method: moles from <i>CV</i>, then the mole ratio from the equation.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-redox-titration.js"></script>
+<script src="../assets/js/widgets-lab-redox-titration.js"></script>
+</body>
+</html>

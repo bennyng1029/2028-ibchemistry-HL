@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 16 Voltaic cells and electrolysis | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 3.2: build voltaic cells from Mg, Zn, Fe, Cu and Ag half-cells, read the cell voltage, rank the metals, find the anode and cathode, and (Additional HL) compare with standard electrode potentials and weigh the electrodes in the electrolysis of copper(II) sulfate.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 16. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.ec-chart { margin-top: 0.75rem; }
+.ec-table { margin: 0.75rem 0 0; max-height: 18rem; overflow-y: auto; }
+.ec-table table { margin: 0; }
+.ec-table .data th, .ec-table .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+</style>
+</head>
+<body data-page="lab-electrochem">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-electrochem"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 16 · Reactivity 3.2</p>
+      <h1>Voltaic cells and electrolysis</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What can the voltage of a cell, and the change in mass of its electrodes, tell us about how readily metals lose electrons?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This lab practises the skills behind Reactivity 3.2. Voltaic cells, the anode and cathode, the salt bridge and the activity series are SL and HL core. Standard electrode potentials, cell potentials, the electrolysis of an aqueous solution and electroplating are Additional HL, and they are marked HL below. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-electrochem">
+          <li data-id="plan" data-level="sl">Plan a voltaic cell experiment: name the independent, dependent and controlled variables, and give real safety precautions.</li>
+          <li data-id="build" data-level="sl">Describe how a cell is built from two half-cells, a salt bridge and a voltmeter, and read the voltmeter with the correct sign.</li>
+          <li data-id="rank" data-level="sl">Rank metals in order of reactivity from the cell voltages and the direction of electron flow.</li>
+          <li data-id="electrodes" data-level="sl">Identify the anode and cathode, give their signs, and write the half-equation at each.</li>
+          <li data-id="bridge" data-level="sl">Explain the role of the salt bridge, and what the voltmeter shows without one.</li>
+          <li data-id="uncertainty" data-level="sl">State the uncertainty of a voltmeter reading and work out a percentage uncertainty and a percentage difference.</li>
+          <li data-id="evaluate" data-level="sl">Identify random and systematic errors in the method and suggest realistic improvements.</li>
+          <li data-id="ecompare" data-level="ahl">Calculate E<sup>⦵</sup><sub>cell</sub> from textbook standard electrode potentials and compare it with the measured voltage.</li>
+          <li data-id="aq-elec" data-level="ahl">Deduce the products of electrolysing copper(II) sulfate solution with copper and with graphite electrodes.</li>
+          <li data-id="masses" data-level="ahl">Compare the mass gained by the cathode with the mass lost by the anode, and judge the difference against the uncertainty of the balance.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 3.2.3, 3.2.5, 3.2.6</span>
+        <h2>The chemistry behind it</h2>
+        <p>A metal that is more reactive loses electrons more readily. If you put two different metals in solutions of their own ions and connect them, the more reactive metal pushes electrons round the circuit towards the less reactive one. The voltmeter measures how strongly it pushes. A bigger gap in reactivity gives a bigger voltage.</p>
+        <p>In every cell the <dfn data-def="The electrode where oxidation takes place.">anode</dfn> is where oxidation happens and the <dfn data-def="The electrode where reduction takes place.">cathode</dfn> is where reduction happens. In a voltaic cell the anode is the negative electrode and the cathode is the positive one. For zinc and copper:</p>
+        <ul>
+          <li>anode (−): <span class="chem">Zn(s) -> Zn^2+(aq) + 2e-</span></li>
+          <li>cathode (+): <span class="chem">Cu^2+(aq) + 2e- -> Cu(s)</span></li>
+        </ul>
+        <p>Electrons travel through the wire from the anode to the cathode. The <dfn data-def="A strip of filter paper or a tube holding an ionic solution such as KNO3(aq) that joins two half-cells and lets ions move between them.">salt bridge</dfn> lets ions move so that each beaker stays electrically neutral: anions drift towards the anode half-cell and cations towards the cathode half-cell. Without it the current stops almost at once.</p>
+        <p>A digital voltmeter has a very high resistance, so it measures the voltage of the cell while hardly any current flows. It shows a positive reading when its red (+) lead is on the positive electrode (the cathode) and a negative reading when the leads are the other way round. The sign tells you which electrode is the anode.</p>
+        <p>For the full story, see <a href="../topics/r3-2.html#cells">anode, cathode and primary cells</a> and <a href="../topics/r3-2.html#activity">the activity series</a> in Reactivity 3.2.</p>
+
+        <aside class="callout callout--mistake">
+          <p>The size of the electrodes does not set the voltage of the cell: a bigger zinc strip does not give a bigger reading. The voltage depends on which metals are used (and on the concentrations of the solutions). A bigger strip lets a bigger <em>current</em> flow, which is a different thing.</p>
+        </aside>
+
+        <div data-level="ahl">
+          <h3>Putting a number on reactivity: standard electrode potentials</h3>
+          <span class="section-code">Reactivity 3.2.12, 3.2.13</span>
+          <p>At HL each half-cell has a <dfn data-def="The potential of a half-cell measured against the standard hydrogen electrode (0.00 V) under standard conditions: 1.0 mol dm-3 ions, 298 K, 100 kPa.">standard electrode potential</dfn>, E<sup>⦵</sup>, written for the reduction half-equation. The more negative E<sup>⦵</sup> is, the more readily the metal is oxidized. For two half-cells:</p>
+          <div class="eq">
+            <div class="eq__formula">E<sup>⦵</sup><sub>cell</sub> = E<sup>⦵</sup>(cathode) − E<sup>⦵</sup>(anode)</div>
+            <dl class="eq__legend">
+              <div><dt>E⦵(cathode)</dt><dd>the more positive standard electrode potential <span class="unit">V</span></dd></div>
+              <div><dt>E⦵(anode)</dt><dd>the more negative standard electrode potential <span class="unit">V</span></dd></div>
+            </dl>
+          </div>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Textbook standard electrode potentials used in this lab</caption>
+              <thead><tr><th scope="col">Half-equation</th><th scope="col" class="num">E<sup>⦵</sup> / V</th></tr></thead>
+              <tbody>
+                <tr><td><span class="chem">Mg^2+(aq) + 2e- <=> Mg(s)</span></td><td class="num">−2.37</td></tr>
+                <tr><td><span class="chem">Zn^2+(aq) + 2e- <=> Zn(s)</span></td><td class="num">−0.76</td></tr>
+                <tr><td><span class="chem">Fe^2+(aq) + 2e- <=> Fe(s)</span></td><td class="num">−0.45</td></tr>
+                <tr><td><span class="chem">Cu^2+(aq) + 2e- <=> Cu(s)</span></td><td class="num">+0.34</td></tr>
+                <tr><td><span class="chem">Ag+(aq) + e- <=> Ag(s)</span></td><td class="num">+0.80</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>These are textbook values. They apply to 1.0 mol dm<sup>−3</sup> solutions at 298 K. A real cell in a school laboratory is never exactly at standard conditions, so you expect the reading to be close to the textbook difference, but not the same. The order is the same as the activity series: Mg, Zn, Fe, Cu, Ag.</p>
+          <p>Electrolysis of an aqueous solution is also HL (<a href="../topics/r3-2h.html#aqueous">Reactivity 3.2.15</a>, <a href="../topics/r3-2h.html#electroplating">3.2.16</a>). With a copper anode in copper(II) sulfate solution, the anode itself is oxidized, and copper moves from the anode to the cathode. The solution does not change.</p>
+          <ul>
+            <li>cathode (−): <span class="chem">Cu^2+(aq) + 2e- -> Cu(s)</span></li>
+            <li>anode (+): <span class="chem">Cu(s) -> Cu^2+(aq) + 2e-</span></li>
+          </ul>
+          <p>In an electrolytic cell the signs are the other way round from a voltaic cell: the anode is positive and the cathode is negative. The oxidation and reduction processes are still at the same electrodes.</p>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>Concentration matters, but only as a trend at this level. Making the ion solution at the cathode more dilute makes the cell voltage a little lower, and making the solution at the anode more dilute raises it a little. The equation that gives the exact change is not in the IB course. Try it in the rig and see the trend.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to measure the voltage of voltaic cells made from pairs of metals, to put the metals in order of reactivity, and to identify the anode and cathode of each cell. <span data-level="ahl">At HL: to compare the voltages with the textbook standard electrode potentials, and to electrolyse copper(II) sulfate solution with copper electrodes and compare the mass gained by the cathode with the mass lost by the anode.</span></p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables: voltaic cells</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>the pair of metals in the two half-cells</td><td>five metals, so ten possible pairs</td></tr>
+              <tr><th scope="row">Dependent</th><td>cell voltage, and which electrode is positive</td><td>digital voltmeter (±0.01 V); the sign of the reading</td></tr>
+              <tr><th scope="row">Controlled</th><td>concentration of every ion solution</td><td>1.0 mol dm<sup>−3</sup>, from the same stock solutions</td></tr>
+              <tr><th scope="row">Controlled</th><td>temperature</td><td>room temperature, with solutions that have stood together in the room</td></tr>
+              <tr><th scope="row">Controlled</th><td>salt bridge, and the state of the electrodes</td><td>a fresh strip of filter paper soaked in KNO<sub>3</sub>(aq) each time; electrodes rubbed with emery paper and rinsed</td></tr>
+              <tr><th scope="row">Controlled</th><td>volume of solution, same voltmeter, same time before reading</td><td>about 50 cm<sup>3</sup> in each 100 cm<sup>3</sup> beaker; wait for a steady reading</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div data-level="ahl">
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Variables: electrolysis of copper(II) sulfate solution (HL)</caption>
+              <thead><tr><th scope="col">Type</th><th scope="col">Variable</th><th scope="col">How it is measured or kept the same</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Independent</th><td>the anode material (copper or graphite), or the time</td><td>change one at a time</td></tr>
+                <tr><th scope="row">Dependent</th><td>mass gained by the cathode and mass lost by the anode</td><td>balance (±0.01 g, or ±0.001 g if available), before and after</td></tr>
+                <tr><th scope="row">Controlled</th><td>current</td><td>ammeter, adjusted with a variable resistor; read it every few minutes and take the mean</td></tr>
+                <tr><th scope="row">Controlled</th><td>time</td><td>stopwatch</td></tr>
+                <tr><th scope="row">Controlled</th><td>electrolyte and the depth of the electrodes</td><td>the same solution and the same depth each time</td></tr>
+                <tr><th scope="row">Controlled</th><td>how the electrodes are cleaned and dried before weighing</td><td>rinse, then dry in the same way every time</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Metal strips: magnesium ribbon, zinc, iron, copper and (if available) silver, about 1 cm × 5 cm; emery paper</li>
+          <li>Solutions at 1.0 mol dm<sup>−3</sup> of the nitrates or sulfates of the metals, in 100 cm<sup>3</sup> beakers; 1.0 mol dm<sup>−3</sup> potassium nitrate for the salt bridge; strips of filter paper</li>
+          <li>Digital voltmeter, two leads with crocodile clips</li>
+          <li data-level="ahl">Two copper foil electrodes of about 6–7 g each (and a graphite rod), copper(II) sulfate solution, a DC supply of about 6 V, an ammeter, a variable resistor, a stopwatch, a balance, propanone for drying</li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection. Copper(II) sulfate solution is harmful and bad for aquatic life, and silver nitrate is corrosive and stains skin and clothes black, so avoid skin contact and wash your hands afterwards. Collect used solutions for disposal: do not pour metal-ion solutions down the sink. Magnesium ribbon is safe to handle but must be kept away from flames. Do not make the salt bridge from potassium chloride if silver ions are present: white silver chloride would form in the paper. Only use the supply at the voltage your teacher gives; do not short-circuit it. Propanone is highly flammable: dry the electrodes away from flames and with a small amount only.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method">
+        <h2>Method</h2>
+        <h3>Part A: voltaic cells</h3>
+        <ol>
+          <li>Rub each metal strip with emery paper and rinse it. <em>Why:</em> a layer of oxide on the metal (especially on magnesium) would act as a barrier and lower the voltage.</li>
+          <li>Pour about 50 cm<sup>3</sup> of each 1.0 mol dm<sup>−3</sup> solution into its own beaker, and dip the matching metal in it.</li>
+          <li>Soak a strip of filter paper in potassium nitrate solution and bend it so that each end dips into a different beaker. <em>Why:</em> ions can now move between the beakers, and the circuit is complete.</li>
+          <li>Connect the voltmeter, with the red lead on one metal and the black lead on the other. Note which metal has the red lead.</li>
+          <li>Wait for the reading to settle, then record the voltage with its sign. <em>Why:</em> the sign tells you which electrode is positive.</li>
+          <li>Repeat for the other pairs. Use a fresh salt bridge each time, and repeat each pair at least three times.</li>
+          <li>Optional: remove the salt bridge and note the reading. Repeat one pair with a more dilute solution on one side and note the change.</li>
+        </ol>
+        <div data-level="ahl">
+          <h3>Part B: electrolysis of copper(II) sulfate (HL)</h3>
+          <ol>
+            <li>Clean two copper electrodes with emery paper, rinse them with water and then propanone, dry them and weigh each one. Mark the cathode. <em>Why:</em> a clean, dry electrode gives a reliable starting mass.</li>
+            <li>Set up the circuit: DC supply, ammeter and variable resistor in series with the cell. The electrode on the negative terminal is the cathode. Both electrodes dip into the solution to the same depth, without touching.</li>
+            <li>Switch on and adjust the resistor so that the ammeter reads about 0.40 A. Start the stopwatch. Read the current every few minutes and keep it steady.</li>
+            <li>After 20 minutes switch off. Remove both electrodes carefully, rinse them gently with water, then with propanone, and dry them. <em>Why:</em> a damp electrode would weigh too much.</li>
+            <li>Weigh each electrode again. Record the changes. Note what you see at each electrode and the colour of the solution.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <p>Choose the metals and the concentration for each half-cell, then press Take reading. The voltmeter is a digital meter with an uncertainty of ±0.01 V. Each run has its own small, hidden differences in the electrodes and solutions, just as in a real lab, so a new run gives slightly different readings.</p>
+
+        <figure data-s1-widget="lab-electrochem.cell" data-title="Voltaic cell rig">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It builds a voltaic cell from two of the metals magnesium, zinc, iron, copper and silver, shows the voltmeter reading, and works out which electrode is the anode. Example: in a zinc–copper cell zinc is the anode (negative) and copper is the cathode (positive). Electrons flow through the wire from zinc to copper, and the cell voltage is about 1.1 V.</p>
+          <figcaption>Press “Show analysis” to see which electrode is positive and which is negative, with the order of reactivity so far. “Swap voltmeter leads” changes the sign of the reading. The model is simplified: each run has hidden surface and solution effects, and the voltmeter has a little noise. The graph and the comparison columns are for HL.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>Zinc and copper at 1.0 mol dm<sup>−3</sup>, with a salt bridge. Take three readings. Which electrode is positive?</li>
+          <li>Swap the voltmeter leads and take a reading. What changes, and what stays the same?</li>
+          <li>Remove the salt bridge. What does the voltmeter show, and why?</li>
+          <li>Take readings for as many pairs as you can at 1.0 mol dm<sup>−3</sup> and use them to put all five metals in order.</li>
+          <li>Zinc and copper again, with the copper solution diluted to 0.010 mol dm<sup>−3</sup>. Does the voltage go up or down?</li>
+          <li>Copper in both beakers, with 1.0 mol dm<sup>−3</sup> on one side and 0.010 mol dm<sup>−3</sup> on the other. What do you notice?</li>
+        </ol>
+
+        <div data-level="ahl">
+          <h3>Electrolysis with copper electrodes (HL)</h3>
+          <p>Choose the current, the time and the balance, start the electrolysis, then remove, dry and weigh both electrodes. The model is simplified. The clock runs faster than real time.</p>
+          <figure data-s1-widget="lab-electrochem.electrolysis" data-title="Electrolysis rig">
+            <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It electrolyses copper(II) sulfate solution with a copper cathode and a copper or graphite anode, and lets you weigh both electrodes before and after. With a copper anode, the cathode gains mass and the anode loses about the same mass, and the solution stays blue.</p>
+            <figcaption>The mass before and after is given with the resolution of the balance you choose. Try a damp electrode, a graphite anode and the more precise balance, and compare the points on the graph with the line where gain equals loss.</figcaption>
+          </figure>
+          <h3>Runs to try</h3>
+          <ol>
+            <li>Copper anode, about 0.40 A, 20 minutes, dried fully. Compare the mass gained with the mass lost.</li>
+            <li>Repeat with the balance reading to 0.001 g. How does the agreement look now?</li>
+            <li>Weigh the electrodes while damp. What happens to the masses?</li>
+            <li>Use a graphite anode. What happens at the anode, to the anode mass, and to the colour of the solution?</li>
+          </ol>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>The sign of the voltmeter reading depends on how the leads are connected, so always write down which metal has the red lead. A negative reading is not wrong: it means the red lead is on the negative electrode (the anode).</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+        <p>To find the order of reactivity, take each cell in turn. The electrode with the positive reading for the red lead is the cathode: that metal is less reactive. The other electrode is the anode: that metal is more reactive. Then put the metals in a chain.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Cells with 1.0 mol dm<sup>−3</sup> solutions and a salt bridge (voltmeter ±0.01 V)</caption>
+            <thead><tr><th scope="col">Red lead on</th><th scope="col">Black lead on</th><th scope="col" class="num">Reading / V</th></tr></thead>
+            <tbody>
+              <tr><td>Zn</td><td>Cu</td><td class="num">−1.06</td></tr>
+              <tr><td>Cu</td><td>Ag</td><td class="num">−0.45</td></tr>
+              <tr><td>Fe</td><td>Zn</td><td class="num">+0.30</td></tr>
+              <tr><td>Fe</td><td>Cu</td><td class="num">−0.76</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Ranking four metals from voltmeter readings</h3>
+          <div class="worked__problem">
+            <p>Use the table above. For each cell, identify the anode and the cathode. Then give the order of reactivity of Zn, Fe, Cu and Ag, most reactive first.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Read the sign">
+              <p class="worked__why">A positive reading means the red lead is on the positive electrode (cathode). A negative reading means it is on the negative electrode (anode).</p>
+              <div class="worked__math">Zn/Cu −1.06 V: red on Zn, negative, so Zn is the anode and Cu is the cathode</div>
+              <div class="worked__math">Cu/Ag −0.45 V: Cu is the anode, Ag is the cathode</div>
+              <div class="worked__math">Fe/Zn +0.30 V: red on Fe, positive, so Fe is the cathode and Zn is the anode</div>
+              <div class="worked__math">Fe/Cu −0.76 V: Fe is the anode, Cu is the cathode</div>
+            </li>
+            <li data-title="The anode metal is more reactive">
+              <p class="worked__why">The metal that is oxidized more readily is the more reactive one, so it is the anode.</p>
+              <div class="worked__math">Zn &gt; Cu, Cu &gt; Ag, Zn &gt; Fe, Fe &gt; Cu</div>
+            </li>
+            <li data-title="Make one chain">
+              <p class="worked__why">Link the pairs so that each metal appears once.</p>
+              <div class="worked__math">Zn &gt; Fe &gt; Cu &gt; Ag</div>
+            </li>
+            <li data-title="Check against the sizes">
+              <p class="worked__why">The bigger the gap in reactivity, the bigger the voltage.</p>
+              <div class="worked__math">Zn–Cu (1.06 V) is bigger than Fe–Cu (0.76 V), as Zn is further from Cu than Fe is</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Order of reactivity: <b>Zn &gt; Fe &gt; Cu &gt; Ag</b>. In each cell the more reactive metal is the anode (negative), and electrons flow through the wire from it to the less reactive metal.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Do not say “electrons flow through the salt bridge”, and do not choose the cathode by its reading alone without the lead position. Electrons go through the wire. Ions go through the salt bridge.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="1.351" data-tolerance="2%" data-sigfigs="1-3" data-unit="%">
+          <div class="tryit__q">
+            <p>An iron–copper cell with a salt bridge gives a reading of 0.74 V on a voltmeter with an uncertainty of ±0.01 V. Calculate the percentage uncertainty of the reading.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Percentage uncertainty = absolute uncertainty ÷ reading × 100.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">% uncertainty = 0.01 ÷ 0.74 × 100 = 1.35 %</div>
+            <p>About 1.4 %. Quote the reading as 0.74 ± 0.01 V.</p>
+          </div>
+        </div>
+
+        <div data-level="ahl">
+          <h3>Comparing with the textbook values (HL)</h3>
+          <div class="worked" data-s1-worked>
+            <h3 class="worked__title">Zinc–copper: measured against textbook</h3>
+            <div class="worked__problem">
+              <p>Four readings of a zinc–copper cell with 1.0 mol dm<sup>−3</sup> solutions are 1.05 V, 1.07 V, 1.06 V and 1.06 V (voltmeter ±0.01 V). Use E<sup>⦵</sup>(Cu<sup>2+</sup>/Cu) = +0.34 V and E<sup>⦵</sup>(Zn<sup>2+</sup>/Zn) = −0.76 V (textbook values). Calculate the percentage difference from the textbook cell potential and say whether random uncertainty explains it.</p>
+            </div>
+            <ol class="worked__steps">
+              <li data-title="Mean of the readings">
+                <p class="worked__why">A mean of repeats reduces random error.</p>
+                <div class="worked__math">mean = (1.05 + 1.07 + 1.06 + 1.06) ÷ 4 = 4.24 ÷ 4 = 1.06 V</div>
+              </li>
+              <li data-title="Textbook cell potential">
+                <p class="worked__why">Copper has the more positive value, so it is the cathode. Zinc is the anode.</p>
+                <div class="worked__math">E<sup>⦵</sup><sub>cell</sub> = +0.34 − (−0.76) = +1.10 V</div>
+              </li>
+              <li data-title="Percentage difference">
+                <p class="worked__why">|measured − textbook| ÷ textbook × 100.</p>
+                <div class="worked__math">(1.10 − 1.06) ÷ 1.10 × 100 = 3.6 %</div>
+              </li>
+              <li data-title="Percentage uncertainty">
+                <p class="worked__why">Compare the difference with the uncertainty of the measurement.</p>
+                <div class="worked__math">0.01 ÷ 1.06 × 100 = 0.9 %</div>
+              </li>
+              <li data-title="Conclusion">
+                <p class="worked__why">The difference (3.6 %) is larger than the uncertainty (0.9 %), and the repeats agree closely.</p>
+                <div class="worked__math">so a <b>systematic error</b> is likely, not just reading error</div>
+              </li>
+            </ol>
+            <div class="worked__answer"><p>The measured value, 1.06 V, is 3.6 % below the textbook 1.10 V. This is bigger than the 0.9 % uncertainty, so random reading error does not explain it. Likely causes: the solutions are not exactly standard (concentration, temperature), a film on the zinc, or an effect at the salt bridge.</p></div>
+          </div>
+
+          <div data-s1-numeric data-answer="4.348" data-tolerance="3%" data-sigfigs="1-3" data-unit="%">
+            <div class="tryit__q">
+              <p>A copper–silver cell with 1.0 mol dm<sup>−3</sup> solutions reads 0.44 V. Use E<sup>⦵</sup>(Ag<sup>+</sup>/Ag) = +0.80 V and E<sup>⦵</sup>(Cu<sup>2+</sup>/Cu) = +0.34 V (textbook values). Calculate the percentage difference of the measured voltage from E<sup>⦵</sup><sub>cell</sub>.</p>
+            </div>
+            <ol class="tryit__hints">
+              <li>E<sup>⦵</sup><sub>cell</sub> = E<sup>⦵</sup>(cathode) − E<sup>⦵</sup>(anode). Silver is the cathode.</li>
+              <li>E<sup>⦵</sup><sub>cell</sub> = 0.46 V. Now use (0.46 − 0.44) ÷ 0.46 × 100.</li>
+            </ol>
+            <div class="tryit__solution">
+              <div class="worked__math">E<sup>⦵</sup><sub>cell</sub> = +0.80 − (+0.34) = +0.46 V</div>
+              <div class="worked__math">% difference = (0.46 − 0.44) ÷ 0.46 × 100 = 4.3 %</div>
+              <p>About 4 %. The reading itself has a percentage uncertainty of 0.01 ÷ 0.44 × 100 = 2.3 %, so part of the difference is more than reading error.</p>
+            </div>
+          </div>
+
+          <h3>Electrolysis: gain at the cathode, loss at the anode (HL)</h3>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Copper electrodes in copper(II) sulfate solution, 0.40 A for 20 minutes (balance ±0.01 g)</caption>
+              <thead><tr><th scope="col">Electrode</th><th scope="col" class="num">Mass before / g</th><th scope="col" class="num">Mass after / g</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">cathode</th><td class="num">6.52</td><td class="num">6.67</td></tr>
+                <tr><th scope="row">anode</th><td class="num">6.48</td><td class="num">6.31</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="worked" data-s1-worked>
+            <h3 class="worked__title">Does the cathode gain what the anode loses?</h3>
+            <div class="worked__problem">
+              <p>Use the table. Calculate the change in mass of each electrode, the uncertainty of each change, and say whether the gain and the loss agree within the uncertainty.</p>
+            </div>
+            <ol class="worked__steps">
+              <li data-title="The changes">
+                <p class="worked__why">The change is after minus before.</p>
+                <div class="worked__math">cathode: 6.67 − 6.52 = +0.15 g</div>
+                <div class="worked__math">anode: 6.31 − 6.48 = −0.17 g</div>
+              </li>
+              <li data-title="The uncertainties">
+                <p class="worked__why">A difference of two readings: add the absolute uncertainties, 0.01 + 0.01.</p>
+                <div class="worked__math">cathode: 0.15 ± 0.02 g (13 %); anode: 0.17 ± 0.02 g (12 %)</div>
+              </li>
+              <li data-title="Compare">
+                <p class="worked__why">The two ranges 0.13–0.17 g and 0.15–0.19 g overlap.</p>
+                <div class="worked__math">difference = 0.17 − 0.15 = 0.02 g, about 12 % of the loss</div>
+              </li>
+              <li data-title="Explain">
+                <p class="worked__why">Copper lost at the anode as Cu<sup>2+</sup> is the copper gained at the cathode.</p>
+                <div class="worked__math">anode: Cu → Cu<sup>2+</sup> + 2e<sup>−</sup>; cathode: Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu</div>
+              </li>
+            </ol>
+            <div class="worked__answer"><p>The cathode gains 0.15 ± 0.02 g and the anode loses 0.17 ± 0.02 g. They agree within the uncertainty of the balance. The loss being a little bigger is typical: small pieces of copper flake off the anode and fall to the bottom of the beaker.</p></div>
+          </div>
+          <aside class="callout callout--scope">
+            <p>Calculating the mass of copper from the charge, <i>Q</i> = <i>It</i>, and the Faraday constant is not required in the current IB course. If you want to check your results anyway: 0.40 A for 1200 s is 480 C, which is 480 ÷ 96 500 = 5.0 × 10<sup>−3</sup> mol of electrons, so 2.5 × 10<sup>−3</sup> mol of copper, or 0.16 g (taking M = 63.5 g mol<sup>−1</sup>). Your masses should be close to this.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>A digital voltmeter that shows two decimal places has an uncertainty of ±0.01 V. A reading of 1.06 V has a percentage uncertainty of 0.01 ÷ 1.06 × 100 = 0.9 %. A small reading has a larger percentage uncertainty: 0.31 ± 0.01 V is 3.2 %. The sign of a reading carries information but not uncertainty.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Uncertainties in this lab</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">How the uncertainty is found</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Cell voltage</th><td><span class="mono">1.06 ± 0.01 V</span></td><td>the smallest division of the digital display</td></tr>
+              <tr><th scope="row">Mean of repeats</th><td><span class="mono">1.06 V</span></td><td>the spread of the readings (here 1.05 to 1.07) is the same size as the instrument uncertainty</td></tr>
+              <tr data-level="ahl"><th scope="row">Mass gained by the cathode</th><td><span class="mono">0.15 ± 0.02 g</span></td><td>a difference of two weighings: add 0.01 + 0.01</td></tr>
+              <tr data-level="ahl"><th scope="row">Same, with a 0.001 g balance</th><td><span class="mono">0.152 ± 0.002 g</span></td><td>0.001 + 0.001; the percentage uncertainty falls from 13 % to 1.3 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The rule for a sum or a difference is to add the absolute uncertainties. A difference of two numbers that are close together has a large percentage uncertainty, which is why a small mass change on a balance reading to 0.01 g is poorly known.</p>
+
+        <h3>Is the difference real?</h3>
+        <p>Compare the percentage difference between the measured and the expected value with the percentage uncertainty of the measurement.</p>
+        <ul>
+          <li>If the difference is smaller than the uncertainty, the result agrees with the expected value within the uncertainty.</li>
+          <li>If the difference is larger and the repeats agree with one another, suspect a systematic error and say which way it moves the result.</li>
+        </ul>
+
+        <aside class="callout callout--exam">
+          <p>Give an absolute uncertainty to one significant figure and quote the value to the same decimal place: 1.06 ± 0.01 V, not 1.060 ± 0.01 V. When asked whether random error explains a difference, compare the two percentages and say which is larger.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> scatter readings both ways, so repeating and taking a mean reduces them. <dfn data-def="Errors that shift every reading in the same direction, for example an oxide film that lowers a cell voltage each time. Repeating does not reduce them.">Systematic errors</dfn> push every reading the same way, so repeats do not help. You must change the method or the apparatus.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Oxide film on the metal, especially magnesium</td><td>Systematic. The metal looks less reactive, so the cell voltage is lower than expected.</td><td>Rub the strip with emery paper and rinse it just before use.</td></tr>
+              <tr><td>Iron(II) solution partly oxidized by air to iron(III)</td><td>Systematic. The half-cell is not what you think it is, so voltages with iron are off.</td><td>Use freshly made iron(II) solution.</td></tr>
+              <tr><td>Solutions not exactly 1.0 mol dm<sup>−3</sup>, or not at 298 K</td><td>Systematic. The voltage differs from the standard value (lower concentration of the cathode ion lowers it).</td><td>Make solutions carefully from the same stock; record the room temperature.</td></tr>
+              <tr><td>Salt bridge dried out, contaminated, or too narrow</td><td>Systematic and random. A high resistance and a small junction voltage make the reading low or drifting.</td><td>Use a fresh, well-soaked strip each time and keep the ends in the solutions.</td></tr>
+              <tr><td>Reading taken before it is steady</td><td>Random. Readings drift for the first seconds.</td><td>Wait for a steady value, and repeat three times.</td></tr>
+              <tr data-level="ahl"><td>Small pieces of copper fall off the anode</td><td>Systematic. The anode loses more mass than the cathode gains.</td><td>Filter and weigh any sludge, or use a longer, gentler run.</td></tr>
+              <tr data-level="ahl"><td>Deposit rubbed off the cathode when it is rinsed, or electrodes weighed damp</td><td>Systematic. Damp electrodes read too heavy; lost deposit makes the gain too small.</td><td>Rinse gently, dry fully with propanone and warm air, and weigh when dry.</td></tr>
+              <tr data-level="ahl"><td>Balance reads to 0.01 g for a change of 0.15 g</td><td>Random. The percentage uncertainty is about 13 %.</td><td>Use a balance reading to 0.001 g, or a longer time or a higher current.</td></tr>
+              <tr data-level="ahl"><td>Current drifts during the run</td><td>Random. The mass deposited is not for the mean current you assumed.</td><td>Adjust the resistor and record the current regularly, then use the mean.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Human error” or “use more accurate equipment” earns no marks. Name the error, say which way it moves the result, and give an improvement that fixes that error.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiment you have just done. Questions marked HL are Additional HL. Work on paper first, then check.</p>
+        <div data-s1-quiz data-topic="lab-electrochem" data-count="0" data-title="Lab 16 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to use the Nernst equation or calculate the effect of concentration on a cell voltage: the concentration effect here is a trend only. Calculations with charge, current and the Faraday constant are not in the current IB course. For standard electrode potentials, use the values you are given in the question.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-electrochem.js"></script>
+<script src="../assets/js/widgets-lab-electrochem.js"></script>
+</body>
+</html>
