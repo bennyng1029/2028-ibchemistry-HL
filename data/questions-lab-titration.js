@@ -199,7 +199,7 @@
       answer: 3,
       misconception: {
         0: 'The starting pH is not what matters. The indicator must change colour where the pH changes sharply, at the equivalence point.',
-        1: 'At half-equivalence the solution is a buffer and the pH is changing slowly. An indicator that changes there would give a gradual colour change far too early (at about 12 cm³).',
+        1: 'At half-equivalence the solution is a buffer and the pH is changing slowly. An indicator that changes in this region would give a gradual colour change far too early (within the first 8 cm³ or so of NaOH).',
         2: 'The vertical section, from about pH 7 to about pH 10, is short but it is wide enough to contain the range of phenolphthalein.'
       },
       hints: ['Find the equivalence point (the middle of the vertical section) and its pH. Which indicator changes colour at that pH?'],

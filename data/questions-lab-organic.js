@@ -1,6 +1,6 @@
 /* ==========================================================================
    Question bank: Lab 18 — Organic reactions in the laboratory (Reactivity 3.4; also 3.2.9, 2.1.4, 2.3)
-   14 original Paper 1B style questions. SL unless marked level 'ahl' (q012, q013). Schema: docs/AUTHORING.md §4.
+   14 original Paper 1B style questions. SL unless marked level 'ahl' (q012, q013, q014). Schema: docs/AUTHORING.md §4.
    Numbers checked in the scratchpad: 51.1 % (q007), 0.727 % (q008), 14.9 g and x = 0.169 mol (q014).
    ========================================================================== */
 (function () {
@@ -208,7 +208,7 @@
       solution: '<p>See the model answer: four points are awarded for the induced dipole, the nucleophilic attack by the π bond, the carbocation and bromide ion, and the lack of reaction in an alkane because it has no electron-rich region.</p>'
     },
     {
-      id: ID + '-q014', topic: ID, level: 'sl', tier: 'challenge', type: 'numeric', marks: 3,
+      id: ID + '-q014', topic: ID, level: 'ahl', tier: 'challenge', type: 'numeric', marks: 3,
       syllabus: 'Reactivity 2.3.6',
       stem: '<p>For <span class="chem">CH3CH2OH + CH3COOH &lt;=&gt; CH3COOCH2CH3 + H2O</span>, the equilibrium constant is about 4 (a textbook value, with no units). A mixture of 0.200 mol of ethanol and 0.400 mol of ethanoic acid reaches equilibrium. All species are in the same solution, so the volume cancels from <i>K</i><sub>c</sub>.</p><p>Calculate the mass of ethyl ethanoate at equilibrium (<i>M</i> = 88.11 g mol<sup>−1</sup>).</p>',
       answer: 14.896, tolerance: '2%', sigfigs: [2, 3], unit: 'g',

@@ -130,7 +130,7 @@
     {
       id: ID + '-q009', topic: ID, level: 'sl', tier: 'exam', type: 'mcq', marks: 1,
       syllabus: 'Reactivity 2.2.1',
-      stem: '<p>A student expects 59.9 <span class="unit">cm3</span> of CO<sub>2</sub> but the gas syringe finally reads 53 <span class="unit">cm3</span> in each of three repeats. Which explanation best fits this result?</p>',
+      stem: '<p>A student reacts 0.250 g of calcium carbonate with excess hydrochloric acid and expects 59.9 <span class="unit">cm3</span> of CO<sub>2</sub>, but the gas syringe finally reads 53 <span class="unit">cm3</span> in each of three repeats. Which explanation best fits this result?</p>',
       options: [
         'The syringe was read from the side, which is a random error.',
         'The stopwatch was started late in each run.',
@@ -183,7 +183,7 @@
     },
     {
       id: ID + '-q013', topic: ID, level: 'ahl', tier: 'exam', type: 'numeric', marks: 3,
-      syllabus: 'Reactivity 2.2.12',
+      syllabus: 'Reactivity 2.2.13',
       stem: '<p>A graph of ln(1/<i>t</i>) against 1/<i>T</i> for a clock reaction is a straight line. Two points on the line are (3.10 × 10<sup>−3</sup> <span class="unit">K-1</span>, −2.40) and (3.40 × 10<sup>−3</sup> <span class="unit">K-1</span>, −4.20). Calculate the activation energy, in <span class="unit">kJ mol-1</span>. <i>R</i> = 8.31 <span class="unit">J K-1 mol-1</span>.</p>',
       answer: 49.86, tolerance: '2%', sigfigs: [2, 3], unit: 'kJ mol-1',
       hints: ['The gradient of a graph of ln <i>k</i> (or ln(1/<i>t</i>)) against 1/<i>T</i> is −<i>E</i><sub>a</sub>/<i>R</i>.', 'Gradient = Δy ÷ Δx. Then <i>E</i><sub>a</sub> = −gradient × <i>R</i>, in J mol⁻¹. Divide by 1000.'],

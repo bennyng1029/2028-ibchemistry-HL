@@ -203,7 +203,7 @@
       stem: '<p>A student zeroes the colorimeter with distilled water instead of a blank containing Fe<sup>3+</sup> and nitric acid. Fe<sup>3+</sup> absorbs a little light at the wavelength used. State the effect of this error on the calibration line and on the values of <i>K</i><sub>c</sub>, and suggest an improvement.</p>',
       answer: '<p>Every absorbance reading is too high (the calibration line has a positive intercept, and the amount of the shift differs between tubes with different [Fe<sup>3+</sup>]). The concentrations of the complex found from the line are therefore wrong, so the values of <i>K</i><sub>c</sub> are systematically wrong. Zero the colorimeter with a blank that has the same Fe<sup>3+</sup> and acid but no thiocyanate.</p>',
       markscheme: [
-        'Systematic error: all the absorbances are raised (positive intercept), by an amount that depends on [Fe<sup>3+</sup>], so [Fe(SCN)<sup>2+</sup>] and <i>K</i><sub>c</sub> are wrong in the same direction (too high if the same line is used).',
+        'Systematic error: all the absorbances are raised (positive intercept), by an amount that depends on [Fe<sup>3+</sup>], so [Fe(SCN)<sup>2+</sup>] and <i>K</i><sub>c</sub> are wrong (the direction depends on how the line is used).',
         'Use a blank containing the same Fe<sup>3+</sup> and acid concentration but no SCN<sup>−</sup> to zero the colorimeter. Accept: subtract the absorbance of Fe<sup>3+</sup> alone.'
       ],
       hints: ['Does repeating the measurement remove this error? Is it random or systematic?']

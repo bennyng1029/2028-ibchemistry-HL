@@ -132,7 +132,7 @@
         { v: 'addFe', label: t('Add Fe³⁺: iron(III) nitrate solution, 0.100 mol dm⁻³'), conc: 0.100 },
         { v: 'addSCN', label: t('Add SCN⁻: potassium thiocyanate solution, 0.0100 mol dm⁻³'), conc: 0.0100 },
         { v: 'addAg', label: t('Add Ag⁺: silver nitrate solution, 0.00500 mol dm⁻³'), conc: 0.00500 },
-        { v: 'addOH', label: t('Add OH⁻: sodium hydroxide solution, 0.100 mol dm⁻³'), conc: 0.100 },
+        { v: 'addOH', label: t('Add OH⁻: sodium hydroxide solution, 1.00 mol dm⁻³'), conc: 1.00 },
         { v: 'water', label: t('Add distilled water (dilute the mixture)'), conc: 0 },
         { v: 'T50', label: t('Warm the tube in a water bath at 50 °C'), temp: 50 },
         { v: 'T75', label: t('Warm the tube in a water bath at 75 °C'), temp: 75 },

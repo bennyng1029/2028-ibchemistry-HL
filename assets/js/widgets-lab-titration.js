@@ -197,8 +197,8 @@
       lines.push(t('Concordant titres (within 0.10 cm³): {g} cm³', { g: g.map(f2).join(', ') }));
       lines.push(t('Mean titre = {m} cm³', { m: f2(mean) }));
       lines.push(t('c({w}) = 0.1000 × {m} ÷ 25.00 = {c} mol dm⁻³', { w: EXP[exp].what, m: f2(mean), c: sig3(c) }));
-      lines.push(t('% uncertainty = 0.10 ÷ {m} × 100 + 0.06 ÷ 25.00 × 100 = {a} % + {b} % = {tot} %', { m: f2(mean), a: pT.toFixed(2), b: pP.toFixed(2), tot: pTot.toFixed(1) }));
-      lines.push(t('c = {c} ± {u} mol dm⁻³', { c: sig3(c), u: Number(abs.toPrecision(1)).toString() }));
+      lines.push(t('% uncertainty = 0.10 ÷ {m} × 100 + 0.06 ÷ 25.00 × 100 = {a} % + {b} % = {tot} %', { m: f2(mean), a: pT.toFixed(2), b: pP.toFixed(2), tot: pTot.toFixed(2) }));
+      lines.push(t('c = {c} ± {u} mol dm⁻³', { c: c.toFixed(Math.max(0, -Math.floor(Math.log10(abs)))), u: Number(abs.toPrecision(1)).toString() }));
       lines.push(t('Prepared (accepted) value = {a} mol dm⁻³, so the % error = {e} %', { a: run.c.toFixed(4), e: err.toFixed(1) }));
       var verdict = err > pTot ? t('The % error is larger than the % uncertainty, so random reading error does not explain the difference. Look for a systematic error: is the indicator suitable? Is the end point colour judged correctly?') : t('The % error is smaller than the % uncertainty, so your result agrees with the accepted value within the uncertainty of the apparatus.');
       lines.push(verdict);
