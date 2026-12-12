@@ -142,12 +142,12 @@
         if (s.side === 'r') mL += coefs[i] * Math.round(p.M * 100); else mR += coefs[i] * Math.round(p.M * 100);
       });
       var bad = [], h = '<table class="data am-atoms"><caption>' + t('Atoms of each element on each side') + '</caption><thead><tr><th scope="col">' + t('Element') +
-        '</th><th scope="col" class="num">' + t('Reactants') + '</th><th scope="col" class="num">' + t('Products') + '</th><th scope="col">' + t('Check') + '</th></tr></thead><tbody>';
+        '</th><th scope="col" class="num">' + t('Left') + '</th><th scope="col" class="num">' + t('Right') + '</th><th scope="col">' + t('Equal?') + '</th></tr></thead><tbody>';
       order.forEach(function (sym) {
         var a = L[sym] || 0, b = R[sym] || 0, ok = a === b;
         if (!ok) bad.push(t('{el}: {a} on the left, {b} on the right', { el: sym, a: a, b: b }));
         h += '<tr><th scope="row">' + sym + '</th><td class="num">' + a + '</td><td class="num">' + b + '</td><td class="' + (ok ? 'am-ok' : 'am-bad') + '">' +
-          (ok ? '✓ ' + t('equal') : '✗ ' + t('not equal')) + '</td></tr>';
+          (ok ? '✓ ' + t('yes') : '✗ ' + t('no')) + '</td></tr>';
       });
       h += '</tbody></table>';
       tableBox.innerHTML = h;
@@ -332,7 +332,7 @@
     H2O: [['H', -11, 6], ['H', 11, 6], ['O', 0, 0]],
     HCl: [['H', -9, 0], ['Cl', 4, 0]],
     CH4: [['H', -10, -8], ['H', 10, -8], ['H', -10, 8], ['H', 10, 8], ['C', 0, 0]],
-    CO2: [['O', -14, 0], ['O', 14, 0], ['C', 0, 0]],
+    CO2: [['O', -13, 0], ['O', 13, 0], ['C', 0, 0]],
     CO: [['O', 7, 0], ['C', -7, 0]]
   };
   var RAD = { H: 6, C: 8, N: 8, O: 8, Cl: 9 };
@@ -376,7 +376,7 @@
       var leftA = a - A.c * x, leftB = b - B.c * x;
       state = { r: r, a: a, b: b, prods: prods, leftA: leftA, leftB: leftB, lim: lim };
       var out = [];
-      out.push(t('Divide each amount by its coefficient in the equation:'));
+      out.push({ note: t('Divide each amount by its coefficient in the equation:') });
       out.push(fm(A.f) + ': ' + a + ' ÷ ' + A.c + ' = ' + xa + ' &nbsp; ' + fm(B.f) + ': ' + b + ' ÷ ' + B.c + ' = ' + xb);
       if (lim === 'both') out.push({ note: t('The two numbers are equal, so the reactants are in the exact mole ratio of the equation. Both are used up and nothing is left over.') });
       else out.push({ note: t('The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.', { f: fm(lim === 'A' ? A.f : B.f), g: fm(lim === 'A' ? B.f : A.f) }) });
@@ -415,7 +415,7 @@
       ctx.strokeStyle = w.color('--line-strong'); ctx.lineWidth = 1.2; ctx.strokeRect(x0 + 0.5, y0 + 0.5, pw - 1, ph - 1);
       ctx.fillStyle = w.color('--ink'); ctx.font = '700 13px ' + w.color('--font-body'); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
       ctx.fillText(title, x0 + 10, y0 + 19);
-      var cellW = 44, cellH = 34, labW = 74, perRow = Math.max(1, Math.floor((pw - labW - 14) / cellW)), y = y0 + 34;
+      var cellW = 46, cellH = 34, labW = 74, perRow = Math.max(1, Math.floor((pw - labW - 14) / cellW)), y = y0 + 34;
       rows.forEach(function (rw) {
         if (!rw.n) return;
         ctx.fillStyle = w.color('--ink'); ctx.font = '600 12px ' + w.color('--font-mono'); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
@@ -470,7 +470,7 @@
     var L = {}, R = {};
     list.forEach(function (x) { x.p.order.forEach(function (sym) { var o = x.side === 'r' ? L : R; o[sym] = (o[sym] || 0) + x.c * x.p.counts[sym]; }); });
     var keys = Object.keys(L).concat(Object.keys(R));
-    for (var i = 0; i < keys.length; i++) if ((L[keys[i]] || 0) !== (R[keys[i]] || 0)) return { error: t('The equation is not balanced: {el} has {a} atoms on the left and {b} on the right. Atom economy needs a balanced equation.', { el: keys[i], a: L[keys[i]] || 0, b: R[keys[i]] || 0 }) };
+    for (var i = 0; i < keys.length; i++) if ((L[keys[i]] || 0) !== (R[keys[i]] || 0)) return { error: t('The equation is not balanced. {el}: {a} on the left, {b} on the right. Atom economy needs a balanced equation.', { el: keys[i], a: L[keys[i]] || 0, b: R[keys[i]] || 0 }) };
     return { sp: list };
   }
 
@@ -528,18 +528,25 @@
       var den = reac.reduce(function (s, x) { return s + x.c * Math.round(x.p.M * 100); }, 0) / 100;
       var ae = Mw / den * 100;
       var term = function (x) { return (x.c > 1 ? x.c + ' × ' : '') + x.p.M.toFixed(2); };
+      var lhs = function (x) { return (x.c > 1 ? x.c + ' × ' : '') + '<i>M</i>(' + fm(x.f) + ')'; };
+      var expr = function (list, v) {
+        var a = list.map(lhs).join(' + '), b = list.map(term).join(' + ');
+        return a + ' = ' + (b === v.toFixed(2) ? '' : b + ' = ') + v.toFixed(2) + ' g mol<sup>−1</sup>';
+      };
       var div = el('div', { class: 'am-ae__route' });
       div.appendChild(el('h4', { class: 'am-ae__title', html: title }));
       div.appendChild(el('p', { class: 'am-eqline', html: htmlEq(spx) }));
-      div.appendChild(el('div', { class: 'worked__math', html: t('molar mass of desired product = {expr} = {v} g mol<sup>−1</sup>', { expr: (W.c > 1 ? W.c + ' × ' : '') + fm(W.f) + ' = ' + term(W), v: Mw.toFixed(2) }) }));
-      div.appendChild(el('div', { class: 'worked__math', html: t('molar mass of all reactants = {expr} = {v} g mol<sup>−1</sup>', { expr: reac.map(term).join(' + '), v: den.toFixed(2) }) }));
+      div.appendChild(el('p', { class: 'am-note', html: t('Desired product:') }));
+      div.appendChild(el('div', { class: 'worked__math', html: expr([W], Mw) }));
+      div.appendChild(el('p', { class: 'am-note', html: t('All reactants:') }));
+      div.appendChild(el('div', { class: 'worked__math', html: expr(reac, den) }));
       div.appendChild(el('div', { class: 'worked__math', html: t('atom economy = {a} ÷ {b} × 100 = <b>{ae} %</b>', { a: Mw.toFixed(2), b: den.toFixed(2), ae: chem.fixed(ae, 1) }) }));
       var bar = el('div', { class: 'am-bar', role: 'img', 'aria-label': t('{p} % of the reactant mass ends up in the desired product and {q} % in other products', { p: chem.fixed(ae, 1), q: chem.fixed(100 - ae, 1) }) });
       var good = el('span', { class: 'am-bar__good' }); good.style.width = ae.toFixed(2) + '%';
       var waste = el('span', { class: 'am-bar__waste' }); waste.style.width = (100 - ae).toFixed(2) + '%';
       bar.appendChild(good); bar.appendChild(waste);
       div.appendChild(bar);
-      div.appendChild(el('p', { class: 'am-bar__key', html: t('Solid: desired product, {p} %. Hatched: other products (waste unless they can be used), {q} %.', { p: chem.fixed(ae, 1), q: chem.fixed(100 - ae, 1) }) }));
+      div.appendChild(el('p', { class: 'am-bar__key', html: t('Filled part: desired product, {p} %. Empty part: other products (waste unless they can be used), {q} %.', { p: chem.fixed(ae, 1), q: chem.fixed(100 - ae, 1) }) }));
       box.appendChild(div);
       return ae;
     }

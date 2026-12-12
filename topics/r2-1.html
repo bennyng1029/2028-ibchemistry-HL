@@ -38,6 +38,7 @@
 .am-tablebox { margin: 0.5rem 0 0; }
 .am-atoms { max-width: 30rem; }
 .widget__stage .am-tablebox > table.data.am-atoms { min-width: 0; width: 100%; }
+.widget__stage .am-tablebox > table.data.am-atoms :is(th, td) { min-width: 0; padding-inline: 0.5rem; }
 .am-ok { color: var(--ok); font-weight: 700; }
 .am-bad { color: var(--bad); font-weight: 700; }
 
@@ -55,7 +56,7 @@
 .am-ae__title { margin: 0.25rem 0 0.4rem; font-size: 1rem; }
 .am-bar { display: flex; height: 1.4rem; margin-top: 0.6rem; border: 1.5px solid var(--ink-2); max-width: 32rem; }
 .am-bar__good { background: var(--accent); }
-.am-bar__waste { background: repeating-linear-gradient(45deg, var(--surface-2) 0 5px, var(--line-strong) 5px 7px); }
+.am-bar__waste { background: var(--surface-2); }
 .am-bar__key { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--ink-2); }
 </style>
 </head>
@@ -614,7 +615,7 @@
 
         <figure data-s1-widget="r2-1.atomeconomy" data-title="Compare two routes">
           <p class="widget__fallback">Ethanol by hydration of ethene: C₂H₄ + H₂O → C₂H₅OH, atom economy 100 %. Ethanol by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, atom economy 92.16 ÷ 180.18 × 100 = 51.1 %.</p>
-          <figcaption>Choose a product to compare two ways of making it, or type your own balanced equation and choose the desired product. The bar shows how the reactant mass is shared between the desired product (solid) and the other products (hatched). The working uses molar masses from the data booklet.</figcaption>
+          <figcaption>Choose a product to compare two ways of making it, or type your own balanced equation and choose the desired product. The bar shows how the reactant mass is shared between the desired product (filled part) and the other products (empty part). The working uses molar masses from the data booklet.</figcaption>
         </figure>
 
         <aside class="callout callout--mistake">
