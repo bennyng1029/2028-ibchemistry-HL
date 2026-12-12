@@ -65,7 +65,7 @@
   }
   function eV(e100) { return (e100 > 0 ? '+' : e100 < 0 ? MINUS : '') + (Math.abs(e100) / 100).toFixed(2); }
   function eVu(e100) { return eV(e100) + ' V'; }
-  function eParen(e100) { return e100 < 0 ? '(' + eV(e100) + ')' : eV(e100); }
+  function eParen(e100) { return e100 !== 0 ? '(' + eV(e100) + ')' : eV(e100); }
   function terms(list) { return list.map(function (p) { return (p[0] > 1 ? p[0] : '') + p[1]; }).join(' + '); }
   function eStr(n) { return (n > 1 ? n : '') + 'e-'; }
   function F(str) { return '<span class="chem">' + chem.formula(str) + '</span>'; }
@@ -188,7 +188,6 @@
       }
       var lab = halfCellLabel(c);
       txt(g, X[i], 240, lab, { size: lab.length > 12 ? 12 : 15, off: true });
-      if (o.she && c.id === 'h') txt(g, X[i] + 20, 170, t('1.00 mol dm⁻³'), { size: 12, fill: 'var(--ink-2)', anchor: 'start' });
       // role labels
       var role = c === cath ? t('cathode (+)') : c === an ? t('anode (−)') : '';
       var proc = c === cath ? t('reduction') : c === an ? t('oxidation') : '';
@@ -197,7 +196,7 @@
       txt(g, X[i], 272, role, { bold: true, size: 16 });
       txt(g, X[i], 292, proc, { size: 15, fill: 'var(--ink-2)' });
     });
-    if (o.she) txt(g, X[0] + 14, 140, t('SHE'), { bold: true, size: 14, anchor: 'start' });
+    if (o.she) txt(g, X[0] - 14, 140, t('SHE'), { bold: true, size: 14, anchor: 'end' });
     return { cath: cath, an: an };
   }
   function cellOption(c) { return { value: c.id, label: (c.metal ? uni(c.ox[0][1]) + ' / ' + c.metal : coupleUni(c)) + '  (' + eV(c.E) + ' V)' }; }
@@ -209,7 +208,7 @@
     var svg = w.svg('0 0 340 300', { label: t('A standard hydrogen electrode joined by a salt bridge and a voltmeter to a second half-cell') });
     svg.setAttribute('class', 'r32h-svg');
     var setV = w.readoutItem(t('Voltmeter reading'));
-    var setSign = w.readoutItem(t('Sign of the measured electrode'));
+    var setSign = w.readoutItem(t('Sign of the measured electrode'), { text: true });
     var setE = w.readoutItem(t('Standard electrode potential, E⦵'));
     var work = el('div', { class: 'r32h-working' });
     w.stage.appendChild(work);
@@ -224,7 +223,8 @@
         { note: pos ? t('The {el} electrode is positive, so reduction happens there. Its half-cell takes electrons from the hydrogen electrode more readily than H⁺ does.', { el: name })
           : t('The {el} electrode is negative, so oxidation happens there. It gives electrons to the hydrogen electrode more readily than H₂ does.', { el: name }) },
         redEq(c) + '    <i>E</i><sup>⦵</sup> = ' + eVu(c.E),
-        { note: t('E⦵ is the reading, with the sign of the measured electrode. The hydrogen electrode is 0.00 V by convention.') }
+        { note: t('E⦵ is the reading, with the sign of the measured electrode. The hydrogen electrode is 0.00 V by convention.') },
+        { note: t('Standard hydrogen electrode: platinum electrode, H⁺(aq) at 1.00 mol dm⁻³, H₂(g) at 100 kPa, 298 K.') }
       ]);
     }
     update();

@@ -361,7 +361,7 @@
 
     var eqP = el('p', { class: 'r12-eq' }); w.stage.appendChild(eqP);
     var svg = w.svg('0 0 360 230', { label: t('Hess cycle. Top left: reactants. Top right: products. A horizontal arrow between them is the ΔH wanted. With formation data, arrows go up from the elements at the bottom to the reactants and to the products. With combustion data, arrows go down from the reactants and from the products to the combustion products at the bottom.') });
-    svg.classList.add('r12-svg');
+    svg.classList.add('r12-svg', 'r12-svg--route');
     var tableBox = el('div', { class: 'table-scroll' }); w.stage.appendChild(tableBox);
     var work = el('div', { class: 'r12-work' }); w.stage.appendChild(work);
     var setR = w.readoutItem(t('Σ reactants')), setP = w.readoutItem(t('Σ products')), setH = w.readoutItem('ΔH'), setN = w.readoutItem(t('Check'), { text: true });
@@ -424,8 +424,8 @@
         var shown = v == null ? (k === 'c' ? (x[1] === 'O2(g)' ? t('0 (does not burn)') : t('0 (already fully burned)')) : '—') : (v === 0 ? t('0 (element)') : sg(v));
         return '<tr><th scope="row">' + chem.formula(x[1]) + '</th><td class="num">' + multText(x[0]) + '</td><td class="num">' + shown + '</td></tr>';
       }).join('');
-      tableBox.innerHTML = '<table class="data r12-table"><caption>' + (k === 'f' ? t('Given ΔHf values') : t('Given ΔHc values')) + '</caption><thead><tr><th scope="col">' + t('Substance') +
-        '</th><th scope="col" class="num">' + t('Coefficient') + '</th><th scope="col" class="num">' + (k === 'f' ? 'ΔH<sub>f</sub>' : 'ΔH<sub>c</sub>') + ' / ' + KJ + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+      tableBox.innerHTML = '<table class="data r12-table r12-route"><caption>' + (k === 'f' ? t('Given ΔHf values') : t('Given ΔHc values')) + '</caption><thead><tr><th scope="col">' + t('Substance') +
+        '</th><th scope="col" class="num">' + t('Amount') + '</th><th scope="col" class="num">' + (k === 'f' ? 'ΔH<sub>f</sub>' : 'ΔH<sub>c</sub>') + ' / ' + KJ + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
       var sym = k === 'f' ? 'ΔH<sub>f</sub>' : 'ΔH<sub>c</sub>';
       var lines = [];
       lines.push('Σ' + sym + '(' + t('reactants') + ') = ' + R.terms.join(' + ') + ' = ' + sg(R.s) + ' ' + KJ);

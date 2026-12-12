@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2 Electron transfer reactions | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.2 (SL and HL core): oxidation and reduction, oxidation states, half-equations, the activity series, metals with acids, voltaic and secondary cells, electrolysis of molten salts, and the oxidation and reduction of organic compounds.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.2. Existing tokens only. */
+.r32-seg { min-width: 0; flex: 0 1 auto; }
+.r32-seg__group { flex-wrap: wrap; max-width: 100%; }
+.widget .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.r32-gap { margin-top: 0.6rem; }
+.r32-msg { margin-top: 0.75rem; padding: 0.6rem 0.8rem; border: 1px solid var(--line-strong); border-left-width: 4px; background: var(--surface-2); max-width: 44rem; }
+.r32-msg[hidden] { display: none; }
+.r32-msg p { margin: 0 0 0.4rem; }
+.r32-msg p:last-child { margin-bottom: 0; }
+.r32-msg ul { margin: 0 0 0.5rem; padding-left: 1.2rem; }
+.r32-msg[data-tone="bad"] { border-color: var(--bad); background: var(--bad-soft); }
+.r32-msg[data-tone="ok"] { border-color: var(--ok); background: var(--ok-soft); }
+.r32-msg[data-tone="warn"] { border-color: var(--amber-line); background: var(--amber-soft); }
+.r32-step { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.r32-q { font-weight: 700; margin: 0 0 0.5rem; }
+.r32-eqrow { display: flex; flex-wrap: wrap; gap: 0.5rem 0.4rem; align-items: flex-start; margin: 0.25rem 0 0.5rem; }
+.r32-eqrow__op { font-family: var(--font-mono); font-size: 1.2rem; padding-top: 0.45rem; }
+.r32-card { display: inline-flex; flex-direction: column; align-items: center; border: 1px solid var(--line-strong); background: var(--surface); padding: 0.35rem 0.55rem; min-width: 3.5rem; }
+.r32-card__f { font-size: 1.2rem; white-space: nowrap; }
+.r32-coef { margin-right: 0.15em; }
+.r32-card__os { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-2); margin-top: 0.2rem; text-align: center; max-width: 9rem; }
+.r32-forminput { max-width: 12rem; }
+.r32-bigeq { font-size: 1.15rem; margin: 0.4rem 0 0.6rem; }
+.r32-steptext { max-width: 44rem; }
+.r32-line { margin: 0.2rem 0; }
+.r32-h4 { font-size: 1rem; margin: 0.9rem 0 0.3rem; }
+.r32-h4:first-child { margin-top: 0.2rem; }
+table.r32-tally { min-width: 16rem; }
+table.r32-grid td { white-space: nowrap; }
+.r32-tube { display: block; width: 100%; max-width: 24rem; height: auto; }
+.r32-svg { max-width: 42rem; margin: 0 auto; }
+.r32-svg-label { fill: var(--ink); font-family: var(--font-body); font-size: 15px; }
+.r32-svg-note { fill: var(--ink-2); font-family: var(--font-body); font-size: 13px; }
+.r32-svg-big { fill: var(--ink); font-family: var(--font-body); font-size: 20px; font-weight: 700; }
+.r32-svg-acc { fill: var(--accent-ink); font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.r32-svg-ion { fill: var(--ink); font-family: var(--font-body); font-size: 11px; font-weight: 700; }
+.r32-orgrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.r32-mol { border: 1px solid var(--line); background: var(--surface); padding: 0.4rem 0.6rem; min-width: 8rem; max-width: 13rem; }
+.r32-mol__pic { min-height: 4rem; display: flex; align-items: center; justify-content: center; }
+.r32-mol__pic .mol__svg { margin-inline: 0; }
+.r32-mol p { margin: 0.15rem 0 0; }
+.r32-mol__name { font-weight: 700; font-size: 0.92rem; }
+.r32-arrow { display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 0.85rem; min-width: 5rem; max-width: 9rem; }
+.r32-arrow__line { font-size: 1.6rem; line-height: 1; }
+.r32-none { border: 1px dashed var(--line-strong); padding: 0.6rem 0.8rem; }
+.r32-appwrap { margin-top: 0.8rem; max-width: 22rem; }
+.r32-app { display: block; width: 100%; height: auto; }
+.r32-figure { margin: 1.5rem 0; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r32-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.r32-figrow { display: flex; flex-wrap: wrap; gap: 0.9rem 1.6rem; align-items: flex-end; padding: 0.9rem 1rem 0.4rem; }
+.r32-fig { margin: 0; min-width: 0; max-width: 100%; }
+.r32-fig .mol__svg { margin-inline: 0; }
+.r32-fig > p { margin: 0.3rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: 14rem; }
+.r32-figure svg.r32-static { display: block; width: 100%; height: auto; max-width: 34rem; margin: 0 auto; padding: 0.6rem 0.6rem 0; }
+</style>
+</head>
+<body data-page="r3-2">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-2"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.2</p>
+      <h1>Electron transfer reactions</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when electrons are transferred?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>This page covers the part of Reactivity 3.2 that SL and HL students share. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-2">
+          <li data-id="redox-def" data-level="sl">Describe oxidation and reduction in terms of electrons, oxidation states, oxygen and hydrogen.</li>
+          <li data-id="ox-states" data-level="sl">Deduce the oxidation state of an atom in an ion or a compound, and use Roman numerals in names.</li>
+          <li data-id="agents" data-level="sl">Explain the terms oxidizing agent and reducing agent, and identify them in an equation.</li>
+          <li data-id="half-eq" data-level="sl">Deduce redox half-equations and overall equations in acidic or neutral solution.</li>
+          <li data-id="group-trends" data-level="sl">Predict the relative ease of oxidation of group 1 metals and of reduction of group 17 elements.</li>
+          <li data-id="activity" data-level="sl">Use an activity series, and deduce one from the results of displacement reactions.</li>
+          <li data-id="acid-metal" data-level="sl">Deduce equations for the reactions of reactive metals with dilute hydrochloric and sulfuric acid.</li>
+          <li data-id="electrodes" data-level="sl">Label the anode and cathode, and give their signs, in voltaic and electrolytic cells.</li>
+          <li data-id="voltaic" data-level="sl">Describe a primary (voltaic) cell and explain the flow of electrons in the wire and of ions in the salt bridge.</li>
+          <li data-id="secondary" data-level="sl">Deduce the charging reactions of a secondary cell from its discharge reactions, and compare primary, secondary and fuel cells.</li>
+          <li data-id="electrolysis" data-level="sl">Explain how current is conducted in an electrolytic cell and deduce the products of electrolysis of a molten salt.</li>
+          <li data-id="alcohol-ox" data-level="sl">Deduce equations for the oxidation of primary and secondary alcohols, and choose distillation or reflux.</li>
+          <li data-id="reduction" data-level="sl">Deduce equations for the reduction of carboxylic acids, aldehydes and ketones, and state the role of the hydride ion.</li>
+          <li data-id="hydrogenation" data-level="sl">Deduce the products of the reactions of hydrogen with alkenes and alkynes.</li>
+        </ul>
+        <p class="small muted">HL students: standard electrode potentials, cell potentials, ΔG° = −<i>nFE</i>°, electrolysis of aqueous solutions and electroplating are on the <a href="r3-2h.html">Additional HL page for 3.2</a>.</p>
+      </section>
+
+      <!-- ============================================================ 3.2.1 -->
+      <section class="topic-section" id="redox" data-toc="Oxidation and reduction">
+        <span class="section-code">Reactivity 3.2.1</span>
+        <h2>Oxidation and reduction</h2>
+
+        <p>Put a strip of magnesium into blue copper(II) sulfate solution. The magnesium gets a red-brown coating and the blue colour fades. Magnesium atoms have given electrons to copper(II) ions:</p>
+        <p class="r32-bigeq"><span class="chem">Mg(s) + Cu^2+(aq) -> Mg^2+(aq) + Cu(s)</span></p>
+        <p>One species loses electrons and another gains them, at the same time. That is a <dfn data-def="A reaction in which electrons are transferred: one species is oxidized while another is reduced.">redox reaction</dfn>. Oxidation and reduction always happen together, because the electrons have to go somewhere.</p>
+
+        <h3>Four ways to describe it</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Oxidation and reduction</caption>
+            <thead><tr><th scope="col">Description</th><th scope="col">Oxidation</th><th scope="col">Reduction</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">electrons</th><td>loss of electrons</td><td>gain of electrons</td></tr>
+              <tr><th scope="row">oxidation state</th><td>increase</td><td>decrease</td></tr>
+              <tr><th scope="row">oxygen</th><td>gain of oxygen</td><td>loss of oxygen</td></tr>
+              <tr><th scope="row">hydrogen</th><td>loss of hydrogen</td><td>gain of hydrogen</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The electron and oxidation state descriptions always work. The oxygen and hydrogen ones are handy for organic reactions, where no ions are involved. A memory aid: <b>OIL RIG</b>, oxidation is loss, reduction is gain (of electrons).</p>
+
+        <aside class="callout callout--key">
+          <p>Oxidation states keep count of electrons. If the oxidation state of an atom goes up, that atom has been oxidized. If it goes down, it has been reduced. In <span class="chem">Mg + Cu^2+ -> Mg^2+ + Cu</span>, magnesium goes from 0 to +2 (oxidized) and copper from +2 to 0 (reduced).</p>
+        </aside>
+
+        <h3>Oxidation states: a quick reminder</h3>
+        <p>You learned the rules in <a href="s3-1.html#oxidation">Structure 3.1.6</a>. An element is 0. The oxidation states in a compound add up to 0, and in an ion to its charge. Fluorine is −1, group 1 metals +1, group 2 metals +2, hydrogen +1 (−1 in metal hydrides) and oxygen −2 (−1 in peroxides). Find the unknown by subtraction.</p>
+        <p>Transition elements and most non-metals have <b>variable oxidation states</b>. Manganese is +2 in <span class="chem">Mn^2+</span>, +4 in <span class="chem">MnO2</span> and +7 in <span class="chem">MnO4-</span>. Sulfur is −2 in <span class="chem">H2S</span>, +4 in <span class="chem">SO2</span> and +6 in <span class="chem">SO4^2-</span>. A Roman numeral in a name shows which oxidation state is meant: iron(II) chloride is <span class="chem">FeCl2</span>, iron(III) chloride is <span class="chem">FeCl3</span>, and potassium manganate(VII) is <span class="chem">KMnO4</span>.</p>
+
+        <h3>Oxidizing agents and reducing agents</h3>
+        <p>An <dfn data-def="A species that oxidizes another species. It gains electrons and is itself reduced.">oxidizing agent</dfn> oxidizes another species by taking electrons from it. So the oxidizing agent is itself <b>reduced</b>. A <dfn data-def="A species that reduces another species. It loses electrons and is itself oxidized.">reducing agent</dfn> gives electrons to another species, so it is itself <b>oxidized</b>.</p>
+        <p>In the magnesium reaction, <span class="chem">Cu^2+</span> is the oxidizing agent and Mg is the reducing agent. Common oxidizing agents include <span class="chem">O2</span>, the halogens, acidified <span class="chem">MnO4-</span> and acidified <span class="chem">Cr2O7^2-</span>. Common reducing agents include reactive metals, <span class="chem">H2</span>, C and CO.</p>
+
+        <figure data-s1-widget="r3-2.oxstate" data-title="Who is oxidized? Who is reduced?">
+          <p class="widget__fallback">An interactive equation explorer appears here when JavaScript is on. Example: in MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O, Mn falls from +7 to +2 and Fe rises from +2 to +3, so MnO<sub>4</sub><sup>−</sup> is the oxidizing agent and Fe<sup>2+</sup> the reducing agent.</p>
+          <figcaption>Choose an equation, work out the oxidation states, then pick the oxidizing agent and the reducing agent. Two of the equations are not redox at all. The Calculator mode finds oxidation states for any species with one unknown.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 1">
+          <h3 class="worked__title">Finding the agents</h3>
+          <div class="worked__problem">
+            <p>Acidified potassium dichromate(VI) reacts with sulfite ions:</p>
+            <p><span class="chem">Cr2O7^2- + 3SO3^2- + 8H+ -> 2Cr^3+ + 3SO4^2- + 4H2O</span></p>
+            <p>Identify the oxidizing agent and the reducing agent.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Assign oxidation states to chromium">
+              <p class="worked__why">Start with the atoms whose oxidation state might change: not O (−2) or H (+1).</p>
+              <div class="worked__math">in <span class="chem">Cr2O7^2-</span>: 2<i>x</i> + 7(−2) = −2, so <i>x</i> = +6</div>
+              <div class="worked__math">in <span class="chem">Cr^3+</span>: +3</div>
+            </li>
+            <li data-title="Assign oxidation states to sulfur">
+              <div class="worked__math">in <span class="chem">SO3^2-</span>: <i>x</i> + 3(−2) = −2, so <i>x</i> = +4</div>
+              <div class="worked__math">in <span class="chem">SO4^2-</span>: <i>x</i> + 4(−2) = −2, so <i>x</i> = +6</div>
+            </li>
+            <li data-title="Decide what is oxidized and reduced">
+              <p class="worked__why">Down means reduced; up means oxidized.</p>
+              <div class="worked__math">Cr: +6 → +3, reduced</div>
+              <div class="worked__math">S: +4 → +6, oxidized</div>
+            </li>
+            <li data-title="Name the agents as species">
+              <p class="worked__why">The agent is the whole reactant species that contains the atom, not the atom alone.</p>
+              <div class="worked__math">oxidizing agent: <b><span class="chem">Cr2O7^2-</span></b>; reducing agent: <b><span class="chem">SO3^2-</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>The oxidizing agent is <span class="chem">Cr2O7^2-</span> (it is reduced). The reducing agent is <span class="chem">SO3^2-</span> (it is oxidized). <span class="chem">H+</span> is neither: its oxidation state does not change.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2" data-tolerance="0.1" data-label="Oxidation state (with sign)">
+          <div class="tryit__q"><p>Deduce the oxidation state of sulfur in sodium thiosulfate, <span class="chem">Na2S2O3</span>. Type the sign first, for example +3.</p></div>
+          <ol class="tryit__hints">
+            <li>Na is +1 and O is −2. The compound is neutral.</li>
+            <li>2(+1) + 2<i>x</i> + 3(−2) = 0.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">2(+1) + 2<i>x</i> + 3(−2) = 0, so 2<i>x</i> = +4 and <i>x</i> = +2</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Students often name the oxidizing agent as the species that is oxidized. It is the other way round: the oxidizing agent is <em>reduced</em>. Also, name the whole species: “<span class="chem">MnO4-</span> is the oxidizing agent”, not “Mn is the oxidizing agent”.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Write oxidation states with the sign first: +6, −1. When asked to identify an agent, give the formula of the reactant species. To show that a reaction is redox, quote the oxidation states before and after for the element oxidized and the element reduced.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>The rules for oxidation states, including hydrides and peroxides, belong to Structure 3.1.6. Why transition elements show variable oxidation states is an Additional HL idea in Structure 3.1. Here you only need to work out and use the values.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.1" data-count="4" data-title="Oxidation and reduction: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.2 -->
+      <section class="topic-section" id="half-equations" data-toc="Half-equations">
+        <span class="section-code">Reactivity 3.2.2</span>
+        <h2>Half-equations</h2>
+
+        <p>A redox equation hides two processes. A <dfn data-def="An equation showing either the oxidation or the reduction part of a redox reaction, with the electrons lost or gained.">half-equation</dfn> shows one of them on its own, with the electrons written in:</p>
+        <ul>
+          <li>oxidation: <span class="chem">Mg -> Mg^2+ + 2e-</span> (electrons on the right: lost)</li>
+          <li>reduction: <span class="chem">Cu^2+ + 2e- -> Cu</span> (electrons on the left: gained)</li>
+        </ul>
+        <p>Add the two half-equations and the electrons cancel. That gives the overall equation.</p>
+
+        <h3>Balancing in acidic or neutral solution</h3>
+        <p>Many oxidizing agents contain oxygen. Their reactions happen in water, often with acid. You balance them with <span class="chem">H2O</span> and <span class="chem">H+</span>, always in this order:</p>
+        <ol>
+          <li>Write the species that changes and what it becomes.</li>
+          <li>Balance the atoms that are not O or H.</li>
+          <li>Balance O by adding <span class="chem">H2O</span> to the side short of oxygen.</li>
+          <li>Balance H by adding <span class="chem">H+</span> to the side short of hydrogen.</li>
+          <li>Balance the charge by adding electrons, <span class="chem">e-</span>, to the more positive side.</li>
+        </ol>
+        <p>Then check: the atoms balance, and the total charge is the same on both sides.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">The manganate(VII) half-equation</h3>
+          <div class="worked__problem"><p>In acidic solution, manganate(VII) ions, <span class="chem">MnO4-</span>, are reduced to <span class="chem">Mn^2+</span>. Deduce the half-equation.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Balance Mn">
+              <p class="worked__why">There is one Mn on each side already.</p>
+              <div class="worked__math"><span class="chem">MnO4- -> Mn^2+</span></div>
+            </li>
+            <li data-title="Balance O with water">
+              <p class="worked__why">Four O on the left, none on the right.</p>
+              <div class="worked__math"><span class="chem">MnO4- -> Mn^2+ + 4H2O</span></div>
+            </li>
+            <li data-title="Balance H with H+">
+              <p class="worked__why">The water brought in 8 H atoms.</p>
+              <div class="worked__math"><span class="chem">MnO4- + 8H+ -> Mn^2+ + 4H2O</span></div>
+            </li>
+            <li data-title="Balance the charge">
+              <p class="worked__why">Left: −1 + 8 = +7. Right: +2. Add 5 electrons to the left.</p>
+              <div class="worked__math"><b><span class="chem">MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O</span>. Electrons are gained, so this is a reduction. Mn goes from +7 to +2, which is also a change of 5.</p></div>
+        </div>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 3">
+          <h3 class="worked__title">Combining two half-equations</h3>
+          <div class="worked__problem"><p>Acidified manganate(VII) oxidizes iron(II) ions to iron(III) ions. Deduce the overall ionic equation.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Write both half-equations">
+              <div class="worked__math">reduction: <span class="chem">MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O</span></div>
+              <div class="worked__math">oxidation: <span class="chem">Fe^2+ -> Fe^3+ + e-</span></div>
+            </li>
+            <li data-title="Make the electrons equal">
+              <p class="worked__why">5 electrons are gained, so 5 must be lost: multiply the oxidation by 5.</p>
+              <div class="worked__math"><span class="chem">5Fe^2+ -> 5Fe^3+ + 5e-</span></div>
+            </li>
+            <li data-title="Add and cancel the electrons">
+              <div class="worked__math"><b><span class="chem">MnO4- + 8H+ + 5Fe^2+ -> Mn^2+ + 4H2O + 5Fe^3+</span></b></div>
+            </li>
+            <li data-title="Check the charge">
+              <p class="worked__why" data-label="Check">Both sides must have the same total charge.</p>
+              <div class="worked__math">left: −1 + 8 + 10 = +17; right: +2 + 15 = +17</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">MnO4- + 8H+ + 5Fe^2+ -> Mn^2+ + 5Fe^3+ + 4H2O</span></p></div>
+        </div>
+
+        <figure data-s1-widget="r3-2.half" data-title="Half-equation balancer">
+          <p class="widget__fallback">An interactive balancer appears here when JavaScript is on. It balances a half-equation in four steps (other atoms, O with H<sub>2</sub>O, H with H<sup>+</sup>, charge with electrons) and combines two half-equations.</p>
+          <figcaption>Choose a change and press Next step. Try each step yourself first, then check the table of atoms and charge. In Combine mode, pick a reduction and an oxidation and see how the electrons are made equal and cancelled.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="3" data-tolerance="0.1" data-label="Number of electrons">
+          <div class="tryit__q"><p>In acidic solution, nitrate ions are reduced to nitrogen monoxide: <span class="chem">NO3- -> NO</span>. Deduce the balanced half-equation. How many electrons does it contain?</p></div>
+          <ol class="tryit__hints">
+            <li>Two O atoms are missing on the right: add 2H<sub>2</sub>O there. Then add H<sup>+</sup> on the left.</li>
+            <li>After the water and H<sup>+</sup> steps the left-hand charge is −1 + 4 = +3 and the right-hand charge is 0.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><span class="chem">NO3- + 4H+ + 3e- -> NO + 2H2O</span>: 3 electrons (N goes from +5 to +2)</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Three slips cost marks. Balancing the atoms but not the charge. Putting the electrons on the wrong side (they are on the left for a reduction). Using <span class="chem">OH-</span>: in acidic solution only <span class="chem">H2O</span> and <span class="chem">H+</span> are used.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>A typical three-mark question gives one mark for each balanced half-equation and one for the overall equation with the electrons cancelled. State symbols are not needed unless asked. Either a single arrow or an equilibrium sign is accepted in a half-equation.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You only need to balance equations in acidic or neutral solution. Balancing in alkaline (basic) solution, with <span class="chem">OH-</span>, is not required.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.2" data-count="4" data-title="Half-equations: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.3 -->
+      <section class="topic-section" id="activity" data-toc="Trends and the activity series">
+        <span class="section-code">Reactivity 3.2.3</span>
+        <h2>Trends in groups and the activity series</h2>
+
+        <p>How easily an element is oxidized or reduced depends on how strongly its atoms hold electrons. You can predict this from the periodic table.</p>
+
+        <h3>Group 1: easier to oxidize going down</h3>
+        <p>A group 1 metal reacts by losing its one outer electron: <span class="chem">M -> M+ + e-</span>. Going down the group, the atoms get larger. The outer electron is further from the nucleus and more shielded by inner electrons, so it is lost more easily. Caesium is oxidized more easily than potassium, which is oxidized more easily than lithium. Group 1 metals become stronger reducing agents going down.</p>
+
+        <h3>Group 17: harder to reduce going down</h3>
+        <p>A halogen reacts by gaining electrons: <span class="chem">X2 + 2e- -> 2X-</span>. Going down the group, the incoming electron enters a shell further from the nucleus and more shielded, so it is attracted less strongly. The halogens become weaker oxidizing agents going down: chlorine is stronger than bromine, which is stronger than iodine.</p>
+        <p>So a halogen oxidizes the halide ions of any halogen below it:</p>
+        <ul>
+          <li><span class="chem">Cl2(aq) + 2Br-(aq) -> 2Cl-(aq) + Br2(aq)</span>: the colourless solution turns yellow-orange.</li>
+          <li><span class="chem">Br2(aq) + 2I-(aq) -> 2Br-(aq) + I2(aq)</span>: the solution turns brown.</li>
+          <li><span class="chem">I2</span> with <span class="chem">Cl-</span> or <span class="chem">Br-</span>: no reaction.</li>
+        </ul>
+
+        <h3>The activity series of metals</h3>
+        <p>An <dfn data-def="A list of metals in order of how easily they are oxidized, the most reactive first.">activity series</dfn> ranks metals by how easily they are oxidized. A metal higher in the series is a stronger reducing agent. It can reduce the ions of any metal below it, so it <b>displaces</b> that metal from a solution of its ions:</p>
+        <p class="r32-bigeq"><span class="chem">Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)</span></p>
+        <p>Part of the series, most reactive first: <span class="mono">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).</p>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet has an activity series. Use it in exams: you do not need to learn the order. Check the order of any metal you use against your copy of the booklet.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-2.displace" data-title="Displacement tester">
+          <p class="widget__fallback">An interactive displacement tester appears here when JavaScript is on. Example: zinc in copper(II) sulfate solution gets a red-brown coating of copper and the blue colour fades, because zinc is above copper in the activity series.</p>
+          <figcaption>Choose a metal and a solution, or a halogen and a halide solution. Predict first, then check. Show the results grid and count the ticks in each row: that ranking is the activity series.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 4">
+          <h3 class="worked__title">An activity series from experimental results</h3>
+          <div class="worked__problem">
+            <p>Three metals were added to solutions of each other’s nitrates. A tick means a deposit formed.</p>
+            <div class="table-scroll">
+              <table class="data">
+                <caption>Displacement results</caption>
+                <thead><tr><th scope="col">Metal</th><th scope="col">A nitrate</th><th scope="col">B nitrate</th><th scope="col">C nitrate</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">A</th><td>—</td><td>✗ no reaction</td><td>✓ deposit</td></tr>
+                  <tr><th scope="row">B</th><td>✓ deposit</td><td>—</td><td>✓ deposit</td></tr>
+                  <tr><th scope="row">C</th><td>✗ no reaction</td><td>✗ no reaction</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Deduce the order of reactivity.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Read what each tick means">
+              <p class="worked__why">A deposit forms only if the added metal is more reactive than the metal in the solution.</p>
+              <div class="worked__math">B displaces A and C; A displaces C; C displaces nothing</div>
+            </li>
+            <li data-title="Count the displacements">
+              <div class="worked__math">B: 2; A: 1; C: 0</div>
+            </li>
+            <li data-title="Rank">
+              <div class="worked__math"><b>B &gt; A &gt; C</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>B is the most reactive (the strongest reducing agent) and C the least reactive.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Bromine displaces chlorine” is wrong. A halogen can only displace a halogen <em>below</em> it. Also check the solution: an unreactive metal does not displace a reactive one, so copper in zinc sulfate solution shows no change at all.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>To explain a trend, use the atom: size (number of shells), distance of the electron from the nucleus, shielding, and so the strength of attraction. Then link it to losing (group 1) or gaining (group 17) electrons.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>At SL you predict reactions from the activity series and group position only. Standard electrode potentials, which put numbers on this, are Additional HL.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.3" data-count="4" data-title="Trends and activity series: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.4 -->
+      <section class="topic-section" id="acids-metals" data-toc="Metals and acids">
+        <span class="section-code">Reactivity 3.2.4</span>
+        <h2>Reactive metals with acids</h2>
+
+        <p>A metal above hydrogen in the activity series reacts with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves.</p>
+        <p class="r32-bigeq"><span class="chem">metal + acid -> salt + hydrogen</span></p>
+        <ul>
+          <li><span class="chem">Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)</span></li>
+          <li><span class="chem">Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g)</span></li>
+          <li><span class="chem">Fe(s) + 2HCl(aq) -> FeCl2(aq) + H2(g)</span> (iron(II) chloride forms)</li>
+          <li><span class="chem">2Al(s) + 6HCl(aq) -> 2AlCl3(aq) + 3H2(g)</span></li>
+        </ul>
+        <p>This is a redox reaction. The metal is oxidized and the hydrogen ions are reduced. The chloride or sulfate ions are spectators, so the ionic equation is shorter:</p>
+        <p class="r32-bigeq"><span class="chem">Mg(s) + 2H+(aq) -> Mg^2+(aq) + H2(g)</span></p>
+        <p>Metals below hydrogen, such as copper, silver and gold, cannot reduce <span class="chem">H+</span>. They do not react with dilute hydrochloric or sulfuric acid.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 5">
+          <h3 class="worked__title">Volume of hydrogen from a metal</h3>
+          <div class="worked__problem"><p>1.31 g of zinc reacts completely with excess dilute sulfuric acid. Calculate the volume of hydrogen formed, measured at STP.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Write the equation">
+              <div class="worked__math"><span class="chem">Zn + H2SO4 -> ZnSO4 + H2</span>; 1 mol Zn gives 1 mol <span class="chem">H2</span></div>
+            </li>
+            <li data-title="Find the amount of zinc">
+              <p class="worked__why">Use n = m / M with Ar(Zn) = 65.38 from the data booklet.</p>
+              <div class="worked__math"><i>n</i>(Zn) = 1.31 g / 65.38 g mol<sup>−1</sup> = 0.020037 mol</div>
+            </li>
+            <li data-title="Convert to a gas volume">
+              <p class="worked__why">At STP the molar volume of an ideal gas is 22.7 dm<sup>3</sup> mol<sup>−1</sup>.</p>
+              <div class="worked__math"><i>V</i> = 0.020037 mol × 22.7 dm<sup>3</sup> mol<sup>−1</sup> = 0.45483 dm<sup>3</sup></div>
+            </li>
+            <li data-title="Round to the data">
+              <p class="worked__why">1.31 g has 3 significant figures.</p>
+              <div class="worked__math"><i>V</i> = <b>0.455 dm<sup>3</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>0.455 dm<sup>3</sup> of hydrogen</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="0.68072" data-tolerance="1%" data-sigfigs="3" data-unit="dm3" data-label="Volume of hydrogen">
+          <div class="tryit__q"><p>0.729 g of magnesium reacts with excess dilute hydrochloric acid. Calculate the volume of hydrogen produced at STP.</p></div>
+          <ol class="tryit__hints">
+            <li>1 mol of Mg gives 1 mol of <span class="chem">H2</span>. Use Ar(Mg) = 24.31.</li>
+            <li><i>n</i>(Mg) = 0.729 / 24.31 mol. Multiply by 22.7 dm<sup>3</sup> mol<sup>−1</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(<span class="chem">H2</span>) = 0.729 g / 24.31 g mol<sup>−1</sup> = 0.029988 mol</div>
+            <div class="worked__math"><i>V</i> = 0.029988 mol × 22.7 dm<sup>3</sup> mol<sup>−1</sup> = 0.681 dm<sup>3</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Hydrogen is released as <span class="chem">H2</span> molecules, not H atoms. Iron forms iron(II) salts with these acids, not iron(III). And “copper reacts slowly with dilute acid” is wrong: copper does not react with dilute hydrochloric or sulfuric acid at all.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You need equations for reactive metals with dilute hydrochloric and sulfuric acid. Reactions of metals with nitric acid, which do not give hydrogen in the usual way, are not required.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.4" data-count="3" data-title="Metals and acids: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.5 + 3.2.6 -->
+      <section class="topic-section" id="cells" data-toc="Electrodes and voltaic cells">
+        <span class="section-code">Reactivity 3.2.5 and 3.2.6</span>
+        <h2>Anode, cathode and primary (voltaic) cells</h2>
+
+        <p>If a reducing agent and an oxidizing agent are kept apart, the electrons have to travel through a wire to get from one to the other. That flow of electrons is an electric current. This is an <dfn data-def="A system in which redox reactions take place at two electrodes, connected by an external circuit.">electrochemical cell</dfn>.</p>
+
+        <h3>Anode and cathode</h3>
+        <p>The two electrodes are named by what happens at them, in every kind of cell:</p>
+        <ul>
+          <li>The <dfn data-def="The electrode where oxidation takes place.">anode</dfn> is where <b>oxidation</b> happens.</li>
+          <li>The <dfn data-def="The electrode where reduction takes place.">cathode</dfn> is where <b>reduction</b> happens.</li>
+        </ul>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Electrode signs in the two kinds of cell</caption>
+            <thead><tr><th scope="col">Cell</th><th scope="col">Anode</th><th scope="col">Cathode</th><th scope="col">Energy change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">voltaic (primary) cell</th><td>oxidation, negative (−)</td><td>reduction, positive (+)</td><td>chemical → electrical</td></tr>
+              <tr><th scope="row">electrolytic cell</th><td>oxidation, positive (+)</td><td>reduction, negative (−)</td><td>electrical → chemical</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The signs swap, but the processes do not. In a voltaic cell the anode pushes out the electrons it makes, so it is negative. In an electrolytic cell the power supply pulls electrons out of the anode, so it is connected to the positive terminal.</p>
+
+        <h3>A primary (voltaic) cell</h3>
+        <p>A <dfn data-def="An electrochemical cell that converts energy from a spontaneous redox reaction into electrical energy.">primary (voltaic) cell</dfn> converts energy from a spontaneous redox reaction into electrical energy. A simple one has two half-cells:</p>
+        <ul>
+          <li>Each <b>half-cell</b> is a metal electrode dipping into a solution of its own ions, such as Zn in <span class="chem">Zn^2+(aq)</span>.</li>
+          <li>An <b>external circuit</b> (a wire, often with a voltmeter) joins the two electrodes.</li>
+          <li>A <dfn data-def="A tube or strip of paper containing an ionic solution, such as KNO3(aq), that joins the two half-cells and lets ions move between them.">salt bridge</dfn> joins the two solutions.</li>
+        </ul>
+        <p>The more reactive metal (higher in the activity series) is oxidized. It is the anode. Its electrons flow through the wire to the other electrode, the cathode, where metal ions are reduced. In the zinc–copper cell:</p>
+        <ul>
+          <li>anode (−): <span class="chem">Zn(s) -> Zn^2+(aq) + 2e-</span></li>
+          <li>cathode (+): <span class="chem">Cu^2+(aq) + 2e- -> Cu(s)</span></li>
+          <li>overall: <span class="chem">Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)</span></li>
+        </ul>
+        <p>As the cell works, positive <span class="chem">Zn^2+</span> ions build up in one beaker and <span class="chem">Cu^2+</span> ions are removed from the other. The salt bridge stops this charge from building up. Its negative ions (for example <span class="chem">NO3-</span>) move towards the anode compartment and its positive ions (<span class="chem">K+</span>) towards the cathode compartment. This completes the circuit and keeps both solutions neutral.</p>
+
+        <figure data-s1-widget="r3-2.voltaic" data-title="Build a voltaic cell">
+          <p class="widget__fallback">An interactive voltaic cell appears here when JavaScript is on. Example: in a Zn/Cu cell, zinc is the anode (−) and copper the cathode (+). Electrons flow through the wire from Zn to Cu; nitrate ions in the salt bridge move towards the zinc half-cell.</p>
+          <figcaption>Choose a metal for each half-cell. The more reactive metal becomes the anode. Press Animate electrons to watch them move through the wire: they never enter the salt bridge. The readout gives both half-equations.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 6">
+          <h3 class="worked__title">Describing a voltaic cell</h3>
+          <div class="worked__problem"><p>A cell is made from an iron electrode in <span class="chem">Fe^2+(aq)</span> and a silver electrode in <span class="chem">Ag+(aq)</span>. Identify the anode, write the half-equations, and state the direction of electron flow.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Find the more reactive metal">
+              <p class="worked__why">The more reactive metal is oxidized, so it is the anode.</p>
+              <div class="worked__math">Fe is above Ag in the activity series: Fe is the anode (−)</div>
+            </li>
+            <li data-title="Write the half-equations">
+              <div class="worked__math">anode: <span class="chem">Fe -> Fe^2+ + 2e-</span></div>
+              <div class="worked__math">cathode: <span class="chem">Ag+ + e- -> Ag</span></div>
+            </li>
+            <li data-title="Combine them">
+              <p class="worked__why">Two silver ions take the two electrons from one iron atom.</p>
+              <div class="worked__math"><span class="chem">Fe + 2Ag+ -> Fe^2+ + 2Ag</span></div>
+            </li>
+            <li data-title="State the electron flow">
+              <div class="worked__math"><b>from Fe to Ag through the external wire</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Iron is the anode. Electrons flow through the wire from the iron electrode to the silver electrode, where silver is deposited.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Electrons never flow through the salt bridge or the solutions. Electrons move in the wire; ions move in the solutions and the salt bridge. Also, the cathode is not “always negative”: in a voltaic cell it is positive.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>On a cell diagram, draw the electron arrow along the wire from the anode to the cathode, and label the salt bridge. If asked about ion movement, say which ions move towards which half-cell: anions towards the anode, cations towards the cathode.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>At SL, cells are qualitative. Cell voltages, standard electrode potentials and the standard hydrogen electrode are Additional HL, on the <a href="r3-2h.html">3.2 Additional HL page</a>.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.5, Reactivity 3.2.6" data-count="4" data-title="Electrodes and voltaic cells: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.7 -->
+      <section class="topic-section" id="secondary" data-toc="Secondary cells">
+        <span class="section-code">Reactivity 3.2.7</span>
+        <h2>Secondary (rechargeable) cells</h2>
+
+        <p>In a primary cell, the reaction stops when the reactants run out, and the cell is thrown away. In a <dfn data-def="A cell whose redox reactions can be reversed by applying electrical energy, so it can be recharged.">secondary (rechargeable) cell</dfn>, the redox reactions can be reversed by applying electrical energy. The cell is recharged and used again.</p>
+        <ul>
+          <li><b>Discharging</b>: the cell is a voltaic cell. A spontaneous reaction converts chemical energy into electrical energy.</li>
+          <li><b>Charging</b>: an external power supply forces the reverse, non-spontaneous reaction. The cell works as an electrolytic cell and stores electrical energy as chemical energy.</li>
+        </ul>
+        <p>So to get the charging reactions, reverse each discharge reaction. The electrode that was oxidized is now reduced, so the anode and cathode swap roles.</p>
+
+        <h3>An example: the lead–acid battery</h3>
+        <p>Car batteries contain lead and lead(IV) oxide plates in sulfuric acid. During discharge:</p>
+        <ul>
+          <li>at the lead plate (anode): <span class="chem">Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e-</span></li>
+          <li>at the lead(IV) oxide plate (cathode): <span class="chem">PbO2(s) + 4H+(aq) + SO4^2-(aq) + 2e- -> PbSO4(s) + 2H2O(l)</span></li>
+        </ul>
+        <p>Other secondary cells, such as the lithium-ion cells in phones and electric cars, follow the same idea. In the exam the electrode equations are given to you.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 7">
+          <h3 class="worked__title">From discharge to charge</h3>
+          <div class="worked__problem"><p>Using the lead–acid equations above, deduce the reaction at the lead(IV) oxide plate during charging, and state whether that plate is then the anode or the cathode.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Reverse the discharge equation">
+              <p class="worked__why">Charging runs each electrode reaction backwards.</p>
+              <div class="worked__math"><span class="chem">PbSO4 + 2H2O -> PbO2 + 4H+ + SO4^2- + 2e-</span></div>
+            </li>
+            <li data-title="Name the process">
+              <p class="worked__why">Electrons now appear on the right: they are lost.</p>
+              <div class="worked__math">oxidation: Pb goes from +2 to +4</div>
+            </li>
+            <li data-title="Name the electrode">
+              <div class="worked__math">oxidation happens at the <b>anode</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>During charging, <span class="chem">PbSO4 + 2H2O -> PbO2 + 4H+ + SO4^2- + 2e-</span> at the lead(IV) oxide plate, which is now the anode.</p></div>
+        </div>
+
+        <h3>Comparing cells</h3>
+        <p>A <b>fuel cell</b> is a third kind: it is supplied with a fuel (such as hydrogen) and oxygen continuously, and runs as long as they are supplied.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Primary, secondary and fuel cells</caption>
+            <thead><tr><th scope="col">Cell</th><th scope="col">Advantages</th><th scope="col">Disadvantages</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">primary</th><td>cheap to buy; light; long shelf life; ready to use</td><td>used once, then thrown away; more waste; some contain toxic metals</td></tr>
+              <tr><th scope="row">secondary</th><td>recharged many times; lower cost over its life; less waste</td><td>more expensive to buy; slow to recharge; capacity falls with use; some contain toxic or scarce metals (lead, cobalt)</td></tr>
+              <tr><th scope="row">fuel cell</th><td>runs as long as fuel is supplied; quick to refuel; a hydrogen cell only produces water</td><td>hydrogen is hard to store and transport; most hydrogen is made from fossil fuels; expensive catalysts</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>“Deduce the charging reaction” means reverse the given discharge equation exactly, including state symbols. For “discuss”, give advantages <em>and</em> disadvantages, and compare the cells directly.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You do not need to memorize the equations of any named battery; they are given. Fuel cell electrode equations belong to Reactivity 1.3. Here fuel cells appear only in the comparison.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.7" data-count="3" data-title="Secondary cells: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.8 -->
+      <section class="topic-section" id="electrolysis" data-toc="Electrolysis of molten salts">
+        <span class="section-code">Reactivity 3.2.8</span>
+        <h2>Electrolytic cells: electrolysis of molten salts</h2>
+
+        <p>An <dfn data-def="An electrochemical cell that uses electrical energy to bring about a non-spontaneous redox reaction.">electrolytic cell</dfn> does the opposite of a voltaic cell. It converts electrical energy into chemical energy, to bring about a redox reaction that would not happen by itself. Breaking down a compound this way is <dfn data-def="The decomposition of a compound, molten or in solution, by passing an electric current through it.">electrolysis</dfn>.</p>
+        <p>The cell needs a direct current power supply, two inert electrodes (usually graphite) and an <dfn data-def="A molten ionic compound or a solution that conducts electricity because it contains mobile ions.">electrolyte</dfn>. Here the electrolyte is a molten ionic compound.</p>
+
+        <h3>How the current flows</h3>
+        <ul>
+          <li>In the wires, the current is carried by <b>electrons</b>.</li>
+          <li>In the molten salt, the current is carried by <b>moving ions</b>. Positive ions (cations) move to the cathode (−); negative ions (anions) move to the anode (+).</li>
+          <li>At the electrodes, electrons are transferred: cations gain electrons at the cathode and anions lose electrons at the anode.</li>
+        </ul>
+        <p>A solid ionic compound does not conduct: its ions are held in fixed positions in the lattice. Once it melts, the ions can move.</p>
+
+        <h3>Products of a molten binary salt</h3>
+        <p>A molten salt contains only its own two ions, so the products are always the two elements: the <b>metal at the cathode</b> and the <b>non-metal at the anode</b>. For molten sodium chloride:</p>
+        <ul>
+          <li>cathode (−): <span class="chem">Na+ + e- -> Na(l)</span> (reduction)</li>
+          <li>anode (+): <span class="chem">2Cl- -> Cl2(g) + 2e-</span> (oxidation)</li>
+          <li>overall: <span class="chem">2NaCl(l) -> 2Na(l) + Cl2(g)</span></li>
+        </ul>
+
+        <figure data-s1-widget="r3-2.electrolysis" data-title="Electrolysis of a molten salt">
+          <p class="widget__fallback">An interactive electrolytic cell appears here when JavaScript is on. Example: in molten lead(II) bromide, Pb<sup>2+</sup> ions move to the cathode and are reduced to lead; Br<sup>−</sup> ions move to the anode and are oxidized to bromine.</p>
+          <figcaption>Choose a salt. Switch between solid and molten: only the melt conducts. Press Move the ions to see cations drift to the cathode and anions to the anode. The readout gives both half-equations.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 8">
+          <h3 class="worked__title">Molten magnesium chloride</h3>
+          <div class="worked__problem"><p>Molten magnesium chloride is electrolysed with graphite electrodes. Deduce the product at each electrode and write the half-equations.</p></div>
+          <ol class="worked__steps">
+            <li data-title="List the ions">
+              <div class="worked__math"><span class="chem">MgCl2(l)</span> contains <span class="chem">Mg^2+</span> and <span class="chem">Cl-</span></div>
+            </li>
+            <li data-title="Cathode (−): the cation is reduced">
+              <div class="worked__math"><span class="chem">Mg^2+ + 2e- -> Mg</span></div>
+            </li>
+            <li data-title="Anode (+): the anion is oxidized">
+              <p class="worked__why">Chlorine is diatomic, so two chloride ions are needed.</p>
+              <div class="worked__math"><span class="chem">2Cl- -> Cl2 + 2e-</span></div>
+            </li>
+            <li data-title="Overall">
+              <div class="worked__math"><b><span class="chem">MgCl2(l) -> Mg(l) + Cl2(g)</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Magnesium forms at the cathode and chlorine gas at the anode.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Electrons flow through the molten electrolyte” is wrong: ions move in the melt. And do not carry the voltaic signs across: in electrolysis the anode is <em>positive</em>.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>To explain conduction, say “the ions are free to move” in the melt (or “mobile ions”), not “free electrons”. For products, name the element and its electrode, and write the half-equation with the right number of electrons.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>At SL, electrolysis means molten salts only. Electrolysis of aqueous solutions (where water can react) and electroplating are Additional HL. Calculations with charge and current (Faraday’s laws) are not in this course.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.8" data-count="3" data-title="Electrolysis: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.9 -->
+      <section class="topic-section" id="alcohol-oxidation" data-toc="Oxidation of alcohols">
+        <span class="section-code">Reactivity 3.2.9</span>
+        <h2>Oxidation of alcohols</h2>
+
+        <p>Organic molecules can be oxidized too. Here the oxygen and hydrogen descriptions are the easiest: oxidation adds oxygen or removes hydrogen. In equations the oxidizing agent is written as <b>[O]</b>.</p>
+        <p>A common oxidizing agent is acidified potassium dichromate(VI). When it oxidizes something, the orange <span class="chem">Cr2O7^2-</span> ion is reduced to green <span class="chem">Cr^3+</span>. Acidified potassium manganate(VII) also works.</p>
+
+        <h3>What happens depends on the class of alcohol</h3>
+        <figure class="r32-figure">
+          <div class="r32-figrow">
+            <div class="r32-fig"><div data-s1-mol="skeletal" data-spec='{"chain":["","","","OH"],"scale":30,"label":"Skeletal formula of propan-1-ol"}'></div><p>propan-1-ol, a primary alcohol: the C–OH carbon is bonded to one other carbon</p></div>
+            <div class="r32-fig"><div data-s1-mol="skeletal" data-spec='{"chain":3,"subs":{"2":"OH"},"scale":30,"label":"Skeletal formula of propan-2-ol"}'></div><p>propan-2-ol, a secondary alcohol: bonded to two carbons</p></div>
+            <div class="r32-fig"><div data-s1-mol="skeletal" data-spec='{"chain":3,"subs":{"2":["OH","C"]},"scale":30,"label":"Skeletal formula of 2-methylpropan-2-ol"}'></div><p>2-methylpropan-2-ol, a tertiary alcohol: bonded to three carbons</p></div>
+          </div>
+          <figcaption>Primary, secondary and tertiary alcohols (Structure 3.2). Only primary and secondary alcohols are oxidized here, because only they have a hydrogen atom on the C–OH carbon.</figcaption>
+        </figure>
+        <ul>
+          <li>A <b>primary alcohol</b> is oxidized in two steps: first to an <b>aldehyde</b>, then to a <b>carboxylic acid</b>.</li>
+          <li>A <b>secondary alcohol</b> is oxidized to a <b>ketone</b>. A ketone is not oxidized further.</li>
+          <li>A <b>tertiary alcohol</b> is not oxidized under these conditions. The dichromate stays orange.</li>
+        </ul>
+
+        <h3>Distillation or reflux?</h3>
+        <p>An aldehyde has a lower boiling point than the alcohol it came from, because it cannot hydrogen-bond with itself. You can use that:</p>
+        <ul>
+          <li><b>Distillation</b>: heat gently and distil the aldehyde off as soon as it forms. It leaves the flask before it can be oxidized further, so you collect the <b>aldehyde</b>.</li>
+          <li><b>Reflux</b>: heat with a vertical condenser, so vapour condenses and runs back into the flask. Everything stays in contact with the oxidizing agent, so the aldehyde is oxidized on to the <b>carboxylic acid</b>.</li>
+        </ul>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Oxidation of alcohols with acidified dichromate(VI)</caption>
+            <thead><tr><th scope="col">Alcohol</th><th scope="col">Conditions</th><th scope="col">Equation</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ethanol (primary)</th><td>distil off the product</td><td><span class="chem">CH3CH2OH + [O] -> CH3CHO + H2O</span></td></tr>
+              <tr><th scope="row">ethanol (primary)</th><td>reflux</td><td><span class="chem">CH3CH2OH + 2[O] -> CH3COOH + H2O</span></td></tr>
+              <tr><th scope="row">propan-2-ol (secondary)</th><td>heat (either)</td><td><span class="chem">CH3CH(OH)CH3 + [O] -> CH3COCH3 + H2O</span></td></tr>
+              <tr><th scope="row">2-methylpropan-2-ol (tertiary)</th><td>heat</td><td>no reaction</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r3-2.organic" data-title="Organic redox explorer">
+          <p class="widget__fallback">An interactive explorer appears here when JavaScript is on. Example: ethanol distilled with acidified dichromate gives ethanal; heated under reflux it gives ethanoic acid; 2-methylpropan-2-ol does not react.</p>
+          <figcaption>Oxidize: choose an alcohol and switch between distillation and reflux. Reduce: follow a carboxylic acid, aldehyde or ketone back to an alcohol. Hydrogenate: add one or two moles of hydrogen to an alkene or an alkyne.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 9">
+          <h3 class="worked__title">Two steps for a primary alcohol</h3>
+          <div class="worked__problem"><p>Propan-1-ol is heated under reflux with excess acidified potassium dichromate(VI). Write equations for both steps, using [O], and name the products.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Classify the alcohol">
+              <div class="worked__math"><span class="chem">CH3CH2CH2OH</span>: the OH carbon is bonded to one carbon, so primary</div>
+            </li>
+            <li data-title="Step 1: to the aldehyde">
+              <p class="worked__why">[O] removes two H atoms (from O and from C) as water.</p>
+              <div class="worked__math"><span class="chem">CH3CH2CH2OH + [O] -> CH3CH2CHO + H2O</span> (propanal)</div>
+            </li>
+            <li data-title="Step 2: to the acid">
+              <p class="worked__why">Under reflux the propanal stays and gains an O atom.</p>
+              <div class="worked__math"><span class="chem">CH3CH2CHO + [O] -> CH3CH2COOH</span> (propanoic acid)</div>
+            </li>
+            <li data-title="Check">
+              <p class="worked__why" data-label="Check">Count atoms on each side of each equation, including the [O].</p>
+              <div class="worked__math">overall: <b><span class="chem">CH3CH2CH2OH + 2[O] -> CH3CH2COOH + H2O</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Propanal is formed first, then propanoic acid. The solution turns from orange to green.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two common slips: swapping the methods (distillation gives the aldehyde; reflux gives the acid), and “oxidizing” a tertiary alcohol to a ketone. Also remember the water: <span class="chem">RCH2OH + [O] -> RCHO + H2O</span>.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Equations written with [O] are accepted. Give the conditions in full, for example “acidified potassium dichromate(VI), heat under reflux”. The observation is “orange to green”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You do not need to learn a mechanism for these oxidations, or the full ionic equation with dichromate; the [O] form is enough.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.9" data-count="4" data-title="Oxidation of alcohols: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.10 -->
+      <section class="topic-section" id="reduction" data-toc="Reduction of carbonyls and acids">
+        <span class="section-code">Reactivity 3.2.10</span>
+        <h2>Reduction of carboxylic acids, aldehydes and ketones</h2>
+
+        <p>The oxidations above can be run backwards with a reducing agent, written as <b>[H]</b> in equations.</p>
+        <ul>
+          <li>A carboxylic acid is reduced to an aldehyde, and then to a <b>primary alcohol</b>.</li>
+          <li>An aldehyde is reduced to a <b>primary alcohol</b>.</li>
+          <li>A ketone is reduced to a <b>secondary alcohol</b>.</li>
+        </ul>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Reductions written with [H]</caption>
+            <thead><tr><th scope="col">Starting compound</th><th scope="col">Equation</th><th scope="col">Product</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ethanoic acid</th><td><span class="chem">CH3COOH + 2[H] -> CH3CHO + H2O</span></td><td>ethanal</td></tr>
+              <tr><th scope="row">ethanal</th><td><span class="chem">CH3CHO + 2[H] -> CH3CH2OH</span></td><td>ethanol (primary)</td></tr>
+              <tr><th scope="row">ethanoic acid, overall</th><td><span class="chem">CH3COOH + 4[H] -> CH3CH2OH + H2O</span></td><td>ethanol (primary)</td></tr>
+              <tr><th scope="row">propanone</th><td><span class="chem">CH3COCH3 + 2[H] -> CH3CH(OH)CH3</span></td><td>propan-2-ol (secondary)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>The role of the hydride ion</h3>
+        <p>The reducing agents used are sources of the <dfn data-def="The ion H−: a hydrogen atom with an extra electron.">hydride ion</dfn>, <span class="chem">H-</span>. The carbon atom of a C=O group carries a partial positive charge. The hydride ion, with its pair of electrons, bonds to that carbon. The oxygen then picks up a hydrogen ion, and an alcohol forms. Lithium aluminium hydride, <span class="chem">LiAlH4</span>, is a common example. It reduces a carboxylic acid all the way to the alcohol: the aldehyde formed on the way reacts further at once and is not usually isolated.</p>
+
+        <aside class="callout callout--key">
+          <p>Reduction is the reverse of oxidation: primary alcohol ⇌ aldehyde ⇌ carboxylic acid, and secondary alcohol ⇌ ketone. Oxidation goes one way with [O]; reduction goes the other with [H].</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Write [H] in the equation and balance it: 2[H] for each C=O reduced to C–OH, and 4[H] (plus water) for an acid all the way to the alcohol. If asked for the reducing species, answer “the hydride ion, <span class="chem">H-</span>”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>The guide asks for the role of the hydride ion. You do not need to learn the names or conditions of particular reducing agents, or a reduction mechanism.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.10" data-count="2" data-title="Reduction: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.2.11 -->
+      <section class="topic-section" id="hydrogenation" data-toc="Hydrogenation">
+        <span class="section-code">Reactivity 3.2.11</span>
+        <h2>Reduction of unsaturated compounds: hydrogenation</h2>
+
+        <p>Hydrogen adds across a carbon–carbon double or triple bond. Gaining hydrogen is reduction. The reaction needs a catalyst, usually finely divided nickel (platinum or palladium also work), and heat.</p>
+        <ul>
+          <li>alkene to alkane: <span class="chem">CH2=CHCH3 + H2 -> CH3CH2CH3</span></li>
+          <li>alkyne to alkene: <span class="chem">HC≡CH + H2 -> CH2=CH2</span></li>
+          <li>alkyne to alkane: <span class="chem">HC≡CH + 2H2 -> CH3CH3</span></li>
+        </ul>
+        <p>Each double bond has one π bond and each triple bond has two. The <dfn data-def="A measure of how unsaturated a molecule is: the number of π bonds plus the number of rings.">degree of unsaturation</dfn> counts them (plus any rings). Each mole of <span class="chem">H2</span> that adds removes one π bond, so hydrogenation lowers the degree of unsaturation by one per mole of <span class="chem">H2</span>. Hydrogenation is used to turn liquid vegetable oils into solid spreads.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 10">
+          <h3 class="worked__title">How much hydrogen?</h3>
+          <div class="worked__problem"><p>Calculate the volume of hydrogen, at STP, needed to convert 0.0400 mol of but-2-yne, <span class="chem">CH3C≡CCH3</span>, completely into butane.</p></div>
+          <ol class="worked__steps">
+            <li data-title="Count the π bonds">
+              <p class="worked__why">A triple bond contains two π bonds, so it needs two H<sub>2</sub>.</p>
+              <div class="worked__math"><span class="chem">CH3C≡CCH3 + 2H2 -> CH3CH2CH2CH3</span></div>
+            </li>
+            <li data-title="Find the amount of hydrogen">
+              <div class="worked__math"><i>n</i>(<span class="chem">H2</span>) = 2 × 0.0400 mol = 0.0800 mol</div>
+            </li>
+            <li data-title="Convert to a volume">
+              <div class="worked__math"><i>V</i> = 0.0800 mol × 22.7 dm<sup>3</sup> mol<sup>−1</sup> = <b>1.82 dm<sup>3</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>1.82 dm<sup>3</sup> of hydrogen (3 significant figures, as in 0.0400 mol)</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2" data-tolerance="0.1" data-label="Moles of H2">
+          <div class="tryit__q"><p>A molecule has two C=C double bonds and no other multiple bonds or rings. How many moles of <span class="chem">H2</span> does one mole of it need for complete hydrogenation?</p></div>
+          <ol class="tryit__hints">
+            <li>Each C=C double bond contains one π bond.</li>
+            <li>Each mole of <span class="chem">H2</span> removes one π bond.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">2 π bonds, so 2 mol of <span class="chem">H2</span> per mole; the degree of unsaturation falls from 2 to 0</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Adding <span class="chem">H2</span> to ethene gives ethane, not ethanol: ethanol comes from adding water. And an alkyne needs two moles of <span class="chem">H2</span> to become an alkane, not one.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You need the products. You do not need the industrial conditions in detail, or how special catalysts stop an alkyne at the alkene.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-2" data-syllabus="Reactivity 3.2.11" data-count="3" data-title="Hydrogenation: quick check"></div>
+      </section>
+
+      <hr class="spectrum">
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="linking" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>These are some of the linking questions from the guide, with short answers. They connect this topic to others.</p>
+
+        <h3>Why is the formation of an ionic compound from its elements a redox reaction?</h3>
+        <p>The metal atoms lose electrons to become positive ions, and the non-metal atoms gain them to become negative ions. In <span class="chem">2Na + Cl2 -> 2NaCl</span>, sodium goes from 0 to +1 (oxidized) and chlorine from 0 to −1 (reduced). Any reaction in which an element becomes part of a compound changes an oxidation state, so it is redox. (Structure 2.1)</p>
+
+        <h3>How can trends in the reactivity of metals be predicted from the periodic table?</h3>
+        <p>Metals react by losing electrons. Going down a group, the outer electrons are further from the nucleus and more shielded, so they are lost more easily: reactivity increases down groups 1 and 2. Going across a period, the nuclear charge increases and the electrons are held more tightly, so metals on the left are more reactive. (Structure 2.3, Structure 3.1)</p>
+
+        <h3>How can oxidation states be used to analyse redox reactions?</h3>
+        <p>Assign oxidation states to every atom before and after. An increase shows oxidation and a decrease shows reduction, even when no ions are visible, as in organic reactions or <span class="chem">CuO + H2 -> Cu + H2O</span>. The size of the change also gives the number of electrons in a half-equation. (Structure 3.1)</p>
+
+        <h3>How can functional group reactions be used to plan a pathway, such as ethene to ethanoic acid?</h3>
+        <p>Add water to ethene (with an acid catalyst) to make ethanol, which is an addition reaction from Reactivity 3.4. Then heat the ethanol under reflux with acidified potassium dichromate(VI) to oxidize it to ethanoic acid. (Structure 3.2, Reactivity 3.4)</p>
+
+        <div data-level="ahl">
+          <h3>What assumptions lie behind formal charge and oxidation states?</h3>
+          <p>Oxidation states assume that every bond is ionic: all the bonding electrons go to the more electronegative atom. Formal charge assumes that every bond is purely covalent: the electrons are shared equally. Real bonds lie between these extremes, so both are bookkeeping tools rather than real charges. (Structure 2.2)</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to level 7. Questions you have not yet answered correctly come first. All questions are original and written in the style of the IB papers.</p>
+        <div data-s1-quiz data-topic="r3-2" data-tier="foundation" data-count="8" data-title="Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-2" data-tier="exam" data-count="8" data-title="Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-2" data-tier="challenge" data-count="6" data-title="Challenge: level 7"></div>
+        <p><a class="btn" href="../practice.html">Open the practice arena</a></p>
+      </section>
+
+      <!-- ============================================================ HL POINTER -->
+      <section class="topic-section" id="next-hl" data-toc="Next: Additional HL">
+        <h2>Where this topic continues</h2>
+        <p>This is the end of the SL and HL core for Reactivity 3.2. SL students have now finished the topic.</p>
+        <p>HL students continue on the Additional HL page. It puts numbers on the ideas here: standard electrode potentials and the hydrogen half-cell, standard cell potentials and spontaneity, ΔG° = −<i>nFE</i>°, the electrolysis of aqueous solutions, and electroplating.</p>
+        <p><a class="btn btn--primary" href="r3-2h.html">Go to 3.2 Additional HL</a></p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/mol.js"></script>
+<script src="../data/questions-r3-2.js"></script>
+<script src="../assets/js/widgets-r3-2.js"></script>
+</body>
+</html>

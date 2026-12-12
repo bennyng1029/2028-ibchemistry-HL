@@ -49,6 +49,14 @@
 .r12-dim th, .r12-dim td { color: var(--ink-3); }
 .r12-legend td .chem { font-size: 0.9rem; }
 table.data.r12-legend tbody th { min-width: 0; }
+table.data.r12-route thead th { white-space: normal; }
+table.data.r12-route :is(th, td) { padding: 0.5rem 0.6rem; }
+.r12-svg.r12-svg--route .r12-svg__label { font-size: 13px; }
+.r12-svg.r12-svg--route .r12-svg__val, .r12-svg.r12-svg--route .r12-svg__small { font-size: 12px; }
+table.data.r12-legend { table-layout: fixed; }
+table.data.r12-legend thead th:nth-child(1) { width: 2.2rem; }
+table.data.r12-legend thead th:nth-child(2) { width: 5.6rem; }
+table.data.r12-legend td:last-child { overflow-wrap: anywhere; }
 table.data.r12-legend :is(th, td) { padding: 0.5rem 0.55rem; }
 .r12-answer { margin: 0 0 0.5rem; }
 .r12-answer__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.25rem; }
