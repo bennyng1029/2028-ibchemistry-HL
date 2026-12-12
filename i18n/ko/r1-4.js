@@ -379,7 +379,7 @@ S1.i18n.register('ko', 'r1-4', {
     "ΔH is in kJ, but ΔS is in J. Before you multiply by <i>T</i>, divide ΔS by 1000. The term <i>T</i>ΔS then has the same unit as ΔH, <span class=\"unit\">kJ mol-1</span>.": "ΔH는 kJ 단위인데 ΔS는 J 단위예요. <i>T</i>를 곱하기 전에 ΔS를 1000으로 나누세요. 그러면 <i>T</i>ΔS의 단위가 ΔH와 같은 <span class=\"unit\">kJ mol-1</span>이 돼요.",
 
     // Gibbs energy: combining ΔH and ΔS > data booklet note > p
-    "The equation Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup> is given in the data booklet. You must know how to use it, and that <i>T</i> is in kelvin. “Standard” on this page means 298 K unless a question gives another temperature.": "ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> 식은 데이터 부클릿에 나와 있어요. 이 식을 쓸 줄 알아야 하고, <i>T</i>는 켈빈이라는 것도 알아야 해요. 이 페이지에서 “표준”은 문제에 다른 온도가 주어지지 않으면 298 K를 뜻해요.",
+    "The equation Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup> is given in the data booklet. You must know how to use it, and that <i>T</i> is in kelvin. “Standard” on this page means 298 K unless a question gives another temperature.": "Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup> 식은 데이터 부클릿에 나와 있어요. 이 식을 쓸 줄 알아야 하고, <i>T</i>는 켈빈이라는 것도 알아야 해요. 이 페이지에서 “표준”은 문제에 다른 온도가 주어지지 않으면 298 K를 뜻해요.",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > h3
     "ΔG<sup>⦵</sup> for decomposing limestone at 298 K": "298 K에서 석회석을 분해할 때의 ΔG<sup>⦵</sup>",
@@ -461,7 +461,7 @@ S1.i18n.register('ko', 'r1-4', {
     "At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.": "일정한 압력에서 깁스 에너지 변화 ΔG가 음수이면 그 변화는 자발적이다.",
 
     // Spontaneity and the effect of temperature > p
-    "“Spontaneous” says nothing about speed. Methane and oxygen have a very negative ΔG<sup>⦵</sup>, yet a gas cooker does not light until you supply a spark. The reaction has a high activation energy (Reactivity 2.2), so at room temperature it is extremely slow.": "“자발적”은 속도에 대해서는 아무것도 말해 주지 않아요. 메테인과 산소는 ΔG<sup>⦵</sup>가 매우 큰 음수인데도, 가스레인지는 불꽃을 갖다 대야 켜져요. 이 반응은 활성화 에너지가 커서(Reactivity 2.2) 실온에서는 반응 속도가 극도로 느려요.",
+    "“Spontaneous” says nothing about speed. Methane and oxygen have a very negative ΔG<sup>⦵</sup>, yet a gas cooker does not light until you supply a spark. The reaction has a high activation energy (Reactivity 2.2), so at room temperature it is extremely slow.": "“자발적”은 속도에 대해서는 아무것도 말해 주지 않아요. methane과 산소는 ΔG<sup>⦵</sup>가 매우 큰 음수인데도, 가스레인지는 불꽃을 갖다 대야 켜져요. 이 반응은 활성화 에너지가 커서(Reactivity 2.2) 실온에서는 반응 속도가 극도로 느려요.",
 
     // Spontaneity and the effect of temperature > common mistake > p
     "Wrong idea: “spontaneous means fast” or “exothermic means spontaneous”. ΔG decides whether a change can happen by itself. Activation energy decides how fast. And an endothermic change can be spontaneous if its entropy increase is large enough.": "잘못된 생각: “자발적이라는 건 빠르다는 뜻이다”, “발열이면 자발적이다.” ΔG는 변화가 저절로 일어날 수 있는지를 정해요. 얼마나 빠른지는 활성화 에너지가 정해요. 그리고 엔트로피 증가가 충분히 크면 흡열 변화도 자발적일 수 있어요.",
@@ -567,13 +567,13 @@ S1.i18n.register('ko', 'r1-4', {
     "never spontaneous": "절대 비자발적",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH −, ΔS −: spontaneous below Tc. The line starts at delta H -100 at 0 K with gradient minus delta S.": "ΔH −, ΔS −일 때 온도에 대한 ΔG 그래프: T<sub>c</sub> 미만에서 자발적. 직선은 0 K에서 ΔH −100에서 시작하고 기울기는 −ΔS이다.",
+    "Graph of delta G against temperature for ΔH −, ΔS −: spontaneous below Tc. The line starts at delta H -100 at 0 K with gradient minus delta S.": "ΔH −, ΔS −일 때 온도에 대한 ΔG 그래프: Tc 미만에서 자발적. 직선은 0 K에서 ΔH −100에서 시작하고 기울기는 −ΔS이다.",
 
     // Spontaneity and the effect of temperature > figure label
     "spontaneous below Tc": "Tc 미만에서 자발적",
 
     // Spontaneity and the effect of temperature > aria-label attribute
-    "Graph of delta G against temperature for ΔH +, ΔS +: spontaneous above Tc. The line starts at delta H 100 at 0 K with gradient minus delta S.": "ΔH +, ΔS +일 때 온도에 대한 ΔG 그래프: T<sub>c</sub> 초과에서 자발적. 직선은 0 K에서 ΔH 100에서 시작하고 기울기는 −ΔS이다.",
+    "Graph of delta G against temperature for ΔH +, ΔS +: spontaneous above Tc. The line starts at delta H 100 at 0 K with gradient minus delta S.": "ΔH +, ΔS +일 때 온도에 대한 ΔG 그래프: Tc 초과에서 자발적. 직선은 0 K에서 ΔH 100에서 시작하고 기울기는 −ΔS이다.",
 
     // Spontaneity and the effect of temperature > figure label
     "spontaneous above Tc": "Tc 초과에서 자발적",
@@ -739,7 +739,7 @@ S1.i18n.register('ko', 'r1-4', {
     "mostly reactants": "대부분 반응물",
 
     // Gibbs energy and equilibrium > aria-label attribute
-    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "298 K에서 ΔG⦵와 K를 나타낸 수직선. 왼쪽의 음수 값에서는 K가 1보다 크고 생성물이 유리하다. −40에서 K는 약 1.0 × 10<sup>7</sup>, −20에서 3.2 × 10<sup>3</sup>, 0에서 1, +20에서 3.1 × 10<sup>−4</sup>, +40에서 9.6 × 10<sup>−8</sup>이다.",
+    "Number line of delta G standard against K at 298 kelvin. Negative values to the left have K greater than 1 and favour products. At minus 40, K is about 1.0 times 10 to the 7; at minus 20, 3.2 times 10 to the 3; at zero, 1; at plus 20, 3.1 times 10 to the minus 4; at plus 40, 9.6 times 10 to the minus 8.": "298 K에서 ΔG⦵와 K를 나타낸 수직선. 왼쪽의 음수 값에서는 K가 1보다 크고 생성물이 유리하다. −40에서 K는 약 1.0 × 10의 7제곱, −20에서 3.2 × 10의 3제곱, 0에서 1, +20에서 3.1 × 10의 −4제곱, +40에서 9.6 × 10의 −8제곱이다.",
 
     // Gibbs energy and equilibrium > figure label
     "products favoured": "생성물 유리",

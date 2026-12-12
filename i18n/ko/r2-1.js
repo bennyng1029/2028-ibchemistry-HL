@@ -570,7 +570,7 @@ S1.i18n.register('ko', 'r2-1', {
     "Two classic slips: assuming a 1 : 1 ratio when the acid is diprotic (such as <span class=\"chem\">H2SO4</span>) or the base is a carbonate (<span class=\"chem\">Na2CO3</span> needs 2 <span class=\"chem\">HCl</span>), and putting cm<sup>3</sup> straight into <i>n</i> = <i>CV</i>.": "전형적인 실수가 두 가지 있어요. 하나는 산이 2가 산(<span class=\"chem\">H2SO4</span> 등)이거나 염기가 탄산염(<span class=\"chem\">Na2CO3</span>은 <span class=\"chem\">HCl</span> 2개가 필요해요)인데도 1 : 1의 비라고 가정하는 것이고, 다른 하나는 cm<sup>3</sup>를 그대로 <i>n</i> = <i>CV</i>에 넣는 것이에요.",
 
     // Reacting solutions and titration calculations > try it > p
-    "What volume of 0.120 mol dm<sup>−3</sup> hydrochloric acid exactly reacts with 25.00 cm<sup>3</sup> of 0.0500 mol dm<sup>−3</sup> sodium carbonate? <span class=\"chem\">Na2CO3(aq) + 2HCl(aq) -&gt; 2NaCl(aq) + H2O(l) + CO2(g)</span>": "0.120 mol dm<sup>−3</sup> 염산 몇 cm<sup>3</sup>가 0.0500 mol dm<sup>−3</sup> 탄산 나트륨 25.00 cm<sup>3</sup>와 정확히 반응할까요? <span class=\"chem\">Na2CO3(aq) + 2HCl(aq) -&gt; 2NaCl(aq) + H2O(l) + CO2(g)</span>",
+    "What volume of 0.120 mol dm<sup>−3</sup> hydrochloric acid exactly reacts with 25.00 cm<sup>3</sup> of 0.0500 mol dm<sup>−3</sup> sodium carbonate? <span class=\"chem\">Na2CO3(aq) + 2HCl(aq) -&gt; 2NaCl(aq) + H2O(l) + CO2(g)</span>": "0.0500 mol dm<sup>−3</sup> 탄산 나트륨 25.00 cm<sup>3</sup>와 정확히 반응하는 0.120 mol dm<sup>−3</sup> 염산의 부피는 얼마일까요? <span class=\"chem\">Na2CO3(aq) + 2HCl(aq) -&gt; 2NaCl(aq) + H2O(l) + CO2(g)</span>",
 
     // Reacting solutions and titration calculations > try it > li
     "<i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 0.0500 × 0.02500. Then use the ratio 1 : 2.": "<i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = 0.0500 × 0.02500. 그다음 1 : 2의 비를 쓰세요.",
@@ -1389,7 +1389,7 @@ S1.i18n.register('ko', 'r2-1', {
     "The two numbers are equal, so the reactants are in the exact mole ratio of the equation. Both are used up and nothing is left over.": "두 수가 같으므로 반응물이 반응식의 몰비 그대로예요. 둘 다 모두 소모되어 남는 것이 없어요.",
 
     // widget string (assets/js/widgets-r2-1.js)
-    "The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.": "더 작은 수는 {f}의 것이므로 {f}가 먼저 바닥나요. {f}가 한계 반응물이에요. {g}는 과량이에요.",
+    "The smaller number belongs to {f}, so {f} runs out first: it is the limiting reactant. {g} is in excess.": "더 작은 수는 {f}의 것이므로 {f}가 먼저 바닥나요. 이것이 한계 반응물이에요. {g}는 과량이에요.",
 
     // widget string (assets/js/widgets-r2-1.js)
     "{f} that reacts = {n}; left over = {l}": "반응하는 {f} = {n}; 남는 양 = {l}",

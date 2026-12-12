@@ -533,7 +533,7 @@ S1.i18n.register('ko', 'r3-2h', {
     "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, in J mol<sup>−1</sup>. Then divide by 1000.": "ΔG<sup>⦵</sup> = −2 × 96 500 × 1.56, 단위는 J mol<sup>−1</sup>이에요. 그다음 1000으로 나누세요.",
 
     // Gibbs energy and cell potential > common mistake > p
-    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "여기서 점수를 가장 많이 잃는 실수는 두 가지예요. 하나는 틀린 n을 쓰는 것(n은 이온 하나의 전하가 아니라 반응식 전체에서 이동한 전자 수예요). 다른 하나는 kJ mol<sup>−1</sup>를 요구했는데 J로 답을 남겨 두는 것이에요.",
+    "Two slips cost the most marks here. Using the wrong <i>n</i> (it is the electrons transferred in the whole equation, not the charge on one ion). And leaving the answer in J when kJ mol<sup>−1</sup> is asked.": "여기서 점수를 가장 많이 잃는 실수는 두 가지예요. 하나는 틀린 <i>n</i>을 쓰는 것(n은 이온 하나의 전하가 아니라 반응식 전체에서 이동한 전자 수예요). 다른 하나는 kJ mol<sup>−1</sup>를 요구했는데 J로 답을 남겨 두는 것이에요.",
 
     // Gibbs energy and cell potential > exam tip (shown in English + translation) > p
     "Show <i>n</i> clearly, then the substitution. Give ΔG<sup>⦵</sup> with its sign and units, to 3 significant figures: −301 kJ mol<sup>−1</sup>.": "<i>n</i>을 분명히 보이고 그다음 대입식을 쓰세요. ΔG<sup>⦵</sup>은 부호와 단위를 붙여 유효 숫자 3자리로 쓰세요: −301 kJ mol<sup>−1</sup>.",
