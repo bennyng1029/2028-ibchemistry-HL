@@ -373,7 +373,7 @@ S1.i18n.register('ko', 'r1-2', {
     "Keep the first equation; halve the second. Δ<i>H</i> = −297 + ½(−198).": "첫 번째 식은 그대로 두고, 두 번째 식은 반으로 나눠요. Δ<i>H</i> = −297 + ½(−198).",
 
     // Hess’s law: the route does not matter > try it > maths line
-    "½ × second: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>": "두 번째 식의 ½배: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>",
+    "½ × second: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>": "½ × 두 번째 식: SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) → SO<sub>3</sub>(g) &nbsp; Δ<i>H</i> = −99 kJ mol<sup>−1</sup>",
 
     // Hess’s law: the route does not matter > h3
     "Hess’s law in the laboratory": "실험실에서의 헤스 법칙",
@@ -476,7 +476,7 @@ S1.i18n.register('ko', 'r1-2', {
     "+ 3ΔHf(H₂O)": "+ 3ΔHf(H₂O)",
 
     // Standard enthalpies of formation and combustion > Additional HL > figcaption
-    "Formation and combustion on one ladder, to scale. Δ<i>H</i><sub>f</sub> climbs from the elements to the compound; Δ<i>H</i><sub>c</sub> burns the compound to CO<sub>2</sub> and H<sub>2</sub>O. The data give −1368; tables list −1367.": "생성과 연소를 한 사다리에 나타낸 도표(실제 비율). Δ<i>H</i><sub>f</sub><sup>⦵</sup>는 원소에서 화합물로 올라가고, Δ<i>H</i><sub>c</sub>는 화합물을 태워 CO<sub>2</sub>와 H<sub>2</sub>O로 만들어요. 주어진 자료로는 −1368이 나오고, 표에는 −1367이 실려 있어요.",
+    "Formation and combustion on one ladder, to scale. Δ<i>H</i><sub>f</sub> climbs from the elements to the compound; Δ<i>H</i><sub>c</sub> burns the compound to CO<sub>2</sub> and H<sub>2</sub>O. The data give −1368; tables list −1367.": "생성과 연소를 한 사다리에 나타낸 도표(실제 비율). Δ<i>H</i><sub>f</sub>는 원소에서 화합물로 올라가고, Δ<i>H</i><sub>c</sub>는 화합물을 태워 CO<sub>2</sub>와 H<sub>2</sub>O로 만들어요. 주어진 자료로는 −1368이 나오고, 표에는 −1367이 실려 있어요.",
 
     // Standard enthalpies of formation and combustion > common mistake > Additional HL > p
     "Four ways to lose the mark for a formation or combustion equation: making 2 mol instead of 1; writing H<sub>2</sub>O(g) instead of H<sub>2</sub>O(l); starting from atoms such as O(g) instead of O<sub>2</sub>(g); and, for combustion, making CO instead of CO<sub>2</sub>.": "생성 반응식이나 연소 반응식에서 점수를 잃는 네 가지 경우예요. 1몰이 아니라 2몰이 생기게 쓰기, H<sub>2</sub>O(l) 대신 H<sub>2</sub>O(g) 쓰기, O<sub>2</sub>(g) 대신 O(g) 같은 원자에서 출발하기, 그리고 연소에서 CO<sub>2</sub> 대신 CO가 생기게 쓰기.",
