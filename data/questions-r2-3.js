@@ -436,7 +436,7 @@
       answer: 2,
       misconception: {
         0: 'Heating favours the endothermic direction. With ΔH negative, that is the backward reaction.',
-        1: 'You have the shift right. But if the position moves left, there is less product and less of the top of the expression, so K must decrease.',
+        1: 'Heating an exothermic reaction shifts the position to the left, so there is less product and K gets smaller, not larger.',
         3: 'A temperature change always moves the position of equilibrium; that is why K changes.'
       },
       hints: ['Which direction is endothermic?', 'If the position moves towards reactants, what happens to K?'],

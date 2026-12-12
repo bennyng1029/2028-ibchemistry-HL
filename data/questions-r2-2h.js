@@ -336,7 +336,7 @@
       misconception: {
         0: 'These are the units for second order overall. This reaction is 2 + 1 = 3rd order overall.',
         2: 'This is upside down. Dividing by (mol dm<sup>−3</sup>)<sup>3</sup> gives mol<sup>−2</sup> and dm<sup>+6</sup>.',
-        3: 'You may have counted three concentrations and then one more for the rate. k = rate ÷ concentration<sup>3</sup>, which leaves only two powers of mol dm<sup>−3</sup> on the bottom.'
+        3: 'These are the units for a reaction that is fourth order overall. This reaction is 2 + 1 = 3rd order: divide by (mol dm<sup>−3</sup>)<sup>3</sup>, not by the fourth power.'
       },
       hints: ['Overall order = 2 + 1 = 3.', k + ' = (mol dm<sup>−3</sup> s<sup>−1</sup>) ÷ (mol dm<sup>−3</sup>)<sup>3</sup>.'],
       solution: M(k + ' = mol dm<sup>−3</sup> s<sup>−1</sup> ÷ mol<sup>3</sup> dm<sup>−9</sup> = mol<sup>−2</sup> dm<sup>6</sup> s<sup>−1</sup>') + P('So the units are <strong>dm<sup>6</sup> mol<sup>−2</sup> s<sup>−1</sup></strong>.')
@@ -457,7 +457,7 @@
         3: 'The steps do add up, but the slow step uses two Cl atoms, and each one was made from one NO<sub>2</sub>Cl in a fast step before it. This predicts rate = k[NO<sub>2</sub>Cl]<sup>2</sup>.'
       },
       hints: ['Test 1: do the steps add up to the overall equation?', 'Test 2: the rate equation contains the reactants of the slow step and of any step before it.'],
-      solution: P('In B, the steps add to 2NO<sub>2</sub>Cl → 2NO<sub>2</sub> + Cl<sub>2</sub>, and the slow step has one NO<sub>2</sub>Cl only, giving rate = ' + k + '[NO<sub>2</sub>Cl]. Both tests are passed.')
+      solution: P('For the mechanism with a slow first step, the steps add to 2NO<sub>2</sub>Cl → 2NO<sub>2</sub> + Cl<sub>2</sub>, and the slow step has one NO<sub>2</sub>Cl only, giving rate = ' + k + '[NO<sub>2</sub>Cl]. Both tests are passed.')
     },
     {
       id: 'r2-2h-q027', topic: 'r2-2h', level: 'ahl', tier: 'exam', type: 'mcq', marks: 1,
@@ -531,7 +531,7 @@
         3: 'One termolecular step would give rate = k[P]<sup>2</sup>[Q].'
       },
       hints: ['Q must react only after the slow step.', 'Two P particles must be involved in or before the slow step.'],
-      solution: P('Mechanism A: the slow step is P + P, and Q reacts later: rate = ' + k + '[P]<sup>2</sup>. Mechanism E: the slow step uses P<sub>2</sub>, which came from 2P in a fast step before it, and Q reacts only after it: rate = ' + k + '[P]<sup>2</sup>. Both also add up to the overall equation. The other three put Q in or before the slow step.')
+      solution: P('The mechanism with slow P + P: Q reacts later, so rate = ' + k + '[P]<sup>2</sup>. The three-step mechanism: the slow step uses P<sub>2</sub>, which came from 2P in a fast step before it, and Q reacts only after it: rate = ' + k + '[P]<sup>2</sup>. Both also add up to the overall equation. The other three put Q in or before the slow step.')
     },
 
     /* ====================================================================

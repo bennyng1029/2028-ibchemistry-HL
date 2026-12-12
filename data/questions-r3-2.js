@@ -606,6 +606,96 @@
       ],
       hints: ['A fuel cell uses a continuous supply of fuel. A secondary cell stores its reactants inside and is recharged.'],
       solution: '<p>Good answers weigh both sides: the fuel cell refuels fast and emits only water, but hydrogen is difficult to store and is mainly made from fossil fuels at present. The secondary cell is recharged from the grid, but recharging is slow and the cell slowly loses capacity.</p>'
+    },
+    /* ------------------------------------------------------------------ added in the second pass: 3.2.5 and 3.2.10 */
+    {
+      id: 'r3-2-q047', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>A cell is made from a zinc electrode in ' + c('Zn^2+(aq)') + ' and a copper electrode in ' + c('Cu^2+(aq)') + ', joined by a wire and a salt bridge. In which direction do electrons flow?</p>',
+      options: [
+        'through the wire, from the zinc electrode to the copper electrode',
+        'through the wire, from the copper electrode to the zinc electrode',
+        'through the salt bridge, from the zinc half-cell to the copper half-cell',
+        'through the solutions, from the copper half-cell to the zinc half-cell'
+      ],
+      answer: 0,
+      misconception: {
+        1: 'Zinc is the more reactive metal, so it is oxidized: it releases electrons. They leave the zinc electrode.',
+        2: 'Electrons do not travel through the salt bridge. Ions carry the current there, and electrons only move in the metal wire.',
+        3: 'Electrons do not travel through solutions. They move in the wire, and the direction is from the metal that is oxidized.'
+      },
+      hints: ['Which metal is higher in the activity series, and so is oxidized?', 'Electrons flow in the wire from the anode to the cathode.'],
+      solution: '<p>Zinc is oxidized: ' + c('Zn -> Zn^2+ + 2e-') + ', so zinc is the anode. The electrons travel <strong>through the wire from zinc to copper</strong>, where ' + c('Cu^2+ + 2e- -> Cu') + ' takes place.</p>'
+    },
+    {
+      id: 'r3-2-q048', level: 'sl', tier: 'exam', type: 'multi', marks: 1,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>Which statements are true for <strong>both</strong> a voltaic cell and an electrolytic cell? Select all that apply.</p>',
+      options: [
+        'Oxidation takes place at the anode.',
+        'Reduction takes place at the cathode.',
+        'In the external circuit, electrons flow from the anode towards the cathode.',
+        'The anode is the negative electrode.',
+        'The overall reaction is spontaneous.'
+      ],
+      answer: [0, 1, 2],
+      misconception: {
+        3: 'The anode is negative in a voltaic cell but positive in an electrolytic cell, because it is joined to the positive terminal of the power supply.',
+        4: 'A voltaic cell uses a spontaneous reaction. An electrolytic cell is driven by a power supply because its reaction is not spontaneous.'
+      },
+      hints: ['The names anode and cathode depend on the process at the electrode. The signs depend on the kind of cell.'],
+      solution: '<p>The anode is always where oxidation happens and the cathode is where reduction happens. In both kinds of cell the electrons leave the anode and arrive at the cathode through the external circuit. The signs of the electrodes and whether the reaction is spontaneous are different.</p>'
+    },
+    {
+      id: 'r3-2-q049', level: 'sl', tier: 'exam', type: 'short', marks: 2,
+      syllabus: 'Reactivity 3.2.5',
+      stem: '<p>A voltaic cell is built from a magnesium electrode in ' + c('Mg^2+(aq)') + ' and a silver electrode in ' + c('Ag+(aq)') + '. Identify the electrode at which reduction takes place, give its sign, and state the direction of electron flow in the external circuit.</p>',
+      answer: '<p>Reduction takes place at the silver electrode, ' + c('Ag+ + e- -> Ag') + '. It is the cathode and is positive (+). Electrons flow through the external wire from the magnesium electrode (the anode) to the silver electrode.</p>',
+      markscheme: [
+        'Silver electrode is where reduction occurs (the cathode), and it is positive.',
+        'Electrons flow from the magnesium electrode (anode) to the silver electrode (cathode) through the external circuit.'
+      ],
+      hints: ['Which metal is more reactive? That one is oxidized, so it is the anode.'],
+      solution: '<p>Magnesium is above silver in the activity series, so Mg is oxidized (anode, negative). Silver ions are reduced at the other electrode (cathode, positive).</p>'
+    },
+    {
+      id: 'r3-2-q050', level: 'sl', tier: 'foundation', type: 'mcq', marks: 1,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Lithium aluminium hydride, ' + c('LiAlH4') + ', reduces carbonyl compounds. Which species attacks the partly positive carbon atom of the C=O group?</p>',
+      options: ['the hydride ion, ' + c('H-'), 'the hydrogen ion, ' + c('H+'), 'the hydroxide ion, ' + c('OH-'), 'a hydrogen radical, ' + c('H•')],
+      answer: 0,
+      misconception: {
+        1: 'A positive ion is repelled by the partly positive carbon. The attacking species has a pair of electrons to donate.',
+        2: 'Hydroxide would add an OH group, which is not what a reducing agent does. Reduction adds hydrogen.',
+        3: 'Radicals are not involved. The reducing agent donates an electron pair, as the hydride ion does.'
+      },
+      hints: ['The carbon of C=O is δ+. What kind of species is attracted to it?'],
+      solution: '<p>The hydride ion, ' + c('H-') + ', has a pair of electrons and is attracted to the δ+ carbon. It bonds to carbon. The oxygen then gains an H<sup>+</sup> to form the O–H bond of the alcohol.</p>'
+    },
+    {
+      id: 'r3-2-q051', level: 'sl', tier: 'exam', type: 'short', marks: 2,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Butanal, ' + c('CH3CH2CH2CHO') + ', is reduced by a hydride reducing agent. Write an equation for the reaction, using [H] for the reducing agent, and name the product. State whether the product is a primary, secondary or tertiary alcohol.</p>',
+      answer: '<p>' + c('CH3CH2CH2CHO + 2[H] -> CH3CH2CH2CH2OH') + '. The product is butan-1-ol, a primary alcohol.</p>',
+      markscheme: [
+        'CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CHO + 2[H] → CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH (balanced, with 2[H]).',
+        'Butan-1-ol, a primary alcohol.'
+      ],
+      hints: ['An aldehyde is reduced to the primary alcohol with the same carbon chain.'],
+      solution: '<p>The C=O of the aldehyde becomes a C–OH. Two hydrogen atoms are added: one to carbon and one to oxygen. The OH carbon is bonded to one other carbon, so it is primary.</p>'
+    },
+    {
+      id: 'r3-2-q052', level: 'sl', tier: 'exam', type: 'multi', marks: 1,
+      syllabus: 'Reactivity 3.2.10',
+      stem: '<p>Which compounds give propan-1-ol when reduced with a suitable hydride reducing agent? Select all that apply.</p>',
+      options: ['propanal, ' + c('CH3CH2CHO'), 'propanoic acid, ' + c('CH3CH2COOH'), 'propanone, ' + c('CH3COCH3'), 'propene, ' + c('CH3CH=CH2')],
+      answer: [0, 1],
+      misconception: {
+        2: 'A ketone is reduced to a <em>secondary</em> alcohol: propanone gives propan-2-ol.',
+        3: 'Hydrogen adds across a C=C bond (hydrogenation) to give propane, not an alcohol.'
+      },
+      hints: ['The OH carbon of propan-1-ol is at the end of the chain. Which carbonyl groups sit at the end of a chain?'],
+      solution: '<p>An aldehyde is reduced to a primary alcohol, and so is a carboxylic acid (the aldehyde formed on the way reacts further). A ketone gives a secondary alcohol, and an alkene gives an alkane.</p>'
     }
   ]);
 })();
