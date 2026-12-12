@@ -180,7 +180,7 @@ S1.i18n.register('zh-Hant', 'r1-3', {
     "Use the charges of the ions to get a metal oxide right: <span class=\"chem\">Na+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">Na2O</span>; <span class=\"chem\">Mg^2+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.": "利用離子的電荷來寫出正確的金屬氧化物：<span class=\"chem\">Na+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">Na2O</span>；<span class=\"chem\">Mg^2+</span> 和 <span class=\"chem\">O^2-</span> 生成 <span class=\"chem\">MgO</span>。然後才平衡方程式，只可改變系數，不可改變化學式。",
 
     // Combustion: burning in oxygen > p
-    "Metal oxides are basic and non-metal oxides are acidic. That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "金屬氧化物是鹼性的，非金屬氧化物是酸性的。這點以及這些氧化物與水的反應，屬於 Structure 3.1。這裏你只需要懂得燃燒的方程式。",
+    "Metal oxides are generally basic and most non-metal oxides are acidic (carbon monoxide is neutral). That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "金屬氧化物一般是鹼性的，大部分非金屬氧化物是酸性的（一氧化碳是中性的）。這點以及這些氧化物與水的反應，屬於 Structure 3.1。這裏你只需要懂得燃燒的方程式。",
 
     // Combustion: burning in oxygen > h3
     "Organic compounds: hydrocarbons and alcohols": "有機化合物：烴和醇",

@@ -21,7 +21,7 @@ S1.i18n.register('ko', 'r2-3', {
     "What you need to be able to do": "할 수 있어야 하는 것",
 
     // What you need to be able to do > p
-    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first four ideas are SL and HL core. The last three, marked Additional HL, are calculations for HL students.": "많은 반응은 끝까지 진행되지 않아요. 반응물과 생성물이 모두 남아 있는 채로 더 이상 변하지 않게 되죠. 이 단원에서는 그 지점이 어디인지, 그리고 그 지점을 어떻게 옮길 수 있는지 다뤄요. 앞의 네 가지 내용은 SL과 HL 핵심 내용이에요. 뒤의 세 가지는 HL 추가 내용으로, HL 학생을 위한 계산이에요.",
+    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first five ideas are SL and HL core. The last four, marked Additional HL, are for HL students.": "많은 반응은 끝까지 진행되지 않아요. 반응물과 생성물이 모두 남아 있는 채로 더 이상 변하지 않게 되죠. 이 단원에서는 그 지점이 어디인지, 그리고 그 지점을 어떻게 옮길 수 있는지 다뤄요. 앞의 다섯 가지 내용은 SL과 HL 핵심 내용이에요. 뒤의 네 가지는 HL 추가 내용으로, HL 학생을 위한 내용이에요.",
 
     // What you need to be able to do > checklist > span
     "Describe the characteristics of a physical and a chemical system at dynamic equilibrium.": "물리계와 화학계가 동적 평형에 있을 때의 특징 서술하기.",

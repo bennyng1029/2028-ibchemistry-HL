@@ -495,7 +495,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "So a halogen oxidizes the halide ions of any halogen below it:": "所以鹵素能氧化排在它下面的任何鹵素的鹵離子：",
 
     // Trends in groups and the activity series > li
-    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>：無色溶液變成黃橙色。",
+    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless bromide solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>：無色的溴離子溶液變成黃橙色。",
 
     // Trends in groups and the activity series > li
     "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>: the solution turns brown.": "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>：溶液變成棕色。",
@@ -558,7 +558,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Part of the series, most reactive first: <span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).": "序列的一部分，最活潑的在前：<span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>。序列中加入氫，是為了讓你預測金屬與酸的反應（3.2.4 節）。",
 
     // Trends in groups and the activity series > aria-label attribute
-    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "活潑性序列，最活潑的在最上：鎂、鋁、鋅、鐵、鎳、錫、鉛，然後是氫，再然後是銅、銀、金。向上的箭嘴表示越容易被氧化，還原性越強。位於氫上面的金屬能與稀氫氯酸和稀硫酸反應，產生氫氣；位於氫下面的金屬則不能。金屬能置換出排在它下面的任何金屬的離子。",
+    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Most metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "活潑性序列，最活潑的在最上：鎂、鋁、鋅、鐵、鎳、錫、鉛，然後是氫，再然後是銅、銀、金。向上的箭嘴表示越容易被氧化，還原性越強。位於氫上面的大部分金屬能與稀氫氯酸和稀硫酸反應，產生氫氣；位於氫下面的金屬則不能。金屬能置換出排在它下面的任何金屬的離子。",
 
     // Trends in groups and the activity series > figure label
     "H (hydrogen)": "H（氫）",
@@ -667,7 +667,7 @@ S1.i18n.register('zh-Hant', 'r3-2', {
     "Reactive metals with acids": "活潑金屬與酸",
 
     // Reactive metals with acids > p
-    "A metal above hydrogen in the activity series reacts with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves.": "位於活潑性序列中氫上面的金屬，會與稀酸反應，生成鹽和氫氣。你會看到冒泡，金屬也慢慢溶解。",
+    "Most metals above hydrogen in the activity series (such as magnesium, zinc and iron) react with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves. A few, such as lead, react very slowly because an insoluble layer forms on the surface.": "位於活潑性序列中氫上面的大部分金屬（例如鎂、鋅和鐵），會與稀酸反應，生成鹽和氫氣。你會看到冒泡，金屬也慢慢溶解。少數金屬（例如鉛）反應非常慢，因為表面會形成一層不溶的物質。",
 
     // Reactive metals with acids > p
     "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>": "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>",

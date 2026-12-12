@@ -144,8 +144,8 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN: The largest increase in moles of gas gives the largest increase in entropy.
         "氣體摩爾數增加最多的，熵增幅最大。",
       ],
-      // EN: <p>Moles of gas: A 0 → 1; B 0 → 2; C 2 → 2; D 1 → 1. Reaction B makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
-      solution: "<p>氣體的摩爾數：A 0 → 1；B 0 → 2；C 2 → 2；D 1 → 1。反應 B 由固體生成 2 mol 氣體，所以熵增幅最大。</p>",
+      // EN: <p>Moles of gas: A 0 → 2; B 0 → 1; C 2 → 2; D 1 → 1. Reaction A makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
+      solution: "<p>氣體的摩爾數：A 0 → 2；B 0 → 1；C 2 → 2；D 1 → 1。反應 A 由固體生成 2 mol 氣體，所以熵增幅最大。</p>",
       misconception: {
         // EN (option B): This does increase entropy, but only 1 mol of gas forms. Another reaction makes more gas from a solid.
         "1": "這確實令熵增加，但只生成 1 mol 氣體。另一個反應由固體生成更多氣體。",

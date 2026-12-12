@@ -949,8 +949,8 @@ S1.i18n.register('ko', 'r1-2', {
       misconception: {
         // EN (option A): Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.
         "0": "전기 음성도는 결합에서 공유 전자쌍을 끌어당기는 정도예요. 여기서는 이미 음전하를 띤 이온에 전자를 억지로 넣고 있어요.",
-        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> in the booklet.
-        "1": "연속 전자 친화도는 단순히 두 배가 되지 않아요. 제2 전자 친화도는 부호가 반대이고, 부클릿에는 +753 <span class=\"unit\">kJ mol-1</span>이 실려 있어요.",
+        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> (a typical textbook value).
+        "1": "연속 전자 친화도는 단순히 두 배가 되지 않아요. 제2 전자 친화도는 부호가 반대예요: +753 <span class=\"unit\">kJ mol-1</span>(대표적인 교과서 값)이에요.",
         // EN (option D): O<sup>−</sup> has 7 outer electrons, not 8. The O<sup>2−</sup> ion is stable in a lattice only because the lattice enthalpy repays the energy.
         "3": "O<sup>−</sup>의 바깥 전자는 8개가 아니라 7개예요. O<sup>2−</sup> 이온이 격자 속에서 안정한 것은 격자 엔탈피가 에너지를 갚아 주기 때문이에요.",
       },
@@ -1116,8 +1116,8 @@ S1.i18n.register('ko', 'r1-2', {
         // EN: Write the cycle equation with the second electron affinity as <i>x</i>: −635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.
         "제2 전자 친화도를 <i>x</i>로 놓고 순환 식을 쓰세요: −635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.",
       ],
-      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. The booklet value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
-      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>양수가 나오는 게 맞아요. 전자가 O<sup>−</sup>에 더해지면 반발을 받기 때문이에요. 부클릿 값은 +753 <span class=\"unit\">kJ mol-1</span>이에요. 출처가 다른 자료로는 순환이 정확히 닫히지 않아요.</p>",
+      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. A typical textbook value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
+      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>양수가 나오는 게 맞아요. 전자가 O<sup>−</sup>에 더해지면 반발을 받기 때문이에요. 대표적인 교과서 값은 +753 <span class=\"unit\">kJ mol-1</span>이에요. 출처가 다른 자료로는 순환이 정확히 닫히지 않아요.</p>",
     },
 
     // ── r1-2-q051 · numeric · challenge · AHL · Reactivity 1.2.5 · 3 marks

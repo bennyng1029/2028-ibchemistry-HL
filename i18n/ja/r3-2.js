@@ -495,7 +495,7 @@ S1.i18n.register('ja', 'r3-2', {
     "So a halogen oxidizes the halide ions of any halogen below it:": "そのため、ハロゲンは、それより下にあるハロゲンのハロゲン化物イオンを酸化します。",
 
     // Trends in groups and the activity series > li
-    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>：無色の溶液が黄橙色になります。",
+    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless bromide solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>：無色の臭化物イオンの溶液が黄橙色になります。",
 
     // Trends in groups and the activity series > li
     "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>: the solution turns brown.": "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>：溶液が褐色になります。",
@@ -558,7 +558,7 @@ S1.i18n.register('ja', 'r3-2', {
     "Part of the series, most reactive first: <span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).": "系列の一部（反応性の高い順）：<span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>。水素を入れてあるのは、酸との反応を予測できるようにするためです（3.2.4 節）。",
 
     // Trends in groups and the activity series > aria-label attribute
-    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "反応性が高い順に上から並べた反応性系列：マグネシウム、アルミニウム、亜鉛、鉄、ニッケル、スズ、鉛、そして水素、続いて銅、銀、金。上向きの矢印は、酸化されやすく、還元剤として強くなることを示します。水素より上の金属は、希塩酸や希硫酸と反応して水素を発生します。水素より下の金属は反応しません。金属は、それより下にある金属のイオンを置換します。",
+    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Most metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "反応性が高い順に上から並べた反応性系列：マグネシウム、アルミニウム、亜鉛、鉄、ニッケル、スズ、鉛、そして水素、続いて銅、銀、金。上向きの矢印は、酸化されやすく、還元剤として強くなることを示します。水素より上のほとんどの金属は、希塩酸や希硫酸と反応して水素を発生します。水素より下の金属は反応しません。金属は、それより下にある金属のイオンを置換します。",
 
     // Trends in groups and the activity series > figure label
     "H (hydrogen)": "H（水素）",
@@ -667,7 +667,7 @@ S1.i18n.register('ja', 'r3-2', {
     "Reactive metals with acids": "反応性の高い金属と酸",
 
     // Reactive metals with acids > p
-    "A metal above hydrogen in the activity series reacts with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves.": "反応性系列で水素より上にある金属は、希酸と反応して、塩と水素の気体を生じます。泡が出て、金属がゆっくり溶けていきます。",
+    "Most metals above hydrogen in the activity series (such as magnesium, zinc and iron) react with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves. A few, such as lead, react very slowly because an insoluble layer forms on the surface.": "反応性系列で水素より上にあるほとんどの金属（マグネシウム、亜鉛、鉄など）は、希酸と反応して、塩と水素の気体を生じます。泡が出て、金属がゆっくり溶けていきます。鉛などの一部の金属は、表面に不溶性の層ができるため、非常にゆっくりとしか反応しません。",
 
     // Reactive metals with acids > p
     "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>": "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>",

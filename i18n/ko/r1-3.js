@@ -180,7 +180,7 @@ S1.i18n.register('ko', 'r1-3', {
     "Use the charges of the ions to get a metal oxide right: <span class=\"chem\">Na+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">Na2O</span>; <span class=\"chem\">Mg^2+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.": "금속 산화물의 화학식은 이온의 전하로 구하세요. <span class=\"chem\">Na+</span>와 <span class=\"chem\">O^2-</span>는 <span class=\"chem\">Na2O</span>를, <span class=\"chem\">Mg^2+</span>와 <span class=\"chem\">O^2-</span>는 <span class=\"chem\">MgO</span>를 만들어요. 그런 다음에 계수를 바꿔서 반응식의 균형을 맞추세요. 화학식을 바꾸면 안 돼요.",
 
     // Combustion: burning in oxygen > p
-    "Metal oxides are basic and non-metal oxides are acidic. That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "금속 산화물은 염기성이고 비금속 산화물은 산성이에요. 이 내용과 산화물이 물과 하는 반응은 Structure 3.1에서 다뤄요. 여기서는 연소 반응식만 알면 돼요.",
+    "Metal oxides are generally basic and most non-metal oxides are acidic (carbon monoxide is neutral). That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "금속 산화물은 대체로 염기성이고 대부분의 비금속 산화물은 산성이에요(일산화 탄소는 중성이에요). 이 내용과 산화물이 물과 하는 반응은 Structure 3.1에서 다뤄요. 여기서는 연소 반응식만 알면 돼요.",
 
     // Combustion: burning in oxygen > h3
     "Organic compounds: hydrocarbons and alcohols": "유기 화합물: 탄화수소와 알코올",

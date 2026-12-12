@@ -180,7 +180,7 @@ S1.i18n.register('ja', 'r1-3', {
     "Use the charges of the ions to get a metal oxide right: <span class=\"chem\">Na+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">Na2O</span>; <span class=\"chem\">Mg^2+</span> and <span class=\"chem\">O^2-</span> give <span class=\"chem\">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.": "金属酸化物を正しく書くには、イオンの電荷を使います。<span class=\"chem\">Na+</span> と <span class=\"chem\">O^2-</span> から <span class=\"chem\">Na2O</span>、<span class=\"chem\">Mg^2+</span> と <span class=\"chem\">O^2-</span> から <span class=\"chem\">MgO</span> ができます。つり合わせるのはそのあとで、変えるのは係数だけです。化学式は絶対に変えません。",
 
     // Combustion: burning in oxygen > p
-    "Metal oxides are basic and non-metal oxides are acidic. That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "金属酸化物は塩基性、非金属酸化物は酸性です。このことと、これらの酸化物と水との反応は Structure 3.1 で学びます。ここでは燃焼の反応式だけ書ければ十分です。",
+    "Metal oxides are generally basic and most non-metal oxides are acidic (carbon monoxide is neutral). That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.": "金属酸化物は一般に塩基性で、ほとんどの非金属酸化物は酸性です（一酸化炭素は中性です）。このことと、これらの酸化物と水との反応は Structure 3.1 で学びます。ここでは燃焼の反応式だけ書ければ十分です。",
 
     // Combustion: burning in oxygen > h3
     "Organic compounds: hydrocarbons and alcohols": "有機化合物：炭化水素とアルコール",

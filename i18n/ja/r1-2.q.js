@@ -949,8 +949,8 @@ S1.i18n.register('ja', 'r1-2', {
       misconception: {
         // EN (option A): Electronegativity is about attraction for a shared pair in a bond. Here an electron is being forced onto an ion that is already negative.
         "0": "電気陰性度は、結合の中で共有電子対を引きつける力についてのものです。ここでは、すでに負になっているイオンに電子を無理に加えています。",
-        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> in the booklet.
-        "1": "逐次の電子親和力は、単純に 2 倍にはなりません。2 番目は符号が逆で、ブックレットでは +753 <span class=\"unit\">kJ mol-1</span> です。",
+        // EN (option B): Successive electron affinities do not simply double. The second one has the opposite sign: +753 <span class="unit">kJ mol-1</span> (a typical textbook value).
+        "1": "逐次の電子親和力は、単純に 2 倍にはなりません。2 番目は符号が逆で、+753 <span class=\"unit\">kJ mol-1</span>（教科書の代表的な値）です。",
         // EN (option D): O<sup>−</sup> has 7 outer electrons, not 8. The O<sup>2−</sup> ion is stable in a lattice only because the lattice enthalpy repays the energy.
         "3": "O<sup>−</sup> の最外殻電子は 8 個ではなく 7 個です。O<sup>2−</sup> イオンが結晶格子の中で安定なのは、格子エンタルピーがそのエネルギーを補うからにすぎません。",
       },
@@ -1116,8 +1116,8 @@ S1.i18n.register('ja', 'r1-2', {
         // EN: Write the cycle equation with the second electron affinity as <i>x</i>: −635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401.
         "第二電子親和力を <i>x</i> として、サイクルの式を書きます：−635 = 178 + 249 + 590 + 1145 − 141 + <i>x</i> − 3401。",
       ],
-      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. The booklet value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
-      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>予想どおり正です。電子が O<sup>−</sup> に加えられ、反発を受けるからです。ブックレットの値は +753 <span class=\"unit\">kJ mol-1</span> で、別々の出典のデータでは、サイクルはぴったりとは閉じません。</p>",
+      // EN: <div class="worked__math">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class="worked__math">−635 = <i>x</i> − 1380</div><div class="worked__math"><i>x</i> = <strong>+745 <span class="unit">kJ mol-1</span></strong></div><p>Positive, as expected: the electron is added to O<sup>−</sup>, which repels it. A typical textbook value is +753 <span class="unit">kJ mol-1</span>; data from different sources do not close a cycle exactly.</p>
+      solution: "<div class=\"worked__math\">−635 = 178 + 249 + 590 + 1145 + (−141) + <i>x</i> − 3401</div><div class=\"worked__math\">−635 = <i>x</i> − 1380</div><div class=\"worked__math\"><i>x</i> = <strong>+745 <span class=\"unit\">kJ mol-1</span></strong></div><p>予想どおり正です。電子が O<sup>−</sup> に加えられ、反発を受けるからです。教科書の代表的な値は +753 <span class=\"unit\">kJ mol-1</span> で、別々の出典のデータでは、サイクルはぴったりとは閉じません。</p>",
     },
 
     // ── r1-2-q051 · numeric · challenge · AHL · Reactivity 1.2.5 · 3 marks

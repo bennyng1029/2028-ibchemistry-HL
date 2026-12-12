@@ -823,7 +823,7 @@ S1.i18n.register('ja', 'r3-3', {
     "One fragment has both electrons and becomes a negative ion. The other has lost its share and becomes a positive ion.": "一方の断片が電子を 2 個とも受け取り、陰イオンになります。もう一方は自分の分を失い、陽イオンになります。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "Homolytic fission of a halogen needs energy: ultraviolet (UV) light or heat. This is the initiation step of radical substitution (Reactivity 3.3).": "ハロゲンの均等開裂にはエネルギーが必要です。紫外線 (UV) か熱です。これがラジカル置換の開始段階です (Reactivity 3.3)。",
+    "Homolytic fission needs energy: ultraviolet (UV) light or heat. For a halogen molecule such as Cl₂ or Br₂, this is the initiation step of radical substitution (Reactivity 3.3).": "均等開裂にはエネルギーが必要です。紫外線 (UV) か熱です。Cl₂ や Br₂ のようなハロゲン分子では、これがラジカル置換の開始段階です (Reactivity 3.3)。",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Heterolytic fission forms ions. It is the kind of bond breaking you meet in Reactivity 3.4, with nucleophiles and electrophiles.": "不均等開裂ではイオンができます。Reactivity 3.4 で、求核試薬や求電子試薬とともに学ぶ結合の切れ方です。",

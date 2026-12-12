@@ -21,7 +21,7 @@ S1.i18n.register('zh-Hant', 'r2-3', {
     "What you need to be able to do": "你需要做到的事",
 
     // What you need to be able to do > p
-    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first four ideas are SL and HL core. The last three, marked Additional HL, are calculations for HL students.": "很多反應不會進行到完全。它們在反應物和生成物都仍然存在時就不再變化。本課題講的是這個點在哪裏，以及怎樣令它移動。頭四個概念屬於 SL 和 HL 核心內容，最後三個標有 HL 附加內容，是給 HL 學生的計算。",
+    "Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first five ideas are SL and HL core. The last four, marked Additional HL, are for HL students.": "很多反應不會進行到完全。它們在反應物和生成物都仍然存在時就不再變化。本課題講的是這個點在哪裏，以及怎樣令它移動。頭五個概念屬於 SL 和 HL 核心內容，最後四個標有 HL 附加內容，是給 HL 學生的。",
 
     // What you need to be able to do > checklist > span
     "Describe the characteristics of a physical and a chemical system at dynamic equilibrium.": "描述物理系統和化學系統在動態平衡時的特徵。",

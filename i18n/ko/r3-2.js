@@ -495,7 +495,7 @@ S1.i18n.register('ko', 'r3-2', {
     "So a halogen oxidizes the halide ions of any halogen below it:": "그래서 할로젠은 자신보다 아래에 있는 할로젠의 할라이드 이온을 산화시켜요.",
 
     // Trends in groups and the activity series > li
-    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: 무색 용액이 황갈색(노란 주황색)으로 변해요.",
+    "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: the colourless bromide solution turns yellow-orange.": "<span class=\"chem\">Cl2(aq) + 2Br-(aq) -&gt; 2Cl-(aq) + Br2(aq)</span>: 무색의 브로민화 이온 용액이 황갈색(노란 주황색)으로 변해요.",
 
     // Trends in groups and the activity series > li
     "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>: the solution turns brown.": "<span class=\"chem\">Br2(aq) + 2I-(aq) -&gt; 2Br-(aq) + I2(aq)</span>: 용액이 갈색으로 변해요.",
@@ -558,7 +558,7 @@ S1.i18n.register('ko', 'r3-2', {
     "Part of the series, most reactive first: <span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. Hydrogen is included so that you can predict reactions with acids (section 3.2.4).": "계열의 일부(반응성이 큰 것부터): <span class=\"mono\">Mg &gt; Al &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; (H) &gt; Cu &gt; Ag &gt; Au</span>. 산과의 반응을 예측할 수 있도록 수소를 포함했어요(3.2.4절).",
 
     // Trends in groups and the activity series > aria-label attribute
-    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "반응성이 가장 큰 것을 맨 위에 둔 반응성 계열: 마그네슘, 알루미늄, 아연, 철, 니켈, 주석, 납, 그다음 수소, 그다음 구리, 은, 금. 위쪽 화살표는 산화되기 쉬운 정도와 환원제로서의 세기가 커짐을 나타내요. 수소보다 위에 있는 금속은 묽은 염산이나 묽은 황산과 반응해 수소를 만들어요. 수소보다 아래에 있는 금속은 반응하지 않아요. 금속은 자신보다 아래에 있는 금속의 이온을 치환해요.",
+    "The activity series from most reactive at the top: magnesium, aluminium, zinc, iron, nickel, tin, lead, then hydrogen, then copper, silver, gold. An upward arrow shows increasing ease of oxidation and strength as a reducing agent. Most metals above hydrogen react with dilute hydrochloric and sulfuric acid to give hydrogen. Metals below hydrogen do not. A metal displaces the ions of any metal below it.": "반응성이 가장 큰 것을 맨 위에 둔 반응성 계열: 마그네슘, 알루미늄, 아연, 철, 니켈, 주석, 납, 그다음 수소, 그다음 구리, 은, 금. 위쪽 화살표는 산화되기 쉬운 정도와 환원제로서의 세기가 커짐을 나타내요. 수소보다 위에 있는 금속 대부분은 묽은 염산이나 묽은 황산과 반응해 수소를 만들어요. 수소보다 아래에 있는 금속은 반응하지 않아요. 금속은 자신보다 아래에 있는 금속의 이온을 치환해요.",
 
     // Trends in groups and the activity series > figure label
     "H (hydrogen)": "H (수소)",
@@ -667,7 +667,7 @@ S1.i18n.register('ko', 'r3-2', {
     "Reactive metals with acids": "반응성이 큰 금속과 산",
 
     // Reactive metals with acids > p
-    "A metal above hydrogen in the activity series reacts with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves.": "반응성 계열에서 수소보다 위에 있는 금속은 묽은 산과 반응해 염과 수소 기체를 만들어요. 거품이 일고 금속이 서서히 녹아요.",
+    "Most metals above hydrogen in the activity series (such as magnesium, zinc and iron) react with a dilute acid to give a salt and hydrogen gas. You see fizzing, and the metal slowly dissolves. A few, such as lead, react very slowly because an insoluble layer forms on the surface.": "반응성 계열에서 수소보다 위에 있는 금속 대부분(마그네슘, 아연, 철 등)은 묽은 산과 반응해 염과 수소 기체를 만들어요. 거품이 일고 금속이 서서히 녹아요. 납처럼 일부는 표면에 녹지 않는 층이 생겨서 반응이 매우 느려요.",
 
     // Reactive metals with acids > p
     "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>": "<span class=\"chem\">metal + acid -&gt; salt + hydrogen</span>",

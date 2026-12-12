@@ -1135,7 +1135,7 @@ S1.i18n.register('ko', 'r2-1', {
     "Back titration, ppm, E-factor, the twelve green-chemistry principles": "역적정, ppm, E-인자, 녹색 화학의 12가지 원칙",
 
     // Where this topic stops > table > td
-    "Not in the IB guide": "IB 교수요목에 없음",
+    "Not named in the IB guide": "IB 교수요목에 명시되지 않음",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2

@@ -144,8 +144,8 @@ S1.i18n.register('ko', 'r1-4', {
         // EN: The largest increase in moles of gas gives the largest increase in entropy.
         "기체 몰수가 가장 많이 늘어나는 반응에서 엔트로피가 가장 크게 증가해요.",
       ],
-      // EN: <p>Moles of gas: A 0 → 1; B 0 → 2; C 2 → 2; D 1 → 1. Reaction B makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
-      solution: "<p>기체의 몰수: A 0 → 1, B 0 → 2, C 2 → 2, D 1 → 1. 반응 B는 고체에서 기체 2 mol이 생기므로 엔트로피가 가장 크게 증가해요.</p>",
+      // EN: <p>Moles of gas: A 0 → 2; B 0 → 1; C 2 → 2; D 1 → 1. Reaction A makes 2 mol of gas from a solid, so it has the largest increase in entropy.</p>
+      solution: "<p>기체의 몰수: A 0 → 2, B 0 → 1, C 2 → 2, D 1 → 1. 반응 A는 고체에서 기체 2 mol이 생기므로 엔트로피가 가장 크게 증가해요.</p>",
       misconception: {
         // EN (option B): This does increase entropy, but only 1 mol of gas forms. Another reaction makes more gas from a solid.
         "1": "엔트로피가 증가하는 것은 맞지만, 생기는 기체는 1 mol뿐이에요. 고체에서 더 많은 기체를 만드는 반응이 따로 있어요.",

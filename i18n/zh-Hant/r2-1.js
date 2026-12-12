@@ -1135,7 +1135,7 @@ S1.i18n.register('zh-Hant', 'r2-1', {
     "Back titration, ppm, E-factor, the twelve green-chemistry principles": "反滴定、ppm、E 因子、綠色化學十二原則",
 
     // Where this topic stops > table > td
-    "Not in the IB guide": "不在 IB 課程指引內",
+    "Not named in the IB guide": "IB 課程指引沒有列明",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2
