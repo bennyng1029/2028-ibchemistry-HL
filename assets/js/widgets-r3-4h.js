@@ -102,6 +102,21 @@
     sv('path', { d: 'M' + (x1 + 8) + ' ' + y1 + ' H' + x1 + ' V' + y2 + ' H' + (x1 + 8), class: 'r34h-line' }, g);
     sv('path', { d: 'M' + (x2 - 8) + ' ' + y1 + ' H' + x2 + ' V' + y2 + ' H' + (x2 - 8), class: 'r34h-line' }, g);
   }
+  /** Fit the view box around everything that `drawAll` draws (union of several pictures), so that the
+      drawing is as large as possible on a narrow screen and does not jump between steps. */
+  function fitView(svg, g, drawAll, fallback) {
+    var box = null;
+    drawAll(function () {
+      var b; try { b = g.getBBox(); } catch (e) { b = null; }
+      if (!b || b.width < 10) return;
+      if (!box) box = { x0: b.x, y0: b.y, x1: b.x + b.width, y1: b.y + b.height };
+      else { box.x0 = Math.min(box.x0, b.x); box.y0 = Math.min(box.y0, b.y); box.x1 = Math.max(box.x1, b.x + b.width); box.y1 = Math.max(box.y1, b.y + b.height); }
+    });
+    clear(g);
+    if (!box) { svg.setAttribute('viewBox', fallback); return; }
+    var pad = 12;
+    svg.setAttribute('viewBox', [box.x0 - pad, box.y0 - pad, box.x1 - box.x0 + 2 * pad, box.y1 - box.y0 + 2 * pad].map(function (v) { return v.toFixed(1); }).join(' '));
+  }
   function newSvg(parent, vb, label) {
     var s = sv('svg', { viewBox: vb, role: 'img', class: 'r34h-svg', 'data-i18n': 'off' }, parent);
     s.setAttribute('aria-label', label);
@@ -437,7 +452,7 @@
   S1.widgets.register('r3-4h.mechanism', function (w) {
     var M = mechanisms(), set = w.options.set || 'all';
     var ids = Object.keys(M).filter(function (k) { return set === 'all' || M[k].set === set; });
-    var cur = ids.indexOf(w.options.start) >= 0 ? w.options.start : ids[0], step = 0;
+    var cur = ids.indexOf(w.options.start) >= 0 ? w.options.start : ids[0], step = 0, fitted = null;
     var sel = w.select({ label: t('Mechanism'), options: ids.map(function (k) { return { value: k, label: M[k].name }; }), value: cur, onChange: function (v) { cur = v; step = 0; update(); } });
     var back = w.button(t('Back'), function () { if (step > 0) { step--; update(); } });
     var next = w.button(t('Next step'), function () { if (step < M[cur].steps.length - 1) { step++; update(); } }, { primary: true });
@@ -447,6 +462,10 @@
     var g = sv('g', null, svg);
     function update() {
       var m = M[cur], s = m.steps[step];
+      if (fitted !== cur) {
+        fitView(svg, g, function (measure) { m.steps.forEach(function (st) { clear(g); st.f(svg, g, [1, 1, 1]); measure(); }); }, '0 0 480 240');
+        fitted = cur;
+      }
       clear(g); s.f(svg, g, [1, 1, 1]);
       svg.setAttribute('aria-label', t('Mechanism diagram: {name}, step {n} of {total}. {text}', { name: m.name, n: step + 1, total: m.steps.length, text: s.text }));
       setStep(t('{n} of {total}', { n: step + 1, total: m.steps.length }));
@@ -571,7 +590,7 @@
   }
 
   S1.widgets.register('r3-4h.arrows', function (w) {
-    var TASKS = arrowTasks(), ti = 0, k = 0, phase = 'start', chosen = null, done = false;
+    var TASKS = arrowTasks(), ti = 0, k = 0, phase = 'start', chosen = null, done = false, fitted = -1;
     TASKS.forEach(function (x, i) { if (x.id === w.options.start) ti = i; });
     var sel = w.select({ label: t('Reaction'), options: TASKS.map(function (x, i) { return { value: String(i), label: x.name }; }), value: String(ti), onChange: function (v) { ti = Number(v); reset(); } });
     w.button(t('Try again'), function () { reset(); });
@@ -591,6 +610,13 @@
     function render() {
       var T = task();
       clear(g); clear(hits);
+      if (fitted !== ti) {
+        fitView(svg, g, function (measure) {
+          T.draw(svg, g); T.arrows.forEach(function (A) { var q = A.path; curly(svg, g, q[0], q[1], q[2], q[3], q[4]); });
+          measure();
+        }, '0 0 480 240');
+        fitted = ti;
+      }
       coords = T.draw(svg, g) || {};
       drawArrows();
       T.spots.forEach(function (s) {
