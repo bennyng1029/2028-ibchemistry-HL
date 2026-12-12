@@ -188,8 +188,8 @@
     var Tc = S !== 0 ? H * 1000 / S : NaN;
     if (H < 0 && S > 0) return { k: 1, text: t('ΔH negative, ΔS positive: spontaneous at all temperatures.') };
     if (H > 0 && S < 0) return { k: 2, text: t('ΔH positive, ΔS negative: not spontaneous at any temperature.') };
-    if (H < 0 && S < 0) return { k: 3, Tc: Tc, text: t('ΔH negative, ΔS negative: spontaneous only below {T} K.', { T: sig(Tc, 3) }) };
-    if (H > 0 && S > 0) return { k: 4, Tc: Tc, text: t('ΔH positive, ΔS positive: spontaneous only above {T} K.', { T: sig(Tc, 3) }) };
+    if (H < 0 && S < 0) return { k: 3, Tc: Tc, text: t('ΔH negative, ΔS negative: spontaneous only below {T} K.', { T: sig(Tc, 4) }) };
+    if (H > 0 && S > 0) return { k: 4, Tc: Tc, text: t('ΔH positive, ΔS positive: spontaneous only above {T} K.', { T: sig(Tc, 4) }) };
     if (S === 0) return { k: 0, text: H < 0 ? t('ΔS is zero, so ΔG = ΔH at every temperature: spontaneous.') : (H > 0 ? t('ΔS is zero, so ΔG = ΔH at every temperature: not spontaneous.') : t('ΔH and ΔS are both zero: the system is at equilibrium at every temperature.')) };
     return { k: 0, text: S > 0 ? t('ΔH is zero, so the sign of ΔG is the sign of −TΔS: spontaneous at every temperature above 0 K.') : t('ΔH is zero and ΔS is negative: not spontaneous at any temperature above 0 K.') };
   }
@@ -244,10 +244,10 @@
         { type: 'line', color: '--accent', width: 3, name: t('ΔG⦵'), data: [[0, g0], [TMAX, g1]] },
         { type: 'scatter', color: '--ink-2', data: [[T, g, sig(g, 3, true)]] }
       ];
-      if (hasTc && Tc <= TMAX) series[2].data.push([Tc, 0, t('{T} K', { T: sig(Tc, 3) })]);
+      if (hasTc && Tc <= TMAX) series[2].data.push([Tc, 0, t('{T} K', { T: sig(Tc, 4) })]);
       var notes = [];
-      if (ax.min < 0) notes.push({ x: TMAX * 0.5, y: ax.min, dy: -14, text: t('below the line: ΔG < 0, spontaneous') });
-      if (ax.max > 0) notes.push({ x: TMAX * 0.5, y: ax.max, dy: 14, text: t('above the line: ΔG > 0, not spontaneous') });
+      if (ax.min < 0) notes.push({ x: TMAX * 0.5, y: ax.min, dy: -14, text: t('ΔG < 0: spontaneous') });
+      if (ax.max > 0) notes.push({ x: TMAX * 0.5, y: ax.max, dy: 14, text: t('ΔG > 0: not spontaneous') });
       var spec = {
         label: t('Graph of ΔG⦵ against temperature for the chosen ΔH⦵ and ΔS⦵. The line crosses ΔG = 0 at the temperature where the reaction changes from spontaneous to non-spontaneous.'),
         height: 300,
@@ -325,8 +325,8 @@
           { type: 'scatter', color: '--ink-2', data: [[gp, lp, t('K = {K}', { K: sig(Math.pow(10, lp), 2) })]] }
         ],
         annotations: [
-          { x: -GMAX * 0.55, y: -top, dy: -14, text: t('K > 1: products favoured') },
-          { x: GMAX * 0.55, y: top, dy: 14, text: t('K < 1: reactants favoured') }
+          { x: -GMAX * 0.55, y: -top, dy: -14, text: t('K > 1: products') },
+          { x: GMAX * 0.55, y: top, dy: 14, text: t('K < 1: reactants') }
         ]
       };
       if (chart) chart.update(spec); else chart = S1.chart.plot(box, spec);
@@ -339,7 +339,7 @@
      ======================================================================= */
   S1.widgets.register('r1-4.approach', function (w) {
     var QL = 6;   // log10 Q from −6 to +6
-    var sG = w.slider({ label: t('ΔG⦵'), min: -30, max: 30, step: 0.1, value: 4.8, unit: 'kJ mol-1', onInput: update });
+    var sG = w.slider({ label: t('ΔG⦵'), min: -30, max: 30, step: 0.01, value: 4.78, unit: 'kJ mol-1', onInput: update });
     var sT = w.slider({ label: t('Temperature, T'), min: 250, max: 800, step: 1, value: 298, unit: 'K', onInput: update });
     var sQ = w.slider({ label: t('log₁₀ Q (starting mixture)'), min: -QL, max: QL, step: 0.1, value: -2, onInput: update });
     w.button(t('Let it react a little'), stepIt, { primary: true });
@@ -355,19 +355,23 @@
     function dG(lq) { return sG.value + R * sT.value * LN10 * lq / 1000; }
     function stepIt() {
       var lk = logK(), lq = sQ.value;
-      if (Math.abs(lq - lk) < 0.05) { sQ.set(Math.round(lk * 10) / 10, true); update(); return; }
+      if (Math.abs(lq - lk) < 0.005) { sQ.set(Math.round(lk * 1000) / 1000, true); update(); return; }
       var nx = lq + (lk - lq) * 0.5;
       if (Math.abs(nx - lk) < 0.1) nx = lk;
-      sQ.set(Math.round(nx * 10) / 10, true);
+      var r = Math.round(nx * 100) / 100;
+      // Never let rounding carry the mixture past equilibrium: ΔG does not change sign by itself.
+      if (nx === lk || (r - lk) * (lq - lk) <= 0) r = Math.round(lk * 1000) / 1000;
+      sQ.set(r, true);
       update();
     }
     function update() {
       var T = sT.value, lq = sQ.value, lk = logK(), g = dG(lq);
       var Q = Math.pow(10, lq), K = Math.pow(10, lk);
-      setQ(sig(Q, 2));
-      setK(sig(K, 3));
-      setG(sig(g, 2, true) + ' ' + KJ);
       var near = Math.abs(g) < 0.15;
+      if (Math.abs(g) < 0.01) g = 0;
+      setQ(sig(Q, 3));
+      setK(sig(K, 3));
+      setG((g === 0 ? '0' : sig(g, 2, true)) + ' ' + KJ);
       setDir(near ? t('Q = K and ΔG = 0: the mixture is at equilibrium. No further net change.')
         : g < 0 ? t('ΔG is negative (Q < K): net forward reaction. Products form, Q rises and ΔG becomes less negative.')
           : t('ΔG is positive (Q > K): net reverse reaction. Reactants form, Q falls and ΔG becomes less positive.'));
