@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.4 Entropy and spontaneity | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 1.4, Additional HL: entropy as dispersal of matter and energy, predicting and calculating ΔS, Gibbs energy ΔG = ΔH − TΔS, spontaneity and the temperature at which a reaction becomes spontaneous, and ΔG linked to Q and K.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 1.4. Existing tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.r14-wide { flex: 1 1 100%; }
+.r14-chart { margin: 0.25rem 0 0; min-height: 3rem; }
+.r14-work { margin-top: 0.75rem; }
+.r14-work:empty { display: none; }
+.r14-work .worked__math + .worked__math { margin-top: 0.35rem; }
+.r14-sort { max-width: 44rem; margin: 0 auto; }
+.r14-sort__count { margin: 0 0 0.35rem; font-family: var(--font-mono); font-size: 0.9rem; color: var(--ink-2); }
+.r14-sort__eq { margin: 0 0 0.9rem; font-size: 1.2rem; }
+.r14-sort__eq[hidden], .r14-sort__btns[hidden] { display: none; }
+.r14-sort__btns .btn { white-space: normal; text-align: left; }
+.r14-sort__btns .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.r14-kfield { flex: 0 1 auto; min-width: 0; }
+.r14-k { width: 100%; max-width: 12rem; }
+.r14-k[aria-invalid="true"] { border-color: var(--bad); }
+.r14-msg { margin: 0 0 0.5rem; color: var(--ink-2); }
+.r14-msg:empty { display: none; }
+.r14-cases td, .r14-cases th { vertical-align: top; }
+</style>
+</head>
+<body data-page="r1-4">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r1-4"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 1.4 · Additional HL</p>
+      <h1>Entropy and spontaneity</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What determines the direction of chemical change?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r1-4">
+          <li data-id="entropy-meaning" data-level="ahl">Describe entropy as a measure of the dispersal of matter and energy, and rank solids, liquids and gases.</li>
+          <li data-id="entropy-predict" data-level="ahl">Predict whether a physical or chemical change increases or decreases the entropy of a system.</li>
+          <li data-id="entropy-calc" data-level="ahl">Calculate ΔS<sup>⦵</sup> from standard entropy values, S<sup>⦵</sup>.</li>
+          <li data-id="gibbs-calc" data-level="ahl">Use ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> to calculate any one of the terms, with consistent units.</li>
+          <li data-id="gibbs-sign" data-level="ahl">Interpret the sign of ΔG: a change is spontaneous when ΔG is negative.</li>
+          <li data-id="gibbs-temp" data-level="ahl">Determine the temperature at which a reaction becomes spontaneous, and say whether it is above or below that temperature.</li>
+          <li data-id="gibbs-cases" data-level="ahl">Use the signs of ΔH and ΔS to say when a reaction is spontaneous: always, never, at high T or at low T.</li>
+          <li data-id="gibbs-q" data-level="ahl">Use ΔG = ΔG<sup>⦵</sup> + RT ln Q to decide the direction of change of a mixture.</li>
+          <li data-id="gibbs-k" data-level="ahl">Convert between ΔG<sup>⦵</sup> and K with ΔG<sup>⦵</sup> = −RT ln K, and link the sign of ΔG<sup>⦵</sup> to the size of K.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ RECAP -->
+      <section class="topic-section" id="recap" data-toc="Before you start">
+        <h2>Before you start</h2>
+        <p>This page builds on two SL and HL core pages. Check that you can do these things first.</p>
+        <ul>
+          <li>Say that an <strong>exothermic</strong> change has a negative ΔH and an <strong>endothermic</strong> change has a positive ΔH, and give ΔH in <span class="unit">kJ mol-1</span> with its sign. If not, go back to <a href="r1-1.html">1.1 Measuring enthalpy changes</a>.</li>
+          <li>Calculate ΔH<sup>⦵</sup> from standard enthalpies of formation: products minus reactants, each multiplied by its coefficient, with ΔH<sub>f</sub><sup>⦵</sup> = 0 for an element in its standard state. If not, go back to <a href="r1-2.html">1.2 Energy cycles in reactions</a> (the HL part).</li>
+          <li>Convert a temperature from °C to K by adding 273 (Structure 1.1).</li>
+          <li>Recognise states of matter from state symbols: (s), (l), (g) and (aq).</li>
+        </ul>
+        <p>Enthalpy alone cannot tell you which way a change goes. Ice melts at room temperature, and that is endothermic. Ammonium nitrate dissolves in water and the beaker gets colder. This page adds the missing piece, <strong>entropy</strong>, and combines it with enthalpy in one quantity, <strong>Gibbs energy</strong>, that does predict the direction of change.</p>
+      </section>
+
+      <!-- ============================================================ 1.4.1 (a) -->
+      <section class="topic-section" id="entropy" data-toc="What entropy is">
+        <span class="section-code">Reactivity 1.4.1</span>
+        <h2>Entropy: how spread out matter and energy are</h2>
+
+        <p>Open a bottle of perfume in a corner of a room. After a while you can smell it everywhere. The molecules spread out by themselves. They never gather back into the bottle on their own. Heat behaves the same way: a hot cup of tea passes energy to the cooler room until both are at the same temperature.</p>
+        <p><dfn data-def="A measure of the dispersal or distribution of matter and/or energy in a system. Symbol S, unit J K⁻¹ mol⁻¹.">Entropy</dfn>, symbol <i>S</i>, is a measure of the dispersal or distribution of matter and/or energy in a system. The more ways the particles and their energy can be arranged, the higher the entropy. Left to themselves, matter and energy tend to spread out.</p>
+
+        <h3>Solid, liquid, gas</h3>
+        <p>In a solid, particles vibrate about fixed positions. In a liquid they move past each other but stay close together. In a gas they move fast and freely through the whole container. So, under the same conditions:</p>
+        <div class="eq">
+          <div class="eq__formula"><i>S</i>(solid) &lt; <i>S</i>(liquid) &lt; <i>S</i>(gas)</div>
+          <dl class="eq__legend">
+            <div><dt>S</dt><dd>entropy <span class="unit">J K-1 mol-1</span></dd></div>
+          </dl>
+        </div>
+        <p>The jump from liquid to gas is much bigger than the jump from solid to liquid. For water at 298 K, the standard entropy of the liquid is 70.0 <span class="unit">J K-1 mol-1</span> and of the gas 188.8 <span class="unit">J K-1 mol-1</span>.</p>
+
+        <aside class="callout callout--key">
+          <p>Gases dominate entropy changes. To predict the sign of ΔS for a reaction, count the moles of gas on each side first. More moles of gas on the product side means ΔS is positive.</p>
+        </aside>
+
+        <h3>Predicting the sign of ΔS</h3>
+        <p>ΔS is the entropy of the final state minus the entropy of the initial state. Work through these checks in order.</p>
+        <ol>
+          <li><strong>Moles of gas.</strong> If the number of moles of gas increases, ΔS is positive. If it decreases, ΔS is negative. For <span class="chem">N2(g) + 3H2(g) -> 2NH3(g)</span>, 4 mol of gas become 2 mol, so ΔS is negative.</li>
+          <li><strong>Changes of state.</strong> Melting, boiling and sublimation increase entropy. Freezing, condensing and deposition decrease it.</li>
+          <li><strong>Dissolving and mixing.</strong> A solid dissolving in water usually increases entropy, because its particles spread through the solution. A precipitate forming does the opposite.</li>
+          <li><strong>No change in moles of gas.</strong> If the moles of gas are equal on both sides, ΔS is small. You cannot predict its sign with confidence. You need data.</li>
+        </ol>
+
+        <figure data-s1-widget="r1-4.sorter" data-title="Entropy-sign sorter">
+          <p class="widget__fallback">Examples: H₂O(l) → H₂O(g), ΔS positive. N₂(g) + 3H₂(g) → 2NH₃(g), ΔS negative (4 mol of gas become 2). NaCl(s) dissolving, ΔS positive. H₂(g) + Cl₂(g) → 2HCl(g), small: 2 mol of gas on each side.</p>
+          <figcaption>Predict the sign of ΔS for each change. After a correct answer the readout shows the moles of gas on each side. Count gas first, then look at the states.</figcaption>
+        </figure>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “entropy is just disorder”. That word earns no marks on its own. Use the guide’s idea: entropy measures how <strong>dispersed</strong> matter and energy are. In an answer, say what changes, for example “3 mol of gas become 2 mol of gas, so there are fewer ways to distribute the energy”.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>When asked to predict the sign of ΔS, a sign alone scores nothing. Give the reason: “ΔS is negative because the number of moles of gas decreases (from 4 to 2)”. Read the state symbols carefully: <span class="chem">H2O(l)</span> and <span class="chem">H2O(g)</span> change the count.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need the statistical formula <i>S</i> = <i>k</i> ln <i>W</i>, counting microstates, the Boltzmann constant or the laws of thermodynamics as named content. Entropy on this course is the idea of dispersal plus standard entropy values from the data booklet.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-4-q001,r1-4-q002,r1-4-q003,r1-4-q005,r1-4-q007" data-count="4" data-title="Predicting ΔS: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.4.1 (b) -->
+      <section class="topic-section" id="entropy-calc" data-toc="Calculating ΔS⦵">
+        <span class="section-code">Reactivity 1.4.1</span>
+        <h2>Calculating ΔS<sup>⦵</sup> from standard entropies</h2>
+
+        <p>Every substance has a <dfn data-def="The entropy of one mole of a substance in its standard state at a stated temperature (usually 298 K) and 100 kPa. Unit J K⁻¹ mol⁻¹.">standard entropy</dfn>, <i>S</i><sup>⦵</sup>, the entropy of one mole of it in its standard state. Values are positive for every substance at 298 K, including elements. The change for a reaction is worked out just like ΔH from enthalpies of formation: products minus reactants.</p>
+
+        <div class="eq">
+          <div class="eq__formula">Δ<i>S</i><sup>⦵</sup> = Σ<i>S</i><sup>⦵</sup>(products) − Σ<i>S</i><sup>⦵</sup>(reactants)</div>
+          <dl class="eq__legend">
+            <div><dt>ΔS<sup>⦵</sup></dt><dd>standard entropy change of reaction <span class="unit">J K-1 mol-1</span></dd></div>
+            <div><dt>S<sup>⦵</sup></dt><dd>standard entropy of each substance, multiplied by its coefficient <span class="unit">J K-1 mol-1</span></dd></div>
+          </dl>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “elements have zero entropy, like their zero ΔH<sub>f</sub><sup>⦵</sup>”. They do not. <span class="chem">H2(g)</span> has <i>S</i><sup>⦵</sup> = 130.7 <span class="unit">J K-1 mol-1</span>. ΔH<sub>f</sub><sup>⦵</sup> is a <em>change</em> measured from the elements, so it is zero for them. <i>S</i><sup>⦵</sup> is an absolute value of the substance itself.</p>
+        </aside>
+
+        <aside class="callout callout--booklet">
+          <p>Standard entropy values, <i>S</i><sup>⦵</sup>, are given in the data booklet with the other thermodynamic data for selected compounds. You do not need to memorize them. The equation for ΔS<sup>⦵</sup> above is not something to look up: learn it.</p>
+        </aside>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Data used on this page (given values, 298 K, 100 kPa)</caption>
+            <thead><tr><th scope="col">Substance</th><th scope="col" class="num">ΔH<sub>f</sub><sup>⦵</sup> / kJ mol<sup>−1</sup></th><th scope="col" class="num">S<sup>⦵</sup> / J K<sup>−1</sup> mol<sup>−1</sup></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="chem">CaCO3(s)</span></th><td class="num">−1206.9</td><td class="num">92.9</td></tr>
+              <tr><th scope="row"><span class="chem">CaO(s)</span></th><td class="num">−634.9</td><td class="num">38.1</td></tr>
+              <tr><th scope="row"><span class="chem">CO2(g)</span></th><td class="num">−393.5</td><td class="num">213.8</td></tr>
+              <tr><th scope="row"><span class="chem">N2(g)</span></th><td class="num">0</td><td class="num">191.6</td></tr>
+              <tr><th scope="row"><span class="chem">H2(g)</span></th><td class="num">0</td><td class="num">130.7</td></tr>
+              <tr><th scope="row"><span class="chem">NH3(g)</span></th><td class="num">−45.9</td><td class="num">192.8</td></tr>
+              <tr><th scope="row"><span class="chem">O2(g)</span></th><td class="num">0</td><td class="num">205.2</td></tr>
+              <tr><th scope="row"><span class="chem">H2O(l)</span></th><td class="num">−285.8</td><td class="num">70.0</td></tr>
+              <tr><th scope="row"><span class="chem">H2O(g)</span></th><td class="num">−241.8</td><td class="num">188.8</td></tr>
+              <tr><th scope="row"><span class="chem">SO2(g)</span></th><td class="num">−296.8</td><td class="num">248.2</td></tr>
+              <tr><th scope="row"><span class="chem">SO3(g)</span></th><td class="num">−395.7</td><td class="num">256.8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">These are literature values chosen to be close to the data booklet. In an exam, always use the values printed in your booklet or in the question.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">ΔS<sup>⦵</sup> for the synthesis of ammonia</h3>
+          <div class="worked__problem">
+            <p>Calculate the standard entropy change for <span class="chem">N2(g) + 3H2(g) -> 2NH3(g)</span>. Use the data in the table.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Predict the sign first">
+              <p class="worked__why">A quick prediction catches a reversed subtraction later.</p>
+              <div class="worked__math">moles of gas: 4 → 2, so Δ<i>S</i><sup>⦵</sup> should be negative</div>
+            </li>
+            <li data-title="Products: multiply by coefficients">
+              <p class="worked__why"><i>S</i><sup>⦵</sup> is per mole, and there are 2 mol of ammonia.</p>
+              <div class="worked__math">Σ<i>S</i><sup>⦵</sup>(products) = 2(192.8) = 385.6 J K<sup>−1</sup> mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Reactants: include the elements">
+              <p class="worked__why">Elements have non-zero standard entropies, so both gases count.</p>
+              <div class="worked__math">Σ<i>S</i><sup>⦵</sup>(reactants) = 191.6 + 3(130.7) = 583.7 J K<sup>−1</sup> mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Products minus reactants">
+              <p class="worked__why">The data have one decimal place, so the answer does too.</p>
+              <div class="worked__math">Δ<i>S</i><sup>⦵</sup> = 385.6 − 583.7 = <b>−198.1 J K<sup>−1</sup> mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Negative, as predicted from the moles of gas.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="159.0" data-tolerance="0.2" data-unit="J K-1 mol-1" data-label="ΔS⦵">
+          <div class="tryit__q"><p>Calculate ΔS<sup>⦵</sup> for the decomposition of calcium carbonate, <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>. Use the data in the table. Include the sign.</p></div>
+          <ol class="tryit__hints">
+            <li>Predict first: a gas is made from a solid. What sign do you expect?</li>
+            <li>Δ<i>S</i><sup>⦵</sup> = [<i>S</i><sup>⦵</sup>(CaO) + <i>S</i><sup>⦵</sup>(CO<sub>2</sub>)] − <i>S</i><sup>⦵</sup>(CaCO<sub>3</sub>) = (38.1 + 213.8) − 92.9.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>S</i><sup>⦵</sup> = (38.1 + 213.8) − 92.9 = +159.0 J K<sup>−1</sup> mol<sup>−1</sup></div>
+            <p>Positive, because 1 mol of gas is produced from a solid.</p>
+          </div>
+        </div>
+
+        <div data-s1-quiz data-ids="r1-4-q010,r1-4-q011,r1-4-q012,r1-4-q014" data-count="3" data-title="Calculating ΔS⦵: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.4.2 -->
+      <section class="topic-section" id="gibbs" data-toc="Gibbs energy">
+        <span class="section-code">Reactivity 1.4.2</span>
+        <h2>Gibbs energy: combining ΔH and ΔS</h2>
+
+        <p>Two things favour a change. An exothermic change (ΔH negative) releases energy, which spreads into the surroundings. An increase in the entropy of the system (ΔS positive) spreads out matter and energy inside the system. Sometimes the two agree. Sometimes they pull in opposite directions, and then temperature decides which one wins.</p>
+        <p>The <dfn data-def="ΔG relates the energy that can be obtained from a chemical reaction to the change in enthalpy, ΔH, the change in entropy, ΔS, and the absolute temperature, T: ΔG = ΔH − TΔS.">change in Gibbs energy</dfn>, ΔG, combines them. It relates the energy that can be obtained from a chemical reaction to the change in enthalpy, the change in entropy and the absolute temperature.</p>
+
+        <div class="eq">
+          <div class="eq__formula">Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup></div>
+          <dl class="eq__legend">
+            <div><dt>ΔG<sup>⦵</sup></dt><dd>standard Gibbs energy change <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>ΔH<sup>⦵</sup></dt><dd>standard enthalpy change <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>T</dt><dd>absolute temperature <span class="unit">K</span></dd></div>
+            <div><dt>ΔS<sup>⦵</sup></dt><dd>standard entropy change <span class="unit">J K-1 mol-1</span>, divided by 1000 to give <span class="unit">kJ K-1 mol-1</span></dd></div>
+          </dl>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>ΔH is in kJ, but ΔS is in J. Before you multiply by <i>T</i>, divide ΔS by 1000. The term <i>T</i>ΔS then has the same unit as ΔH, <span class="unit">kJ mol-1</span>.</p>
+        </aside>
+
+        <aside class="callout callout--booklet">
+          <p>The equation Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup> is given in the data booklet. You must know how to use it, and that <i>T</i> is in kelvin. “Standard” on this page means 298 K unless a question gives another temperature.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">ΔG<sup>⦵</sup> for decomposing limestone at 298 K</h3>
+          <div class="worked__problem">
+            <p>Calculate ΔG<sup>⦵</sup> at 298 K for <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>, using the data in the table. State whether the reaction is spontaneous at 298 K.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find ΔH⦵ from enthalpies of formation">
+              <p class="worked__why">Products minus reactants, as in Reactivity 1.2.</p>
+              <div class="worked__math">Δ<i>H</i><sup>⦵</sup> = (−634.9 + (−393.5)) − (−1206.9) = +178.5 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Find ΔS⦵ and convert to kJ">
+              <p class="worked__why">You found ΔS<sup>⦵</sup> in the last “Try it”. Divide by 1000 to match the kJ of ΔH.</p>
+              <div class="worked__math">Δ<i>S</i><sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup> = +0.1590 kJ K<sup>−1</sup> mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Substitute">
+              <p class="worked__why">Keep the brackets so the signs stay right.</p>
+              <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = +178.5 − (298 × 0.1590) = 178.5 − 47.38 = +131.1 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Interpret the sign">
+              <p class="worked__why">A change is spontaneous only if ΔG is negative.</p>
+              <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = <b>+131 kJ mol<sup>−1</sup></b>: positive, so not spontaneous at 298 K</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>ΔG<sup>⦵</sup> = +131 kJ mol<sup>−1</sup> at 298 K. Limestone does not decompose at room temperature.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The commonest error on this topic: 178.5 − (298 × 159.0) = −47 200. Mixing kJ and J gives a huge number with the wrong sign. If your ΔG is tens of thousands, check the units. Writing ΔH in J (178 500 J mol<sup>−1</sup>) also works, but then ΔG comes out in J mol<sup>−1</sup>.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="-32.766" data-tolerance="1%" data-sigfigs="3" data-unit="kJ mol-1" data-label="ΔG⦵">
+          <div class="tryit__q"><p>For <span class="chem">N2(g) + 3H2(g) -> 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.</p></div>
+          <ol class="tryit__hints">
+            <li>Convert ΔS<sup>⦵</sup> to kJ first: −198.1 ÷ 1000 = −0.1981 kJ K<sup>−1</sup> mol<sup>−1</sup>.</li>
+            <li>Δ<i>G</i><sup>⦵</sup> = −91.8 − (298 × (−0.1981)). Subtracting a negative number adds.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −91.8 − (298 × (−0.1981)) = −91.8 + 59.03 = −32.8 kJ mol<sup>−1</sup></div>
+            <p>Negative, so the synthesis of ammonia is spontaneous at 298 K. The −TΔS term (+59.0) works against the reaction, but ΔH wins at this temperature.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to calculate ΔG<sup>⦵</sup> from tables of Gibbs energies of formation. The outcome is to use Δ<i>G</i><sup>⦵</sup> = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>. You also do not need any “ΔG of the universe” or entropy of the surroundings derivation.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-4-q017,r1-4-q018,r1-4-q020,r1-4-q021" data-count="3" data-title="Gibbs energy: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.4.3 -->
+      <section class="topic-section" id="spontaneity" data-toc="Spontaneity and temperature">
+        <span class="section-code">Reactivity 1.4.3</span>
+        <h2>Spontaneity and the effect of temperature</h2>
+
+        <p>At constant pressure, a change is <dfn data-def="At constant pressure, a change is spontaneous if the change in Gibbs energy, ΔG, is negative.">spontaneous</dfn> if ΔG is negative. If ΔG is positive, the change does not happen by itself, but the reverse change is spontaneous.</p>
+        <p>“Spontaneous” says nothing about speed. Methane and oxygen have a very negative ΔG<sup>⦵</sup>, yet a gas cooker does not light until you supply a spark. The reaction has a high activation energy (Reactivity 2.2), so at room temperature it is extremely slow.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “spontaneous means fast” or “exothermic means spontaneous”. ΔG decides whether a change can happen by itself. Activation energy decides how fast. And an endothermic change can be spontaneous if its entropy increase is large enough.</p>
+        </aside>
+
+        <h3>The four sign combinations</h3>
+        <p>In Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i>, temperature multiplies only the entropy term. So the higher the temperature, the more ΔS matters.</p>
+        <div class="table-scroll">
+          <table class="data r14-cases">
+            <caption>When is a reaction spontaneous?</caption>
+            <thead><tr><th scope="col">ΔH</th><th scope="col">ΔS</th><th scope="col">Sign of −TΔS</th><th scope="col">ΔG negative (spontaneous)…</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">negative</th><td>positive</td><td>negative</td><td>at <strong>all</strong> temperatures</td></tr>
+              <tr><th scope="row">positive</th><td>negative</td><td>positive</td><td>at <strong>no</strong> temperature</td></tr>
+              <tr><th scope="row">negative</th><td>negative</td><td>positive</td><td>at <strong>low</strong> temperatures, below <i>T</i> = ΔH ÷ ΔS</td></tr>
+              <tr><th scope="row">positive</th><td>positive</td><td>negative</td><td>at <strong>high</strong> temperatures, above <i>T</i> = ΔH ÷ ΔS</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r1-4.gibbs" data-title="ΔG against temperature" data-start="caco3">
+          <p class="widget__fallback">ΔG = ΔH − TΔS is a straight line on a graph of ΔG against T. It starts at ΔH when T = 0 and its gradient is −ΔS. For CaCO₃ decomposition (ΔH = +178.5 kJ mol⁻¹, ΔS = +159.0 J K⁻¹ mol⁻¹) the line crosses ΔG = 0 at 1123 K.</p>
+          <figcaption>Choose a reaction or one of the four sign cases, then move the sliders. The line meets the axis at ΔH when T = 0, and its slope is −ΔS. Where it crosses ΔG = 0, the reaction changes from spontaneous to non-spontaneous. The calculation assumes ΔH and ΔS do not change with temperature.</figcaption>
+        </figure>
+
+        <h3>The temperature at which a reaction becomes spontaneous</h3>
+        <p>For the two “it depends” cases, the change-over happens where ΔG = 0. Set Δ<i>H</i> − <i>T</i>Δ<i>S</i> = 0 and rearrange:</p>
+        <div class="eq">
+          <div class="eq__formula"><i>T</i> = <span class="frac"><span>Δ<i>H</i><sup>⦵</sup></span><span>Δ<i>S</i><sup>⦵</sup></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>T</dt><dd>temperature at which ΔG = 0 <span class="unit">K</span></dd></div>
+            <div><dt>ΔH<sup>⦵</sup></dt><dd>enthalpy change, in J mol<sup>−1</sup> (or kJ mol<sup>−1</sup> with ΔS in kJ) </dd></div>
+            <div><dt>ΔS<sup>⦵</sup></dt><dd>entropy change <span class="unit">J K-1 mol-1</span></dd></div>
+          </dl>
+        </div>
+        <p>This rearrangement is not in the data booklet. It assumes that ΔH and ΔS stay the same as the temperature changes. That is only approximately true, so the answer is an estimate.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The minimum temperature to decompose limestone</h3>
+          <div class="worked__problem">
+            <p>For <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>, ΔH<sup>⦵</sup> = +178.5 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = +159.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature above which the reaction is spontaneous.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Decide above or below">
+              <p class="worked__why">Both ΔH and ΔS are positive, so −TΔS becomes more negative as T rises.</p>
+              <div class="worked__math">(+, +): spontaneous <b>above</b> the change-over temperature</div>
+            </li>
+            <li data-title="Set ΔG = 0">
+              <p class="worked__why">At the change-over, ΔH = TΔS.</p>
+              <div class="worked__math">0 = Δ<i>H</i><sup>⦵</sup> − <i>T</i>Δ<i>S</i><sup>⦵</sup>, so <i>T</i> = Δ<i>H</i><sup>⦵</sup> ÷ Δ<i>S</i><sup>⦵</sup></div>
+            </li>
+            <li data-title="Make the units match">
+              <p class="worked__why">Convert ΔH to J, or ΔS to kJ. Either way the energy units cancel and leave K.</p>
+              <div class="worked__math"><i>T</i> = 178 500 J mol<sup>−1</sup> ÷ 159.0 J K<sup>−1</sup> mol<sup>−1</sup> = 1122.6 K</div>
+            </li>
+            <li data-title="Round and state the answer">
+              <p class="worked__why">The data have 4 significant figures; 3 or 4 are fine here.</p>
+              <div class="worked__math">spontaneous above <b>1123 K</b> (about 850 °C)</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Above about 1.12 × 10<sup>3</sup> K, assuming ΔH and ΔS do not change with temperature. This is why lime kilns run at around 900 °C or more.</p></div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>Markschemes reward three things here: ΔH and ΔS in matching units, the value of <i>T</i>, and the right direction (“above” for +/+, “below” for −/−). If you are asked for an assumption, write “ΔH and ΔS do not change with temperature”. To show spontaneity, always quote the <strong>sign of ΔG</strong>: “ΔG is negative, so the reaction is spontaneous”.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="1052.1" data-tolerance="1%" data-sigfigs="3-4" data-unit="K" data-label="Temperature">
+          <div class="tryit__q"><p>For <span class="chem">2SO2(g) + O2(g) -> 2SO3(g)</span>, ΔH<sup>⦵</sup> = −197.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −188.0 J K<sup>−1</sup> mol<sup>−1</sup>. Determine the temperature at which ΔG<sup>⦵</sup> = 0. Is the reaction spontaneous above or below it?</p></div>
+          <ol class="tryit__hints">
+            <li>Both signs are negative. Which term gets bigger as T rises, and does it help or hinder?</li>
+            <li><i>T</i> = 197 800 ÷ 188.0. The two minus signs cancel.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>T</i> = −197 800 J mol<sup>−1</sup> ÷ −188.0 J K<sup>−1</sup> mol<sup>−1</sup> = 1052 K</div>
+            <p>ΔH and ΔS are both negative, so the reaction is spontaneous <strong>below</strong> about 1052 K. Above it, the −TΔS term (positive) outweighs ΔH.</p>
+          </div>
+        </div>
+
+        <h3>Endothermic but spontaneous</h3>
+        <p>Ammonium nitrate dissolves in water at room temperature and the solution gets colder. ΔH is positive, so on enthalpy alone it should not happen. But dissolving spreads the ions through the water, so ΔS is large and positive. At 298 K, TΔS is bigger than ΔH, so ΔG is negative. The entropy term wins.</p>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to know how ΔH and ΔS themselves change with temperature (Kirchhoff’s law). In every calculation, treat them as constant and say so if asked for an assumption.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-4-q024,r1-4-q025,r1-4-q026,r1-4-q027,r1-4-q030" data-count="4" data-title="Spontaneity: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.4.4 -->
+      <section class="topic-section" id="equilibrium" data-toc="ΔG, Q and K">
+        <span class="section-code">Reactivity 1.4.4</span>
+        <h2>Gibbs energy and equilibrium</h2>
+
+        <p>ΔG<sup>⦵</sup> is for the standard state: every substance at 100 kPa or 1 mol dm<sup>−3</sup>. A real mixture is rarely like that. Its Gibbs energy change, ΔG, depends on how much of each substance is present. The reaction quotient, <i>Q</i>, measures that (you meet <i>Q</i> and <i>K</i> properly in <a href="r2-3.html">Reactivity 2.3</a>).</p>
+
+        <div class="eq">
+          <div class="eq__formula">Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i></div>
+          <dl class="eq__legend">
+            <div><dt>ΔG</dt><dd>Gibbs energy change for the mixture as it is now <span class="unit">J mol-1</span></dd></div>
+            <div><dt>ΔG<sup>⦵</sup></dt><dd>standard Gibbs energy change <span class="unit">J mol-1</span></dd></div>
+            <div><dt>R</dt><dd>gas constant, 8.31 <span class="unit">J K-1 mol-1</span></dd></div>
+            <div><dt>T</dt><dd>temperature <span class="unit">K</span></dd></div>
+            <div><dt>Q</dt><dd>reaction quotient (no unit)</dd></div>
+          </dl>
+        </div>
+
+        <h3>As a reaction runs, ΔG heads to zero</h3>
+        <p>Start with only reactants. <i>Q</i> is tiny, ln <i>Q</i> is large and negative, so ΔG is negative and the forward reaction goes. As products form, <i>Q</i> rises and ΔG becomes less negative. When ΔG reaches zero there is no further net change: the system is at <strong>equilibrium</strong>, and <i>Q</i> = <i>K</i>. Put ΔG = 0 and <i>Q</i> = <i>K</i> into the equation:</p>
+
+        <div class="eq">
+          <div class="eq__formula">Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i></div>
+          <dl class="eq__legend">
+            <div><dt>ΔG<sup>⦵</sup></dt><dd>standard Gibbs energy change <span class="unit">J mol-1</span> (not kJ)</dd></div>
+            <div><dt>R</dt><dd>gas constant, 8.31 <span class="unit">J K-1 mol-1</span></dd></div>
+            <div><dt>T</dt><dd>temperature <span class="unit">K</span></dd></div>
+            <div><dt>K</dt><dd>equilibrium constant (no unit)</dd></div>
+          </dl>
+        </div>
+
+        <aside class="callout callout--booklet">
+          <p>Both Δ<i>G</i> = Δ<i>G</i><sup>⦵</sup> + <i>RT</i> ln <i>Q</i> and Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> are in the data booklet, with <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. Because <i>R</i> is in joules, put ΔG<sup>⦵</sup> in J mol<sup>−1</sup>.</p>
+        </aside>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Sign of ΔG⦵ and size of K</caption>
+            <thead><tr><th scope="col">ΔG<sup>⦵</sup></th><th scope="col">ln K</th><th scope="col">K</th><th scope="col">Equilibrium mixture</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">negative</th><td>positive</td><td>K &gt; 1</td><td>mostly products</td></tr>
+              <tr><th scope="row">zero</th><td>zero</td><td>K = 1</td><td>similar amounts of reactants and products</td></tr>
+              <tr><th scope="row">positive</th><td>negative</td><td>K &lt; 1</td><td>mostly reactants</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r1-4.kconv" data-title="ΔG⦵ and K converter">
+          <p class="widget__fallback">ln K = −ΔG⦵ ÷ RT. At 298 K, ΔG⦵ = −20.0 kJ mol⁻¹ gives K = 3.2 × 10³, and every 5.7 kJ mol⁻¹ change in ΔG⦵ changes K by a factor of 10.</p>
+          <figcaption>Move ΔG<sup>⦵</sup> or the temperature, or type a value of K. The graph uses log<sub>10</sub> K, so a straight line means that equal steps in ΔG<sup>⦵</sup> multiply K by equal factors. A few kJ mol<sup>−1</sup> change K a lot.</figcaption>
+        </figure>
+
+        <aside class="callout callout--key">
+          <p>K depends exponentially on ΔG<sup>⦵</sup>. At 298 K, making ΔG<sup>⦵</sup> 5.7 kJ mol<sup>−1</sup> more negative makes K ten times bigger. A ΔG<sup>⦵</sup> of −40 kJ mol<sup>−1</sup> already means K ≈ 10<sup>7</sup>: the reaction goes almost to completion.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">K from ΔG<sup>⦵</sup></h3>
+          <div class="worked__problem">
+            <p>For <span class="chem">N2(g) + 3H2(g) <=> 2NH3(g)</span> at 298 K, ΔG<sup>⦵</sup> = −32.77 kJ mol<sup>−1</sup>. Calculate K at 298 K.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Convert ΔG⦵ to J">
+              <p class="worked__why">R is in J K<sup>−1</sup> mol<sup>−1</sup>.</p>
+              <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −32 770 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Rearrange for ln K">
+              <p class="worked__why">Divide both sides by −RT.</p>
+              <div class="worked__math">ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> ÷ <i>RT</i> = −(−32 770) ÷ (8.31 × 298) = +13.23</div>
+            </li>
+            <li data-title="Undo the natural log">
+              <p class="worked__why">Use the e<sup>x</sup> key, not 10<sup>x</sup>.</p>
+              <div class="worked__math"><i>K</i> = e<sup>13.23</sup> = <b>5.6 × 10<sup>5</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>K ≈ 5.6 × 10<sup>5</sup>. ΔG<sup>⦵</sup> is negative and K is much bigger than 1: at equilibrium at 298 K, products are favoured. (In industry the reaction is still run hot, because at 298 K it is far too slow.)</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-19.375" data-tolerance="1%" data-sigfigs="3" data-unit="kJ mol-1" data-label="ΔG⦵">
+          <div class="tryit__q"><p>An equilibrium has K = 2.5 × 10<sup>3</sup> at 298 K. Calculate ΔG<sup>⦵</sup> in kJ mol<sup>−1</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>K is bigger than 1, so what sign must ΔG<sup>⦵</sup> have?</li>
+            <li>Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2500) in J mol<sup>−1</sup>. Then divide by 1000.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −8.31 × 298 × ln(2.5 × 10<sup>3</sup>) = −8.31 × 298 × 7.824 = −19 375 J mol<sup>−1</sup></div>
+            <p>ΔG<sup>⦵</sup> = <strong>−19.4 kJ mol<sup>−1</sup></strong>. Negative, as expected for K &gt; 1.</p>
+          </div>
+        </div>
+
+        <h3>Which way will a mixture go?</h3>
+        <p>The sign of ΔG for the actual mixture tells you the direction of the net reaction. Negative: net forward reaction (Q &lt; K). Positive: net reverse reaction (Q &gt; K). Zero: equilibrium.</p>
+
+        <figure data-s1-widget="r1-4.approach" data-title="Approaching equilibrium">
+          <p class="widget__fallback">For N₂O₄(g) ⇌ 2NO₂(g) at 298 K, ΔG⦵ = +4.78 kJ mol⁻¹ and K = 0.145. A mixture with Q = 0.010 has ΔG = −6.6 kJ mol⁻¹, so it reacts forward until Q = K and ΔG = 0.</p>
+          <figcaption>Set ΔG<sup>⦵</sup> and a starting value of Q, then press “Let it react a little” several times. Each press moves the mixture part of the way towards equilibrium. Watch ΔG get closer to zero. It never changes sign by itself.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Direction of change from ΔG</h3>
+          <div class="worked__problem">
+            <p>For <span class="chem">N2O4(g) <=> 2NO2(g)</span> at 298 K, ΔG<sup>⦵</sup> = +4.78 kJ mol<sup>−1</sup>. A mixture has Q = 0.010. Calculate ΔG for this mixture and deduce which way the reaction goes.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Work in J">
+              <p class="worked__why">RT ln Q comes out in J mol<sup>−1</sup>.</p>
+              <div class="worked__math"><i>RT</i> ln <i>Q</i> = 8.31 × 298 × ln 0.010 = 8.31 × 298 × (−4.605) = −11 404 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Add ΔG⦵">
+              <p class="worked__why">Both terms must be in the same unit.</p>
+              <div class="worked__math">Δ<i>G</i> = 4780 + (−11 404) = −6624 J mol<sup>−1</sup> = <b>−6.6 kJ mol<sup>−1</sup></b></div>
+            </li>
+            <li data-title="Interpret the sign">
+              <p class="worked__why">The sign of ΔG for the mixture gives the direction.</p>
+              <div class="worked__math">Δ<i>G</i> &lt; 0: net forward reaction, more NO<sub>2</sub> forms</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>ΔG = −6.6 kJ mol<sup>−1</sup>. Although ΔG<sup>⦵</sup> is positive, this mixture has so little NO<sub>2</sub> that the forward reaction is spontaneous until Q reaches K = 0.145.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-0.3123" data-tolerance="3%" data-sigfigs="2-3" data-unit="kJ mol-1" data-label="ΔG">
+          <div class="tryit__q"><p>A reaction has ΔG<sup>⦵</sup> = −10.0 kJ mol<sup>−1</sup> at 298 K. A mixture has Q = 50. Calculate ΔG for this mixture, in kJ mol<sup>−1</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>Work out <i>RT</i> ln <i>Q</i> in J mol<sup>−1</sup>, then convert to kJ.</li>
+            <li>Δ<i>G</i> = −10.0 + (8.31 × 298 × ln 50) ÷ 1000.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>RT</i> ln <i>Q</i> = 8.31 × 298 × 3.912 = 9688 J mol<sup>−1</sup> = 9.688 kJ mol<sup>−1</sup></div>
+            <div class="worked__math">Δ<i>G</i> = −10.0 + 9.688 = −0.31 kJ mol<sup>−1</sup></div>
+            <p>Still negative, so a little more forward reaction happens. It is close to zero: this mixture is almost at equilibrium (K = 57 at 298 K).</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two slips cost most marks here. First, using ΔG<sup>⦵</sup> in kJ with R in J, which gives K ≈ 1 for every reaction. Second, using log<sub>10</sub> instead of ln. The equation uses the natural logarithm: the “ln” and “e<sup>x</sup>” keys.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to derive these equations, use activities or partial-pressure equilibrium constants (K<sub>p</sub>), or work out how K changes with temperature from an equation. Write K expressions and use Q against K as in Reactivity 2.3. The link Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> belongs to Reactivity 3.2.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-4-q035,r1-4-q036,r1-4-q037,r1-4-q039,r1-4-q040" data-count="4" data-title="ΔG, Q and K: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <p>The syllabus asks questions that connect this topic to others. Here are short answers.</p>
+
+        <h3>Why is the entropy of a perfect crystal at 0 K predicted to be zero? (Structure 1.1)</h3>
+        <p>At 0 K the particles have the lowest possible energy and no motion to share it out. In a perfect crystal every particle sits in its one place in the lattice. There is only one way to arrange the particles and their energy, so nothing is dispersed and the entropy is zero. Any real substance above 0 K has positive entropy, which is why every S<sup>⦵</sup> value at 298 K is positive.</p>
+
+        <h3>How can electrochemical data also be used to predict the spontaneity of a reaction? (Reactivity 3.2)</h3>
+        <p>In a voltaic cell, a reaction with a positive standard cell potential, E<sup>⦵</sup><sub>cell</sub>, is spontaneous. The two are linked by Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>: a positive E<sup>⦵</sup> gives a negative ΔG<sup>⦵</sup>. You will use this equation in Reactivity 3.2.</p>
+
+        <h3>What is the equilibrium mixture likely to contain when ΔG is positive? (Reactivity 2.3)</h3>
+        <p>If ΔG<sup>⦵</sup> is positive, ln K is negative and K &lt; 1. The equilibrium mixture contains mostly reactants, with only a small amount of products. It is never zero products: K is never exactly 0. The more positive ΔG<sup>⦵</sup>, the smaller K and the less product there is at equilibrium.</p>
+
+        <h3>Why does a spontaneous reaction sometimes not happen? (Reactivity 2.2)</h3>
+        <p>ΔG tells you whether products are favoured, not how fast they form. A reaction with a high activation energy can have a very negative ΔG<sup>⦵</sup> and still be too slow to notice, like paper burning in air or diamond turning into graphite. Heat or a catalyst can make it go at a useful rate.</p>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. Every question here is Additional HL. Unless a question says otherwise, use R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> and T = 298 K. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r1-4" data-tier="foundation" data-count="6" data-title="1.4 Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r1-4" data-tier="exam" data-count="8" data-title="1.4 Exam standard"></div>
+        <div data-s1-quiz data-topic="r1-4" data-tier="challenge" data-count="5" data-title="1.4 Challenge"></div>
+        <p>For enthalpy changes from formation data, go back to <a href="r1-2.html">1.2 Energy cycles in reactions</a>. For equilibrium constants and Q, see <a href="r2-3.html">2.3 How far? The extent of chemical change</a>.</p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-r1-4.js"></script>
+<script src="../assets/js/widgets-r1-4.js"></script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reactivity 1.1 Measuring enthalpy changes | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 1.1: system and surroundings, heat and temperature, exothermic and endothermic reactions, energy profiles and relative stability, standard enthalpy change, and calorimetry with Q = mcΔT and ΔH = −Q/n, with worked calculations and interactive models.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 1.1. Tokens only. */
+.eh-svg { max-width: 30rem; margin-inline: auto; }
+.eh-svg text { font-family: var(--font-body); fill: var(--ink); }
+.eh-svg .eh-svg__label { font-size: 12.5px; }
+.eh-svg .eh-svg__small { font-size: 11px; fill: var(--ink-2); }
+.eh-svg .eh-svg__tick { font-family: var(--font-mono); font-size: 10.5px; fill: var(--ink-2); }
+.eh-svg .eh-svg__title { font-family: var(--font-display); font-weight: 700; font-size: 15px; }
+.eh-svg .eh-svg__strong { font-weight: 700; fill: var(--accent-ink); }
+.eh-work { margin-top: 0.75rem; max-width: 100%; }
+.eh-work:empty { display: none; }
+.eh-note { margin: 0.5rem 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.eh-raw { margin-top: 0.75rem; }
+.eh-raw summary { cursor: pointer; font-size: 0.92rem; color: var(--accent-ink); }
+.eh-raw .table-scroll { margin: 0.5rem 0 0; }
+.eh-raw table.data { font-size: 0.88rem; }
+.eh-sign { list-style: none; margin: 1.25rem 0; padding: 0; border-top: 2px solid var(--ink); max-width: 46rem; }
+.eh-sign > li { margin: 0; padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
+.eh-sign strong { font-family: var(--font-display); }
+</style>
+</head>
+<body data-page="r1-1">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r1-1"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 1.1</p>
+      <h1>Measuring enthalpy changes</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What can be deduced from the temperature change that accompanies chemical or physical change?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>This topic is about reading energy changes from temperature changes. Half of it is ideas, half is one calculation that you will use for the rest of the course. Tick each item when you can do it without your notes. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.1.</p>
+        <ul class="checklist" data-s1-checklist="r1-1">
+          <li data-id="system-surroundings" data-level="sl">Say what the system and the surroundings are in a reaction, and explain that energy moves between them while the total energy stays the same.</li>
+          <li data-id="heat-vs-temperature" data-level="sl">Explain the difference between heat and temperature.</li>
+          <li data-id="exo-endo" data-level="sl">Classify a reaction as exothermic or endothermic from the temperature change of the surroundings, and give the sign of Δ<i>H</i>.</li>
+          <li data-id="energy-profile" data-level="sl">Sketch and interpret energy profiles for exothermic and endothermic reactions, and use them to compare the stability of reactants and products.</li>
+          <li data-id="standard-enthalpy" data-level="sl">State what Δ<i>H</i><sup>⦵</sup> means, including standard conditions and its unit, <span class="unit">kJ mol-1</span>.</li>
+          <li data-id="calorimetry-calc" data-level="sl">Use <i>Q</i> = <i>mc</i>Δ<i>T</i> and Δ<i>H</i> = −<i>Q</i>/<i>n</i> to calculate the enthalpy change of a reaction from calorimetry data.</li>
+          <li data-id="calorimetry-eval" data-level="sl">Correct for heat loss with a temperature–time graph, and explain why measured enthalpy changes are usually smaller than literature values.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="system" data-toc="System, heat and temperature">
+        <span class="section-code">Reactivity 1.1.1</span>
+        <h2>System, surroundings, heat and temperature</h2>
+        <p>When magnesium ribbon fizzes in acid, the test tube gets warm. Energy has moved out of the reacting chemicals and into the water, the glass and your hand. To talk about this clearly, chemists split the world in two.</p>
+        <p>The <dfn data-def="The part being studied: in a reaction, the reacting chemicals.">system</dfn> is the reacting chemicals. The <dfn data-def="Everything outside the system: the solvent water, the container, the thermometer, the air.">surroundings</dfn> are everything else: the water the chemicals are dissolved in, the container, the thermometer and the air.</p>
+        <p>During a reaction, energy is transferred between the system and the surroundings. Energy is not made or destroyed. Whatever the system loses, the surroundings gain, and the other way round. This is the law of conservation of energy, and every calculation in Reactivity 1 rests on it.</p>
+
+        <aside class="callout callout--key">
+          <p>Energy lost by the system = energy gained by the surroundings. A thermometer cannot measure the system directly. It measures the surroundings, usually the water, and we work backwards to the reaction.</p>
+        </aside>
+
+        <h3>Heat is not the same as temperature</h3>
+        <p><dfn data-def="A measure of the average kinetic energy of the particles in a substance. Measured in K or °C.">Temperature</dfn> is a measure of the average kinetic energy of the particles. It does not depend on how much substance there is. A drop of boiling water and a kettle of boiling water are at the same temperature.</p>
+        <p><dfn data-def="Energy transferred from one place to another because of a temperature difference. Measured in J or kJ.">Heat</dfn> is energy that is transferred because of a temperature difference. It always flows from the hotter object to the colder one. It is measured in joules, and the amount needed depends on how much substance there is.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Heat and temperature side by side</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Heat</th><th scope="col">Temperature</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">What it is</th><td>Energy transferred because of a temperature difference</td><td>A measure of the average kinetic energy of the particles</td></tr>
+              <tr><th scope="row">Unit</th><td><span class="unit">J</span> or <span class="unit">kJ</span></td><td><span class="unit">K</span> or °C</td></tr>
+              <tr><th scope="row">Depends on the amount of substance?</th><td>Yes</td><td>No</td></tr>
+              <tr><th scope="row">Measured with</th><td>Not measured directly: calculated from a temperature change</td><td>A thermometer</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>So the same amount of heat raises the temperature of a small sample more than a large one. In the small sample the energy is shared among fewer particles, so each particle, on average, speeds up more.</p>
+
+        <figure data-s1-widget="r1-1.heattemp" data-title="Heat versus temperature">
+          <p class="widget__fallback">8 kJ of heat warms 100 g of water by 19.1 K but 400 g of water by only 4.8 K. To warm both by 10 K, 100 g needs 4.18 kJ and 400 g needs 16.7 kJ.</p>
+          <figcaption>Give two samples of water the same heat and compare their temperature rise. Then switch to “same temperature rise” and compare the heat each one needs. Heat depends on the amount; temperature does not.</figcaption>
+        </figure>
+
+        <aside class="callout callout--mistake">
+          <p>“The heat went up” mixes the two ideas. A temperature rises or falls; heat is transferred (it flows in or out). In an answer, say “the temperature of the water increased because heat was transferred to it from the reaction”.</p>
+        </aside>
+
+        <aside class="callout callout--scope" data-title="Met before">
+          <p>Temperature as a measure of the average kinetic energy of particles, and converting °C to K, are from Structure 1.1. You do not need a definition of internal energy or any work terms here.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-1" data-syllabus="Reactivity 1.1.1" data-count="4" data-title="Heat and temperature: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="exo-endo" data-toc="Exothermic and endothermic">
+        <span class="section-code">Reactivity 1.1.2</span>
+        <h2>Exothermic and endothermic reactions</h2>
+        <p>Reactions are sorted by the direction the energy moves.</p>
+        <ul class="eh-sign">
+          <li><p><strong>Exothermic:</strong> energy is transferred <em>from the system to the surroundings</em>. The surroundings warm up, so the thermometer reading <b>rises</b>. Δ<i>H</i> is <b>negative</b>.</p></li>
+          <li><p><strong>Endothermic:</strong> energy is transferred <em>from the surroundings to the system</em>. The surroundings cool down, so the thermometer reading <b>falls</b>. Δ<i>H</i> is <b>positive</b>.</p></li>
+        </ul>
+        <p>The sign of Δ<i>H</i> is written from the point of view of the system. In an exothermic reaction the system loses energy, so its enthalpy change is negative, even though the water gets hotter.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Everyday examples</caption>
+            <thead><tr><th scope="col">Process</th><th scope="col">Exothermic or endothermic</th><th scope="col">What you notice</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Burning a fuel (combustion)</th><td>Exothermic</td><td>Heat and light given out</td></tr>
+              <tr><th scope="row">Neutralizing an acid with an alkali</th><td>Exothermic</td><td>Solution warms up</td></tr>
+              <tr><th scope="row">Magnesium or zinc reacting with an acid</th><td>Exothermic</td><td>Tube gets warm, gas given off</td></tr>
+              <tr><th scope="row">Dissolving ammonium nitrate in water</th><td>Endothermic</td><td>Solution gets cold (used in instant cold packs)</td></tr>
+              <tr><th scope="row">Thermal decomposition of calcium carbonate</th><td>Endothermic</td><td>Needs strong, continuous heating</td></tr>
+              <tr><th scope="row">Photosynthesis</th><td>Endothermic</td><td>Needs a continuous supply of light energy</td></tr>
+              <tr><th scope="row">Freezing or condensing (physical changes)</th><td>Exothermic</td><td>Energy released as particles come closer together</td></tr>
+              <tr><th scope="row">Melting, boiling or evaporating</th><td>Endothermic</td><td>Energy needed to separate particles</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“An endothermic reaction gives out cold.” Cold is not a thing that moves. In an endothermic reaction the system <em>takes in</em> energy from the surroundings, so the surroundings (the water, the beaker, your hand) lose energy and their temperature falls.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>Always write the sign: −57 kJ mol<sup>−1</sup> for exothermic, <b>+</b>26 kJ mol<sup>−1</sup> for endothermic. A correct number with a missing or wrong sign normally loses the final mark. When you explain, name both the direction of energy transfer and what happens to the temperature of the surroundings.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r1-1" data-syllabus="Reactivity 1.1.2" data-count="4" data-title="Exothermic and endothermic: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="profiles" data-toc="Energy profiles">
+        <span class="section-code">Reactivity 1.1.3</span>
+        <h2>Energy profiles and relative stability</h2>
+        <p>Whether a reaction is exothermic or endothermic depends on the <b>relative stability</b> of the reactants and the products. Lower potential energy means more stable.</p>
+        <ul>
+          <li>If the products are <b>more stable</b> (lower in energy) than the reactants, the difference in energy is released to the surroundings. The reaction is exothermic.</li>
+          <li>If the products are <b>less stable</b> (higher in energy) than the reactants, energy must be absorbed from the surroundings. The reaction is endothermic.</li>
+        </ul>
+        <p>An <dfn data-def="A diagram of potential energy (y-axis) against reaction coordinate (x-axis), showing the energy levels of reactants and products.">energy profile</dfn> shows this as a picture. Potential energy goes up the y-axis. The x-axis is the <dfn data-def="The progress of the reaction from reactants to products. It is not time.">reaction coordinate</dfn>: the progress from reactants on the left to products on the right. Δ<i>H</i> is the vertical gap between the two levels, drawn as an arrow <em>from</em> the reactants <em>to</em> the products.</p>
+
+        <figure data-s1-widget="r1-1.profile" data-title="Energy profile explorer" data-preset="zn">
+          <p class="widget__fallback">Exothermic: products are lower than reactants, the ΔH arrow points down and ΔH is negative; the products are more stable. Endothermic: products are higher, the arrow points up and ΔH is positive; the reactants are more stable.</p>
+          <figcaption>Choose a reaction or drag the slider. Watch which way the Δ<i>H</i> arrow points and which level is labelled as more stable. The energy barrier is optional: it belongs to Reactivity 2.2.</figcaption>
+        </figure>
+
+        <h3>How to sketch an energy profile</h3>
+        <ol>
+          <li>Draw and label the axes: potential energy (y) and reaction coordinate (x). Do not use “time” on the x-axis.</li>
+          <li>Draw a short horizontal line for the reactants on the left. Label it with the formulas, or “reactants”.</li>
+          <li>Draw the products on the right: <em>lower</em> for exothermic, <em>higher</em> for endothermic.</li>
+          <li>Draw a vertical arrow from the reactant level to the product level. Label it Δ<i>H</i> with its sign and value if you know it.</li>
+        </ol>
+
+        <aside class="callout callout--mistake">
+          <p>Two common slips on a sketch: drawing the products <em>above</em> the reactants for an exothermic reaction, and starting the Δ<i>H</i> arrow at the top of the hump. Δ<i>H</i> only compares the reactants with the products, so the arrow goes from one level to the other.</p>
+        </aside>
+
+        <aside class="callout callout--scope" data-title="Comes later">
+          <p>You will often see a hump between the two levels. Its height, the activation energy, the transition state and the effect of a catalyst are Reactivity 2.2. In this topic you only need the relative positions of the reactants and products and the Δ<i>H</i> arrow. A hump is not wrong on your sketch, but it is not what is being tested here.</p>
+        </aside>
+
+        <h3>Stability is not the same as speed</h3>
+        <p>Graphite and diamond are both pure carbon. Changing graphite into diamond is endothermic (about +1.9 kJ mol<sup>−1</sup>), so graphite is the more stable form. Diamonds still do not turn into graphite on a shelf, because that change is far too slow. “More stable” in this topic means lower in energy. How fast a reaction goes is a separate question, answered in Reactivity 2.2.</p>
+
+        <div data-s1-quiz data-topic="r1-1" data-syllabus="Reactivity 1.1.3" data-count="4" data-title="Energy profiles: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="standard" data-toc="Standard enthalpy change">
+        <span class="section-code">Reactivity 1.1.4</span>
+        <h2>The standard enthalpy change, Δ<i>H</i><sup>⦵</sup></h2>
+        <p>Most reactions in a school laboratory happen in open containers, at the constant pressure of the air. The heat transferred at constant pressure is called the <dfn data-def="The heat transferred between a system and its surroundings at constant pressure. Symbol ΔH.">enthalpy change</dfn>, Δ<i>H</i>.</p>
+        <p>The value of Δ<i>H</i> changes a little with temperature, pressure and the states of the substances. So that values can be compared, they are quoted under agreed standard conditions. The <dfn data-def="The heat transferred at constant pressure under standard conditions and states. Unit kJ mol-1.">standard enthalpy change</dfn>, Δ<i>H</i><sup>⦵</sup> (said “delta H standard”), is the heat transferred at constant pressure under standard conditions and states.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Standard conditions</caption>
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Standard value</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Pressure</th><td><span class="mono">100 kPa</span></td></tr>
+              <tr><th scope="row">Temperature</th><td><span class="mono">298 K</span> (25 °C). Values are quoted at this temperature.</td></tr>
+              <tr><th scope="row">Solutions</th><td>Concentration of <span class="mono">1 mol dm<sup>−3</sup></span></td></tr>
+              <tr><th scope="row">Substances</th><td>In their standard states: the physical state they are in at 100 kPa and 298 K</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Older books use 101.3 kPa (1 atm) as standard pressure. The IB data booklet uses <b>100 kPa</b>. Also do not mix up standard conditions (298 K) with STP for gas volumes (273 K).</p>
+        </aside>
+
+        <h3>Units and thermochemical equations</h3>
+        <p>Δ<i>H</i> is given in <span class="unit">kJ mol-1</span>: kilojoules per mole of reaction, for the amounts in the equation as written. An equation with its Δ<i>H</i> and state symbols is a <dfn data-def="A balanced equation with state symbols and the enthalpy change for the amounts shown.">thermochemical equation</dfn>:</p>
+        <p><span class="chem">H+(aq) + OH-(aq) -> H2O(l)</span> &nbsp; <span class="nowrap">Δ<i>H</i> ≈ −57 kJ mol<sup>−1</sup></span></p>
+        <p>This says that 57 kJ is released for every mole of water formed. State symbols matter, because changing a state (for example forming steam instead of liquid water) changes the energy.</p>
+
+        <aside class="callout callout--exam">
+          <p>Energy for one experiment is in <span class="unit">kJ</span>; an enthalpy change is in <span class="unit">kJ mol-1</span>. Giving Δ<i>H</i> without “per mole” is a real error, not a style point.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-1-q018,r1-1-q019,r1-1-q036" data-shuffle="false" data-count="0" data-title="Standard enthalpy change: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="calorimetry" data-toc="Calorimetry">
+        <span class="section-code">Reactivity 1.1.4</span>
+        <h2>Calorimetry: Δ<i>H</i> from a temperature change</h2>
+        <p>The guide says that Δ<i>H</i><sup>⦵</sup> can be determined from the change in temperature of a pure substance. In practice that substance is water, or a dilute solution that behaves like water. You carry out the reaction so that its energy goes into a known mass of water, measure the temperature change, and work back to the reaction. This is <dfn data-def="Measuring the heat transferred in a reaction from the temperature change of a known mass of water or solution.">calorimetry</dfn>.</p>
+
+        <h3>Two equations, two steps</h3>
+        <p>Step 1: the heat gained by the water.</p>
+        <div class="eq">
+          <div class="eq__formula"><i>Q</i> = <i>mc</i>Δ<i>T</i></div>
+          <dl class="eq__legend">
+            <div><dt>Q</dt><dd>heat transferred to the water <span class="unit">J</span></dd></div>
+            <div><dt>m</dt><dd>mass of the water or solution that changes temperature <span class="unit">g</span></dd></div>
+            <div><dt>c</dt><dd>specific heat capacity of water, 4.18 <span class="unit">J g-1 K-1</span></dd></div>
+            <div><dt>ΔT</dt><dd>temperature change, final − initial <span class="unit">K</span></dd></div>
+          </dl>
+        </div>
+        <p>Step 2: the enthalpy change per mole of reaction.</p>
+        <div class="eq">
+          <div class="eq__formula">Δ<i>H</i> = −<span class="frac"><span><i>Q</i></span><span><i>n</i></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>ΔH</dt><dd>enthalpy change of the reaction <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>Q</dt><dd>heat from step 1, converted to <span class="unit">kJ</span></dd></div>
+            <div><dt>n</dt><dd>amount of the substance that reacts completely (the limiting reactant), or of the fuel burned <span class="unit">mol</span></dd></div>
+          </dl>
+        </div>
+        <p>The minus sign is there because <i>Q</i> is the heat gained by the <em>surroundings</em>, and Δ<i>H</i> is about the <em>system</em>. If the water warms up, Δ<i>T</i> and <i>Q</i> are positive, so Δ<i>H</i> comes out negative: exothermic. If the water cools, Δ<i>T</i> and <i>Q</i> are negative, so Δ<i>H</i> is positive: endothermic.</p>
+
+        <aside class="callout callout--booklet">
+          <p>The equation <i>Q</i> = <i>mc</i>Δ<i>T</i> and the specific heat capacity of water, <span class="mono">4.18 J g<sup>−1</sup> K<sup>−1</sup></span>, are in the data booklet. Use 4.18, not 4.184. Δ<i>H</i> = −<i>Q</i>/<i>n</i> is in the guide’s learning outcome: learn it.</p>
+        </aside>
+
+        <aside class="callout callout--key">
+          <p>A temperature <em>change</em> is the same number in K and in °C. A rise from 20.0 °C to 30.0 °C is a rise of 10.0 K. Never add 273 to Δ<i>T</i>.</p>
+        </aside>
+
+        <h3>What goes into <i>m</i> and <i>n</i></h3>
+        <ul>
+          <li><b><i>m</i> is the mass of the liquid that is heated</b>: the water in the can for a fuel, or the whole solution in the cup. Mixing 25.0 cm<sup>3</sup> with 25.0 cm<sup>3</sup> gives 50.0 g of solution. It is not the mass of the fuel, and it is not the mass of one solution only.</li>
+          <li><b><i>n</i> is the amount that reacts completely.</b> For a fuel, it is the mass burned (mass before − mass after) divided by its molar mass. For solutions, it is the limiting reactant, not the one in excess.</li>
+        </ul>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Standard assumptions in solution calorimetry</caption>
+            <thead><tr><th scope="col">Assumption</th><th scope="col">Why it is needed</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Density of the solution is 1.00 g cm<sup>−3</sup></th><td>Turns a volume in cm<sup>3</sup> into a mass in g</td></tr>
+              <tr><th scope="row">Specific heat capacity of the solution = that of water</th><td>Lets you use 4.18 J g<sup>−1</sup> K<sup>−1</sup></td></tr>
+              <tr><th scope="row">All the heat goes into (or comes from) the solution</th><td>Ignores the cup, the thermometer and any heat lost to the air</td></tr>
+              <tr><th scope="row">The reaction is complete</th><td>So <i>n</i> is the full amount of the limiting reactant</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Enthalpy change of neutralization</h3>
+          <div class="worked__problem">
+            <p>40.0 cm<sup>3</sup> of 1.50 mol dm<sup>−3</sup> nitric acid is added to 40.0 cm<sup>3</sup> of 1.50 mol dm<sup>−3</sup> potassium hydroxide in a polystyrene cup. The temperature rises by 10.1 °C.</p>
+            <p><span class="chem">HNO3(aq) + KOH(aq) -> KNO3(aq) + H2O(l)</span></p>
+            <p>Calculate the enthalpy change of reaction, in kJ mol<sup>−1</sup>. Assume the solution has a density of 1.00 g cm<sup>−3</sup> and the specific heat capacity of water.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the mass that is heated">
+              <p class="worked__why">Both solutions end up in the cup, so the whole 80.0 cm<sup>3</sup> warms up.</p>
+              <div class="worked__math"><i>m</i> = 40.0 + 40.0 = 80.0 cm<sup>3</sup> → 80.0 g</div>
+            </li>
+            <li data-title="Calculate Q">
+              <p class="worked__why">A rise of 10.1 °C is a rise of 10.1 K.</p>
+              <div class="worked__math"><i>Q</i> = 80.0 g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × 10.1 K = 3377 J = 3.377 kJ</div>
+            </li>
+            <li data-title="Find the amount that reacts">
+              <p class="worked__why">The acid and the alkali react 1 : 1 and are present in equal amounts, so 0.0600 mol of water forms.</p>
+              <div class="worked__math"><i>n</i> = 1.50 mol dm<sup>−3</sup> × 0.0400 dm<sup>3</sup> = 0.0600 mol</div>
+            </li>
+            <li data-title="Divide and add the sign">
+              <p class="worked__why">The water warmed up, so the reaction is exothermic and Δ<i>H</i> is negative.</p>
+              <div class="worked__math">Δ<i>H</i> = −<span class="frac"><span>3.377 kJ</span><span>0.0600 mol</span></span> = −56.29 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Round to the data">
+              <p class="worked__why">The data have 3 significant figures.</p>
+              <div class="worked__math">Δ<i>H</i> = <b>−56.3 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>−56.3 kJ mol<sup>−1</sup></p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="-204.82" data-tolerance="1%" data-sigfigs="3" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>Excess zinc powder is added to 50.0 cm<sup>3</sup> of 0.200 mol dm<sup>−3</sup> copper(II) sulfate solution. The highest temperature, corrected for heat loss, is 9.8 °C above the starting temperature. <span class="chem">Zn(s) + CuSO4(aq) -> ZnSO4(aq) + Cu(s)</span>. Calculate Δ<i>H</i>, in kJ mol<sup>−1</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>The solution is 50.0 cm<sup>3</sup>, so <i>m</i> = 50.0 g. The zinc is in excess, so the copper(II) sulfate is the limiting reactant.</li>
+            <li><i>Q</i> = 50.0 × 4.18 × 9.8 J. <i>n</i> = 0.200 × 0.0500 mol. Then Δ<i>H</i> = −<i>Q</i>/<i>n</i>, with <i>Q</i> in kJ.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>Q</i> = 50.0 g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × 9.8 K = 2048 J = 2.048 kJ</div>
+            <div class="worked__math"><i>n</i>(CuSO<sub>4</sub>) = 0.200 mol dm<sup>−3</sup> × 0.0500 dm<sup>3</sup> = 0.0100 mol</div>
+            <div class="worked__math">Δ<i>H</i> = −2.048 kJ ÷ 0.0100 mol = −204.8 kJ mol<sup>−1</sup></div>
+            <p><strong>−205 kJ mol<sup>−1</sup></strong>. The sign is negative because the solution warmed up.</p>
+          </div>
+        </div>
+
+        <h3>Combustion of a fuel</h3>
+        <p>To measure the enthalpy change of combustion of a liquid fuel, a spirit burner heats water in a metal can. You weigh the burner before and after, and record the temperature rise of the water.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">Enthalpy change of combustion of ethanol</h3>
+          <div class="worked__problem">
+            <p>A spirit burner containing ethanol, <span class="chem">C2H5OH</span>, heats 150.0 g of water. The burner loses 0.690 g and the water temperature rises by 21.4 °C. Calculate the enthalpy change of combustion of ethanol from these data.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Calculate Q for the water">
+              <p class="worked__why"><i>m</i> is the water, not the ethanol.</p>
+              <div class="worked__math"><i>Q</i> = 150.0 g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × 21.4 K = 13 418 J = 13.418 kJ</div>
+            </li>
+            <li data-title="Find the amount of ethanol burned">
+              <p class="worked__why">This time <i>n</i> comes from the mass of fuel used. <i>M</i>(C<sub>2</sub>H<sub>5</sub>OH) = 2(12.01) + 6(1.01) + 16.00 = 46.08 g mol<sup>−1</sup>.</p>
+              <div class="worked__math"><i>n</i> = 0.690 g ÷ 46.08 g mol<sup>−1</sup> = 0.014974 mol</div>
+            </li>
+            <li data-title="Divide and add the sign">
+              <p class="worked__why">Burning is exothermic, so the sign is negative.</p>
+              <div class="worked__math">Δ<i>H</i> = −13.418 kJ ÷ 0.014974 mol = −896.1 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Round and compare">
+              <p class="worked__why">Three significant figures. A literature value is about −1367 kJ mol<sup>−1</sup>, so a lot of heat did not reach the water.</p>
+              <div class="worked__math">Δ<i>H</i> = <b>−896 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>−896 kJ mol<sup>−1</sup> (much less exothermic than the literature value, because of heat loss and incomplete combustion)</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="25.099" data-tolerance="1%" data-sigfigs="2-3" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>5.00 g of ammonium nitrate, <span class="chem">NH4NO3</span> (<i>M</i> = 80.06 g mol<sup>−1</sup>), dissolves in 50.0 g of water. The temperature falls from 21.5 °C to 14.0 °C. Taking <i>m</i> as the mass of water, calculate Δ<i>H</i> for dissolving, in kJ mol<sup>−1</sup>. Include the sign.</p></div>
+          <ol class="tryit__hints">
+            <li>Δ<i>T</i> = final − initial is negative here, so <i>Q</i> for the water is negative.</li>
+            <li><i>Q</i> = 50.0 × 4.18 × (−7.5) J. <i>n</i> = 5.00 ÷ 80.06 mol. Δ<i>H</i> = −<i>Q</i>/<i>n</i>: two minus signs make a positive.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>Q</i> = 50.0 g × 4.18 J g<sup>−1</sup> K<sup>−1</sup> × (−7.5 K) = −1568 J = −1.568 kJ</div>
+            <div class="worked__math"><i>n</i> = 5.00 g ÷ 80.06 g mol<sup>−1</sup> = 0.06245 mol</div>
+            <div class="worked__math">Δ<i>H</i> = −(−1.568 kJ) ÷ 0.06245 mol = +25.1 kJ mol<sup>−1</sup></div>
+            <p><strong>+25.1 kJ mol<sup>−1</sup></strong>: endothermic, as the temperature fall shows. (+25 is also fine, since Δ<i>T</i> has 2 significant figures.)</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The four classic slips: using the mass of the fuel or solid as <i>m</i>; dividing by the amount of the reactant in excess; forgetting to change J to kJ (an answer 1000 times too big); and leaving off the sign.</p>
+        </aside>
+
+        <h3>Changing the amounts: a reasoning shortcut</h3>
+        <p>For a neutralization in a cup, Δ<i>T</i> depends on the heat released <em>per gram of solution</em>.</p>
+        <ul>
+          <li>Double the volumes of both solutions, same concentrations: twice the heat, but twice the mass to warm. <b>Δ<i>T</i> stays the same.</b></li>
+          <li>Double the concentrations, same volumes: twice the heat, same mass. <b>Δ<i>T</i> doubles.</b></li>
+          <li>In every case Δ<i>H</i>, in kJ mol<sup>−1</sup>, stays the same. It is a property of the reaction, not of the experiment.</li>
+        </ul>
+
+        <div data-s1-quiz data-topic="r1-1" data-syllabus="Reactivity 1.1.4" data-tier="foundation" data-count="5" data-title="Calorimetry calculations: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="heat-loss" data-toc="Heat loss and evaluation">
+        <span class="section-code">Reactivity 1.1.4</span>
+        <h2>Heat loss, the cooling-curve correction and evaluation</h2>
+        <p>Calorimetry values are almost always smaller than literature values. The reason is heat loss: while the reaction is still releasing energy, some of it is already leaking out to the cup, the thermometer and the air. By the time the reading peaks, the mixture has lost heat it will never show you.</p>
+        <p>For reactions in solution there is a good fix. Take readings for a few minutes <em>before</em> mixing to get a steady starting temperature. Mix, then keep reading every 30 s for several minutes. Plot temperature against time. Draw a line of best fit through the cooling part after the peak and <b>extrapolate it back to the time of mixing</b>. The extrapolated value estimates the temperature the mixture would have reached if the reaction had been instant and no heat had been lost.</p>
+
+        <figure data-s1-widget="r1-1.calorimeter" data-title="Coffee-cup calorimeter" data-experiment="neut" data-cup="beaker">
+          <p class="widget__fallback">A neutralization of 50 cm³ of 1.0 mol dm⁻³ HCl with 50 cm³ of 1.0 mol dm⁻³ NaOH in an open beaker: the highest reading is only about 6.1 K above the start, but extrapolating the cooling line back to the time of mixing gives about 6.8 K, the rise expected with no heat loss.</p>
+          <figcaption>Choose an experiment, the amounts and the calorimeter. Readings are taken every 30 s with a thermometer read to 0.1 °C, so each run scatters a little. Compare the open beaker with the lidded cup, and compare Δ<i>H</i> from the highest (or lowest) reading with Δ<i>H</i> from the extrapolation. The model Δ<i>H</i> values are approximate literature values.</figcaption>
+        </figure>
+
+        <aside class="callout callout--exam">
+          <p>On a temperature–time graph, draw a straight line through the points <em>after</em> the peak and extend it back to the time of mixing. Read Δ<i>T</i> as the extrapolated value minus the steady starting temperature. Say which value you used: markschemes credit the extrapolated Δ<i>T</i>.</p>
+        </aside>
+
+        <h3>Endothermic reactions</h3>
+        <p>The same idea works in reverse. The solution cools, then slowly warms back up as it gains heat from the room. Extrapolate the warming line back to the time of mixing to find the lowest temperature it would have reached without that heat gain.</p>
+
+        <h3>Why the measured value is too small, and what to do</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Sources of error in calorimetry</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Effect on |Δ<i>H</i>|</th><th scope="col">Improvement</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Heat lost to the air, cup and thermometer</th><td>Δ<i>T</i> too small, so |Δ<i>H</i>| too small</td><td>Insulated cup with a lid; extrapolate a temperature–time graph</td></tr>
+              <tr><th scope="row">Spirit burner: heat lost to the air around the flame and can</th><td>Much of the heat never reaches the water, so |Δ<i>H</i>| too small</td><td>Draught shield; lid on the can; flame close to the can; stir the water</td></tr>
+              <tr><th scope="row">Incomplete combustion (soot on the can)</th><td>Less energy released per mole burned, so |Δ<i>H</i>| too small</td><td>Good supply of air; a soot layer also insulates the can</td></tr>
+              <tr><th scope="row">Fuel evaporates from the wick</th><td>Mass loss includes fuel that did not burn, so <i>n</i> too big and |Δ<i>H</i>| too small</td><td>Put the cap on the burner as soon as it is put out; weigh straight away</td></tr>
+              <tr><th scope="row">Solution assumed to have <i>c</i> and density of water</th><td>Small error, either way</td><td>Accepted simplification; use dilute solutions</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Heat loss is a <b>systematic</b> error: it always pushes the result the same way, so repeating the experiment does not remove it. The scatter of the thermometer readings is a <b>random</b> error: averaging repeats reduces it.</p>
+
+        <aside class="callout callout--mistake">
+          <p>“Human error” or “heat loss” on its own earns little. Say what is lost, where it goes, which way it moves the result, and give an improvement that tackles that cause.</p>
+        </aside>
+
+        <h3>Uncertainty in Δ<i>T</i></h3>
+        <p>Δ<i>T</i> is the difference of two readings, so their absolute uncertainties add. With a thermometer read to ±0.1 °C, readings of 21.3 °C and 29.8 °C give Δ<i>T</i> = 8.5 ± 0.2 K, a percentage uncertainty of 0.2 ÷ 8.5 × 100 = 2.4 %. A bigger Δ<i>T</i> (more concentrated solutions) makes this percentage smaller.</p>
+
+        <div data-s1-numeric data-answer="7.6" data-tolerance="0.15" data-sigfigs="2-3" data-unit="K">
+          <div class="tryit__q"><p>A solution is steady at 20.6 °C. The reagents are mixed at 3.0 min. Readings after mixing: 4.0 min 27.9 °C (the highest), 5.0 min 27.6 °C, 6.0 min 27.3 °C, 7.0 min 27.0 °C, 8.0 min 26.7 °C. Extrapolate the cooling back to 3.0 min and find the corrected Δ<i>T</i>.</p></div>
+          <ol class="tryit__hints">
+            <li>From 5.0 min onwards the temperature falls by the same amount each minute. How much?</li>
+            <li>It falls 0.3 °C per minute. Go back from 27.6 °C at 5.0 min to 3.0 min: add 2 × 0.3 °C. Then subtract 20.6 °C.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">extrapolated temperature at 3.0 min = 27.6 + 2 × 0.3 = 28.2 °C</div>
+            <div class="worked__math">Δ<i>T</i> = 28.2 − 20.6 = 7.6 K</div>
+            <p><strong>7.6 K</strong>, compared with 7.3 K from the highest reading alone.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>The heat absorbed by the calorimeter itself (a “calorimeter constant”), bomb calorimetry and the difference between Δ<i>H</i> and Δ<i>U</i> are not in the guide. In this topic <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water only. Named experiments (neutralization, displacement, dissolving, combustion) are contexts for practice, not a list to memorize.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-1-q034,r1-1-q030,r1-1-q035,r1-1-q033" data-shuffle="false" data-count="0" data-title="Heat loss and evaluation: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="not-here" data-toc="What is not in 1.1">
+        <h2>Where this topic stops</h2>
+        <p>Energetics is a big area, and books often run several topics together. This table shows what is in Reactivity 1.1 and where the rest lives.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>In, later, or not needed</caption>
+            <thead><tr><th scope="col">Idea</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">System, surroundings, heat and temperature</th><td>In this topic (1.1.1)</td></tr>
+              <tr><th scope="row">Exothermic, endothermic, sign of Δ<i>H</i>, energy profiles</th><td>In this topic (1.1.2, 1.1.3)</td></tr>
+              <tr><th scope="row"><i>Q</i> = <i>mc</i>Δ<i>T</i>, Δ<i>H</i> = −<i>Q</i>/<i>n</i>, heat-loss correction</th><td>In this topic (1.1.4)</td></tr>
+              <tr><th scope="row">Bond enthalpies, Hess’s law with given equations</th><td>Next: Reactivity 1.2</td></tr>
+              <tr><th scope="row">Calculations from tables of Δ<i>H</i><sub>f</sub><sup>⦵</sup> or Δ<i>H</i><sub>c</sub><sup>⦵</sup>, Born–Haber cycles</th><td>Reactivity 1.2, Additional HL</td></tr>
+              <tr><th scope="row">Fuels, complete and incomplete combustion</th><td>Reactivity 1.3</td></tr>
+              <tr><th scope="row">Activation energy, catalysts on an energy profile</th><td>Reactivity 2.2</td></tr>
+              <tr><th scope="row">Finding the limiting reactant</th><td>Reactivity 2.1 (here the question usually tells you which is in excess)</td></tr>
+              <tr><th scope="row">Calorimeter heat capacity, bomb calorimetry, Δ<i>U</i> and work</th><td>Not in the IB guide</td></tr>
+              <tr><th scope="row">Memorizing <i>c</i> for water or <i>Q</i> = <i>mc</i>Δ<i>T</i></th><td>Not needed: both are in the data booklet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>The guide lists linking questions that connect this topic to others. Here are short answers to two of them (in our own words), and two further connections you will use soon.</p>
+
+        <h3>How is temperature related to the kinetic energy of particles? (Structure 1.1)</h3>
+        <p>Temperature is a measure of the average kinetic energy of the particles. When the reaction transfers energy to the water, the water molecules move faster on average, and the thermometer shows that as a rise in temperature. This is why a temperature change can tell you about an energy change, but only once you know how much water shared the energy.</p>
+
+        <h3>Why do calorimetry experiments typically measure a smaller temperature change than expected from theoretical values? (Tool 1, Inquiry 2)</h3>
+        <p>Because energy escapes before you can measure it: to the air, the container and the thermometer, and in combustion also to the flame’s surroundings and into incomplete burning. These errors all act in the same direction, so the measured Δ<i>T</i>, and hence |Δ<i>H</i>|, is too small. Insulation and the extrapolation method reduce the error but never remove it.</p>
+
+        <h3>Connection: from calorimetry to Hess’s law (Reactivity 1.2)</h3>
+        <p>Some enthalpy changes cannot be measured directly, for example because the reaction is too slow. In Reactivity 1.2 you combine Δ<i>H</i> values, some of them measured by calorimetry, to find the one you cannot measure.</p>
+
+        <h3>Connection: the hump on the profile (Reactivity 2.2)</h3>
+        <p>An exothermic reaction with very stable products can still be extremely slow, like diamond turning into graphite. The energy barrier between reactants and products, the activation energy, decides the rate. That is the subject of Reactivity 2.2.</p>
+      </section>
+
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Work through the three levels in order. For every calculation, write <i>m</i>, Δ<i>T</i> and <i>n</i> on paper first, then the sign. Each set draws questions you have not yet answered correctly first.</p>
+
+        <h3>Foundation: one idea at a time</h3>
+        <div data-s1-quiz data-topic="r1-1" data-tier="foundation" data-count="6" data-title="Reactivity 1.1 foundation"></div>
+
+        <h3>Exam standard</h3>
+        <div data-s1-quiz data-topic="r1-1" data-tier="exam" data-count="6" data-title="Reactivity 1.1 exam standard"></div>
+
+        <h3>Challenge: level 7 stretch</h3>
+        <div data-s1-quiz data-topic="r1-1" data-tier="challenge" data-count="4" data-title="Reactivity 1.1 challenge"></div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r1-1.js"></script>
+<script src="../assets/js/widgets-r1-1.js"></script>
+</body>
+</html>

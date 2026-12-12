@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reactivity 1.3 Energy from fuels | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 1.3: combustion of metals, non-metals and organic compounds, incomplete combustion, fossil fuels and the CO2 they add, the greenhouse effect, biofuels and photosynthesis, and hydrogen and methanol fuel cells, with worked examples and interactive models.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 1.3. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.r13-eqbox { margin: 0 0 0.6rem; }
+.r13-eqlabel { margin: 0.2rem 0 0.15rem; font-size: 0.85rem; color: var(--ink-2); max-width: none; }
+.r13-eqline { margin: 0 0 0.4rem; font-size: 1.12rem; max-width: none; }
+.r13-note { margin: 0.5rem 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.r13-work { margin-top: 0.75rem; max-width: 100%; }
+.r13-svg { max-width: 34rem; margin-inline: auto; display: block; }
+.r13-svg text { font-family: var(--font-body); fill: var(--ink); }
+.r13-svg .r13-svg__label { font-size: 13.5px; font-weight: 700; }
+.r13-svg .r13-svg__small { font-size: 12.5px; fill: var(--ink-2); }
+.r13-atom rect { stroke-width: 2; }
+.r13-atom text { font-family: var(--font-mono); font-size: 13px; font-weight: 600; }
+.r13-atom--co2 rect { fill: var(--accent-soft); stroke: var(--accent); }
+.r13-atom--co rect { fill: var(--surface-2); stroke: var(--ink-2); stroke-dasharray: 4 3; }
+.r13-atom--c rect { fill: var(--ink); stroke: var(--ink); }
+.r13-svg .r13-atom--c text { fill: var(--paper); }
+.r13-bar__track { fill: var(--surface-2); stroke: var(--line-strong); }
+.r13-bar__fill { fill: var(--accent); }
+.r13-bar__mark { stroke: var(--ink); stroke-width: 1.5; }
+.r13-fc__wire polyline { stroke: var(--ink); stroke-width: 2.5; }
+.r13-fc__load { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.r13-fc__elyte { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.r13-fc__electrode rect { fill: var(--ink-2); stroke: var(--ink); stroke-width: 1.5; }
+.r13-fc__arrow line { stroke: var(--accent); stroke-width: 2.5; }
+.r13-fc__arrow path { fill: var(--accent); }
+.r13-svg .is-dim { opacity: 0.3; }
+.r13-fc__electrode.is-on rect, .r13-fc__elyte.is-on { stroke: var(--accent); stroke-width: 3; }
+.r13-fc__row { border-left: 3px solid transparent; padding-left: 0.6rem; }
+.r13-fc__row.is-on { border-left-color: var(--accent); }
+.r13-steps { margin: 1rem 0; }
+.r13-steps li { margin-bottom: 0.4rem; }
+</style>
+</head>
+<body data-page="r1-3">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r1-3"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 1.3</p>
+      <h1>Energy from fuels</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What are the challenges of using chemical energy to address our energy needs?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>Most of the energy people use still comes from burning things. This topic is about the equations for burning, what goes wrong when there is not enough oxygen, how fuels compare, and two alternatives: biofuels and fuel cells. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.3.</p>
+        <ul class="checklist" data-s1-checklist="r1-3">
+          <li data-id="combust-elements" data-level="sl">Write balanced equations for reactive metals and non-metals burning in oxygen.</li>
+          <li data-id="combust-organic" data-level="sl">Deduce balanced equations for the complete combustion of hydrocarbons and alcohols.</li>
+          <li data-id="incomplete-eq" data-level="sl">Deduce equations for the incomplete combustion of hydrocarbons and alcohols, giving carbon monoxide or carbon.</li>
+          <li data-id="incomplete-harm" data-level="sl">Explain why carbon monoxide and soot are harmful, and why incomplete combustion wastes fuel.</li>
+          <li data-id="fossil-compare" data-level="sl">Give advantages and disadvantages of coal, crude oil and natural gas, including how likely each is to burn incompletely.</li>
+          <li data-id="energy-per-mass" data-level="sl">Calculate the energy released per gram of a fuel from its enthalpy of combustion.</li>
+          <li data-id="co2-evaluate" data-level="sl">Evaluate how much carbon dioxide different fuels add to the atmosphere for the same energy.</li>
+          <li data-id="greenhouse" data-level="sl">Outline the link between carbon dioxide levels and the greenhouse effect.</li>
+          <li data-id="photosynthesis" data-level="sl">Write the equation for photosynthesis and explain how biofuels come from carbon fixed over a short time.</li>
+          <li data-id="renewable" data-level="sl">Explain the difference between renewable and non-renewable energy sources.</li>
+          <li data-id="biofuel-eval" data-level="sl">Discuss the advantages and disadvantages of biofuels, including the claim that they are carbon neutral.</li>
+          <li data-id="fuel-cell-idea" data-level="sl">Describe what a fuel cell does and how it differs from burning the fuel.</li>
+          <li data-id="fuel-cell-eq" data-level="sl">Deduce the electrode half-equations for hydrogen fuel cells (acidic and alkaline) and the methanol fuel cell.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ 1.3.1 -->
+      <section class="topic-section" id="combustion" data-toc="Combustion">
+        <span class="section-code">Reactivity 1.3.1</span>
+        <h2>Combustion: burning in oxygen</h2>
+        <p><dfn data-def="A reaction in which a substance reacts with oxygen, releasing energy as heat and light. It is exothermic.">Combustion</dfn> is a reaction with oxygen that releases energy, usually as heat and light. It is always exothermic. Many substances burn once they are heated in oxygen: reactive metals, non-metals, and almost every organic compound.</p>
+
+        <h3>Metals and non-metals</h3>
+        <p>When an element burns, the product is its oxide. Metals form ionic oxides; non-metals form covalent (molecular) oxides. To write the equation, work out the formula of the oxide first, then balance. Remember that oxygen is diatomic, <span class="chem">O2</span>.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Elements burning in oxygen</caption>
+            <thead><tr><th scope="col">Element</th><th scope="col">Equation</th><th scope="col">What you see</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">magnesium</th><td><span class="chem">2Mg(s) + O2(g) -> 2MgO(s)</span></td><td>Brilliant white light, white powder</td></tr>
+              <tr><th scope="row">sodium</th><td><span class="chem">4Na(s) + O2(g) -> 2Na2O(s)</span></td><td>Yellow-orange flame, white solid</td></tr>
+              <tr><th scope="row">calcium</th><td><span class="chem">2Ca(s) + O2(g) -> 2CaO(s)</span></td><td>Orange-red flame, white solid</td></tr>
+              <tr><th scope="row">carbon</th><td><span class="chem">C(s) + O2(g) -> CO2(g)</span></td><td>Glows red, colourless gas</td></tr>
+              <tr><th scope="row">sulfur</th><td><span class="chem">S(s) + O2(g) -> SO2(g)</span></td><td>Blue flame, choking gas</td></tr>
+              <tr><th scope="row">hydrogen</th><td><span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span></td><td>Almost invisible flame, water forms</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--key">
+          <p>Use the charges of the ions to get a metal oxide right: <span class="chem">Na+</span> and <span class="chem">O^2-</span> give <span class="chem">Na2O</span>; <span class="chem">Mg^2+</span> and <span class="chem">O^2-</span> give <span class="chem">MgO</span>. Only then balance the equation, by changing coefficients, never formulas.</p>
+        </aside>
+        <p>Metal oxides are basic and non-metal oxides are acidic. That, and the reactions of these oxides with water, belong to Structure 3.1. Here you only need the combustion equations.</p>
+
+        <h3>Organic compounds: hydrocarbons and alcohols</h3>
+        <p>When a hydrocarbon or an alcohol burns in plenty of oxygen, the reaction is <dfn data-def="Burning in excess oxygen, so all the carbon is oxidized to carbon dioxide and all the hydrogen to water.">complete combustion</dfn>. Every carbon atom ends up in <span class="chem">CO2</span> and every hydrogen atom in <span class="chem">H2O</span>. Nothing else is made.</p>
+        <p class="lede"><span class="chem">fuel + O2 -> CO2 + H2O</span></p>
+        <p>Balance in a fixed order: carbon first, then hydrogen, then oxygen last, because oxygen appears in two products (and, for an alcohol, in the fuel too).</p>
+        <ol class="r13-steps">
+          <li><strong>Carbon:</strong> one <span class="chem">CO2</span> for each C atom in the fuel.</li>
+          <li><strong>Hydrogen:</strong> one <span class="chem">H2O</span> for every two H atoms in the fuel. Count the H in the OH group of an alcohol too.</li>
+          <li><strong>Oxygen:</strong> count the O atoms on the right. For an alcohol, subtract the one O atom the fuel brings. Halve what is left to get the number of <span class="chem">O2</span>.</li>
+          <li><strong>Tidy up:</strong> a coefficient such as 6.5 is acceptable. If you want whole numbers, double everything.</li>
+        </ol>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Complete combustion of ethanol</h3>
+          <div class="worked__problem">
+            <p>Deduce the balanced equation for the complete combustion of ethanol, <span class="chem">C2H5OH</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the formulas">
+              <p class="worked__why">Complete combustion means the only products are carbon dioxide and water.</p>
+              <div class="worked__math"><span class="chem">C2H5OH + O2 -> CO2 + H2O</span></div>
+            </li>
+            <li data-title="Balance carbon">
+              <p class="worked__why">There are 2 C atoms in the fuel, so 2 CO<sub>2</sub>.</p>
+              <div class="worked__math"><span class="chem">C2H5OH + O2 -> 2CO2 + H2O</span></div>
+            </li>
+            <li data-title="Balance hydrogen">
+              <p class="worked__why">5 + 1 = 6 H atoms, including the one in OH, so 3 H<sub>2</sub>O.</p>
+              <div class="worked__math"><span class="chem">C2H5OH + O2 -> 2CO2 + 3H2O</span></div>
+            </li>
+            <li data-title="Balance oxygen last">
+              <p class="worked__why">Right side: 2 × 2 + 3 = 7 O atoms. The fuel brings 1, so O<sub>2</sub> must supply 6 atoms: 3 O<sub>2</sub>.</p>
+              <div class="worked__math">O atoms needed from O<sub>2</sub> = 7 − 1 = 6, so 3 O<sub>2</sub></div>
+              <div class="worked__math"><b><span class="chem">C2H5OH + 3O2 -> 2CO2 + 3H2O</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">C2H5OH + 3O2 -> 2CO2 + 3H2O</span></p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>A common slip with alcohols is to forget the oxygen atom already in the fuel. That gives 3.5 <span class="chem">O2</span> for ethanol instead of 3. Check by counting every O atom on both sides at the end.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="6" data-tolerance="0.01" data-label="Amount of O₂" data-unit="mol">
+          <div class="tryit__q"><p>Butan-1-ol, <span class="chem">C4H9OH</span>, burns completely in oxygen. How many moles of <span class="chem">O2</span> react with 1 mol of butan-1-ol?</p></div>
+          <ol class="tryit__hints">
+            <li>Balance C, then H, then O. How many H atoms are there in total, including the OH?</li>
+            <li>4 <span class="chem">CO2</span> and 5 <span class="chem">H2O</span> contain 8 + 5 = 13 O atoms. The fuel supplies 1 of them.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><span class="chem">C4H9OH + 6O2 -> 4CO2 + 5H2O</span></div>
+            <p>O atoms needed from <span class="chem">O2</span>: 13 − 1 = 12, which is <strong>6 mol of O<sub>2</sub></strong>.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>“Deduce the equation” means formulas and balancing. Fractions such as 13/2 <span class="chem">O2</span> are accepted, and so are doubled whole numbers. Add state symbols only when the question asks for them; then water is <span class="chem">H2O(l)</span> under standard conditions.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You only need equations for burning in oxygen. Combustion in other gases (for example in chlorine), flame temperatures and the detailed chemistry of flames are not in the guide.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-3-q001,r1-3-q003,r1-3-q002,r1-3-q007,r1-3-q008" data-shuffle="false" data-count="0" data-title="Combustion: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.3.2 -->
+      <section class="topic-section" id="incomplete" data-toc="Incomplete combustion">
+        <span class="section-code">Reactivity 1.3.2</span>
+        <h2>Incomplete combustion: carbon monoxide and soot</h2>
+        <p>If there is not enough oxygen, the carbon in a fuel is not fully oxidized. This is <dfn data-def="Burning in a limited supply of oxygen, so some carbon ends up as carbon monoxide (CO) or carbon (soot) instead of carbon dioxide.">incomplete combustion</dfn>. Some of the carbon ends up as <dfn data-def="CO: a colourless, odourless, toxic gas formed when carbon is only partly oxidized.">carbon monoxide</dfn>, <span class="chem">CO</span>, or as <dfn data-def="Fine particles of carbon formed when a fuel burns in a very limited supply of oxygen.">carbon</dfn> itself, <span class="chem">C</span>, which you see as soot and as a smoky yellow flame. The hydrogen still forms water.</p>
+        <p>Organic compounds, especially hydrocarbons, burn incompletely when the air supply is poor: a gas boiler with a blocked flue, a car engine, a candle, a Bunsen burner with its air hole closed.</p>
+
+        <figure data-s1-widget="r1-3.combustion" data-title="Combustion equation builder" data-start="propane">
+          <p class="widget__fallback">Propane with plenty of oxygen: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. With 3.5 mol of O₂: C₃H₈ + 3.5O₂ → 3CO + 4H₂O. With 2 mol of O₂: C₃H₈ + 2O₂ → 3C + 4H₂O.</p>
+          <figcaption>Choose a fuel and slide the oxygen supply down from complete combustion. Watch which carbon product forms, how the equation is balanced, and how much less energy is released. Hydrogen always becomes water.</figcaption>
+        </figure>
+
+        <p>There is no single “correct” equation for incomplete combustion. Real flames make a mixture. In an exam you are told which product to show (CO, or C), and then any balanced equation with that product scores.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Propane burning to carbon monoxide</h3>
+          <div class="worked__problem">
+            <p>Deduce an equation for the incomplete combustion of propane, <span class="chem">C3H8</span>, in which the only carbon product is carbon monoxide.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the formulas">
+              <p class="worked__why">The question fixes the carbon product as CO. Hydrogen still forms water.</p>
+              <div class="worked__math"><span class="chem">C3H8 + O2 -> CO + H2O</span></div>
+            </li>
+            <li data-title="Balance carbon and hydrogen">
+              <p class="worked__why">3 C atoms give 3 CO; 8 H atoms give 4 H<sub>2</sub>O.</p>
+              <div class="worked__math"><span class="chem">C3H8 + O2 -> 3CO + 4H2O</span></div>
+            </li>
+            <li data-title="Balance oxygen">
+              <p class="worked__why">Right side: 3 + 4 = 7 O atoms, so 3.5 O<sub>2</sub>.</p>
+              <div class="worked__math"><span class="chem">C3H8 + 3.5O2 -> 3CO + 4H2O</span></div>
+            </li>
+            <li data-title="Double for whole numbers (optional)">
+              <p class="worked__why">Both forms are balanced; whole numbers are easier to check.</p>
+              <div class="worked__math"><b><span class="chem">2C3H8 + 7O2 -> 6CO + 8H2O</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">2C3H8 + 7O2 -> 6CO + 8H2O</span> (complete combustion would need 10 <span class="chem">O2</span>)</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="8.5" data-tolerance="0.01" data-label="Amount of O₂" data-unit="mol">
+          <div class="tryit__q"><p>Octane, <span class="chem">C8H18</span>, burns in a limited supply of air and the only carbon product is carbon monoxide. How many moles of <span class="chem">O2</span> react with 1 mol of octane?</p></div>
+          <ol class="tryit__hints">
+            <li>Products: 8 CO and 9 <span class="chem">H2O</span>.</li>
+            <li>Count the O atoms on the right: 8 + 9. Halve to get <span class="chem">O2</span>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><span class="chem">C8H18 + 8.5O2 -> 8CO + 9H2O</span></div>
+            <p>17 O atoms on the right, so <strong>8.5 mol of O<sub>2</sub></strong> (or <span class="chem">2C8H18 + 17O2 -> 16CO + 18H2O</span>). Complete combustion would need 12.5 mol.</p>
+          </div>
+        </div>
+
+        <h3>Why incomplete combustion is a problem</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Harmful effects of incomplete combustion</caption>
+            <thead><tr><th scope="col">Product or effect</th><th scope="col">Why it matters</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">carbon monoxide, <span class="chem">CO</span></th><td>Toxic. It binds to haemoglobin in the blood more strongly than oxygen does, so less oxygen reaches the body’s cells. It has no colour or smell, so it is not noticed.</td></tr>
+              <tr><th scope="row">carbon (soot)</th><td>Fine particles that are breathed in and damage the lungs (respiratory and heart disease). Soot blackens buildings and surfaces and can make engines and boilers less efficient.</td></tr>
+              <tr><th scope="row">less energy released</th><td>Carbon that ends up as CO or C has not been fully oxidized, so less energy is released per gram of fuel. Fuel is wasted.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--mistake">
+          <p>Hydrogen gas is never a product of incomplete combustion. The hydrogen in the fuel always forms water. It is the carbon that runs short of oxygen.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>For “why is carbon monoxide dangerous?”, the mark is for the mechanism, not just the word “toxic”: it combines with haemoglobin and reduces the blood’s ability to carry oxygen.</p>
+        </aside>
+        <p>Spirit-burner calorimetry in <a href="r1-1.html">Reactivity 1.1</a> gives values of the enthalpy of combustion that are too small. Incomplete combustion is one reason: soot on the bottom of the can is the evidence.</p>
+
+        <div data-s1-quiz data-ids="r1-3-q009,r1-3-q010,r1-3-q012,r1-3-q011,r1-3-q013" data-shuffle="false" data-count="0" data-title="Incomplete combustion: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.3.3 a -->
+      <section class="topic-section" id="fossil" data-toc="Fossil fuels">
+        <span class="section-code">Reactivity 1.3.3</span>
+        <h2>Fossil fuels: coal, crude oil and natural gas</h2>
+        <p><dfn data-def="Coal, crude oil and natural gas: fuels formed from the remains of living things over millions of years. They are non-renewable.">Fossil fuels</dfn> formed from the remains of plants and marine organisms buried for millions of years. The carbon in them was taken from the air by photosynthesis long ago. Burning them returns that carbon to the atmosphere as <span class="chem">CO2</span> far faster than it was locked away, so they are <dfn data-def="Finite: used up much faster than it can be replaced.">non-renewable</dfn>.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The three fossil fuels compared</caption>
+            <thead><tr><th scope="col">Fuel</th><th scope="col">What it is</th><th scope="col">Advantages</th><th scope="col">Disadvantages</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">coal</th><td>A solid, mostly carbon, with some hydrogen and sulfur compounds</td><td>Large reserves; cheap; easy to store; widely spread around the world</td><td>Most <span class="chem">CO2</span> per unit of energy; burns incompletely most easily (soot, CO); releases <span class="chem">SO2</span> (acid rain) and ash; mining is dangerous and damages land</td></tr>
+              <tr><th scope="row">crude oil</th><td>A liquid mixture of hydrocarbons, separated into fuels such as petrol (gasoline), kerosene and diesel</td><td>Liquid fuels hold a lot of energy per volume and are easy to transport and pump; ideal for vehicles and aircraft; also a raw material for plastics</td><td>Releases <span class="chem">CO2</span>; longer-chain fuels burn incompletely in engines; can contain sulfur; spills harm the environment; reserves are limited and unevenly spread</td></tr>
+              <tr><th scope="row">natural gas</th><td>Mostly methane, <span class="chem">CH4</span></td><td>Highest energy per gram of the three; least <span class="chem">CO2</span> per unit of energy; burns cleanly (complete combustion is easy); little sulfur</td><td>Still releases <span class="chem">CO2</span>; methane leaking unburned is itself a strong greenhouse gas; a gas holds little energy per volume, so it needs pipelines or must be compressed or liquefied; risk of explosion</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>How easily a fuel burns incompletely depends on how much carbon it has compared with hydrogen, and on how easily it mixes with air. Methane is a small gas molecule with four H atoms per C atom, so it mixes well and burns cleanly. Coal is a solid that is mostly carbon, so it burns incompletely most easily. The long-chain hydrocarbons in crude oil are in between.</p>
+
+        <h3>Energy per unit mass</h3>
+        <p>One way to compare fuels is the energy released when one gram burns completely. It is sometimes called the <dfn data-def="Energy released per unit mass of fuel, for example in kJ g^-1.">specific energy</dfn>. You get it from the enthalpy of combustion, Δ<i>H</i><sub>c</sub>, which is per mole, and the molar mass.</p>
+        <div class="eq">
+          <div class="eq__formula">energy per gram = <span class="frac"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>ΔH<sub>c</sub></dt><dd>enthalpy of combustion of the fuel <span class="unit">kJ mol-1</span></dd></div>
+            <div><dt>M</dt><dd>molar mass of the fuel <span class="unit">g mol-1</span></dd></div>
+          </dl>
+        </div>
+        <p>Δ<i>H</i><sub>c</sub> is negative because combustion is exothermic. “Energy released” is the size of that number, so it is positive.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Enthalpies of combustion used on this page (given data, 298 K)</caption>
+            <thead><tr><th scope="col">Fuel</th><th scope="col" class="num">Δ<i>H</i><sub>c</sub> / kJ mol<sup>−1</sup></th><th scope="col" class="num"><i>M</i> / g mol<sup>−1</sup></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">hydrogen, <span class="chem">H2</span></th><td class="num">−286</td><td class="num">2.02</td></tr>
+              <tr><th scope="row">methane, <span class="chem">CH4</span></th><td class="num">−891</td><td class="num">16.05</td></tr>
+              <tr><th scope="row">propane, <span class="chem">C3H8</span></th><td class="num">−2219</td><td class="num">44.11</td></tr>
+              <tr><th scope="row">octane, <span class="chem">C8H18</span></th><td class="num">−5470</td><td class="num">114.26</td></tr>
+              <tr><th scope="row">carbon (graphite), <span class="chem">C</span></th><td class="num">−394</td><td class="num">12.01</td></tr>
+              <tr><th scope="row">methanol, <span class="chem">CH3OH</span></th><td class="num">−726</td><td class="num">32.05</td></tr>
+              <tr><th scope="row">ethanol, <span class="chem">C2H5OH</span></th><td class="num">−1367</td><td class="num">46.08</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--booklet">
+          <p>The data booklet has a table of standard enthalpies of combustion. In an exam, take Δ<i>H</i><sub>c</sub> values from the booklet (or from the question). The values above are given for practice on this page and are rounded to whole numbers. Coal is not one substance: here it is modelled as pure carbon.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Energy per gram: octane and methane</h3>
+          <div class="worked__problem">
+            <p>Using the data above, compare the energy released per gram by octane (a petrol component) and methane (natural gas).</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the molar masses">
+              <p class="worked__why">You need grams, and Δ<i>H</i><sub>c</sub> is per mole.</p>
+              <div class="worked__math"><i>M</i>(C<sub>8</sub>H<sub>18</sub>) = 8(12.01) + 18(1.01) = 114.26 g mol<sup>−1</sup></div>
+              <div class="worked__math"><i>M</i>(CH<sub>4</sub>) = 12.01 + 4(1.01) = 16.05 g mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Divide energy per mole by mass per mole">
+              <p class="worked__why">kJ mol<sup>−1</sup> ÷ g mol<sup>−1</sup> = kJ g<sup>−1</sup>.</p>
+              <div class="worked__math">octane: 5470 ÷ 114.26 = 47.873 kJ g<sup>−1</sup></div>
+              <div class="worked__math">methane: 891 ÷ 16.05 = 55.514 kJ g<sup>−1</sup></div>
+            </li>
+            <li data-title="Round and compare">
+              <p class="worked__why">The data have 3 or more significant figures, so give 3.</p>
+              <div class="worked__math">octane <b>47.9 kJ g<sup>−1</sup></b>; methane <b>55.5 kJ g<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Gram for gram, methane releases more energy: 55.5 kJ g<sup>−1</sup> against 47.9 kJ g<sup>−1</sup>. Octane releases far more per <em>mole</em>, but its molecules are much heavier.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="50.306" data-tolerance="1%" data-sigfigs="3" data-unit="kJ g-1" data-label="Energy per gram">
+          <div class="tryit__q"><p>Propane, <span class="chem">C3H8</span>, has Δ<i>H</i><sub>c</sub> = −2219 kJ mol<sup>−1</sup>. Calculate the energy released per gram of propane.</p></div>
+          <ol class="tryit__hints">
+            <li>Find the molar mass of propane from the <i>A</i><sub>r</sub> values: C 12.01, H 1.01.</li>
+            <li><i>M</i> = 44.11 g mol<sup>−1</sup>. Divide 2219 by 44.11.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>M</i>(C<sub>3</sub>H<sub>8</sub>) = 3(12.01) + 8(1.01) = 44.11 g mol<sup>−1</sup></div>
+            <div class="worked__math">energy per gram = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The biggest Δ<i>H</i><sub>c</sub> per mole is not the “best” fuel. Big molecules release a lot per mole simply because each mole is heavy. Compare per gram (or per unit of CO<sub>2</sub>) before you judge.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-3-q017,r1-3-q023,r1-3-q018,r1-3-q043" data-shuffle="false" data-count="0" data-title="Fossil fuels: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.3.3 b -->
+      <section class="topic-section" id="carbon-dioxide" data-toc="CO₂ and the greenhouse effect">
+        <span class="section-code">Reactivity 1.3.3</span>
+        <h2>Carbon dioxide and the greenhouse effect</h2>
+        <p>Every carbon atom in a fuel that burns completely becomes one molecule of <span class="chem">CO2</span>. So the amount of <span class="chem">CO2</span> a fuel adds depends on its carbon content. A fair comparison asks: how much <span class="chem">CO2</span> is released for each unit of energy we get?</p>
+
+        <figure data-s1-widget="r1-3.fuels" data-title="Compare the fuels" data-start="spec">
+          <p class="widget__fallback">Energy per gram (kJ g⁻¹): hydrogen 142, methane 55.5, propane 50.3, octane 47.9, coal (as carbon) 32.8, ethanol 29.7, methanol 22.7. CO₂ per MJ (g): coal 112, ethanol 64.4, octane 64.4, methanol 60.6, propane 59.5, methane 49.4, hydrogen 0.</p>
+          <figcaption>Switch between energy per gram, energy per dm³ as the fuel is stored at 298 K and 100 kPa, and CO₂ per MJ. Pick a fuel to see the working. The enthalpies of combustion are given data; densities of the liquids and coal are typical values.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">CO₂ per unit of energy: coal and natural gas</h3>
+          <div class="worked__problem">
+            <p>Compare the mass of <span class="chem">CO2</span> released per MJ (1000 kJ) of energy when coal (modelled as carbon, Δ<i>H</i><sub>c</sub> = −394 kJ mol<sup>−1</sup>) and methane (Δ<i>H</i><sub>c</sub> = −891 kJ mol<sup>−1</sup>) burn completely.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the amount of CO₂ per mole of fuel">
+              <p class="worked__why">One carbon atom per formula, so one CO<sub>2</sub> per mole for both.</p>
+              <div class="worked__math"><span class="chem">C + O2 -> CO2</span> &nbsp; <span class="chem">CH4 + 2O2 -> CO2 + 2H2O</span></div>
+            </li>
+            <li data-title="Find moles of CO₂ per kJ">
+              <p class="worked__why">1 mol of CO<sub>2</sub> comes with the energy released by 1 mol of fuel.</p>
+              <div class="worked__math">coal: 1 mol ÷ 394 kJ = 2.538 × 10<sup>−3</sup> mol kJ<sup>−1</sup></div>
+              <div class="worked__math">methane: 1 mol ÷ 891 kJ = 1.122 × 10<sup>−3</sup> mol kJ<sup>−1</sup></div>
+            </li>
+            <li data-title="Convert to grams per MJ">
+              <p class="worked__why"><i>M</i>(CO<sub>2</sub>) = 44.01 g mol<sup>−1</sup>, and 1 MJ = 1000 kJ.</p>
+              <div class="worked__math">coal: 2.538 × 10<sup>−3</sup> × 44.01 × 1000 = <b>112 g MJ<sup>−1</sup></b></div>
+              <div class="worked__math">methane: 1.122 × 10<sup>−3</sup> × 44.01 × 1000 = <b>49.4 g MJ<sup>−1</sup></b></div>
+            </li>
+            <li data-title="Evaluate">
+              <p class="worked__why">A ratio makes the comparison clear.</p>
+              <div class="worked__math">112 ÷ 49.4 = 2.26</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>For the same energy, coal releases about 2.3 times as much CO<sub>2</sub> as natural gas. In methane, much of the energy comes from forming water from the hydrogen, which adds no CO<sub>2</sub>.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="64.366" data-tolerance="1%" data-sigfigs="3" data-unit="g MJ-1" data-label="Mass of CO₂ per MJ">
+          <div class="tryit__q"><p>Octane, <span class="chem">C8H18</span>, has Δ<i>H</i><sub>c</sub> = −5470 kJ mol<sup>−1</sup>. Calculate the mass of <span class="chem">CO2</span>, in g, released per MJ of energy when octane burns completely.</p></div>
+          <ol class="tryit__hints">
+            <li>How many moles of <span class="chem">CO2</span> form from 1 mol of octane?</li>
+            <li>8 mol of CO<sub>2</sub> (8 × 44.01 g) come with 5470 kJ. Scale to 1000 kJ.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">mass of CO<sub>2</sub> per mol of octane = 8 × 44.01 = 352.08 g</div>
+            <div class="worked__math">per MJ = 352.08 g × 1000 kJ ÷ 5470 kJ = <b>64.4 g MJ<sup>−1</sup></b></div>
+            <p>More than methane (49.4 g MJ<sup>−1</sup>) and much less than coal (112 g MJ<sup>−1</sup>).</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>The more hydrogen a fuel has for each carbon atom, the less <span class="chem">CO2</span> it releases for the same energy. For the fossil fuels: coal &gt; crude oil products &gt; natural gas.</p>
+        </aside>
+
+        <h3>Why the extra CO₂ matters: the greenhouse effect</h3>
+        <ol class="r13-steps">
+          <li>Sunlight, mostly visible light, passes through the atmosphere and warms the Earth’s surface.</li>
+          <li>The warm surface gives off energy as infrared (IR) radiation.</li>
+          <li>Greenhouse gases in the atmosphere, such as <span class="chem">CO2</span>, <span class="chem">H2O</span> and <span class="chem">CH4</span>, absorb some of this IR radiation and re-emit it in all directions, including back towards the surface.</li>
+          <li>So the lower atmosphere and the surface are warmer than they would be without these gases. This is the <dfn data-def="The warming of the Earth's surface and lower atmosphere because greenhouse gases absorb infrared radiation given off by the surface and re-emit some of it back.">greenhouse effect</dfn>.</li>
+        </ol>
+        <p>The greenhouse effect itself is natural: without it the Earth would be frozen. The problem is the <em>enhanced</em> greenhouse effect. Burning fossil fuels has raised the concentration of <span class="chem">CO2</span> in the atmosphere, so more IR radiation is trapped and average global temperatures rise. Consequences include melting ice, rising sea levels and more extreme weather. Higher <span class="chem">CO2</span> also makes the oceans more acidic (Structure 3.1).</p>
+        <aside class="callout callout--mistake">
+          <p>The greenhouse effect is not the hole in the ozone layer. Ozone depletion lets more ultraviolet radiation <em>in</em>; the greenhouse effect is about infrared radiation <em>leaving</em> the Earth being absorbed. They have different causes (CFCs against <span class="chem">CO2</span> and other greenhouse gases).</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>A two-mark outline needs both steps: the surface emits infrared radiation, and <span class="chem">CO2</span> absorbs (and re-emits) that infrared radiation. Saying “CO<sub>2</sub> traps heat” on its own is too vague.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>Why <span class="chem">CO2</span> absorbs infrared (its bond vibrations) and the global warming potentials of different gases are linked to infrared spectroscopy in Structure 3.2 (Additional HL). You do not need them here, and no calculations about global temperature are required.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-3-q019,r1-3-q021,r1-3-q020,r1-3-q027" data-shuffle="false" data-count="0" data-title="CO₂ and climate: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.3.4 -->
+      <section class="topic-section" id="biofuels" data-toc="Biofuels">
+        <span class="section-code">Reactivity 1.3.4</span>
+        <h2>Biofuels and renewable energy</h2>
+        <p>A <dfn data-def="A fuel produced from biological material, from carbon fixed by photosynthesis over a short period of time.">biofuel</dfn> is made from living (or recently living) material: crops, wood, plant oils, animal waste. Its carbon was taken out of the air by <dfn data-def="The process by which green plants use light energy to make glucose and oxygen from carbon dioxide and water.">photosynthesis</dfn> only months or a few years ago.</p>
+        <p class="lede"><span class="chem">6CO2 + 6H2O -> C6H12O6 + 6O2</span></p>
+        <p>Plants use energy from sunlight to make glucose from carbon dioxide and water, releasing oxygen. Photosynthesis is endothermic: the energy stored in glucose came from the Sun. When a biofuel burns, that energy is released, and the <span class="chem">CO2</span> goes back into the air.</p>
+
+        <h3>Renewable and non-renewable</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Two kinds of energy source</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Renewable</th><th scope="col">Non-renewable</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Meaning</th><td>Replaced naturally as fast as (or faster than) we use it</td><td>Finite: used up much faster than it forms</td></tr>
+              <tr><th scope="row">Carbon fixed</th><td>Over a short time (biofuels)</td><td>Over millions of years (fossil fuels)</td></tr>
+              <tr><th scope="row">Examples</th><td>Biofuels, solar, wind, hydroelectric</td><td>Coal, crude oil, natural gas</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Coal also started as plants, so “made from plants” is not what makes a fuel renewable. What matters is the timescale: new biomass can be grown each year, but new coal takes millions of years.</p>
+
+        <h3>Some biofuels</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Examples of biofuels</caption>
+            <thead><tr><th scope="col">Biofuel</th><th scope="col">How it is made</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">bioethanol, <span class="chem">C2H5OH</span></th><td>Fermentation of sugars from crops such as sugar cane or maize: <span class="chem">C6H12O6 -> 2C2H5OH + 2CO2</span></td></tr>
+              <tr><th scope="row">biodiesel</th><td>Made from vegetable oils or animal fats</td></tr>
+              <tr><th scope="row">biogas (mostly <span class="chem">CH4</span>)</th><td>Bacteria break down waste (manure, food waste, sewage) without oxygen</td></tr>
+              <tr><th scope="row">wood</th><td>Burned directly</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Are biofuels carbon neutral?</h3>
+        <p>In principle, the <span class="chem">CO2</span> released when a biofuel burns is the same <span class="chem">CO2</span> the plants absorbed while growing. You can check this with the equations for bioethanol.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Counting CO₂ round the bioethanol cycle</h3>
+          <div class="worked__problem">
+            <p>Using the equations for photosynthesis, fermentation and the complete combustion of ethanol, show that the cycle in theory adds no <span class="chem">CO2</span> to the atmosphere.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Photosynthesis takes CO₂ in">
+              <p class="worked__why">Per mole of glucose made.</p>
+              <div class="worked__math"><span class="chem">6CO2 + 6H2O -> C6H12O6 + 6O2</span> &nbsp; 6 mol CO<sub>2</sub> absorbed</div>
+            </li>
+            <li data-title="Fermentation gives some back">
+              <p class="worked__why">1 mol of glucose gives 2 mol of ethanol.</p>
+              <div class="worked__math"><span class="chem">C6H12O6 -> 2C2H5OH + 2CO2</span> &nbsp; 2 mol CO<sub>2</sub> released</div>
+            </li>
+            <li data-title="Burning the ethanol gives the rest">
+              <p class="worked__why">There are 2 mol of ethanol to burn.</p>
+              <div class="worked__math"><span class="chem">2C2H5OH + 6O2 -> 4CO2 + 6H2O</span> &nbsp; 4 mol CO<sub>2</sub> released</div>
+            </li>
+            <li data-title="Add up">
+              <p class="worked__why">Compare what was taken in with what was given out.</p>
+              <div class="worked__math">released 2 + 4 = 6 mol; absorbed 6 mol; <b>net change 0</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>On paper the cycle is carbon neutral: the 6 mol of CO<sub>2</sub> released match the 6 mol absorbed.</p></div>
+        </div>
+
+        <p>In practice, biofuels are not fully carbon neutral, because growing and making them uses energy that usually comes from fossil fuels.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Biofuels: weighing them up</caption>
+            <thead><tr><th scope="col">Advantages</th><th scope="col">Disadvantages</th></tr></thead>
+            <tbody>
+              <tr><td>Renewable: a new crop can be grown each year</td><td>Farm machinery, fertilizers, transport, distillation and processing all use energy, usually from fossil fuels, so there is a net CO<sub>2</sub> release</td></tr>
+              <tr><td>Much lower net CO<sub>2</sub> emissions than fossil fuels</td><td>Land used for fuel crops is not used for food, which can raise food prices</td></tr>
+              <tr><td>Can use waste (biogas from manure, biodiesel from used oil)</td><td>Clearing forests for crops releases stored carbon and destroys habitats</td></tr>
+              <tr><td>Countries can produce their own fuel; ethanol can be blended with petrol in existing engines</td><td>Lower energy per gram than hydrocarbons (ethanol 29.7 against octane 47.9 kJ g<sup>−1</sup>), so more fuel is needed for the same journey</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“Biofuels produce no CO<sub>2</sub>” is wrong. Burning ethanol releases just as much CO<sub>2</sub> per MJ as burning octane (about 64 g in both cases). The difference is where that carbon came from: recently from the air, not from underground.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>In an “evaluate” or “discuss” question on biofuels, give both sides with specific points (food against fuel, energy used in farming and processing, short-term carbon fixation) and finish with a judgement. One-word points such as “pollution” do not score.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="1910.16" data-tolerance="1%" data-sigfigs="3" data-unit="g" data-label="Mass of CO₂">
+          <div class="tryit__q"><p>Calculate the mass of <span class="chem">CO2</span> released when 1.00 kg of ethanol, <span class="chem">C2H5OH</span>, burns completely. (<i>M</i>(C<sub>2</sub>H<sub>5</sub>OH) = 46.08 g mol<sup>−1</sup>, <i>M</i>(CO<sub>2</sub>) = 44.01 g mol<sup>−1</sup>)</p></div>
+          <ol class="tryit__hints">
+            <li>Convert 1.00 kg to grams and then to moles of ethanol.</li>
+            <li>Each mole of ethanol gives 2 mol of <span class="chem">CO2</span>. Multiply by 44.01 g mol<sup>−1</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(C<sub>2</sub>H<sub>5</sub>OH) = 1000 g ÷ 46.08 g mol<sup>−1</sup> = 21.701 mol</div>
+            <div class="worked__math"><i>n</i>(CO<sub>2</sub>) = 2 × 21.701 = 43.403 mol</div>
+            <div class="worked__math"><i>m</i>(CO<sub>2</sub>) = 43.403 × 44.01 = <b>1.91 × 10<sup>3</sup> g</b> (1.91 kg)</div>
+            <p>Almost twice the mass of the fuel, because each carbon atom picks up two oxygen atoms.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>You do not need the details of how biodiesel is made (transesterification), the conditions for fermentation, or other renewable sources such as solar cells, wind or nuclear power. Only the reactants and products of photosynthesis and the general idea of biofuels are needed.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-3-q028,r1-3-q029,r1-3-q030,r1-3-q033,r1-3-q032" data-shuffle="false" data-count="0" data-title="Biofuels: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 1.3.5 -->
+      <section class="topic-section" id="fuel-cells" data-toc="Fuel cells">
+        <span class="section-code">Reactivity 1.3.5</span>
+        <h2>Fuel cells</h2>
+        <p>Burning a fuel in a power station turns chemical energy into heat, the heat boils water, the steam drives a turbine, and the turbine drives a generator. Energy is lost at every step. A <dfn data-def="A cell that converts chemical energy from a fuel directly into electrical energy. The fuel and oxygen are supplied continuously.">fuel cell</dfn> skips all that: it converts chemical energy from a fuel <em>directly</em> into electrical energy.</p>
+        <p>The fuel and oxygen never meet. The fuel is oxidized at one electrode and oxygen is reduced at the other. The electrons released by the fuel travel through an external circuit to the oxygen, and that flow of electrons is the electric current. Unlike a battery, a fuel cell does not run down: it keeps working as long as fuel and oxygen are supplied.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The two electrodes</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Anode</th><th scope="col">Cathode</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">What is supplied</th><td>Fuel (hydrogen or methanol)</td><td>Oxygen (or air)</td></tr>
+              <tr><th scope="row">Reaction</th><td>Oxidation: the fuel loses electrons</td><td>Reduction: oxygen gains electrons</td></tr>
+              <tr><th scope="row">Sign</th><td>Negative (−)</td><td>Positive (+)</td></tr>
+              <tr><th scope="row">Electrons</th><td>Leave into the external circuit</td><td>Arrive from the external circuit</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r1-3.fuelcell" data-title="Inside a fuel cell" data-start="hydrogen">
+          <p class="widget__fallback">Hydrogen, acidic electrolyte: anode H₂ → 2H⁺ + 2e⁻; cathode O₂ + 4H⁺ + 4e⁻ → 2H₂O. Hydrogen, alkaline electrolyte: anode H₂ + 2OH⁻ → 2H₂O + 2e⁻; cathode O₂ + 2H₂O + 4e⁻ → 4OH⁻. Methanol, acidic: anode CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻; cathode O₂ + 4H⁺ + 4e⁻ → 2H₂O.</p>
+          <figcaption>Choose the fuel and the electrolyte, then step through the cell: oxidation at the anode, electrons through the wire, ions through the electrolyte, reduction at the cathode. The half-equations under the diagram follow the step.</figcaption>
+        </figure>
+
+        <h3>The hydrogen fuel cell</h3>
+        <p>The overall reaction is the same as burning hydrogen: <span class="chem">2H2 + O2 -> 2H2O</span>. The only product is water. The electrode reactions depend on the electrolyte.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Hydrogen fuel cell half-equations</caption>
+            <thead><tr><th scope="col">Electrolyte</th><th scope="col">Anode (oxidation)</th><th scope="col">Cathode (reduction)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">acidic (H<sup>+</sup> ions carry the charge)</th><td><span class="chem">H2 -> 2H+ + 2e-</span></td><td><span class="chem">O2 + 4H+ + 4e- -> 2H2O</span></td></tr>
+              <tr><th scope="row">alkaline (OH<sup>−</sup> ions carry the charge)</th><td><span class="chem">H2 + 2OH- -> 2H2O + 2e-</span></td><td><span class="chem">O2 + 2H2O + 4e- -> 4OH-</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To get the overall equation, make the electrons equal and add: the anode equation × 2 gives 4e<sup>−</sup>, matching the cathode. The <span class="chem">H+</span> (or <span class="chem">OH-</span>) and extra water cancel, leaving <span class="chem">2H2 + O2 -> 2H2O</span>.</p>
+
+        <h3>The methanol fuel cell</h3>
+        <p>Methanol is a liquid, so it is easier to store and transport than hydrogen. In an acidic cell it is oxidized to carbon dioxide at the anode; the cathode reaction is the same as in the acidic hydrogen cell.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The anode half-equation for methanol</h3>
+          <div class="worked__problem">
+            <p>In an acidic fuel cell, methanol, <span class="chem">CH3OH</span>, is oxidized to carbon dioxide at the anode. Deduce the half-equation.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the species that change">
+              <p class="worked__why">Carbon goes from methanol into CO<sub>2</sub>. Carbon is already balanced.</p>
+              <div class="worked__math"><span class="chem">CH3OH -> CO2</span></div>
+            </li>
+            <li data-title="Balance oxygen with water">
+              <p class="worked__why">The right has 2 O atoms, the left has 1. Add one H<sub>2</sub>O to the left.</p>
+              <div class="worked__math"><span class="chem">CH3OH + H2O -> CO2</span></div>
+            </li>
+            <li data-title="Balance hydrogen with H⁺">
+              <p class="worked__why">The left now has 4 + 2 = 6 H atoms. In acid, add 6 H<sup>+</sup> to the right.</p>
+              <div class="worked__math"><span class="chem">CH3OH + H2O -> CO2 + 6H+</span></div>
+            </li>
+            <li data-title="Balance charge with electrons">
+              <p class="worked__why">Left: charge 0. Right: 6+. Add 6 electrons to the right so both sides are 0. Electrons are a product, so this is an oxidation, as it must be at the anode.</p>
+              <div class="worked__math"><b><span class="chem">CH3OH + H2O -> CO2 + 6H+ + 6e-</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">CH3OH + H2O -> CO2 + 6H+ + 6e-</span>. With the cathode reaction × 1.5 (or everything × 2): overall <span class="chem">2CH3OH + 3O2 -> 2CO2 + 4H2O</span>.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two classic slips: putting the electrons on the left of the anode equation (that would be a reduction), and using <span class="chem">OH-</span> in a cell that has an acidic electrolyte. Check the side of the electrons and the ions in the electrolyte before you write.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="0.18721" data-tolerance="1%" data-sigfigs="3" data-unit="mol" data-label="Amount of electrons">
+          <div class="tryit__q"><p>In a methanol fuel cell, 1.00 g of methanol, <span class="chem">CH3OH</span>, is oxidized at the anode. Calculate the amount, in mol, of electrons released into the circuit.</p></div>
+          <ol class="tryit__hints">
+            <li>Use the anode half-equation: how many electrons per <span class="chem">CH3OH</span>?</li>
+            <li><i>n</i>(CH<sub>3</sub>OH) = 1.00 ÷ 32.05. Multiply by 6.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(CH<sub>3</sub>OH) = 1.00 g ÷ 32.05 g mol<sup>−1</sup> = 0.031201 mol</div>
+            <div class="worked__math"><i>n</i>(e<sup>−</sup>) = 6 × 0.031201 = <b>0.187 mol</b></div>
+          </div>
+        </div>
+
+        <h3>Fuel cells compared with burning</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Fuel cells: advantages and disadvantages</caption>
+            <thead><tr><th scope="col">Advantages</th><th scope="col">Disadvantages</th></tr></thead>
+            <tbody>
+              <tr><td>More efficient: chemical energy goes straight to electrical energy, with fewer energy-transfer steps and less waste heat</td><td>Hydrogen is a gas with little energy per volume; it is hard to store and transport, and it is flammable</td></tr>
+              <tr><td>Hydrogen cells give only water: no CO<sub>2</sub>, CO, soot or <span class="chem">SO2</span> where they are used</td><td>Most hydrogen today is made from fossil fuels (for example from methane), which releases CO<sub>2</sub></td></tr>
+              <tr><td>Quiet, few moving parts; work as long as fuel is supplied</td><td>Expensive: electrodes need catalysts such as platinum</td></tr>
+              <tr><td>Methanol is a liquid, easy to store and carry</td><td>Methanol cells still release CO<sub>2</sub>, and methanol is toxic</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--exam">
+          <p>When you deduce a half-equation, check three things: atoms balance, charges balance, and the electrons are on the correct side (products at the anode, reactants at the cathode). Then say which is oxidation and which is reduction.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>The guide names hydrogen and methanol as the fuels. Proton exchange membranes (how they work, how a PEM cell is built) will not be assessed. Other cells, such as solid-oxide or molten-carbonate cells, are not required. Voltaic cells in general, with salt bridges and electrode potentials, are in Reactivity 3.2.</p>
+        </aside>
+
+        <div data-s1-quiz data-ids="r1-3-q036,r1-3-q035,r1-3-q038,r1-3-q037,r1-3-q039" data-shuffle="false" data-count="0" data-title="Fuel cells: quick check"></div>
+      </section>
+
+      <section class="topic-section" id="not-here" data-toc="What is not in 1.3">
+        <h2>Where this topic stops</h2>
+        <p>Energy and fuels is a huge subject. This table shows what is in Reactivity 1.3, what belongs to another topic, and what you can leave alone.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>In, elsewhere, or not needed</caption>
+            <thead><tr><th scope="col">Idea</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Combustion equations: metals, non-metals, hydrocarbons, alcohols; complete and incomplete</th><td>In this topic (1.3.1, 1.3.2)</td></tr>
+              <tr><th scope="row">Fossil fuels compared; energy per gram; CO<sub>2</sub> per unit of energy; greenhouse effect</th><td>In this topic (1.3.3)</td></tr>
+              <tr><th scope="row">Photosynthesis, biofuels, renewable against non-renewable</th><td>In this topic (1.3.4)</td></tr>
+              <tr><th scope="row">Hydrogen and methanol fuel cells, half-equations</th><td>In this topic (1.3.5)</td></tr>
+              <tr><th scope="row">Measuring Δ<i>H</i><sub>c</sub> with a spirit burner and calorimeter</th><td>Reactivity 1.1</td></tr>
+              <tr><th scope="row">Calculating Δ<i>H</i> of a reaction from tables of Δ<i>H</i><sub>c</sub> or Δ<i>H</i><sub>f</sub></th><td>Reactivity 1.2 (Additional HL)</td></tr>
+              <tr><th scope="row">Acidic and basic oxides, acid rain, ocean acidification</th><td>Structure 3.1</td></tr>
+              <tr><th scope="row">Why greenhouse gases absorb infrared</th><td>Structure 3.2 (Additional HL link)</td></tr>
+              <tr><th scope="row">Voltaic cells, primary and secondary cells, electrode potentials</th><td>Reactivity 3.2</td></tr>
+              <tr><th scope="row">Proton exchange membranes; fuel cells with other fuels</th><td>Not assessed</td></tr>
+              <tr><th scope="row">Nuclear fuels, solar cells, octane numbers, cracking, catalytic converters, carbon capture</th><td>Not in the guide for this topic</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>Fuels connect to almost every other part of the course. Here are short answers to some of the connecting questions.</p>
+
+        <h3>How can the enthalpy of combustion of a fuel be measured, and why is the result usually too small?</h3>
+        <p>Burn a weighed amount of the fuel in a spirit burner under a can of water, and use <i>Q</i> = <i>mc</i>Δ<i>T</i> (Reactivity 1.1). Heat lost to the air and the can, evaporation of the fuel, and incomplete combustion (soot on the can) all make the measured value smaller than the data booklet value.</p>
+
+        <h3>Why does Δ<i>H</i><sub>c</sub> rise by a nearly constant amount along a homologous series?</h3>
+        <p>Each new member has one more <span class="chem">CH2</span> group (Structure 3.2). Burning it adds one more <span class="chem">CO2</span> and one more <span class="chem">H2O</span>, and breaks the same extra bonds each time, so the enthalpy of combustion becomes more negative by roughly the same amount (about 655 kJ mol<sup>−1</sup> for alkanes) per step.</p>
+
+        <h3>What happens to the oxides of non-metals released by burning fuels?</h3>
+        <p><span class="chem">SO2</span> from sulfur impurities and oxides of nitrogen dissolve in rain to make acid rain; extra <span class="chem">CO2</span> dissolves in the oceans and lowers their pH (Structure 3.1).</p>
+
+        <h3>How is a fuel cell related to other electrochemical cells?</h3>
+        <p>A fuel cell is a voltaic cell: a spontaneous redox reaction produces a current, with oxidation at the anode and reduction at the cathode. Unlike a primary cell, its reactants are supplied continuously. Reactivity 3.2 covers voltaic cells in general.</p>
+
+        <h3>Which properties of a molecule make it a greenhouse gas?</h3>
+        <p>A molecule absorbs infrared radiation if its bonds vibrate in a way that changes its dipole moment. <span class="chem">CO2</span>, <span class="chem">H2O</span> and <span class="chem">CH4</span> do; <span class="chem">N2</span> and <span class="chem">O2</span> do not. That is why the air’s main gases are not greenhouse gases. HL students meet this with infrared spectroscopy in Structure 3.2.</p>
+      </section>
+
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Work through the three levels in order. Write equations on paper and check that atoms and charges balance before you choose or type an answer. Each set serves questions you have not yet answered correctly first.</p>
+
+        <h3>Foundation: one idea at a time</h3>
+        <div data-s1-quiz data-topic="r1-3" data-tier="foundation" data-count="6" data-title="1.3 foundation"></div>
+
+        <h3>Exam standard</h3>
+        <div data-s1-quiz data-topic="r1-3" data-tier="exam" data-count="6" data-title="1.3 exam standard"></div>
+
+        <h3>Challenge: level 7 stretch</h3>
+        <div data-s1-quiz data-topic="r1-3" data-tier="challenge" data-count="4" data-title="1.3 challenge"></div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r1-3.js"></script>
+<script src="../assets/js/widgets-r1-3.js"></script>
+</body>
+</html>

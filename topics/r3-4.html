@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.4 Electron-pair sharing reactions | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.4 (SL and HL core): heterolytic fission and curly arrows, nucleophiles and electrophiles, nucleophilic substitution of halogenoalkanes and electrophilic addition to alkenes.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.4. Existing tokens only. */
+.r34-figure { margin: 1.25rem 0 1.5rem; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r34-figure svg { display: block; width: 100%; height: auto; max-width: 32rem; margin: 0 auto; padding: 0.5rem 0.75rem 0; }
+.r34-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.r34-figrow { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 0.75rem 0 1.1rem; }
+.r34-fig { margin: 0; min-width: 0; max-width: 100%; }
+.r34-fig > p { margin: 0.3rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: 12rem; }
+.r34-fig .mol__svg { margin-inline: 0; }
+.r34-sign { font-size: 1.4rem; font-family: var(--font-mono); }
+.r34-card { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: center; min-height: 5rem; margin: 0.3rem 0 0.4rem; }
+.r34-pic { min-width: 0; max-width: 100%; overflow-x: auto; }
+.r34-pic .mol__svg { margin-inline: 0; }
+.r34-big { font-size: 1.6rem; }
+.r34-q { font-size: 2.2rem; font-family: var(--font-mono); color: var(--ink-3); }
+.r34-prompt { margin: 0.4rem 0 0.5rem; max-width: 46rem; }
+.r34-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.25rem 0 0.5rem; }
+.r34-opt { text-align: left; }
+.r34-opt[data-state="right"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ink); opacity: 1; }
+.r34-opt[data-state="wrong"] { border-color: var(--bad); background: var(--bad-soft); color: var(--ink); }
+.r34-tick { font-weight: 700; }
+.r34-fb { margin-top: 0.6rem; max-width: 46rem; }
+.r34-eqn { font-size: 1.1rem; margin: 0.3rem 0 0.5rem; }
+.r34-eqline { margin: 0.15rem 0; font-size: 1.05rem; }
+.r34-lab { margin: 0 0 0.3rem; font-weight: 700; font-size: 0.92rem; }
+.r34-out { max-width: 46rem; }
+.r34-out:empty, .r34-svgbox:empty { display: none; }
+.r34-svgbox { margin: 0.75rem 0 0.5rem; }
+.r34-svgbox svg { display: block; width: 100%; max-width: 30rem; height: auto; }
+.r34-note { margin: 0.3rem 0 0; font-size: 0.95rem; color: var(--ink-2); max-width: 46rem; }
+.r34-addrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.6rem; margin-bottom: 0.6rem; }
+.r34-panel { border: 1px solid var(--line); background: var(--surface); padding: 0.5rem 0.6rem; min-width: 0; display: flex; flex-direction: column; }
+.r34-panel__body { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 6rem; min-width: 0; overflow-x: auto; }
+.r34-panel__body .mol__svg { margin-inline: 0; }
+</style>
+</head>
+<body data-page="r3-4">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-4"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.4</p>
+      <h1>Electron-pair sharing reactions</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when a species possesses an electron pair?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p class="lede">In Reactivity 3.3, bonds broke and formed one electron at a time. Most organic reactions move electrons in pairs instead. One species gives a pair, another takes it, and a new bond forms.</p>
+        <p>This page is the SL and HL core of Reactivity 3.4. Tick each item when you can do it without your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-4">
+          <li data-id="heterolytic" data-level="sl">Explain heterolytic fission, with an equation, and say which ions form.</li>
+          <li data-id="curly-arrows" data-level="sl">Draw full curly arrows that start at a lone pair or a bond and end at an atom.</li>
+          <li data-id="nucleophile" data-level="sl">Recognize nucleophiles (electron-pair donors), both neutral and negative.</li>
+          <li data-id="electrophile" data-level="sl">Recognize electrophiles (electron-pair acceptors).</li>
+          <li data-id="nuc-sub" data-level="sl">Write equations for nucleophilic substitution of halogenoalkanes, for example with hydroxide ions, and describe how the electron pairs move.</li>
+          <li data-id="alkene-why" data-level="sl">Explain why alkenes are attacked by electrophiles.</li>
+          <li data-id="alkene-eqns" data-level="sl">Write equations for the addition of hydrogen, halogens, hydrogen halides and water to alkenes.</li>
+          <li data-id="bromine-water" data-level="sl">Describe the bromine water test for an alkene.</li>
+        </ul>
+        <aside class="callout callout--scope" data-title="Where the mechanisms are">
+          <p>The full step-by-step mechanisms (SN1 and SN2, and electrophilic addition through a carbocation) are Additional HL. They are on the next page, Reactivity 3.4 Additional HL. Here you need the equations, the two kinds of species, and how electron pairs move.</p>
+        </aside>
+      </section>
+
+      <!-- ============================================================ 3.4.3 -->
+      <section class="topic-section" id="heterolytic" data-toc="Heterolytic fission">
+        <span class="section-code">Reactivity 3.4.3</span>
+        <h2>Heterolytic fission and curly arrows</h2>
+        <p>A covalent bond is a shared pair of electrons. In <dfn data-def="Breaking of a covalent bond in which both bonding electrons remain with one of the two fragments.">heterolytic fission</dfn>, the bond breaks unevenly: <strong>both</strong> bonding electrons stay with one of the two fragments.</p>
+        <p>The fragment that keeps the pair has one more electron than it started with, so it becomes a negative ion. The other fragment has lost its share, so it becomes a positive ion. Heterolytic fission makes <strong>ions</strong>, not radicals.</p>
+        <p>Which way does the pair go? Usually to the more electronegative atom. In hydrogen bromide, Br (3.0) is more electronegative than H (2.2), so the bond is already polar, H<sup>δ+</sup>–Br<sup>δ−</sup>, and Br takes the pair:</p>
+        <p class="r34-eqn"><span class="chem">HBr -> H+ + Br-</span></p>
+
+        <figure class="r34-figure">
+          <svg viewBox="70 15 420 115" role="img" aria-label="Heterolytic fission of hydrogen bromide. One full curly arrow starts at the middle of the H–Br bond and ends at the Br atom. The products are a hydrogen ion and a bromide ion.">
+            <defs><marker id="r34-fig-a1" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto"><path d="M0 0 L12 6 L0 12 Z" style="fill:var(--accent)"/></marker>
+            <marker id="r34-fig-p1" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0 1 L12 6 L0 11 Z" style="fill:var(--ink-2)"/></marker></defs>
+            <text x="110" y="108" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:32px;font-weight:700">H</text>
+            <path d="M130 97 L205 97" style="stroke:var(--ink);stroke-width:2.5;fill:none"/>
+            <text x="236" y="108" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:32px;font-weight:700">Br</text>
+            <text x="110" y="62" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--font-body);font-size:18px;font-weight:600">δ+</text>
+            <text x="268" y="76" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--font-body);font-size:18px;font-weight:600">δ−</text>
+            <path d="M168 92 C 174 42, 222 38, 234 72" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#r34-fig-a1)"/>
+            <path d="M292 97 L338 97" style="fill:none;stroke:var(--ink-2);stroke-width:2.5" marker-end="url(#r34-fig-p1)"/>
+            <text x="415" y="108" text-anchor="middle" data-i18n="off" style="fill:var(--ink);font-family:var(--font-body);font-size:32px;font-weight:700">H⁺ + Br⁻</text>
+          </svg>
+          <figcaption>A full curly arrow has a complete arrowhead. It shows a <strong>pair</strong> of electrons moving. Here it starts at the H–Br bond (where the pair is) and ends at Br (where the pair goes).</figcaption>
+        </figure>
+
+        <h3>Rules for curly arrows</h3>
+        <ul>
+          <li>A full curly arrow shows the movement of a <strong>pair</strong> of electrons. (A fishhook, with half a head, shows one electron: Reactivity 3.3.)</li>
+          <li>It <strong>starts</strong> where the electrons are now: a lone pair, a bond, or a negative charge.</li>
+          <li>It <strong>ends</strong> where they go: at an atom (or between two atoms, where a new bond forms).</li>
+          <li>Electrons move. Atoms do not: never start an arrow at an atom with no lone pair, or at a positive charge.</li>
+        </ul>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Two ways to break a covalent bond</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Homolytic (3.3)</th><th scope="col">Heterolytic (3.4)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Bonding pair</th><td>one electron to each fragment</td><td>both electrons to one fragment</td></tr>
+              <tr><th scope="row">Products</th><td>two radicals</td><td>a positive ion and a negative ion</td></tr>
+              <tr><th scope="row">Arrows</th><td>two fishhook arrows</td><td>one full curly arrow</td></tr>
+              <tr><th scope="row">Example</th><td><span class="chem">Cl2 -> 2Cl•</span></td><td><span class="chem">HBr -> H+ + Br-</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--mistake">
+          <p>A half-headed arrow in a heterolytic step loses the mark. Two electrons move, so the arrow needs a full head. Check the direction too: the arrow points <em>to</em> the atom that gains the pair.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4" data-syllabus="Reactivity 3.4.3" data-count="4" data-title="Heterolytic fission: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.1 + 3.4.4 -->
+      <section class="topic-section" id="nu-el" data-toc="Nucleophiles and electrophiles">
+        <span class="section-code">Reactivity 3.4.1 and 3.4.4</span>
+        <h2>Nucleophiles and electrophiles</h2>
+        <p>When a new bond forms from a pair of electrons, one reactant supplies the pair and the other receives it. Chemists give the two partners names.</p>
+        <p>A <dfn data-def="A reactant that forms a bond to its reaction partner (the electrophile) by donating both bonding electrons.">nucleophile</dfn> is a reactant that forms a bond to its reaction partner by <strong>donating both bonding electrons</strong>. It is an electron-pair donor. It needs a lone pair (or another pair it can give). The name means "nucleus-loving": it is attracted to positive or δ+ atoms.</p>
+        <p>An <dfn data-def="A reactant that forms a bond to its reaction partner (the nucleophile) by accepting both bonding electrons from that partner.">electrophile</dfn> is a reactant that forms a bond to its reaction partner by <strong>accepting both bonding electrons</strong>. It is an electron-pair acceptor. It is positive, δ+, or short of electrons. The name means "electron-loving".</p>
+
+        <div class="r34-figrow" data-i18n="off">
+          <div class="r34-fig"><span data-s1-mol="lewis" data-spec='{"central":"O","outer":["H"],"centralLone":3,"bracket":true,"charge":"-","label":"Lewis formula of the hydroxide ion, with three lone pairs on oxygen"}'></span><p><span class="chem">OH-</span></p></div>
+          <div class="r34-fig"><span data-s1-mol="lewis" data-spec='{"central":"O","outer":["H","H"],"centralLone":2,"label":"Lewis formula of water, with two lone pairs on oxygen"}'></span><p><span class="chem">H2O</span></p></div>
+          <div class="r34-fig"><span data-s1-mol="lewis" data-spec='{"central":"N","outer":["H","H","H"],"centralLone":1,"label":"Lewis formula of ammonia, with one lone pair on nitrogen"}'></span><p><span class="chem">NH3</span></p></div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Common nucleophiles and electrophiles</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Negative</th><th scope="col">Neutral</th><th scope="col">What to look for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nucleophiles</th><td><span class="chem">OH-</span>, <span class="chem">Cl-</span>, <span class="chem">Br-</span>, <span class="chem">CN-</span></td><td><span class="chem">H2O</span>, <span class="chem">NH3</span></td><td>a lone pair to donate</td></tr>
+              <tr><th scope="row">Electrophiles</th><td>(positive instead) <span class="chem">H+</span>, <span class="chem">NO2+</span></td><td>the δ+ H of <span class="chem">HBr</span>; the δ+ C of a halogenoalkane; <span class="chem">Br2</span> near a C=C bond</td><td>a positive or δ+ atom that can accept a pair</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--key">
+          <p>Nucleophiles donate a pair; electrophiles accept a pair. A curly arrow always runs <em>from</em> the nucleophile <em>to</em> the electrophile.</p>
+        </aside>
+        <aside class="callout callout--mistake">
+          <p>A nucleophile does not have to be negative. Water and ammonia are neutral nucleophiles: what matters is the lone pair. And a species with no lone pair, such as methane, cannot be a nucleophile, however many electrons it has.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-4.sorter" data-title="Nucleophile, electrophile or neither?" data-kicker="Practice">
+          <p class="widget__fallback">A practice exercise appears here when JavaScript is on. It shows the Lewis formula of a species, and you decide whether it is a nucleophile, an electrophile or neither.</p>
+          <figcaption>Look for lone pairs (two dots on an atom) and for positive or δ+ atoms. Some species are neither.</figcaption>
+        </figure>
+
+        <aside class="callout callout--scope" data-title="Additional HL link">
+          <p>HL students later meet the same idea as Lewis acids (electron-pair acceptors) and Lewis bases (electron-pair donors), including coordination bonds and complex ions. At SL you only need to recognize nucleophiles and electrophiles.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4" data-syllabus="Reactivity 3.4.1,Reactivity 3.4.4" data-count="4" data-title="Nucleophiles and electrophiles: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.2 -->
+      <section class="topic-section" id="substitution" data-toc="Nucleophilic substitution">
+        <span class="section-code">Reactivity 3.4.2</span>
+        <h2>Nucleophilic substitution of halogenoalkanes</h2>
+        <p>In a halogenoalkane the halogen is more electronegative than carbon. So the C–X bond is polar: C<sup>δ+</sup>–X<sup>δ−</sup>. The δ+ carbon is the electrophile, and it attracts nucleophiles.</p>
+        <p>In <dfn>nucleophilic substitution</dfn>, a nucleophile donates an electron pair to the δ+ carbon to form a new bond. As it does, the C–X bond breaks heterolytically: both its electrons leave with the halogen as a halide ion. The halide ion is the <dfn data-def="The atom or group that departs, taking the bonding pair with it.">leaving group</dfn>. The halogen is substituted by the nucleophile.</p>
+        <p>With warm aqueous sodium hydroxide, a halogenoalkane gives an alcohol:</p>
+        <p class="r34-eqn"><span class="chem">CH3CH2Br + OH- -> CH3CH2OH + Br-</span></p>
+        <p class="r34-eqn"><span class="chem">CH3CH2Br + NaOH -> CH3CH2OH + NaBr</span></p>
+
+        <figure class="r34-figure">
+          <svg viewBox="20 10 520 200" role="img" aria-label="Electron-pair movement when hydroxide reacts with bromoethane. Arrow 1 goes from a lone pair on the oxygen of OH minus to the delta-plus carbon. Arrow 2 goes from the C–Br bond to the Br atom.">
+            <defs><marker id="r34-fig-a2" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L12 6 L0 12 Z" style="fill:var(--accent)"/></marker></defs>
+            <text x="80" y="130" text-anchor="middle" data-i18n="off" style="fill:var(--ink);font-family:var(--font-body);font-size:30px;font-weight:700">HO</text>
+            <text x="118" y="104" text-anchor="middle" data-i18n="off" style="fill:var(--ink);font-family:var(--font-body);font-size:26px;font-weight:700">−</text>
+            <circle cx="117" cy="113" r="3.6" style="fill:var(--ink)"/><circle cx="117" cy="127" r="3.6" style="fill:var(--ink)"/>
+            <text x="262" y="130" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:30px;font-weight:700">C</text>
+            <path d="M262 98 L262 68" style="stroke:var(--ink);stroke-width:2.5;fill:none"/>
+            <text x="262" y="58" text-anchor="middle" data-i18n="off" style="fill:var(--ink);font-family:var(--font-body);font-size:26px;font-weight:700">CH₃</text>
+            <path d="M250 136 L222 172" style="stroke:var(--ink);stroke-width:2.5;fill:none"/><text x="212" y="198" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:26px;font-weight:700">H</text>
+            <path d="M274 136 L302 172" style="stroke:var(--ink);stroke-width:2.5;fill:none"/><text x="312" y="198" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:26px;font-weight:700">H</text>
+            <path d="M282 120 L378 120" style="stroke:var(--ink);stroke-width:2.5;fill:none"/>
+            <text x="408" y="130" text-anchor="middle" style="fill:var(--ink);font-family:var(--font-body);font-size:30px;font-weight:700">Br</text>
+            <text x="296" y="100" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--font-body);font-size:20px;font-weight:600">δ+</text>
+            <text x="450" y="106" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--font-body);font-size:20px;font-weight:600">δ−</text>
+            <path d="M122 110 C 150 54, 214 50, 244 98" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#r34-fig-a2)"/>
+            <path d="M330 114 C 340 62, 386 58, 402 94" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#r34-fig-a2)"/>
+          </svg>
+          <figcaption>Two electron pairs move. Arrow 1: a lone pair on the oxygen of <span class="chem">OH-</span> forms the new C–O bond. Arrow 2: the C–Br bonding pair leaves with Br, which becomes <span class="chem">Br-</span>.</figcaption>
+        </figure>
+
+        <aside class="callout callout--exam">
+          <p>When you draw these arrows, show the lone pair (or the negative charge) on the oxygen where arrow 1 starts, mark C<sup>δ+</sup> and Br<sup>δ−</sup>, and make arrow 2 start on the C–Br bond, not on the carbon atom.</p>
+        </aside>
+
+        <h3>Other nucleophiles</h3>
+        <p>Any species with a lone pair can do the same. Water is a neutral nucleophile. It reacts the same way but much more slowly, because it has no negative charge to pull it towards the δ+ carbon. The product loses <span class="chem">H+</span>, so hydrogen bromide forms:</p>
+        <p class="r34-eqn"><span class="chem">CH3CH2Br + H2O -> CH3CH2OH + HBr</span></p>
+        <p>Ammonia's lone pair gives an amine:</p>
+        <p class="r34-eqn"><span class="chem">CH3CH2Br + NH3 -> CH3CH2NH2 + HBr</span></p>
+
+        <figure data-s1-widget="r3-4.subst" data-title="Nucleophilic substitution builder" data-start="c2h5br">
+          <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. You choose a halogenoalkane and a nucleophile, then work out where the electron pairs go, what leaves and what forms.</p>
+          <figcaption>Choose a halogenoalkane and a nucleophile, then answer the three steps. With hydroxide and a primary halogenoalkane, the curly arrows are drawn for you at the end.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Equation and theoretical yield</h3>
+          <div class="worked__problem">
+            <p>1-bromobutane, <span class="chem">CH3CH2CH2CH2Br</span>, is warmed with aqueous sodium hydroxide. (a) Write the equation. (b) Calculate the maximum mass of organic product from 4.11 g of 1-bromobutane, with the hydroxide in excess.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the nucleophile and the leaving group">
+              <p class="worked__why">OH⁻ donates a pair to the δ+ carbon; bromide leaves.</p>
+              <div class="worked__math"><span class="chem">CH3CH2CH2CH2Br + OH- -> CH3CH2CH2CH2OH + Br-</span></div>
+            </li>
+            <li data-title="Name the product">
+              <p class="worked__why">OH has replaced Br on carbon 1.</p>
+              <p>The product is butan-1-ol, a primary alcohol.</p>
+            </li>
+            <li data-title="Amount of 1-bromobutane">
+              <p class="worked__why">n = m / M, with M from the data booklet A<sub>r</sub> values.</p>
+              <div class="worked__math"><i>M</i>(<span class="chem">C4H9Br</span>) = 4(12.01) + 9(1.01) + 79.90 = 137.03 <span class="unit">g mol-1</span></div>
+              <div class="worked__math"><i>n</i> = 4.11 / 137.03 = 0.029994 <span class="unit">mol</span></div>
+            </li>
+            <li data-title="Mass of butan-1-ol">
+              <p class="worked__why">The mole ratio is 1 : 1.</p>
+              <div class="worked__math"><i>M</i>(<span class="chem">C4H10O</span>) = 4(12.01) + 10(1.01) + 16.00 = 74.14 <span class="unit">g mol-1</span></div>
+              <div class="worked__math"><i>m</i> = 0.029994 × 74.14 = <b>2.22 g</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>(a) <span class="chem">CH3CH2CH2CH2Br + OH- -> CH3CH2CH2CH2OH + Br-</span>. (b) 2.22 g of butan-1-ol (3 significant figures, as in 4.11 g).</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2.3046" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>Calculate the maximum mass of ethanol that can be made from 5.45 g of bromoethane, <span class="chem">CH3CH2Br</span>, with excess aqueous hydroxide ions.</p></div>
+          <ol class="tryit__hints">
+            <li><i>M</i>(<span class="chem">C2H5Br</span>) = 108.97 <span class="unit">g mol-1</span> and <i>M</i>(<span class="chem">C2H6O</span>) = 46.08 <span class="unit">g mol-1</span>.</li>
+            <li>Find the amount of bromoethane, then use the 1 : 1 ratio.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i> = 5.45 / 108.97 = 0.050014 <span class="unit">mol</span></div>
+            <div class="worked__math"><i>m</i> = 0.050014 × 46.08 = 2.30 g</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>At SL, write the equations and describe the two electron-pair movements. The names SN1 and SN2, the transition state, the carbocation route for tertiary halogenoalkanes, inversion of configuration and the effect of the leaving group on rate are Additional HL. Elimination reactions of halogenoalkanes are not in the course.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4" data-syllabus="Reactivity 3.4.2" data-count="4" data-title="Nucleophilic substitution: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.5 -->
+      <section class="topic-section" id="addition" data-toc="Electrophilic addition">
+        <span class="section-code">Reactivity 3.4.5</span>
+        <h2>Electrophilic addition to alkenes</h2>
+        <p>A C=C double bond has two pairs of electrons between the same two carbon atoms. That makes it a region of <strong>high electron density</strong>. Electrophiles are attracted to it, so alkenes are open to electrophilic attack.</p>
+        <p>In the reaction, the second bond of the C=C breaks and its electrons are used to form new bonds. A new atom or group adds to <strong>each</strong> carbon of the old double bond. Two molecules become one, so this is <dfn>electrophilic addition</dfn>. The product is saturated.</p>
+
+        <div class="r34-figrow" data-i18n="off">
+          <div class="r34-fig"><div data-s1-mol="structural" data-spec='{"chain":["C","C"],"bonds":[2],"scale":36,"label":"Full structural formula of ethene"}'></div></div>
+          <span class="r34-sign">+</span>
+          <span class="r34-big"><span class="chem">Br2</span></span>
+          <span class="r34-sign">→</span>
+          <div class="r34-fig"><div data-s1-mol="structural" data-spec='{"chain":["C","C"],"subs":{"0":["Br"],"1":["Br"]},"scale":36,"label":"Full structural formula of 1,2-dibromoethane: one Br atom on each carbon"}'></div></div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Addition reactions of ethene</caption>
+            <thead><tr><th scope="col">Reagent</th><th scope="col">Equation</th><th scope="col">Product</th><th scope="col">Typical conditions</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">hydrogen</th><td data-i18n="off"><span class="chem">CH2=CH2 + H2 -> CH3CH3</span></td><td>ethane (alkane)</td><td>nickel catalyst, about 150 °C</td></tr>
+              <tr><th scope="row">halogen</th><td data-i18n="off"><span class="chem">CH2=CH2 + Br2 -> CH2BrCH2Br</span></td><td>1,2-dibromoethane (dihalogenoalkane)</td><td>room temperature</td></tr>
+              <tr><th scope="row">hydrogen halide</th><td data-i18n="off"><span class="chem">CH2=CH2 + HBr -> CH3CH2Br</span></td><td>bromoethane (halogenoalkane)</td><td>room temperature</td></tr>
+              <tr><th scope="row">water (steam)</th><td data-i18n="off"><span class="chem">CH2=CH2 + H2O -> CH3CH2OH</span></td><td>ethanol (alcohol)</td><td>steam, acid catalyst (for example phosphoric acid), high temperature and pressure</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The electrophile is the δ+ H of HBr, the H<sup>+</sup> of the acid catalyst in hydration, or a halogen molecule polarized by the electron-rich double bond. Addition of hydrogen also turns an alkene into an alkane, but H<sub>2</sub> is not an electrophile; it needs a metal catalyst. You met it in Reactivity 3.2.11 as hydrogenation, a reduction.</p>
+
+        <aside class="callout callout--mistake">
+          <p>In addition, nothing is lost: the product contains every atom of both reactants. If your equation has a second product, such as HBr, you have written a substitution, not an addition.</p>
+        </aside>
+
+        <h3>The bromine water test</h3>
+        <p>Bromine water is orange (orange-brown). Shake it with an alkene and it turns <strong>colourless</strong>, because the bromine is used up as it adds across the C=C bond. An alkane gives no colour change (in the dark, there is no radical substitution). So bromine water tells unsaturated compounds from saturated ones.</p>
+        <aside class="callout callout--exam">
+          <p>State both colours: "orange to colourless". "The bromine water goes clear" does not score: clear means see-through, and orange bromine water is already clear.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>In bromine water some of the product also contains an OH group. You do not need to know this; the colour change is what is tested.</p>
+        </aside>
+
+        <h3>Unsymmetrical alkenes</h3>
+        <p>In propene, <span class="chem">CH2=CHCH3</span>, the two carbons of the double bond are different. So when HBr adds, the H can go to either carbon. Two products are possible, 1-bromopropane and 2-bromopropane. With bromine there is only one product, because the same atom adds to both carbons.</p>
+        <aside class="callout callout--scope">
+          <p>Predicting which of the two products is the major one, and explaining why with carbocation stability, is Additional HL. The guide explains it with carbocations, not with a named rule.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-4.addition" data-title="Alkene addition explorer" data-start="ethene">
+          <p class="widget__fallback">An interactive explorer appears here when JavaScript is on. You choose an alkene and a reagent and see the product structure, the equation and the conditions.</p>
+          <figcaption>Choose an alkene and a reagent. Predict the product first, then press Show the product. Try propene with HBr or water to see two possible products.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Three reactions of but-2-ene</h3>
+          <div class="worked__problem">
+            <p>Write equations, using condensed structural formulas, for the reactions of but-2-ene, <span class="chem">CH3CH=CHCH3</span>, with (a) chlorine, (b) hydrogen bromide and (c) steam. Name each product.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the double bond">
+              <p class="worked__why">The new atoms go onto carbons 2 and 3, the two carbons of the C=C.</p>
+              <p>Carbons 2 and 3 each gain one new atom or group. Carbons 1 and 4 do not change.</p>
+            </li>
+            <li data-title="(a) Chlorine">
+              <p class="worked__why">One Cl atom goes to each carbon of the double bond.</p>
+              <div class="worked__math"><span class="chem">CH3CH=CHCH3 + Cl2 -> CH3CHClCHClCH3</span></div>
+              <p>2,3-dichlorobutane.</p>
+            </li>
+            <li data-title="(b) Hydrogen bromide">
+              <p class="worked__why">H goes to one carbon and Br to the other. But-2-ene is symmetrical, so both ways give the same product.</p>
+              <div class="worked__math"><span class="chem">CH3CH=CHCH3 + HBr -> CH3CHBrCH2CH3</span></div>
+              <p>2-bromobutane.</p>
+            </li>
+            <li data-title="(c) Steam">
+              <p class="worked__why">H goes to one carbon and OH to the other.</p>
+              <div class="worked__math"><span class="chem">CH3CH=CHCH3 + H2O -> CH3CH(OH)CH2CH3</span></div>
+              <p>butan-2-ol, a secondary alcohol.</p>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>(a) 2,3-dichlorobutane; (b) 2-bromobutane; (c) butan-2-ol. Each time, one product only, because but-2-ene is symmetrical.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="9.3729" data-tolerance="1%" data-sigfigs="3" data-unit="g">
+          <div class="tryit__q"><p>1.40 g of ethene reacts completely with bromine. Calculate the mass of 1,2-dibromoethane formed.</p></div>
+          <ol class="tryit__hints">
+            <li><i>M</i>(<span class="chem">C2H4</span>) = 28.06 <span class="unit">g mol-1</span>; <i>M</i>(<span class="chem">C2H4Br2</span>) = 187.86 <span class="unit">g mol-1</span>.</li>
+            <li>One mole of ethene gives one mole of 1,2-dibromoethane.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i> = 1.40 / 28.06 = 0.049893 <span class="unit">mol</span></div>
+            <div class="worked__math"><i>m</i> = 0.049893 × 187.86 = 9.37 g</div>
+          </div>
+        </div>
+
+        <div data-s1-quiz data-topic="r3-4" data-syllabus="Reactivity 3.4.5" data-count="5" data-title="Electrophilic addition: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <div class="prose">
+          <h3>How does bond polarity decide where a nucleophile or an electrophile attacks?</h3>
+          <p>Differences in electronegativity (Structure 2.2) make some bonds polar. A nucleophile is drawn to the δ+ end, such as the carbon of a C–Br bond. An electrophile is drawn to electron-rich places, such as the δ− end of a bond, a lone pair, or the two pairs of a C=C bond.</p>
+
+          <h3>How are radical reactions and electron-pair reactions different?</h3>
+          <p>In Reactivity 3.3, bonds break homolytically and species with single unpaired electrons react, shown by fishhook arrows. Here, bonds break heterolytically, ions often form, and each new bond is made from a pair donated by one partner, shown by full curly arrows. An alkane reacts with chlorine only by radicals; an alkene reacts with bromine by electrophilic addition, even in the dark.</p>
+
+          <h3>How can these reactions be used to make one compound from another?</h3>
+          <p>Each reaction changes one functional group into another (Structure 3.2). For example, ethene with HBr gives bromoethane, and bromoethane with aqueous hydroxide gives ethanol. Ethanol can then be oxidized (Reactivity 3.2). Chains of reactions like this are how chemists plan a synthesis.</p>
+
+          <h3>Is the "proton" of an acid an electrophile?</h3>
+          <p>Yes. H<sup>+</sup> has no electrons, so it can only accept a pair. When a Brønsted–Lowry base accepts a proton (Reactivity 3.1), it donates a lone pair to the H<sup>+</sup>, so the base is acting as a nucleophile. The same electron-pair idea links both topics.</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r3-4" data-tier="foundation" data-count="6" data-title="3.4 Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-4" data-tier="exam" data-count="6" data-title="3.4 Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-4" data-tier="challenge" data-count="4" data-title="3.4 Challenge"></div>
+      </section>
+
+      <!-- ============================================================ NEXT HL -->
+      <section class="topic-section" id="next-hl" data-toc="Next: Additional HL">
+        <h2>Where this topic continues</h2>
+        <p>This is the end of the SL and HL core for Reactivity 3.4. SL students have now finished the topic.</p>
+        <p>HL students continue on the Additional HL page. It covers Lewis acids and bases, coordination bonds and complex ions, the SN1 and SN2 mechanisms, how the leaving group affects the rate, the mechanisms of electrophilic addition, carbocation stability with unsymmetrical alkenes, and electrophilic substitution of benzene.</p>
+        <p><a class="btn btn--primary" href="r3-4h.html">Go to 3.4 Additional HL</a></p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/mol.js"></script>
+<script src="../data/questions-r3-4.js"></script>
+<script src="../assets/js/widgets-r3-4.js"></script>
+</body>
+</html>

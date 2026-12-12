@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.4 Electron-pair sharing reactions: Additional HL | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.4 Additional HL: Lewis acids and bases, coordination bonds, the charge on a complex ion, SN1 and SN2 mechanisms, leaving groups, electrophilic addition mechanisms, carbocation stability and electrophilic substitution of benzene.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.4 Additional HL. Existing tokens only. */
+.r34h-svg { display: block; width: 100%; height: auto; max-width: 36rem; margin: 0 auto; font-family: var(--font-body); }
+.r34h-ink { fill: var(--ink); }
+.r34h-soft { fill: var(--ink-2); }
+.r34h-fill { fill: var(--ink); }
+.r34h-bond, .r34h-line { stroke: var(--ink); stroke-width: 2; stroke-linecap: round; fill: none; }
+.r34h-thin { stroke: var(--ink); stroke-width: 1.4; }
+.r34h-curly { stroke: var(--accent); stroke-width: 2.4; fill: none; stroke-linecap: round; }
+.r34h-head { fill: var(--accent); }
+.r34h-hit { cursor: pointer; }
+.r34h-hit:focus { outline: none; }
+.r34h-hit__ring { fill: transparent; stroke: var(--line-strong); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.r34h-hit:hover .r34h-hit__ring { stroke: var(--ink); }
+.r34h-hit:focus-visible .r34h-hit__ring { stroke: var(--focus); stroke-width: 3.5; stroke-dasharray: none; }
+.r34h-hit[aria-pressed="true"] .r34h-hit__ring { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: none; }
+.r34h-f { white-space: nowrap; }
+.r34h-note { margin: 0.4rem 0 0; }
+.r34h-test { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.r34h-test__h { font-weight: 700; margin: 0 0 0.3rem; }
+.r34h-test__q { margin: 0 0 0.5rem; }
+.r34h-test__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.r34h-test__in { width: 7rem; }
+.r34h-ask { margin: 0 0 0.6rem; }
+.r34h-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; }
+.r34h-card { border: 1.5px solid var(--line-strong); background: var(--surface); color: inherit; font: inherit; padding: 0.5rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 0.2rem; min-width: 0; }
+.r34h-card:hover { border-color: var(--ink); }
+.r34h-card[aria-pressed="true"] { border-color: var(--accent); border-width: 2.5px; }
+.r34h-card .r34h-svg { max-width: 14rem; }
+.r34h-card__name { font-weight: 700; }
+.r34h-card__cls { font-size: 0.9rem; color: var(--ink-2); text-align: center; }
+.r34h-same { margin-top: 0.6rem; }
+.r34h-fig { margin: 1rem 0; max-width: 100%; overflow-x: auto; }
+.r34h-figrow { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 1rem 0; }
+.r34h-figrow__op { font-size: 1.4rem; font-family: var(--font-mono); }
+.r34h-steps { max-width: 44rem; }
+</style>
+</head>
+<body data-page="r3-4h">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-4h"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.4 <span class="badge badge--ahl">Additional HL</span></p>
+      <h1>Electron-pair sharing reactions: Additional HL</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when a species possesses an electron pair?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-4h">
+          <li data-id="lewis-def" data-level="ahl">Define a Lewis acid as an electron-pair acceptor and a Lewis base as an electron-pair donor.</li>
+          <li data-id="lewis-identify" data-level="ahl">Identify the Lewis acid and the Lewis base in inorganic and organic reactions, including nucleophiles and electrophiles.</li>
+          <li data-id="coord-bond" data-level="ahl">Draw Lewis formulas that show a coordination bond forming in a Lewis acid–base reaction.</li>
+          <li data-id="complex-charge" data-level="ahl">Deduce the charge on a complex ion from the metal ion and the ligands, and work backwards to the oxidation state of the metal.</li>
+          <li data-id="sn2" data-level="ahl">Draw the SN2 mechanism for a primary halogenoalkane, with curly arrows, the transition state and inversion of configuration.</li>
+          <li data-id="sn1" data-level="ahl">Draw the SN1 mechanism for a tertiary halogenoalkane, with heterolytic fission and the carbocation intermediate.</li>
+          <li data-id="sn-compare" data-level="ahl">Explain why primary halogenoalkanes react by SN2 and tertiary ones by SN1, and write the rate equation for each.</li>
+          <li data-id="leaving" data-level="ahl">Predict and explain the relative rates of substitution of chloro-, bromo- and iodoalkanes.</li>
+          <li data-id="addition" data-level="ahl">Draw the electrophilic addition mechanisms of a symmetric alkene with a hydrogen halide, a halogen and water.</li>
+          <li data-id="carbocation" data-level="ahl">Explain the order of stability of primary, secondary and tertiary carbocations.</li>
+          <li data-id="major-product" data-level="ahl">Predict and explain the major product when a hydrogen halide or water adds to an unsymmetrical alkene.</li>
+          <li data-id="benzene" data-level="ahl">Draw the mechanism of electrophilic substitution of benzene with an electrophile E<sup>+</sup>.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ RECAP -->
+      <section class="topic-section" id="recap" data-toc="Before you start">
+        <h2>Before you start</h2>
+        <p>This page builds on <a href="r3-4.html">3.4 Electron-pair sharing reactions</a>. Check that you can do these things first.</p>
+        <ul>
+          <li>Recognize a nucleophile (an electron-pair donor, neutral or negative) and an electrophile (an electron-pair acceptor).</li>
+          <li>Explain heterolytic fission: a bond breaks and both electrons go to one fragment, so ions form.</li>
+          <li>Use a curly arrow to show a pair of electrons moving.</li>
+          <li>Write the equation for a halogenoalkane reacting with <span class="chem">OH-</span>, and for an alkene reacting with water, a halogen or a hydrogen halide.</li>
+        </ul>
+        <p>You also need ideas from other pages.</p>
+        <ul>
+          <li>Coordination bonds, benzene and its delocalized π electrons: <a href="s2-2h.html">2.2 The covalent model: Additional HL</a>.</li>
+          <li>Primary, secondary and tertiary halogenoalkanes, and chiral carbon atoms: <a href="s3-2.html">3.2 Functional groups</a> and <a href="s3-2h.html">3.2 Additional HL</a>.</li>
+          <li>Rate equations and the rate-determining step (Reactivity 2.2, Additional HL).</li>
+        </ul>
+        <aside class="callout callout--key">
+          <p>A curly arrow always shows a <strong>pair</strong> of electrons moving. It starts where the electrons are (a lone pair, a bond, or a negative ion's lone pair) and ends where they go (an atom that forms a new bond, or the atom that takes the pair).</p>
+        </aside>
+      </section>
+
+      <!-- ============================================================ 3.4.6 -->
+      <section class="topic-section" id="lewis" data-toc="Lewis acids and bases">
+        <span class="section-code">Reactivity 3.4.6</span>
+        <h2>Lewis acids and bases</h2>
+        <p>The Brønsted–Lowry theory is about protons. The Lewis theory is about electron pairs. It is wider, because it also covers reactions with no proton at all.</p>
+        <p>A <dfn data-def="An electron-pair acceptor.">Lewis acid</dfn> is an electron-pair acceptor. A <dfn data-def="An electron-pair donor.">Lewis base</dfn> is an electron-pair donor.</p>
+        <p>A Lewis base needs a lone pair (or, for an alkene or benzene, π electrons it can share). A Lewis acid needs room for a pair: an empty orbital, an incomplete octet, or a positive charge.</p>
+
+        <h3>Some examples</h3>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Lewis acids and Lewis bases in reactions you know</caption>
+            <thead><tr><th scope="col">Reaction</th><th scope="col">Lewis base (donor)</th><th scope="col">Lewis acid (acceptor)</th></tr></thead>
+            <tbody>
+              <tr><td><span class="chem">NH3 + H+ -> NH4+</span></td><td><span class="chem">NH3</span>, lone pair on N</td><td><span class="chem">H+</span></td></tr>
+              <tr><td><span class="chem">NH3 + BF3 -> H3NBF3</span></td><td><span class="chem">NH3</span></td><td><span class="chem">BF3</span>, only six outer electrons on B</td></tr>
+              <tr><td><span class="chem">6H2O + Fe^3+ -> [Fe(H2O)6]^3+</span></td><td><span class="chem">H2O</span>, the ligand</td><td><span class="chem">Fe^3+</span></td></tr>
+              <tr><td><span class="chem">CH3CH2Br + OH- -> CH3CH2OH + Br-</span></td><td><span class="chem">OH-</span>, the nucleophile</td><td>the δ+ carbon of <span class="chem">CH3CH2Br</span>, the electrophile</td></tr>
+              <tr><td>carbocation + <span class="chem">Br-</span></td><td><span class="chem">Br-</span></td><td>the carbocation</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>Every Brønsted–Lowry base is also a Lewis base: to accept a proton it must donate a lone pair to it. But many Lewis acids, such as <span class="chem">BF3</span> and <span class="chem">Cu^2+</span>, have no proton to donate, so they are not Brønsted–Lowry acids.</p>
+        </aside>
+
+        <h3>Organic chemistry in Lewis terms</h3>
+        <p>You already know nucleophiles and electrophiles from the core page. They are Lewis bases and Lewis acids with new names.</p>
+        <ul>
+          <li>A <dfn>nucleophile</dfn> donates a pair to form a bond, so it is a Lewis base: <span class="chem">OH-</span>, <span class="chem">H2O</span>, <span class="chem">NH3</span>, <span class="chem">CN-</span>, <span class="chem">Br-</span>.</li>
+          <li>An <dfn>electrophile</dfn> accepts a pair, so it is a Lewis acid: <span class="chem">H+</span>, a carbocation, the δ+ carbon of a halogenoalkane, the δ+ end of <span class="chem">HBr</span> or <span class="chem">Br2</span>, <span class="chem">NO2+</span>.</li>
+        </ul>
+
+        <aside class="callout callout--mistake">
+          <p>“A Lewis acid gives electrons” is backwards. The Lewis <em>base</em> gives the pair, the Lewis <em>acid</em> takes it. A ligand donates its pair to the metal ion, so a ligand is always a Lewis base.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.6" data-count="4" data-title="Lewis acids and bases: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.7 -->
+      <section class="topic-section" id="coordination" data-toc="Coordination bonds">
+        <span class="section-code">Reactivity 3.4.7</span>
+        <h2>Coordination bonds in Lewis acid–base reactions</h2>
+        <p>When a Lewis base gives its electron pair to a Lewis acid, the new bond has both electrons from the same atom. This is a <dfn data-def="A covalent bond in which both shared electrons come from the same atom.">coordination bond</dfn>. Once it has formed, it is the same as any other covalent bond.</p>
+        <p>In a Lewis formula you can draw a coordination bond as an arrow from the donor atom to the acceptor atom.</p>
+
+        <h3>Ammonia and boron trifluoride</h3>
+        <div class="r34h-figrow">
+          <span data-s1-mol="lewis" data-spec='{"central":"N","outer":["H","H","H"],"centralLone":1,"label":"Lewis formula of ammonia, NH3: N with three N–H bonds and one lone pair"}'></span>
+          <span class="r34h-figrow__op" aria-hidden="true">+</span>
+          <span data-s1-mol="lewis" data-spec='{"central":"B","outer":["F","F","F"],"outerLone":[3,3,3],"label":"Lewis formula of boron trifluoride, BF3: B with three B–F bonds and no lone pair; B has only six outer electrons"}'></span>
+          <span class="r34h-figrow__op" aria-hidden="true">→</span>
+          <span data-s1-mol="lewis" data-spec='{"atoms":[{"el":"N","x":0,"y":0},{"el":"B","x":1.4,"y":0},{"el":"H","x":-0.5,"y":-0.87},{"el":"H","x":-1,"y":0},{"el":"H","x":-0.5,"y":0.87},{"el":"F","x":1.9,"y":-0.87,"lone":3},{"el":"F","x":2.4,"y":0,"lone":3},{"el":"F","x":1.9,"y":0.87,"lone":3}],"bonds":[{"a":0,"b":1,"dative":true},{"a":0,"b":2},{"a":0,"b":3},{"a":0,"b":4},{"a":1,"b":5},{"a":1,"b":6},{"a":1,"b":7}],"label":"Lewis formula of the product H3N–BF3: the N–B bond is drawn as an arrow from N to B, a coordination bond"}'></span>
+        </div>
+        <p>The lone pair on nitrogen fills the gap in boron's octet. Ammonia is the Lewis base and boron trifluoride is the Lewis acid. The N→B bond is a coordination bond.</p>
+
+        <h3>Water and a proton</h3>
+        <div class="r34h-figrow">
+          <span data-s1-mol="lewis" data-spec='{"central":"O","outer":["H","H"],"centralLone":2,"label":"Lewis formula of water: O with two O–H bonds and two lone pairs"}'></span>
+          <span class="r34h-figrow__op" aria-hidden="true">+</span>
+          <span class="chem">H+</span>
+          <span class="r34h-figrow__op" aria-hidden="true">→</span>
+          <span data-s1-mol="lewis" data-spec='{"central":"O","outer":["H","H","H"],"dative":[false,false,true],"centralLone":1,"bracket":true,"charge":"+","label":"Lewis formula of the oxonium ion H3O+: O with three bonds to H, one drawn as an arrow from O to H, one lone pair, in square brackets with a + charge"}'></span>
+        </div>
+        <p>This is also a Brønsted–Lowry reaction. In Lewis terms, <span class="chem">H+</span> has an empty orbital and accepts a lone pair from oxygen. After the bond forms, the three O–H bonds in <span class="chem">H3O+</span> are identical. You cannot tell which one was the coordination bond.</p>
+
+        <figure data-s1-widget="r3-4h.arrows" data-title="Draw the arrow" data-start="bf3">
+          <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. For eight reactions it asks where each curly arrow starts (a lone pair or a bond) and where it ends (an atom), and explains each wrong choice.</p>
+          <figcaption>Click where the arrow starts, then where it ends. Dashed rings mark the places you can choose. The first two reactions are Lewis acid–base reactions; the rest come from later sections.</figcaption>
+        </figure>
+
+        <aside class="callout callout--exam">
+          <p>When you draw a coordination bond, show the lone pair on the donor atom in the reactant. In the product, an arrow from donor to acceptor (or a line, with the formal charges) is accepted. Say “electron-pair donor” and “electron-pair acceptor”, not just “donor” and “acceptor”.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.7" data-count="3" data-title="Coordination bonds: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.8 -->
+      <section class="topic-section" id="complex" data-toc="Complex ions and their charge">
+        <span class="section-code">Reactivity 3.4.8</span>
+        <h2>Complex ions and their charge</h2>
+        <p>Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def="A species that donates an electron pair to a transition element cation, forming a coordination bond.">ligands</dfn>. The product is a <dfn>complex ion</dfn>.</p>
+        <div class="eq" data-i18n="off">
+          <div class="eq__formula"><span class="chem">Cu^2+ + 6H2O -> [Cu(H2O)6]^2+</span></div>
+        </div>
+        <p>Each water molecule gives one lone pair from its oxygen atom. So there are six coordination bonds. The ligand is the Lewis base and the metal ion is the Lewis acid.</p>
+
+        <h3>Deducing the charge</h3>
+        <p>Coordination bonds move no charge from one species to another. So the charge on the complex is just the sum of the charges of its parts.</p>
+        <div class="eq">
+          <div class="eq__formula">charge on complex = charge on metal ion + sum of ligand charges</div>
+        </div>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Charges of common ligands</caption>
+            <thead><tr><th scope="col">Ligand</th><th scope="col">Donor atom</th><th scope="col" class="num">Charge</th></tr></thead>
+            <tbody>
+              <tr><td><span class="chem">H2O</span></td><td>O</td><td class="num">0</td></tr>
+              <tr><td><span class="chem">NH3</span></td><td>N</td><td class="num">0</td></tr>
+              <tr><td><span class="chem">Cl-</span></td><td>Cl</td><td class="num">−1</td></tr>
+              <tr><td><span class="chem">CN-</span></td><td>C</td><td class="num">−1</td></tr>
+              <tr><td><span class="chem">OH-</span></td><td>O</td><td class="num">−1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The charge on the metal ion equals the oxidation state of the metal (Structure 3.1). So you can also work backwards: from the charge on the complex to the oxidation state of the metal.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">The charge on a complex, and the oxidation state of its metal</h3>
+          <div class="worked__problem">
+            <p>(a) A complex ion contains one <span class="chem">Co^3+</span> ion, four <span class="chem">NH3</span> ligands and two <span class="chem">Cl-</span> ligands. Deduce its charge.</p>
+            <p>(b) Deduce the oxidation state of iron in <span class="chem">[Fe(CN)6]^4-</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="List the charges of the parts">
+              <p class="worked__why">Neutral ligands add nothing. Each anion ligand adds its own charge.</p>
+              <div class="worked__math">Co<sup>3+</sup>: +3;  NH<sub>3</sub>: 0;  Cl<sup>−</sup>: −1</div>
+            </li>
+            <li data-title="Add them up">
+              <p class="worked__why">The charges simply add.</p>
+              <div class="worked__math">charge = +3 + 4(0) + 2(−1) = <b>+1</b>, so the ion is [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup></div>
+            </li>
+            <li data-title="(b) Set up the sum with the unknown">
+              <p class="worked__why">Call the oxidation state of iron x. The total must equal the charge on the complex.</p>
+              <div class="worked__math">x + 6(−1) = −4</div>
+            </li>
+            <li data-title="Solve for x">
+              <p class="worked__why">Write the oxidation state with the sign first.</p>
+              <div class="worked__math">x = −4 + 6 = <b>+2</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>(a) +1, so [Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup>. (b) Iron is +2, so the complex contains Fe<sup>2+</sup>.</p></div>
+        </div>
+
+        <figure data-s1-widget="r3-4h.complex" data-title="Complex-ion charge builder">
+          <p class="widget__fallback">An interactive builder appears here when JavaScript is on. Choose a transition element ion and up to six ligands (H₂O, NH₃, Cl⁻, CN⁻, OH⁻). It shows the formula, the working and the charge on the complex, and gives practice questions.</p>
+          <figcaption>Build a complex and watch the working. Then use “Test yourself”: answer with a sign, for example +2 or −3.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="1" data-tolerance="0.01" data-label="Charge on the complex">
+          <div class="tryit__q"><p>A complex ion contains one <span class="chem">Cr^3+</span> ion, four <span class="chem">H2O</span> ligands and two <span class="chem">Cl-</span> ligands. Deduce the charge on the complex ion. Give the number with its sign.</p></div>
+          <ol class="tryit__hints">
+            <li>Water is neutral. Each chloride ion is −1.</li>
+            <li>+3 + 4(0) + 2(−1) = ?</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">+3 + 0 − 2 = +1, so [Cr(H<sub>2</sub>O)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup></div>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="2" data-tolerance="0.01" data-label="Oxidation state of Cu">
+          <div class="tryit__q"><p>Deduce the oxidation state of copper in <span class="chem">[CuCl4]^2-</span>.</p></div>
+          <ol class="tryit__hints">
+            <li>Let the oxidation state be x. Four chloride ligands contribute 4 × (−1).</li>
+            <li>x − 4 = −2.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">x + 4(−1) = −2, so x = +2</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The charge on a complex is not the number of ligands. Six ligands do not make a 6+ or 6− ion. Only charged ligands change the total: <span class="chem">[Fe(H2O)6]^3+</span> has the charge of <span class="chem">Fe^3+</span>, because water is neutral.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need to name complex ions or ligands, or to use the words monodentate, bidentate, polydentate or chelate. Shapes of complexes, ligand exchange equations and the colour of complexes (Structure 3.1) are not part of this outcome. Here you only deduce charges.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.8" data-count="4" data-title="Complex ion charges: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.9 -->
+      <section class="topic-section" id="sn" data-toc="SN1 and SN2">
+        <span class="section-code">Reactivity 3.4.9</span>
+        <h2>SN1 and SN2 mechanisms</h2>
+        <p>On the core page you saw that a nucleophile replaces the halogen atom of a halogenoalkane. At HL you need two different routes for this. Which route a halogenoalkane takes depends on how many alkyl groups are on the carbon bonded to the halogen.</p>
+        <ul>
+          <li>A <strong>primary</strong> halogenoalkane (such as <span class="chem">CH3CH2Br</span>) reacts by <dfn>SN2</dfn>.</li>
+          <li>A <strong>tertiary</strong> halogenoalkane (such as <span class="chem">(CH3)3CBr</span>) reacts by <dfn>SN1</dfn>.</li>
+        </ul>
+        <p>S means substitution and N means nucleophilic. The number is the <dfn data-def="The number of species that take part in the rate-determining step.">molecularity</dfn>: the number of species in the rate-determining step.</p>
+
+        <h3>SN2: one step, two species</h3>
+        <p>In SN2 everything happens in one step. The nucleophile attacks the δ+ carbon from the side opposite the halogen. As the new C–O bond forms, the C–Br bond breaks.</p>
+        <p>Halfway through there is a <dfn>transition state</dfn>. The carbon is partly bonded to both the O and the Br. The other three groups lie flat in one plane. It is not an intermediate: it cannot be isolated.</p>
+        <p>Two species (the halogenoalkane and the nucleophile) take part in this one step. So SN2 is <strong>bimolecular</strong>, and the rate depends on both concentrations.</p>
+        <div class="eq" data-i18n="off">
+          <div class="eq__formula">rate = <i>k</i>[CH<sub>3</sub>CH<sub>2</sub>Br][OH<sup>−</sup>]</div>
+        </div>
+
+        <figure data-s1-widget="r3-4h.mechanism" data-title="Mechanism stepper: nucleophilic substitution" data-set="sub" data-start="sn2">
+          <p class="widget__fallback">An interactive mechanism stepper appears here when JavaScript is on. SN2: the lone pair on the O of OH⁻ attacks the δ+ carbon of bromoethane from the side opposite Br, and the C–Br bond pair moves onto Br, in one step through a bracketed transition state with charge −1; the three other groups flip over (inversion). SN1: the C–Br bond of 2-bromo-2-methylpropane breaks heterolytically in a slow step to give a planar tertiary carbocation and Br⁻, then OH⁻ attacks the carbocation in a fast step.</p>
+          <figcaption>Step through each mechanism. Blue curved arrows are curly arrows: each one moves a pair of electrons. In SN2, watch the three groups on carbon flip over like an umbrella.</figcaption>
+        </figure>
+
+        <h3>SN2 is stereospecific</h3>
+        <p>The nucleophile comes in from the back, opposite the leaving group. So the three other groups are pushed through a flat arrangement to the other side, like an umbrella turned inside out in the wind. This is called <dfn>inversion of configuration</dfn>.</p>
+        <p>Because the configuration of the product is fixed by the configuration of the reactant, SN2 is <dfn data-def="A reaction in which the stereochemistry of the reactant determines the stereochemistry of the product.">stereospecific</dfn>. If the reactant were a single enantiomer, the product would be a single enantiomer with the inverted arrangement.</p>
+
+        <h3>SN1: two steps, one species in the slow step</h3>
+        <p>In SN1 the C–Br bond breaks first, on its own. This is heterolytic fission: both electrons go to Br. A bromide ion and a <dfn>carbocation</dfn> form. This step is slow: it is the rate-determining step.</p>
+        <p>Then the nucleophile attacks the carbocation in a fast second step. The carbocation is an <dfn>intermediate</dfn>: it sits in a dip between the two steps.</p>
+        <p>Only the halogenoalkane takes part in the slow step. So SN1 is <strong>unimolecular</strong>, and the rate does not depend on the concentration of the nucleophile.</p>
+        <div class="eq" data-i18n="off">
+          <div class="eq__formula">rate = <i>k</i>[(CH<sub>3</sub>)<sub>3</sub>CBr]</div>
+        </div>
+        <p>The carbocation is trigonal planar. The nucleophile can attack from either face with equal chance. If the carbon was a chiral centre, both enantiomers form in equal amounts: a racemic mixture.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>SN1 and SN2 compared</caption>
+            <thead><tr><th scope="col"></th><th scope="col">SN2</th><th scope="col">SN1</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Halogenoalkane</th><td>primary</td><td>tertiary</td></tr>
+              <tr><th scope="row">Number of steps</th><td>one</td><td>two (first step slow)</td></tr>
+              <tr><th scope="row">Molecularity</th><td>bimolecular</td><td>unimolecular</td></tr>
+              <tr><th scope="row">Rate equation</th><td><span class="mono">rate = k[RX][Nu]</span></td><td><span class="mono">rate = k[RX]</span></td></tr>
+              <tr><th scope="row">Via</th><td>a transition state</td><td>a carbocation intermediate</td></tr>
+              <tr><th scope="row">Stereochemistry</th><td>inversion (stereospecific)</td><td>attack from either face</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Why primary goes SN2 and tertiary goes SN1</h3>
+        <ol class="r34h-steps">
+          <li><strong>Carbocation stability.</strong> Alkyl groups push electron density towards a positive carbon (a positive inductive effect). A tertiary carbocation has three alkyl groups, so its charge is well spread and it is relatively stable. It can form on its own. A primary carbocation has only one alkyl group and is too unstable to form, so the primary halogenoalkane must react in one step.</li>
+          <li><strong>Room for attack.</strong> In a tertiary halogenoalkane, three bulky alkyl groups crowd the back of the carbon. The nucleophile cannot reach it, so SN2 is blocked (steric hindrance). A primary carbon has two small H atoms and is easy to reach from the back.</li>
+        </ol>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Using the rate equations</h3>
+          <div class="worked__problem">
+            <p>1-bromobutane reacts with <span class="chem">OH-</span>(aq). The concentration of 1-bromobutane is halved and the concentration of <span class="chem">OH-</span> is tripled. Deduce the factor by which the rate changes. Then do the same for 2-bromo-2-methylpropane.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Decide the mechanism">
+              <p class="worked__why">The rate equation depends on the mechanism.</p>
+              <p>1-bromobutane is primary, so SN2. 2-bromo-2-methylpropane is tertiary, so SN1.</p>
+            </li>
+            <li data-title="SN2: both concentrations count">
+              <p class="worked__why">rate = k[RBr][OH<sup>−</sup>], so multiply both factors.</p>
+              <div class="worked__math">factor = ½ × 3 = <b>1.5</b></div>
+            </li>
+            <li data-title="SN1: only the halogenoalkane counts">
+              <p class="worked__why">rate = k[RBr]; [OH<sup>−</sup>] is not in the rate equation.</p>
+              <div class="worked__math">factor = ½ = <b>0.5</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>The SN2 rate increases 1.5 times. The SN1 rate halves.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2" data-tolerance="1%" data-label="Factor">
+          <div class="tryit__q"><p>2-chloro-2-methylpropane reacts with <span class="chem">OH-</span>(aq). Both concentrations are doubled. By what factor does the rate change?</p></div>
+          <ol class="tryit__hints">
+            <li>Is this a primary or a tertiary halogenoalkane? Which mechanism follows?</li>
+            <li>SN1: rate = k[RCl]. Only one concentration counts.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">tertiary → SN1 → rate = k[RCl] → factor = 2</div>
+            <p>Doubling [OH<sup>−</sup>] has no effect, because OH<sup>−</sup> is not in the slow step.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>For an SN2 mechanism, examiners look for: an arrow from a lone pair (or the negative charge) on the O of <span class="chem">OH-</span> to the C; an arrow from the C–Br bond to Br; a transition state in square brackets with dashed partial bonds and a negative charge; and the products. For SN1, the two steps must be separate, with the + charge on the correct carbon.</p>
+        </aside>
+
+        <aside class="callout callout--mistake">
+          <p>Two slips are common. Drawing SN1 in one step (the carbocation must form first). And putting <span class="chem">[OH-]</span> into the SN1 rate equation. The nucleophile only arrives after the slow step.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You only need primary (SN2) and tertiary (SN1) halogenoalkanes. Secondary halogenoalkanes, which can react by both routes, are not required. Neither are elimination reactions, solvent effects or rankings of nucleophile strength.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.9" data-count="5" data-title="SN1 and SN2: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.10 -->
+      <section class="topic-section" id="leaving" data-toc="The leaving group">
+        <span class="section-code">Reactivity 3.4.10</span>
+        <h2>The leaving group and the rate of substitution</h2>
+        <p>In both mechanisms the C–X bond must break. In SN1 it breaks in the slow step. In SN2 it breaks in the only step. So the easier the C–X bond is to break, the faster the substitution.</p>
+        <p>The halide ion that leaves is the <dfn>leaving group</dfn>. Going down group 17, the C–X bond gets longer and weaker. So the rate increases.</p>
+        <div class="eq" data-i18n="off">
+          <div class="eq__formula">rate: R–F &lt; R–Cl &lt; R–Br &lt; R–I</div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Average C–X bond enthalpies (typical values: read the exact ones from your data booklet)</caption>
+            <thead><tr><th scope="col">Bond</th><th scope="col" class="num">Average bond enthalpy / kJ mol<sup>−1</sup></th><th scope="col">Rate of substitution</th></tr></thead>
+            <tbody>
+              <tr><td>C–F</td><td class="num">492</td><td>very slow</td></tr>
+              <tr><td>C–Cl</td><td class="num">324</td><td>slow</td></tr>
+              <tr><td>C–Br</td><td class="num">285</td><td>faster</td></tr>
+              <tr><td>C–I</td><td class="num">228</td><td>fastest</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="callout callout--booklet">
+          <p>Average bond enthalpies, including the C–X bonds, are in the data booklet. Quote them from there when you explain a rate.</p>
+        </aside>
+
+        <h3>An experiment you can do</h3>
+        <p>Warm equal amounts of 1-chlorobutane, 1-bromobutane and 1-iodobutane with aqueous silver nitrate in ethanol. Water acts as the nucleophile. As each halide ion is released, it forms a precipitate with <span class="chem">Ag+</span>.</p>
+        <ul>
+          <li><span class="chem">AgI</span> (yellow) appears first.</li>
+          <li><span class="chem">AgBr</span> (cream) appears next.</li>
+          <li><span class="chem">AgCl</span> (white) appears last.</li>
+        </ul>
+        <p>The time for the precipitate to appear measures the rate. The order matches the bond enthalpies.</p>
+
+        <aside class="callout callout--mistake">
+          <p>“C–F is the most polar bond, so its carbon is the most δ+ and fluoroalkanes react fastest.” The data say the opposite. Bond strength matters more than bond polarity: the C–F bond is so strong that fluoroalkanes hardly react.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>A full explanation links three things: the C–I bond is the weakest (lowest bond enthalpy), so it needs the least energy to break, so the activation energy is lowest and the reaction is fastest. Name the bond, not “iodine is weaker”.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.10" data-count="3" data-title="Leaving groups: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.11 -->
+      <section class="topic-section" id="addition" data-toc="Electrophilic addition">
+        <span class="section-code">Reactivity 3.4.11</span>
+        <h2>Electrophilic addition mechanisms</h2>
+        <p>The C=C double bond has a π bond above and below the plane of the molecule. This is a region of high electron density. It attracts electrophiles. On the core page you wrote the equations. Here you show how the electrons move.</p>
+        <p>Every electrophilic addition you need follows the same two steps.</p>
+        <ol class="r34h-steps">
+          <li>The π electrons of C=C attack the electrophile. A new bond forms to one carbon, and the other carbon is left with a positive charge: a <strong>carbocation</strong>.</li>
+          <li>A nucleophile gives a lone pair to the carbocation.</li>
+        </ol>
+
+        <h3>With a hydrogen halide</h3>
+        <p><span class="chem">HBr</span> is polar: H is δ+. The C=C electrons attack the H, and the H–Br bond breaks heterolytically, giving <span class="chem">Br-</span>. Then <span class="chem">Br-</span> attacks the carbocation.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH2=CH2 + HBr -> CH3CH2Br</span></div></div>
+
+        <h3>With a halogen</h3>
+        <p><span class="chem">Br2</span> is not polar. But as it comes close to the C=C bond, the π electrons repel the electrons in the Br–Br bond. This <strong>induces a dipole</strong>: the nearer Br becomes δ+ and the further Br becomes δ−. The mechanism then runs like the one for HBr.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH2=CH2 + Br2 -> CH2BrCH2Br</span></div></div>
+
+        <h3>With water</h3>
+        <p>Water needs an acid catalyst, such as concentrated sulfuric or phosphoric acid. <span class="chem">H+</span> is the electrophile. Water then acts as the nucleophile, using a lone pair on O. Finally the product loses <span class="chem">H+</span>, so the catalyst is regenerated.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">CH2=CH2 + H2O -> CH3CH2OH</span></div></div>
+
+        <figure data-s1-widget="r3-4h.mechanism" data-title="Mechanism stepper: electrophilic addition" data-set="add" data-start="hbr">
+          <p class="widget__fallback">An interactive mechanism stepper appears here when JavaScript is on. Ethene + HBr: an arrow from the C=C bond to the δ+ H, an arrow from the H–Br bond to Br, a carbocation and Br⁻, then an arrow from a lone pair on Br⁻ to C⁺, giving bromoethane. The bromine and water (acid-catalysed) mechanisms follow the same pattern; with water, the protonated alcohol loses H⁺ at the end.</p>
+          <figcaption>Choose a reagent and step through. Notice that every first step makes a carbocation, and every arrow starts at electrons.</figcaption>
+        </figure>
+
+        <aside class="callout callout--exam">
+          <p>Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class="chem">Br2</span>, show the δ+ and δ− you have induced.</p>
+        </aside>
+
+        <aside class="callout callout--mistake">
+          <p>The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>A carbocation intermediate is the mechanism expected here. Cyclic “bromonium ion” intermediates are not required. You need symmetric alkenes with halogens, water and hydrogen halides. Unsymmetrical alkenes are only needed with hydrogen halides and water (next section).</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.11" data-count="4" data-title="Electrophilic addition: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.12 -->
+      <section class="topic-section" id="carbocations" data-toc="Carbocations and major products">
+        <span class="section-code">Reactivity 3.4.12</span>
+        <h2>Carbocation stability and the major product</h2>
+        <p>Carbocations are classified like halogenoalkanes and alcohols: by the number of alkyl groups (carbon atoms) bonded to the positive carbon.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Types of carbocation</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col" class="num">Alkyl groups on C<sup>+</sup></th><th scope="col">Example</th></tr></thead>
+            <tbody>
+              <tr><td>primary</td><td class="num">1</td><td><span class="r34h-f" data-i18n="off">CH<sub>3</sub>CH<sub>2</sub>C<sup>+</sup>H<sub>2</sub></span></td></tr>
+              <tr><td>secondary</td><td class="num">2</td><td><span class="r34h-f" data-i18n="off">CH<sub>3</sub>C<sup>+</sup>HCH<sub>3</sub></span></td></tr>
+              <tr><td>tertiary</td><td class="num">3</td><td><span class="r34h-f" data-i18n="off">(CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="eq" data-i18n="off"><div class="eq__formula">stability: primary &lt; secondary &lt; tertiary</div></div>
+        <p>Why? Alkyl groups are electron-releasing. They push electron density through their σ bonds towards the positive carbon. This is the <dfn data-def="The push or pull of electron density along σ bonds; alkyl groups push electron density towards a positive carbon.">positive inductive effect</dfn>. It spreads out the positive charge, and a spread-out charge is more stable. More alkyl groups mean more push and a more stable carbocation.</p>
+
+        <h3>Unsymmetrical alkenes</h3>
+        <p>In propene, <span class="chem">CH2=CHCH3</span>, the two carbons of the double bond are different. The <span class="chem">H+</span> from HBr can add to either of them.</p>
+        <ul>
+          <li>H adds to the end carbon (<span class="chem">CH2</span>): the + is left on the middle carbon, a <strong>secondary</strong> carbocation. Br<sup>−</sup> then gives <strong>2-bromopropane</strong>.</li>
+          <li>H adds to the middle carbon: the + is left on the end carbon, a <strong>primary</strong> carbocation. Br<sup>−</sup> then gives 1-bromopropane.</li>
+        </ul>
+        <p>The secondary carbocation is more stable, so it forms faster and much more often. 2-bromopropane is the <strong>major product</strong>. The same reasoning works for water with an acid catalyst: propene gives mainly propan-2-ol.</p>
+
+        <figure data-s1-widget="r3-4h.carbocation" data-title="Which carbocation? Which product?">
+          <p class="widget__fallback">An interactive comparator appears here when JavaScript is on. For six alkenes and three reagents (HBr, HCl, water with an acid catalyst) it shows the two possible carbocations, asks which is more stable, and then gives the major and minor products. Example: propene + HBr gives a secondary carbocation (major, 2-bromopropane) or a primary carbocation (minor, 1-bromopropane).</p>
+          <figcaption>Choose an alkene and a reagent, then pick the more stable carbocation. The small arrowheads on the bonds show alkyl groups pushing electron density towards C<sup>+</sup>.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Predict and explain the major product</h3>
+          <div class="worked__problem">
+            <p>Predict the major product when 2-methylbut-1-ene, <span class="chem">CH2=C(CH3)CH2CH3</span>, reacts with <span class="chem">HCl</span>. Explain your answer.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the two carbons of C=C">
+              <p class="worked__why">H<sup>+</sup> can add to either of them.</p>
+              <p>C1 is <span class="chem">CH2</span>. C2 carries a <span class="chem">CH3</span> and a <span class="chem">CH2CH3</span> group.</p>
+            </li>
+            <li data-title="Draw both carbocations">
+              <p class="worked__why">The + goes on the carbon that did not receive the H.</p>
+              <div class="worked__math">H on C1 → (CH<sub>3</sub>)<sub>2</sub>C<sup>+</sup>CH<sub>2</sub>CH<sub>3</sub>: tertiary (3 alkyl groups)</div>
+              <div class="worked__math">H on C2 → <sup>+</sup>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>: primary (1 alkyl group)</div>
+            </li>
+            <li data-title="Compare their stability">
+              <p class="worked__why">Use the inductive effect, not a rule name.</p>
+              <p>The tertiary carbocation has three electron-releasing alkyl groups, which spread its positive charge. It is much more stable than the primary carbocation, so it forms preferentially.</p>
+            </li>
+            <li data-title="Add the nucleophile">
+              <p class="worked__why">Cl<sup>−</sup> bonds to the carbon that carries the +.</p>
+              <div class="worked__math"><b>major product: (CH<sub>3</sub>)<sub>2</sub>CClCH<sub>2</sub>CH<sub>3</sub>, 2-chloro-2-methylbutane</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>2-chloro-2-methylbutane, formed through the more stable tertiary carbocation.</p></div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>“Predict and explain” needs both parts: name or draw the major product, and explain it by the stability of the carbocation intermediate (more alkyl groups, positive inductive effect, charge spread). A rule name alone earns no explanation mark.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>Some books call this result Markovnikov's rule. The IB guide does not use the name, and you do not need it: the carbocation explanation is what is assessed. Rearrangements of carbocations are not required.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.12" data-count="4" data-title="Carbocations and major products: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.4.13 -->
+      <section class="topic-section" id="benzene" data-toc="Substitution of benzene">
+        <span class="section-code">Reactivity 3.4.13</span>
+        <h2>Electrophilic substitution of benzene</h2>
+        <p>Benzene has six delocalized π electrons in a ring above and below the plane of the carbon atoms (Structure 2.2). This electron-rich ring attracts electrophiles, just as a C=C bond does.</p>
+        <p>But benzene does not add. Addition would destroy the delocalized ring, and the delocalized ring makes benzene especially stable. Instead, an electrophile replaces one H atom, and the ring is restored. This is <dfn>electrophilic substitution</dfn>.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">C6H6 + E+ -> C6H5E + H+</span></div></div>
+
+        <h3>The mechanism with a general electrophile E<sup>+</sup></h3>
+        <ol class="r34h-steps">
+          <li>A curly arrow from the delocalized ring to E<sup>+</sup>. A new C–E bond forms.</li>
+          <li>The intermediate: one carbon is now bonded to both H and E. The other five carbons share four π electrons and the positive charge. Draw this as a horseshoe, open towards the carbon bonded to H and E, with a + inside.</li>
+          <li>A curly arrow from the C–H bond into the ring. H leaves as H<sup>+</sup> and the delocalized ring is restored.</li>
+        </ol>
+
+        <figure data-s1-widget="r3-4h.mechanism" data-title="Mechanism stepper: benzene" data-set="arene" data-start="bz">
+          <p class="widget__fallback">An interactive mechanism stepper appears here when JavaScript is on. An arrow from the delocalized ring of benzene to E⁺; the intermediate has a horseshoe-shaped partial ring with a + charge, open towards the carbon bonded to H and E; an arrow from the C–H bond into the ring; the products are C₆H₅E and H⁺.</p>
+          <figcaption>Step through the mechanism with E<sup>+</sup>, then with the nitronium ion as an example.</figcaption>
+        </figure>
+
+        <h3>An example: nitration</h3>
+        <p>A mixture of concentrated nitric and sulfuric acids produces the nitronium ion, <span class="chem">NO2+</span>. It is the electrophile.</p>
+        <div class="eq" data-i18n="off"><div class="eq__formula"><span class="chem">HNO3 + 2H2SO4 -> NO2+ + H3O+ + 2HSO4-</span></div></div>
+        <p>Benzene and <span class="chem">NO2+</span> then react by the mechanism above. The product is nitrobenzene, <span class="chem">C6H5NO2</span>.</p>
+
+        <aside class="callout callout--mistake">
+          <p>In the intermediate, the ring is <em>not</em> fully delocalized. Drawing a whole circle there is wrong: the carbon bonded to H and E is no longer part of the delocalized system. Also, do not forget the last step. Without the loss of H<sup>+</sup>, you have drawn addition, not substitution.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>Marks usually go to: the arrow from the ring (inside the circle) to E<sup>+</sup>; the intermediate with a horseshoe and a + charge, with H and E on the same carbon; the arrow from the C–H bond back into the ring; and the products, including H<sup>+</sup>.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>The outcome uses a general electrophile E<sup>+</sup>. Nitration is shown as a familiar example; how <span class="chem">NO2+</span> forms may not be assessed. Halogenation with a halogen carrier, Friedel–Crafts reactions and the effect of groups already on the ring are not required.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-4h.arrows" data-title="Draw the arrow: mechanism practice" data-start="sn2">
+          <p class="widget__fallback">An interactive exercise appears here when JavaScript is on. It asks where each curly arrow starts and ends in eight steps from this page: Lewis acid–base reactions, SN2, SN1, electrophilic addition and benzene substitution.</p>
+          <figcaption>Review every mechanism on this page. Use “Next reaction” to move on.</figcaption>
+        </figure>
+
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.13" data-count="4" data-title="Substitution of benzene: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <p>Several questions in the syllabus connect this topic to others. Here are short answers in our own words.</p>
+
+        <h3>Why does a Lewis acid–base reaction make a coordination bond?</h3>
+        <p>The Lewis base brings a pair of electrons and the Lewis acid brings room for them. Both electrons of the new shared pair therefore come from the same atom, which is the definition of a coordination bond (Structure 2.2).</p>
+
+        <h3>What features of benzene favour electrophilic substitution?</h3>
+        <p>The delocalized π electrons make the ring electron-rich, so it attracts electrophiles. The delocalization also makes the ring especially stable. Substitution keeps the ring and its stability; addition would lose it. Benzene's structure and its evidence are in Structure 2.2.</p>
+
+        <h3>How do transition element ions react with ligands?</h3>
+        <p>As Lewis acids. The positive ion accepts lone pairs from the ligands, forming coordination bonds and a complex ion. The colour of the complex comes from what the ligands do to the d orbitals of the metal (Structure 3.1).</p>
+
+        <h3>How can isotopes give evidence for a mechanism?</h3>
+        <p>Label one reactant with an isotope, then find where the isotope ends up. For example, if hydroxide ions containing oxygen-18 react with a halogenoalkane and all the oxygen-18 appears in the alcohol, the oxygen of the product must come from the nucleophile. A mass spectrometer detects the heavier ions (Structure 1.2).</p>
+
+        <h3>How can reactions be chained into a pathway?</h3>
+        <p>The reactions on this page connect with others. An alkene can add HBr to give a halogenoalkane; substitution with <span class="chem">OH-</span> gives an alcohol; oxidation (Reactivity 3.2) gives an aldehyde, ketone or carboxylic acid. Knowing each mechanism helps you predict which product forms at each step.</p>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. Every question here is Additional HL. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r3-4h" data-tier="foundation" data-count="6" data-title="3.4 HL Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-4h" data-tier="exam" data-count="8" data-title="3.4 HL Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-4h" data-tier="challenge" data-count="5" data-title="3.4 HL Challenge"></div>
+        <div data-s1-quiz data-topic="r3-4h" data-syllabus="Reactivity 3.4.9,Reactivity 3.4.11,Reactivity 3.4.13" data-type="short" data-count="4" data-title="3.4 HL Mechanisms in words"></div>
+        <p>For nucleophiles, electrophiles, heterolytic fission and the equations for alkene additions, go back to <a href="r3-4.html">3.4 Electron-pair sharing reactions</a>.</p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/mol.js"></script>
+<script src="../data/questions-r3-4h.js"></script>
+<script src="../assets/js/widgets-r3-4h.js"></script>
+</body>
+</html>

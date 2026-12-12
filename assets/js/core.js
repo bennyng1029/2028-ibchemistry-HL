@@ -16,11 +16,19 @@
     sourceUrl: 'https://github.com/bennyng1029/2028-ibchemistry-HL'
   };
 
-  // The three strands of the "Structure" theme.
+  // The strands: three of the "Structure" theme, then three of the "Reactivity" theme.
   S1.groups = [
     { id: 's1', num: '1', name: 'Structure 1', title: 'Models of the particulate nature of matter', idea: 'Matter is made of particles. Learn how to describe them, count them and predict how they behave.' },
     { id: 's2', num: '2', name: 'Structure 2', title: 'Models of bonding and structure', idea: 'How particles hold together, and how the type of bonding explains the properties of a substance.' },
-    { id: 's3', num: '3', name: 'Structure 3', title: 'Classification of matter', idea: 'Sorting elements and compounds into families, so that you can predict what they will do.' }
+    { id: 's3', num: '3', name: 'Structure 3', title: 'Classification of matter', idea: 'Sorting elements and compounds into families, so that you can predict what they will do.' },
+    { id: 'r1', num: '1', name: 'Reactivity 1', title: 'What drives chemical reactions?', idea: 'Energy changes in reactions: measuring them, calculating them with energy cycles, and using them as fuels.' },
+    { id: 'r2', num: '2', name: 'Reactivity 2', title: 'How much, how fast and how far?', idea: 'How much product a reaction gives, how quickly it forms, and how far a reversible reaction goes.' },
+    { id: 'r3', num: '3', name: 'Reactivity 3', title: 'What are the mechanisms of chemical change?', idea: 'Four ways reactions happen: transferring protons, transferring electrons, sharing electrons and sharing electron pairs.' }
+  ];
+  // The two themes, each made of three strands. The header has one menu per theme.
+  S1.themes = [
+    { id: 'structure', name: 'Structure', groups: ['s1', 's2', 's3'] },
+    { id: 'reactivity', name: 'Reactivity', groups: ['r1', 'r2', 'r3'] }
   ];
   S1.group = function (id) {
     for (var i = 0; i < S1.groups.length; i++) if (S1.groups[i].id === id) return S1.groups[i];
@@ -43,7 +51,22 @@
     { id: 's2-4', group: 's2', ready: true, num: '2.4', sym: 'Ma', short: 'Models to materials', title: 'From models to materials', blurb: 'The bonding triangle, alloys and polymers.', href: 'topics/s2-4.html' },
     { id: 's3-1', group: 's3', ready: true, num: '3.1', sym: 'Pe', short: 'Periodic table', title: 'The periodic table: classification of elements', blurb: 'Groups, periods and blocks. Periodic trends and oxidation states.', href: 'topics/s3-1.html' },
     { id: 's3-2', group: 's3', ready: true, num: '3.2', sym: 'Fg', short: 'Functional groups', title: 'Functional groups: classification of organic compounds', blurb: 'Organic formulas, homologous series, naming and isomers.', href: 'topics/s3-2.html' },
-    { id: 's3-2h', group: 's3', ready: true, level: 'ahl', num: '3.2', sym: 'Fg', short: 'Functional groups: HL', title: 'Functional groups: Additional HL', blurb: 'Stereoisomers, and finding structures from mass, IR and NMR spectra.', href: 'topics/s3-2h.html' }
+    { id: 's3-2h', group: 's3', ready: true, level: 'ahl', num: '3.2', sym: 'Fg', short: 'Functional groups: HL', title: 'Functional groups: Additional HL', blurb: 'Stereoisomers, and finding structures from mass, IR and NMR spectra.', href: 'topics/s3-2h.html' },
+    { id: 'r1-1', group: 'r1', ready: true, num: '1.1', sym: 'Eh', short: 'Measuring enthalpy', title: 'Measuring enthalpy changes', blurb: 'Exothermic and endothermic reactions, energy profiles and calorimetry with Q = mcΔT.', href: 'topics/r1-1.html' },
+    { id: 'r1-2', group: 'r1', ready: true, num: '1.2', sym: 'Hs', short: 'Energy cycles', title: 'Energy cycles in reactions', blurb: 'Bond enthalpies and Hess’s law. At HL, formation and combustion data and Born–Haber cycles.', href: 'topics/r1-2.html' },
+    { id: 'r1-3', group: 'r1', ready: true, num: '1.3', sym: 'Fu', short: 'Energy from fuels', title: 'Energy from fuels', blurb: 'Complete and incomplete combustion, fossil fuels, biofuels and fuel cells.', href: 'topics/r1-3.html' },
+    { id: 'r1-4', group: 'r1', ready: true, level: 'ahl', num: '1.4', sym: 'Gi', short: 'Entropy and spontaneity', title: 'Entropy and spontaneity', blurb: 'Entropy, Gibbs energy and why some reactions happen by themselves.', href: 'topics/r1-4.html' },
+    { id: 'r2-1', group: 'r2', ready: true, num: '2.1', sym: 'Am', short: 'How much?', title: 'How much? The amount of chemical change', blurb: 'Balanced equations, reacting quantities, limiting reactants, yield and atom economy.', href: 'topics/r2-1.html' },
+    { id: 'r2-2', group: 'r2', ready: true, num: '2.2', sym: 'Rt', short: 'How fast?', title: 'How fast? The rate of chemical change', blurb: 'Measuring rates, collision theory, activation energy, the Maxwell–Boltzmann distribution and catalysts.', href: 'topics/r2-2.html' },
+    { id: 'r2-2h', group: 'r2', ready: true, level: 'ahl', num: '2.2', sym: 'Rt', short: 'How fast? HL', title: 'How fast? Additional HL', blurb: 'Mechanisms, rate equations, orders, the rate constant and the Arrhenius equation.', href: 'topics/r2-2h.html' },
+    { id: 'r2-3', group: 'r2', ready: true, num: '2.3', sym: 'Eq', short: 'How far?', title: 'How far? The extent of chemical change', blurb: 'Dynamic equilibrium, the equilibrium constant and Le Chatelier’s principle. At HL, Q, K calculations and ΔG.', href: 'topics/r2-3.html' },
+    { id: 'r3-1', group: 'r3', ready: true, num: '3.1', sym: 'Ab', short: 'Proton transfer', title: 'Proton transfer reactions', blurb: 'Brønsted–Lowry acids and bases, pH, strong and weak acids, neutralization and titration curves.', href: 'topics/r3-1.html' },
+    { id: 'r3-1h', group: 'r3', ready: true, level: 'ahl', num: '3.1', sym: 'Ab', short: 'Proton transfer: HL', title: 'Proton transfer reactions: Additional HL', blurb: 'pOH, Ka and Kb, salt solutions, pH curves, indicators and buffers.', href: 'topics/r3-1h.html' },
+    { id: 'r3-2', group: 'r3', ready: true, num: '3.2', sym: 'Rx', short: 'Electron transfer', title: 'Electron transfer reactions', blurb: 'Oxidation and reduction, half-equations, the activity series, cells, electrolysis and organic redox.', href: 'topics/r3-2.html' },
+    { id: 'r3-2h', group: 'r3', ready: true, level: 'ahl', num: '3.2', sym: 'Rx', short: 'Electron transfer: HL', title: 'Electron transfer reactions: Additional HL', blurb: 'Standard electrode potentials, cell potentials, ΔG°, electrolysis of solutions and electroplating.', href: 'topics/r3-2h.html' },
+    { id: 'r3-3', group: 'r3', ready: true, num: '3.3', sym: 'Rd', short: 'Electron sharing', title: 'Electron sharing reactions', blurb: 'Radicals, homolytic fission and the radical substitution of alkanes.', href: 'topics/r3-3.html' },
+    { id: 'r3-4', group: 'r3', ready: true, num: '3.4', sym: 'Ep', short: 'Electron-pair sharing', title: 'Electron-pair sharing reactions', blurb: 'Nucleophiles and electrophiles, nucleophilic substitution and electrophilic addition.', href: 'topics/r3-4.html' },
+    { id: 'r3-4h', group: 'r3', ready: true, level: 'ahl', num: '3.4', sym: 'Ep', short: 'Electron-pair sharing: HL', title: 'Electron-pair sharing reactions: Additional HL', blurb: 'Lewis acids and bases, complex ions, SN1 and SN2, addition mechanisms, carbocation stability and electrophilic substitution of benzene.', href: 'topics/r3-4h.html' }
   ];
   S1.topic = function (id) {
     for (var i = 0; i < S1.topics.length; i++) if (S1.topics[i].id === id) return S1.topics[i];
@@ -761,19 +784,23 @@
     off(mount);
     var root = util.root(), page = util.page();
     var pageTopic = S1.topic(page);
-    var groupsHtml = S1.groups.map(function (g) {
-      var menuId = 's1-navmenu-' + g.id, here = !!(pageTopic && pageTopic.group === g.id);
-      var items = S1.topicsIn(g.id).map(function (tp) {
-        var inner = '<span class="site-nav__num">' + tp.num + '</span><span class="site-nav__name" data-t="' + esc(tp.title) + '"></span>' + (tp.level === 'ahl' ? HL_TAG : '');
-        var lv = tp.level === 'ahl' ? ' data-level="ahl"' : '';
-        if (!tp.ready && page !== tp.id) return '<li' + lv + '><span class="navgroup__soon" aria-disabled="true">' + inner + '<span class="navgroup__tag" data-t="soon"></span></span></li>';
-        return '<li' + lv + '><a href="' + root + tp.href + '"' + (page === tp.id ? ' aria-current="page"' : '') + '>' + inner + '</a></li>';
+    // The header has one menu per theme (Structure, Reactivity); each lists its strands under a heading.
+    var groupsHtml = S1.themes.map(function (th) {
+      var menuId = 's1-navmenu-' + th.id, here = !!(pageTopic && th.groups.indexOf(pageTopic.group) > -1);
+      var items = th.groups.map(S1.group).map(function (g) {
+        var head = '<li class="navgroup__head" role="presentation"><span class="navgroup__headnum" data-t="' + esc(g.name) + '"></span> <span data-t="' + esc(g.title) + '"></span></li>';
+        return head + S1.topicsIn(g.id).map(function (tp) {
+          var inner = '<span class="site-nav__num">' + tp.num + '</span><span class="site-nav__name" data-t="' + esc(tp.title) + '"></span>' + (tp.level === 'ahl' ? HL_TAG : '');
+          var lv = tp.level === 'ahl' ? ' data-level="ahl"' : '';
+          if (!tp.ready && page !== tp.id) return '<li' + lv + '><span class="navgroup__soon" aria-disabled="true">' + inner + '<span class="navgroup__tag" data-t="soon"></span></span></li>';
+          return '<li' + lv + '><a href="' + root + tp.href + '"' + (page === tp.id ? ' aria-current="page"' : '') + '>' + inner + '</a></li>';
+        }).join('');
       }).join('');
-      return '<li class="navgroup' + (here ? ' is-here' : '') + '" data-group="' + g.id + '">' +
+      return '<li class="navgroup' + (here ? ' is-here' : '') + '" data-theme-group="' + th.id + '">' +
         '<button class="navgroup__btn" type="button" aria-expanded="false" aria-controls="' + menuId + '">' +
-          '<span class="navgroup__label" data-t="' + esc(g.name) + '"></span><span class="navgroup__title" data-t="' + esc(g.title) + '"></span>' + ICON.chev.replace('toc__chev', 'navgroup__chev') +
+          '<span class="navgroup__label" data-t="' + esc(th.name) + '"></span>' + ICON.chev.replace('toc__chev', 'navgroup__chev') +
         '</button>' +
-        '<ul class="navgroup__menu" id="' + menuId + '" data-t-aria="' + esc(g.title) + '">' + items + '</ul></li>';
+        '<ul class="navgroup__menu" id="' + menuId + '" data-t-aria="' + esc(th.name) + '">' + items + '</ul></li>';
     }).join('');
     var onLabs = page === 'labs' || !!S1.lab(page);
     var links = groupsHtml + '<li><a class="site-nav__link" href="' + root + 'labs.html"' + (onLabs ? ' aria-current="page"' : '') + ' data-t="Labs"></a></li>' + '<li><a class="site-nav__link" href="' + root + 'practice.html"' + (page === 'practice' ? ' aria-current="page"' : '') + ' data-t="Practice"></a></li>';
@@ -868,7 +895,7 @@
     var root = util.root(), src = S1.config.sourceUrl;
     mount.innerHTML =
       '<footer class="site-footer"><div class="site-footer__inner wrap">' +
-        '<div><p data-t="&lt;strong&gt;Structure Lab&lt;/strong&gt; is an independent study guide for the Structure theme of IB Chemistry."></p>' +
+        '<div><p data-t="&lt;strong&gt;Structure Lab&lt;/strong&gt; is an independent study guide for the Structure and Reactivity themes of IB Chemistry."></p>' +
         '<p data-t="It is not affiliated with, or endorsed by, the International Baccalaureate Organization. All questions and explanations are original. Always check details against the official subject guide and your teacher."></p></div>' +
         '<div><p><span data-t="Code and content:"></span> <a href="' + root + 'LICENSE" data-t="MIT licence"></a>.</p>' +
         '<p data-s1-source>' + (src ? '<a href="' + esc(src) + '" data-t="Source code"></a>' : '<span data-t="Source code: link coming soon."></span>') + '</p>' +

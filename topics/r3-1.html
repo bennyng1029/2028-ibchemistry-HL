@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1 Proton transfer reactions | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 3.1 (SL and HL core): Brønsted–Lowry acids and bases, conjugate pairs, amphiprotic species, pH and Kw, strong and weak acids and bases, neutralization and strong acid–strong base pH curves.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 3.1. Existing tokens only. */
+.r31-figure { margin: 1.5rem 0; border: 1px solid var(--line-strong); background: var(--surface); max-width: 46rem; }
+.r31-figure figcaption { padding: 0.65rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.r31-svg { display: block; width: 100%; height: auto; max-width: 30rem; margin: 0 auto; padding: 0.75rem 0.5rem 0.25rem; }
+.r31-svg .r31-f { font-family: var(--font-body); font-size: 17px; font-weight: 700; fill: var(--ink); }
+.r31-svg .r31-sub { font-size: 11px; }
+.r31-svg .r31-lab { font-family: var(--font-body); font-size: 12px; fill: var(--ink-2); }
+.r31-svg .r31-lab--strong { fill: var(--accent-ink); font-weight: 700; }
+.r31-svg .r31-op { font-family: var(--font-mono); font-size: 17px; fill: var(--ink-2); }
+.r31-eqlist { list-style: none; padding: 0; margin: 0.75rem 0 1rem; }
+.r31-eqlist li { padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.r31-eqlist li:last-child { border-bottom: 0; }
+.r31-eqlist .small { display: block; color: var(--ink-2); }
+
+/* Widgets */
+.r31-eq { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem 0.4rem; margin: 0.5rem 0 0.25rem; }
+.r31-sp { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; min-width: 4.6rem; }
+.r31-sp__btn { font-size: 1.1rem; min-width: 4.6rem; min-height: 2.75rem; padding: 0.35rem 0.6rem; border: 1.5px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: var(--radius); cursor: pointer; }
+.r31-sp__btn:hover { border-color: var(--accent); }
+.r31-sp__btn[aria-pressed="true"] { border-color: var(--accent); border-width: 3px; background: var(--accent-soft); }
+.r31-sp__tag { font-size: 0.78rem; font-family: var(--font-mono); color: var(--ink-2); min-height: 1.2rem; text-align: center; max-width: 7rem; line-height: 1.25; }
+.r31-sp__tag[data-state="ok"] { color: var(--ok); font-weight: 600; }
+.r31-sp__tag[data-state="bad"] { color: var(--bad); font-weight: 600; }
+.r31-opr { align-self: flex-start; padding-top: 0.55rem; font-family: var(--font-mono); font-size: 1.15rem; color: var(--ink-2); }
+.r31-roles { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0.25rem; }
+.r31-roles .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.r31-note { margin: 0.6rem 0 0; font-size: 0.93rem; color: var(--ink-2); max-width: 44rem; }
+.r31-note:empty { display: none; }
+.r31-fb { margin-top: 0.6rem; }
+.r31-fb p { margin: 0.25rem 0 0; }
+.r31-steps { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.r31-work { margin-top: 0.5rem; }
+.r31-work:empty { display: none; }
+.r31-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; margin: 0.5rem 0 0; padding: 0; list-style: none; font-size: 0.88rem; color: var(--ink-2); }
+</style>
+</head>
+<body data-page="r3-1">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r3-1"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 3.1</p>
+      <h1>Proton transfer reactions</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>What happens when protons are transferred?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>This page covers the part of Reactivity 3.1 that SL and HL students share. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r3-1">
+          <li data-id="bl-acid-base" data-level="sl">Deduce the Brønsted–Lowry acid and the Brønsted–Lowry base in a reaction.</li>
+          <li data-id="conjugate-pairs" data-level="sl">Deduce the conjugate acid or the conjugate base of a species, and pick out both conjugate pairs in an equation.</li>
+          <li data-id="amphiprotic" data-level="sl">Write equations that show an amphiprotic species, such as water or the hydrogencarbonate ion, acting as an acid and as a base.</li>
+          <li data-id="ph-calc" data-level="sl">Calculate pH from [H<sup>+</sup>] and [H<sup>+</sup>] from pH, and explain that one pH unit is a tenfold change in [H<sup>+</sup>].</li>
+          <li data-id="ph-measure" data-level="sl">Describe how to measure pH with a pH meter and with universal indicator.</li>
+          <li data-id="kw" data-level="sl">Recognize that <i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> at 298 K, and use it to find the pH of a strong base solution.</li>
+          <li data-id="strong-weak" data-level="sl">Explain the difference between strong and weak acids and bases in terms of the extent of ionization, and name the common strong acids and bases.</li>
+          <li data-id="strong-weak-evidence" data-level="sl">Describe how pH, conductivity and rate of reaction distinguish a strong acid from a weak acid of the same concentration.</li>
+          <li data-id="neutralization" data-level="sl">Write equations for the reactions of acids with metal oxides, metal hydroxides, carbonates and hydrogencarbonates.</li>
+          <li data-id="ph-curve" data-level="sl">Sketch and interpret the pH curve for a strong acid–strong base titration, including the starting pH and the equivalence point.</li>
+        </ul>
+        <p class="small muted">HL students: pOH, <i>K</i><sub>a</sub> and <i>K</i><sub>b</sub>, salt solutions, pH curves with weak acids and bases, indicators and buffers are on the <a href="r3-1h.html">Additional HL page for 3.1</a>.</p>
+      </section>
+
+      <!-- ============================================================ 3.1.1 -->
+      <section class="topic-section" id="bronsted" data-toc="Brønsted–Lowry acids and bases">
+        <span class="section-code">Reactivity 3.1.1</span>
+        <h2>Brønsted–Lowry acids and bases</h2>
+
+        <p>A hydrogen atom is one proton and one electron. Take the electron away and a bare proton is left: H<sup>+</sup>. So when chemists talk about a “proton” in acid–base chemistry, they mean an H<sup>+</sup> ion.</p>
+        <p>In the Brønsted–Lowry model, an acid–base reaction is the <em>transfer</em> of a proton from one species to another.</p>
+        <ul>
+          <li>A <dfn data-def="A proton (H+) donor.">Brønsted–Lowry acid</dfn> is a proton donor.</li>
+          <li>A <dfn data-def="A proton (H+) acceptor.">Brønsted–Lowry base</dfn> is a proton acceptor.</li>
+        </ul>
+        <p>To accept a proton, a base needs a lone pair of electrons. The proton bonds to that lone pair.</p>
+
+        <figure class="r31-figure">
+          <svg class="r31-svg" viewBox="0 0 360 138" role="img" aria-label="Hydrogen chloride gives a proton to water. A curved arrow labelled H plus runs from H C l to H 2 O. The products are a chloride ion and a hydronium ion. H C l is labelled acid, proton donor. Water is labelled base, proton acceptor.">
+            <path d="M 52 44 C 70 8, 118 8, 132 40" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+            <path d="M 132 40 L 124 31 L 137 30 Z" fill="var(--accent)"/>
+            <text x="92" y="14" text-anchor="middle" class="r31-lab r31-lab--strong" data-i18n="off">H⁺</text>
+            <text x="44" y="66" text-anchor="middle" class="r31-f" data-i18n="off">HCl</text>
+            <text x="88" y="66" text-anchor="middle" class="r31-op" data-i18n="off">+</text>
+            <text x="134" y="66" text-anchor="middle" class="r31-f" data-i18n="off">H₂O</text>
+            <text x="182" y="66" text-anchor="middle" class="r31-op" data-i18n="off">→</text>
+            <text x="230" y="66" text-anchor="middle" class="r31-f" data-i18n="off">Cl⁻</text>
+            <text x="268" y="66" text-anchor="middle" class="r31-op" data-i18n="off">+</text>
+            <text x="314" y="66" text-anchor="middle" class="r31-f" data-i18n="off">H₃O⁺</text>
+            <text x="44" y="94" text-anchor="middle" class="r31-lab r31-lab--strong">acid</text>
+            <text x="44" y="110" text-anchor="middle" class="r31-lab">proton donor</text>
+            <text x="134" y="94" text-anchor="middle" class="r31-lab r31-lab--strong">base</text>
+            <text x="134" y="110" text-anchor="middle" class="r31-lab">proton acceptor</text>
+            <text x="230" y="94" text-anchor="middle" class="r31-lab">lost H⁺</text>
+            <text x="314" y="94" text-anchor="middle" class="r31-lab">gained H⁺</text>
+          </svg>
+          <figcaption>Hydrogen chloride dissolving in water. The proton moves from HCl to a lone pair on the oxygen atom of water.</figcaption>
+        </figure>
+
+        <p>The product <span class="chem">H3O+</span> is the <dfn data-def="H3O+, a water molecule that has accepted a proton. It is how a proton exists in aqueous solution.">hydronium ion</dfn> (also called the oxonium ion). A bare proton never floats free in water: it is always attached to a water molecule. So <span class="chem">H+(aq)</span> and <span class="chem">H3O+(aq)</span> mean the same thing, and you may use either.</p>
+
+        <h3>Finding the acid and the base</h3>
+        <p>Follow the proton. Compare each species on the left with the species on the right that has one H<sup>+</sup> more or one H<sup>+</sup> fewer.</p>
+        <p class="chem">NH3 + H2O <=> NH4+ + OH-</p>
+        <p><span class="chem">NH3</span> becomes <span class="chem">NH4+</span>: it gained a proton, so it is the base. <span class="chem">H2O</span> becomes <span class="chem">OH-</span>: it lost a proton, so here water is the acid.</p>
+        <p>Proton transfer does not need water. Hydrogen chloride gas and ammonia gas react to form a white smoke of ammonium chloride. HCl donates a proton (acid) and <span class="chem">NH3</span> accepts it (base).</p>
+        <p class="chem">HCl(g) + NH3(g) -> NH4Cl(s)</p>
+
+        <aside class="callout callout--mistake">
+          <p>A base does not have to contain OH. Ammonia, the carbonate ion and the oxide ion are all Brønsted–Lowry bases. What every base needs is a lone pair that can accept a proton.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Definitions earn a mark only with the word <b>proton</b> (or H<sup>+</sup>): “acid: proton donor”, “base: proton acceptor”. To identify the acid in an equation, name the species, for example “<span class="chem">H2O</span> is the acid because it donates a proton to <span class="chem">NH3</span>”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>Lewis acids and bases (electron-pair acceptors and donors) are Additional HL, in Reactivity 3.4. The older Arrhenius definitions are not assessed.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.1" data-count="4" data-title="Brønsted–Lowry acids and bases: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.2 -->
+      <section class="topic-section" id="conjugate" data-toc="Conjugate acid–base pairs">
+        <span class="section-code">Reactivity 3.1.2</span>
+        <h2>Conjugate acid–base pairs</h2>
+
+        <p>When an acid gives away its proton, what is left can take a proton back. So it is a base. Chemists call it the <dfn data-def="The species formed when an acid loses one proton.">conjugate base</dfn> of the acid. In the same way, a base that has gained a proton becomes its <dfn data-def="The species formed when a base gains one proton.">conjugate acid</dfn>.</p>
+        <p>A <dfn data-def="Two species that differ by a single proton (H+).">conjugate acid–base pair</dfn> is two species that differ by a single proton.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Some conjugate acid–base pairs</caption>
+            <thead><tr><th scope="col">Acid</th><th scope="col">Conjugate base</th><th scope="col">What changed</th></tr></thead>
+            <tbody>
+              <tr><td><span class="chem">HCl</span></td><td><span class="chem">Cl-</span></td><td>lost one H<sup>+</sup>: one H fewer and the charge falls by 1</td></tr>
+              <tr><td><span class="chem">H3O+</span></td><td><span class="chem">H2O</span></td><td>lost one H<sup>+</sup></td></tr>
+              <tr><td><span class="chem">H2O</span></td><td><span class="chem">OH-</span></td><td>lost one H<sup>+</sup></td></tr>
+              <tr><td><span class="chem">NH4+</span></td><td><span class="chem">NH3</span></td><td>lost one H<sup>+</sup></td></tr>
+              <tr><td><span class="chem">CH3COOH</span></td><td><span class="chem">CH3COO-</span></td><td>lost one H<sup>+</sup></td></tr>
+              <tr><td><span class="chem">HCO3-</span></td><td><span class="chem">CO3^2-</span></td><td>lost one H<sup>+</sup></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Every Brønsted–Lowry reaction has <b>two</b> conjugate pairs, one on each side of the reaction. The acid on the left pairs with a base on the right. The base on the left pairs with an acid on the right.</p>
+        <p class="chem">CH3COOH + H2O <=> CH3COO- + H3O+</p>
+        <ul>
+          <li><span class="chem">CH3COOH</span> (acid) and <span class="chem">CH3COO-</span> (its conjugate base)</li>
+          <li><span class="chem">H2O</span> (base) and <span class="chem">H3O+</span> (its conjugate acid)</li>
+        </ul>
+        <p>In the reverse reaction the roles swap round: <span class="chem">H3O+</span> donates a proton to <span class="chem">CH3COO-</span>. That is why the species on the right are called an acid and a base too.</p>
+
+        <figure data-s1-widget="r3-1.conjugate" data-title="Conjugate pair finder">
+          <p class="widget__fallback">An interactive pair finder appears here when JavaScript is on. Choose a reaction, choose a label, then tap each species to label it.</p>
+          <figcaption>Choose a reaction. Pick a label, then tap the species it belongs to. Check your four labels; the widget then shows the two conjugate pairs.</figcaption>
+        </figure>
+
+        <aside class="callout callout--mistake">
+          <p>A conjugate pair is never two acids or two bases, and never the two reactants. If your “pair” has the same number of hydrogen atoms, or both species are on the same side of the arrow, it is not a pair. Remember the charge too: the conjugate base of <span class="chem">HSO4-</span> is <span class="chem">SO4^2-</span>, not <span class="chem">SO4-</span>.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>When asked to identify the conjugate pairs, give both, written as acid / base: “<span class="chem">CH3COOH</span> / <span class="chem">CH3COO-</span> and <span class="chem">H3O+</span> / <span class="chem">H2O</span>”. Both pairs must be correct for the mark.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.2" data-count="4" data-title="Conjugate pairs: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.3 -->
+      <section class="topic-section" id="amphiprotic" data-toc="Amphiprotic species">
+        <span class="section-code">Reactivity 3.1.3</span>
+        <h2>Amphiprotic species</h2>
+
+        <p>Look again at water. With HCl it accepted a proton. With <span class="chem">NH3</span> it donated one. A species that can act both as a Brønsted–Lowry acid and as a Brønsted–Lowry base is <dfn data-def="Able to act both as a Brønsted–Lowry acid (proton donor) and as a Brønsted–Lowry base (proton acceptor).">amphiprotic</dfn>.</p>
+        <p>To be amphiprotic, a species needs two things: a hydrogen atom it can lose as H<sup>+</sup>, and a lone pair that can accept an H<sup>+</sup>.</p>
+
+        <h3>Common examples</h3>
+        <ul class="r31-eqlist">
+          <li>
+            <span class="small">Water as an acid, then as a base</span>
+            <span class="chem">H2O + NH3 <=> OH- + NH4+</span><br>
+            <span class="chem">H2O + HNO3 -> H3O+ + NO3-</span>
+          </li>
+          <li>
+            <span class="small">Hydrogencarbonate as an acid, then as a base</span>
+            <span class="chem">HCO3- + OH- -> CO3^2- + H2O</span><br>
+            <span class="chem">HCO3- + H3O+ -> H2CO3 + H2O</span>
+          </li>
+          <li>
+            <span class="small">Dihydrogenphosphate as an acid, then as a base</span>
+            <span class="chem">H2PO4- + OH- -> HPO4^2- + H2O</span><br>
+            <span class="chem">H2PO4- + H3O+ -> H3PO4 + H2O</span>
+          </li>
+          <li>
+            <span class="small">An amino acid (glycine): the –COOH group donates, the –NH<sub>2</sub> group accepts</span>
+            <span class="chem">H2NCH2COOH + OH- -> H2NCH2COO- + H2O</span><br>
+            <span class="chem">H2NCH2COOH + H3O+ -></span> <span class="chem">H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH</span> + <span class="chem">H2O</span>
+          </li>
+        </ul>
+        <p>Water even reacts with itself. One molecule donates a proton and another accepts it. This happens to a tiny extent, and it is the reason pure water contains some ions (see <a href="#kw"><i>K</i><sub>w</sub></a> below).</p>
+        <p class="chem">H2O + H2O <=> H3O+ + OH-</p>
+
+        <aside class="callout callout--key">
+          <p>To show that a species is amphiprotic you need <b>two</b> equations: one where it donates a proton (to a base such as <span class="chem">OH-</span>) and one where it accepts a proton (from an acid such as <span class="chem">H3O+</span>).</p>
+        </aside>
+        <aside class="callout callout--mistake">
+          <p>The carbonate ion, <span class="chem">CO3^2-</span>, is not amphiprotic: it has no hydrogen to donate. The ammonium ion, <span class="chem">NH4+</span>, is not amphiprotic either: it has no lone pair left to accept another proton.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>The broader word “amphoteric” (able to react as an acid and as a base, used for oxides such as aluminium oxide) is in Structure 3.1. You are not expected to argue about the difference between amphoteric and amphiprotic.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.3" data-count="3" data-title="Amphiprotic species: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.4 -->
+      <section class="topic-section" id="ph" data-toc="The pH scale">
+        <span class="section-code">Reactivity 3.1.4</span>
+        <h2>The pH scale</h2>
+
+        <p>The concentration of hydrogen ions in a solution can be anywhere from about 1 <span class="unit">mol dm-3</span> down to 0.000 000 000 000 01 <span class="unit">mol dm-3</span>. Numbers that small are awkward to compare. The pH scale turns them into simple numbers between about 0 and 14.</p>
+
+        <div class="eq">
+          <div class="eq__formula">pH = −log<sub>10</sub>[H<sup>+</sup>] &nbsp;&nbsp;&nbsp; [H<sup>+</sup>] = 10<sup>−pH</sup></div>
+          <dl class="eq__legend">
+            <div><dt>pH</dt><dd>a number with no unit</dd></div>
+            <div><dt>[H<sup>+</sup>]</dt><dd>concentration of hydrogen ions (or <span class="chem">H3O+</span>) <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+
+        <p>Three things follow from the minus sign and the logarithm.</p>
+        <ul>
+          <li>The <b>higher</b> the [H<sup>+</sup>], the <b>lower</b> the pH.</li>
+          <li>A change of <b>one</b> pH unit is a <b>tenfold</b> change in [H<sup>+</sup>]. A solution of pH 3 has ten times the [H<sup>+</sup>] of one with pH 4, and 1000 times the [H<sup>+</sup>] of one with pH 6.</li>
+          <li>At 298 K, acidic solutions have pH below 7, neutral solutions pH 7 and alkaline solutions pH above 7.</li>
+        </ul>
+
+        <aside class="callout callout--booklet">
+          <p>pH = −log<sub>10</sub>[H<sup>+</sup>] and [H<sup>+</sup>] = 10<sup>−pH</sup> are in section 1 of the data booklet. You still need to be fluent with the log and 10<sup><i>x</i></sup> keys on your calculator.</p>
+        </aside>
+
+        <figure data-s1-widget="r3-1.phscale" data-title="pH, [H+] and [OH−]">
+          <p class="widget__fallback">An interactive pH scale appears here when JavaScript is on. Move the pH slider to see [H+] and [OH−] change by powers of ten.</p>
+          <figcaption>Move the pH slider, or use the −1 and +1 buttons. Compare two solutions: the bars are drawn to an ordinary (linear) scale, so one pH unit makes one bar ten times longer than the other.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">pH from [H<sup>+</sup>]</h3>
+          <div class="worked__problem">
+            <p>Hydrochloric acid is a strong acid: every HCl molecule gives one H<sup>+</sup> ion. Calculate the pH of 0.0250 <span class="unit">mol dm-3</span> hydrochloric acid.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find [H+]">
+              <p class="worked__why">A strong monoprotic acid is fully ionized, so [H<sup>+</sup>] equals the acid concentration.</p>
+              <div class="worked__math">[H<sup>+</sup>] = 0.0250 <span class="unit">mol dm-3</span></div>
+            </li>
+            <li data-title="Use the pH equation">
+              <p class="worked__why">pH is minus the logarithm (base 10) of [H<sup>+</sup>].</p>
+              <div class="worked__math">pH = −log<sub>10</sub>(0.0250) = 1.6020…</div>
+            </li>
+            <li data-title="Round">
+              <p class="worked__why">pH values are normally given to 2 decimal places.</p>
+              <div class="worked__math">pH = <b>1.60</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 1.60</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="3.4318" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>A sample of rainwater has [H<sup>+</sup>] = 3.7 × 10<sup>−4</sup> <span class="unit">mol dm-3</span>. Calculate its pH to 2 decimal places.</p></div>
+          <ol class="tryit__hints">
+            <li>Use pH = −log<sub>10</sub>[H<sup>+</sup>]. Type the concentration into your calculator with the power of ten.</li>
+            <li>The answer lies between 3 and 4, because 3.7 × 10<sup>−4</sup> lies between 10<sup>−3</sup> and 10<sup>−4</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">pH = −log<sub>10</sub>(3.7 × 10<sup>−4</sup>) = 3.4318… = 3.43</div>
+          </div>
+        </div>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">[H<sup>+</sup>] from pH</h3>
+          <div class="worked__problem">
+            <p>A soft drink has a pH of 4.35. Calculate [H<sup>+</sup>] in the drink.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Rearrange">
+              <p class="worked__why">The inverse of “−log<sub>10</sub>” is “10 to the power of minus”.</p>
+              <div class="worked__math">[H<sup>+</sup>] = 10<sup>−pH</sup></div>
+            </li>
+            <li data-title="Substitute">
+              <p class="worked__why">Remember the minus sign in the power.</p>
+              <div class="worked__math">[H<sup>+</sup>] = 10<sup>−4.35</sup> = 4.4668… × 10<sup>−5</sup> <span class="unit">mol dm-3</span></div>
+            </li>
+            <li data-title="Round">
+              <p class="worked__why">A pH with 2 decimal places fixes [H<sup>+</sup>] to about 2 significant figures.</p>
+              <div class="worked__math">[H<sup>+</sup>] = <b>4.5 × 10<sup>−5</sup> <span class="unit">mol dm-3</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>[H<sup>+</sup>] = 4.5 × 10<sup>−5</sup> mol dm<sup>−3</sup></p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="6.3096e-10" data-tolerance="2%" data-sigfigs="2-3" data-unit="mol dm-3">
+          <div class="tryit__q"><p>A solution of baking soda in a cleaning product has a pH of 9.20. Calculate [H<sup>+</sup>].</p></div>
+          <ol class="tryit__hints">
+            <li>Use [H<sup>+</sup>] = 10<sup>−pH</sup>.</li>
+            <li>The answer is between 10<sup>−9</sup> and 10<sup>−10</sup> <span class="unit">mol dm-3</span>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">[H<sup>+</sup>] = 10<sup>−9.20</sup> = 6.3 × 10<sup>−10</sup> <span class="unit">mol dm-3</span></div>
+          </div>
+        </div>
+
+        <h3>Dilution and the tenfold rule</h3>
+        <p>Dilute 10 cm<sup>3</sup> of a strong acid to 100 cm<sup>3</sup> with water. [H<sup>+</sup>] becomes ten times smaller, so the pH goes up by exactly 1. Dilute it by 100 times and the pH goes up by 2. Diluting an acid makes its pH move towards 7, but water alone can never take it past 7.</p>
+
+        <h3>Measuring pH</h3>
+        <p>A <b>pH meter</b> has a glass electrode that you dip into the solution. It gives a reading to 1 or 2 decimal places. Calibrate it first with buffer solutions of known pH, and rinse the electrode with distilled water between samples.</p>
+        <p><b>Universal indicator</b> is a mixture of indicators that turns a range of colours across the pH scale: red in strong acid, through orange and yellow, green near neutral, to blue and purple in strong alkali. You compare the colour with a chart. It gives the pH only to about the nearest whole number, and it is hard to read in a coloured solution.</p>
+
+        <aside class="callout callout--mistake">
+          <p>pH is not proportional to [H<sup>+</sup>]. A solution of pH 2 is not “twice as acidic” as one of pH 4: its [H<sup>+</sup>] is 10<sup>2</sup> = 100 times greater. And a lower pH means <em>more</em> H<sup>+</sup>, not less.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Give pH values to 2 decimal places unless the question asks otherwise. Keep the unrounded [H<sup>+</sup>] in your calculator until the last step: rounding [H<sup>+</sup>] first can shift the second decimal place.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.4" data-count="4" data-title="pH calculations: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.5 -->
+      <section class="topic-section" id="kw" data-toc="The ion product of water, Kw">
+        <span class="section-code">Reactivity 3.1.5</span>
+        <h2>The ion product constant of water, <i>K</i><sub>w</sub></h2>
+
+        <p>Pure water ionizes very slightly, because water is amphiprotic.</p>
+        <p class="chem">H2O(l) <=> H+(aq) + OH-(aq)</p>
+        <p>The product of the two ion concentrations is a constant at a given temperature. It is called the <dfn data-def="Kw = [H+][OH−]. At 298 K its value is 1.00 × 10^−14.">ion product constant of water</dfn>, <i>K</i><sub>w</sub>.</p>
+
+        <div class="eq">
+          <div class="eq__formula"><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> at 298 K</div>
+          <dl class="eq__legend">
+            <div><dt><i>K</i><sub>w</sub></dt><dd>ion product constant of water <span class="unit">mol2 dm-6</span></dd></div>
+            <div><dt>[H<sup>+</sup>]</dt><dd>hydrogen ion concentration <span class="unit">mol dm-3</span></dd></div>
+            <div><dt>[OH<sup>−</sup>]</dt><dd>hydroxide ion concentration <span class="unit">mol dm-3</span></dd></div>
+          </dl>
+        </div>
+
+        <aside class="callout callout--booklet">
+          <p><i>K</i><sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] is in section 1 of the data booklet, and its value, 1.00 × 10<sup>−14</sup> <span class="unit">mol2 dm-6</span> at 298 K, is in section 2.</p>
+        </aside>
+
+        <p>Because the product is fixed, [H<sup>+</sup>] and [OH<sup>−</sup>] are <b>inversely</b> related. Every aqueous solution contains both ions. If one goes up, the other must go down.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>[H<sup>+</sup>] and [OH<sup>−</sup>] at 298 K</caption>
+            <thead><tr><th scope="col">Solution</th><th scope="col" class="num">[H<sup>+</sup>] / mol dm<sup>−3</sup></th><th scope="col" class="num">[OH<sup>−</sup>] / mol dm<sup>−3</sup></th><th scope="col" class="num">pH</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">acidic</th><td class="num">1.0 × 10<sup>−3</sup></td><td class="num">1.0 × 10<sup>−11</sup></td><td class="num">3.00</td></tr>
+              <tr><th scope="row">neutral (pure water)</th><td class="num">1.0 × 10<sup>−7</sup></td><td class="num">1.0 × 10<sup>−7</sup></td><td class="num">7.00</td></tr>
+              <tr><th scope="row">alkaline</th><td class="num">1.0 × 10<sup>−12</sup></td><td class="num">1.0 × 10<sup>−2</sup></td><td class="num">12.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A solution is <b>neutral</b> when [H<sup>+</sup>] = [OH<sup>−</sup>]. At 298 K that happens at pH 7.00.</p>
+
+        <h3>pH of a strong base</h3>
+        <p>A strong base gives you [OH<sup>−</sup>] directly. Use <i>K</i><sub>w</sub> to turn it into [H<sup>+</sup>], then find the pH.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">pH of a sodium hydroxide solution</h3>
+          <div class="worked__problem">
+            <p>Calculate the pH of 0.050 <span class="unit">mol dm-3</span> sodium hydroxide solution at 298 K.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find [OH−]">
+              <p class="worked__why">NaOH is a strong base: each formula unit gives one OH<sup>−</sup> ion.</p>
+              <div class="worked__math">[OH<sup>−</sup>] = 0.050 <span class="unit">mol dm-3</span></div>
+            </li>
+            <li data-title="Use Kw to find [H+]">
+              <p class="worked__why">[H<sup>+</sup>][OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup>, so divide <i>K</i><sub>w</sub> by [OH<sup>−</sup>].</p>
+              <div class="worked__math">[H<sup>+</sup>] = 1.00 × 10<sup>−14</sup> / 0.050 = 2.0 × 10<sup>−13</sup> <span class="unit">mol dm-3</span></div>
+            </li>
+            <li data-title="Find the pH">
+              <p class="worked__why">Now it is an ordinary pH calculation.</p>
+              <div class="worked__math">pH = −log<sub>10</sub>(2.0 × 10<sup>−13</sup>) = 12.698…</div>
+            </li>
+            <li data-title="Round and check">
+              <p class="worked__why" data-label="Check">An alkali must have pH above 7. To 2 decimal places:</p>
+              <div class="worked__math">pH = <b>12.70</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>pH = 12.70</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="11.9031" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>Calculate the pH of 0.0080 <span class="unit">mol dm-3</span> potassium hydroxide solution at 298 K.</p></div>
+          <ol class="tryit__hints">
+            <li>KOH is a strong base, so [OH<sup>−</sup>] = 0.0080 <span class="unit">mol dm-3</span>.</li>
+            <li>[H<sup>+</sup>] = 1.00 × 10<sup>−14</sup> / 0.0080. Then take −log<sub>10</sub>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">[H<sup>+</sup>] = 1.00 × 10<sup>−14</sup> / 0.0080 = 1.25 × 10<sup>−12</sup> <span class="unit">mol dm-3</span></div>
+            <div class="worked__math">pH = −log<sub>10</sub>(1.25 × 10<sup>−12</sup>) = 11.90</div>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="1.5849e-11" data-tolerance="2%" data-sigfigs="2-3" data-unit="mol dm-3">
+          <div class="tryit__q"><p>A sample of vinegar has a pH of 3.20 at 298 K. Calculate the concentration of hydroxide ions in it.</p></div>
+          <ol class="tryit__hints">
+            <li>First find [H<sup>+</sup>] = 10<sup>−3.20</sup>.</li>
+            <li>Then [OH<sup>−</sup>] = <i>K</i><sub>w</sub> / [H<sup>+</sup>]. The answer is very small, because the solution is acidic.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">[H<sup>+</sup>] = 10<sup>−3.20</sup> = 6.31 × 10<sup>−4</sup> <span class="unit">mol dm-3</span></div>
+            <div class="worked__math">[OH<sup>−</sup>] = 1.00 × 10<sup>−14</sup> / 6.31 × 10<sup>−4</sup> = 1.6 × 10<sup>−11</sup> <span class="unit">mol dm-3</span></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>An acidic solution still contains OH<sup>−</sup> ions, and an alkaline one still contains H<sup>+</sup> ions. “Acidic” means [H<sup>+</sup>] &gt; [OH<sup>−</sup>], not that there is no OH<sup>−</sup>.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>pOH and the shortcut pH + pOH = 14 are Additional HL (Reactivity 3.1.9). At SL, go through [H<sup>+</sup>] = <i>K</i><sub>w</sub> / [OH<sup>−</sup>] as above. <i>K</i><sub>w</sub> changes with temperature (an equilibrium idea from Reactivity 2.3), so 1.00 × 10<sup>−14</sup> and “neutral = pH 7” hold only at 298 K.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.5" data-count="4" data-title="Kw: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.6 -->
+      <section class="topic-section" id="strength" data-toc="Strong and weak acids and bases">
+        <span class="section-code">Reactivity 3.1.6</span>
+        <h2>Strong and weak acids and bases</h2>
+
+        <p>Acids differ in how much of the acid ionizes when it dissolves in water. This is called the <b>extent of ionization</b>.</p>
+        <ul>
+          <li>A <dfn data-def="An acid that is completely ionized in aqueous solution.">strong acid</dfn> ionizes completely in water. The reaction goes to completion, so the equation has a single arrow.</li>
+          <li>A <dfn data-def="An acid that is only partially ionized in aqueous solution; an equilibrium is set up.">weak acid</dfn> ionizes only partly. An equilibrium is set up, and most of the acid stays as un-ionized molecules.</li>
+        </ul>
+        <p class="chem">HCl(aq) + H2O(l) -> H3O+(aq) + Cl-(aq)</p>
+        <p class="chem">CH3COOH(aq) + H2O(l) <=> H3O+(aq) + CH3COO-(aq)</p>
+        <p>Bases are the same. A <dfn data-def="A base that is completely ionized (dissociated) in aqueous solution.">strong base</dfn> such as sodium hydroxide is fully ionized. A <dfn data-def="A base that is only partially ionized in aqueous solution; an equilibrium is set up.">weak base</dfn> such as ammonia reacts with water only partly.</p>
+        <p class="chem">NH3(aq) + H2O(l) <=> NH4+(aq) + OH-(aq)</p>
+        <p>The words “ionization” and “dissociation” are used for the same thing here.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Acids and bases to know</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Strong</th><th scope="col">Weak (examples)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Acids</th><td>hydrochloric <span class="chem">HCl</span>, hydrobromic <span class="chem">HBr</span>, hydroiodic <span class="chem">HI</span>, nitric <span class="chem">HNO3</span>, sulfuric <span class="chem">H2SO4</span> (its first proton)</td><td>ethanoic acid <span class="chem">CH3COOH</span> and other carboxylic acids, carbonic acid <span class="chem">H2CO3</span></td></tr>
+              <tr><th scope="row">Bases</th><td>group 1 hydroxides: <span class="chem">LiOH</span>, <span class="chem">NaOH</span>, <span class="chem">KOH</span></td><td>ammonia <span class="chem">NH3</span>, amines such as <span class="chem">CH3NH2</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Strong is not the same as concentrated</h3>
+        <p><b>Strength</b> tells you the extent of ionization: what fraction of the acid has given away its proton. <b>Concentration</b> tells you how much acid is dissolved per dm<sup>3</sup>. You can have a dilute solution of a strong acid (0.001 <span class="unit">mol dm-3</span> HCl) or a concentrated solution of a weak acid (glacial ethanoic acid). The dilute strong acid can even have the higher pH.</p>
+
+        <figure data-s1-widget="r3-1.strength" data-title="Strong and weak at the same concentration">
+          <p class="widget__fallback">An interactive comparison appears here when JavaScript is on. It shows a strong and a weak acid, or a strong and a weak base, at the same concentration, with their pH, conductivity and rate of reaction.</p>
+          <figcaption>Both beakers hold the same concentration. The particle picture shows the proportion that is ionized (water molecules are left out). Change the concentration: the pH values change, but the strong one always has the far higher ion concentration.</figcaption>
+        </figure>
+
+        <h3>Telling them apart in the lab</h3>
+        <p>Compare solutions of the <b>same concentration</b>, for example 0.10 <span class="unit">mol dm-3</span> HCl and 0.10 <span class="unit">mol dm-3</span> <span class="chem">CH3COOH</span>. The strong acid has a much higher [H<sup>+</sup>], and more ions in total.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Strong acid and weak acid of the same concentration</caption>
+            <thead><tr><th scope="col">Test</th><th scope="col">Strong acid</th><th scope="col">Weak acid</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">pH (meter or universal indicator)</th><td>lower</td><td>higher</td><td>higher [H<sup>+</sup>] in the strong acid</td></tr>
+              <tr><th scope="row">electrical conductivity</th><td>higher</td><td>lower</td><td>more ions carry the current</td></tr>
+              <tr><th scope="row">rate with magnesium or calcium carbonate</th><td>faster (more bubbles)</td><td>slower</td><td>higher [H<sup>+</sup>], so more frequent successful collisions</td></tr>
+              <tr><th scope="row">total volume of gas with excess metal or carbonate</th><td>same</td><td>same</td><td>same amount of acid; the weak acid’s equilibrium shifts to release more H<sup>+</sup> as it is used up</td></tr>
+              <tr><th scope="row">amount of alkali needed to neutralize it</th><td>same</td><td>same</td><td>same amount of acid molecules to neutralize</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Which way does an acid–base equilibrium lie?</h3>
+        <p>Every acid–base reaction has an acid on each side, competing to donate a proton. The equilibrium lies on the side of the <b>weaker</b> acid and the weaker base. For ethanoic acid in water, <span class="chem">H3O+</span> is a stronger acid than <span class="chem">CH3COOH</span>, so the equilibrium lies to the left: most of the acid stays as molecules. For HCl, <span class="chem">H3O+</span> is the weaker acid, so the reaction goes all the way to the right. In general, the stronger an acid, the weaker its conjugate base: <span class="chem">Cl-</span> has almost no tendency to take a proton back.</p>
+
+        <aside class="callout callout--mistake">
+          <p>“A weak acid makes less hydrogen gas with magnesium” is wrong if the acid amounts are equal. It makes the same volume, just more slowly. Also, “strong” does not mean “concentrated”, and “weak” does not mean “dilute”.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>When you compare a strong and a weak acid, say “of the <b>same concentration</b>”, and link the observation to [H<sup>+</sup>] or to the number of ions: “HCl is completely ionized, so it has a higher [H<sup>+</sup>] than ethanoic acid of the same concentration. So it has a lower pH, a higher conductivity and reacts faster with magnesium.”</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>At SL, strength is qualitative. Calculating the pH of a weak acid or base with <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> or p<i>K</i><sub>b</sub> is Additional HL (Reactivity 3.1.10–3.1.11). Do not treat <span class="chem">H2SO4</span> as giving two H<sup>+</sup> ions in a pH calculation unless the question tells you to.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.6" data-count="4" data-title="Strong and weak: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.7 -->
+      <section class="topic-section" id="neutralization" data-toc="Neutralization">
+        <span class="section-code">Reactivity 3.1.7</span>
+        <h2>Neutralization</h2>
+
+        <p>An acid reacts with a base to form a <dfn data-def="An ionic compound formed when the hydrogen of an acid is replaced by a metal ion or an ammonium ion.">salt</dfn> and, usually, water. This is <dfn data-def="The reaction of an acid with a base to form a salt and (usually) water. In aqueous solution: H+(aq) + OH−(aq) → H2O(l).">neutralization</dfn>. The reaction is exothermic.</p>
+        <p>The salt is named from the metal (or ammonium) and the acid: hydrochloric acid gives <b>chlorides</b>, sulfuric acid gives <b>sulfates</b>, nitric acid gives <b>nitrates</b> and ethanoic acid gives <b>ethanoates</b>.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The four reactions you must be able to write</caption>
+            <thead><tr><th scope="col">Acid +</th><th scope="col">Products</th><th scope="col">Example</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">metal oxide</th><td>salt + water</td><td><span class="chem">CuO(s) + H2SO4(aq) -> CuSO4(aq) + H2O(l)</span></td></tr>
+              <tr><th scope="row">metal hydroxide</th><td>salt + water</td><td><span class="chem">NaOH(aq) + HCl(aq) -> NaCl(aq) + H2O(l)</span></td></tr>
+              <tr><th scope="row">metal carbonate</th><td>salt + water + carbon dioxide</td><td><span class="chem">CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)</span></td></tr>
+              <tr><th scope="row">metal hydrogencarbonate</th><td>salt + water + carbon dioxide</td><td><span class="chem">NaHCO3(s) + HCl(aq) -> NaCl(aq) + H2O(l) + CO2(g)</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Ammonia is a base too. It accepts the proton directly, so it forms an ammonium salt with no water: <span class="chem">NH3(aq) + HNO3(aq) -> NH4NO3(aq)</span>.</p>
+
+        <h3>The ionic equation</h3>
+        <p>In a reaction between a strong acid and a strong base in solution, the metal ion and the acid’s anion do not change. They are <b>spectator ions</b>. Leave them out and every such reaction has the same ionic equation:</p>
+        <p class="chem">H+(aq) + OH-(aq) -> H2O(l)</p>
+        <p>For a carbonate the ionic equation is <span class="chem">CO3^2-(aq) + 2H+(aq) -> H2O(l) + CO2(g)</span>. Each one is a proton transfer: the base (<span class="chem">OH-</span>, <span class="chem">O^2-</span>, <span class="chem">CO3^2-</span> or <span class="chem">HCO3-</span>) accepts protons from the acid.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Writing a neutralization equation</h3>
+          <div class="worked__problem">
+            <p>Formulate a balanced equation, with state symbols, for the reaction of nitric acid with solid calcium carbonate.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Name the products">
+              <p class="worked__why">Acid + carbonate gives a salt, water and carbon dioxide. Nitric acid makes nitrates.</p>
+              <div class="worked__math">calcium nitrate + water + carbon dioxide</div>
+            </li>
+            <li data-title="Write the salt formula from the ion charges">
+              <p class="worked__why">The charges must cancel: one <span class="chem">Ca^2+</span> needs two <span class="chem">NO3-</span>.</p>
+              <div class="worked__math"><span class="chem">Ca^2+</span> and <span class="chem">NO3-</span> → <span class="chem">Ca(NO3)2</span></div>
+            </li>
+            <li data-title="Write and balance">
+              <p class="worked__why">The salt has two nitrate ions, so two <span class="chem">HNO3</span> are needed. Then check H, C and O.</p>
+              <div class="worked__math"><span class="chem">CaCO3 + 2HNO3 -> Ca(NO3)2 + H2O + CO2</span></div>
+            </li>
+            <li data-title="Add state symbols">
+              <p class="worked__why">The salt is soluble, water is a liquid and carbon dioxide is a gas.</p>
+              <div class="worked__math"><b><span class="chem">CaCO3(s) + 2HNO3(aq) -> Ca(NO3)2(aq) + H2O(l) + CO2(g)</span></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><span class="chem">CaCO3(s) + 2HNO3(aq) -> Ca(NO3)2(aq) + H2O(l) + CO2(g)</span></p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Acid + carbonate gives carbon dioxide, not hydrogen. Hydrogen comes from acid + a reactive metal, and that is a redox reaction (Reactivity 3.2), not a neutralization.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Get the salt formula right first, from the ion charges, then balance. State symbols are needed only when the question asks for them. An ionic equation must balance in charge as well as in atoms.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.7" data-count="4" data-title="Neutralization: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 3.1.8 -->
+      <section class="topic-section" id="ph-curves" data-toc="pH curves">
+        <span class="section-code">Reactivity 3.1.8</span>
+        <h2>pH curves for strong acid–strong base titrations</h2>
+
+        <p>In a titration, a solution from a burette is added a little at a time to a measured volume of another solution in a conical flask. If you measure the pH after each addition, with a pH meter or a pH probe and data logger, and plot it against the volume added, you get a <dfn data-def="A graph of pH against the volume of titrant added during a titration.">pH curve</dfn>.</p>
+        <p>The <dfn data-def="The point at which stoichiometrically equivalent amounts of acid and base have reacted.">equivalence point</dfn> is the point at which the amounts of acid and base added are exactly enough to react with each other, as the equation says.</p>
+
+        <figure data-s1-widget="r3-1.titration" data-title="Titration curve: strong acid and strong base">
+          <p class="widget__fallback">An interactive titration curve appears here when JavaScript is on. Add base from the burette and watch the pH change, with a steep jump at the equivalence point.</p>
+          <figcaption>Move the burette slider to add the solution. The readout gives the amount in excess and the pH. Try “acid added to base” to see the same curve upside down, and change a concentration to move the equivalence point.</figcaption>
+        </figure>
+
+        <h3>The features to know</h3>
+        <p>For a strong acid in the flask with a strong base added (for example 25.00 cm<sup>3</sup> of 0.100 <span class="unit">mol dm-3</span> HCl with 0.100 <span class="unit">mol dm-3</span> NaOH):</p>
+        <ol>
+          <li><b>Intercept with the pH axis.</b> The curve starts at the pH of the acid alone: −log<sub>10</sub>(0.100) = 1.00.</li>
+          <li><b>A slow rise.</b> Most of the H<sup>+</sup> is still there, so the pH climbs only slowly. Even with 90% of the acid neutralized, [H<sup>+</sup>] has fallen only tenfold or so: about one pH unit.</li>
+          <li><b>A steep, almost vertical section</b> around the equivalence point, from about pH 3 to about pH 11. One drop of base changes the pH by several units.</li>
+          <li><b>The equivalence point</b> is in the middle of the vertical section, at pH 7.00 (at 298 K) and at the volume where amount of base = amount of acid: here 25.00 cm<sup>3</sup>.</li>
+          <li><b>A flattening off</b> after the equivalence point, rising slowly towards the pH of the base itself (pH 13.00 for 0.100 <span class="unit">mol dm-3</span> NaOH).</li>
+        </ol>
+        <p>The pH at the equivalence point is 7 because the solution then holds only a salt of a strong acid and a strong base, such as NaCl, in water.</p>
+        <p>If acid is added from the burette to a base in the flask, the curve has the same features upside down: it starts high, falls slowly, drops steeply through pH 7 at the equivalence point, and levels off at a low pH.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Using a pH curve</h3>
+          <div class="worked__problem">
+            <p>25.00 cm<sup>3</sup> of hydrochloric acid is titrated with 0.100 <span class="unit">mol dm-3</span> sodium hydroxide. The pH curve has its vertical section, and pH 7, at 21.60 cm<sup>3</sup>. Determine the concentration of the acid, and the pH at which the curve starts.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Read the equivalence volume">
+              <p class="worked__why">The equivalence point is the middle of the steep section.</p>
+              <div class="worked__math"><i>V</i>(NaOH) = 21.60 cm<sup>3</sup> = 0.02160 dm<sup>3</sup></div>
+            </li>
+            <li data-title="Amount of base added">
+              <p class="worked__why"><i>n</i> = <i>cV</i>, with the volume in dm<sup>3</sup>.</p>
+              <div class="worked__math"><i>n</i>(NaOH) = 0.100 × 0.02160 = 2.160 × 10<sup>−3</sup> <span class="unit">mol</span></div>
+            </li>
+            <li data-title="Use the 1 : 1 ratio">
+              <p class="worked__why"><span class="chem">HCl + NaOH -> NaCl + H2O</span>, so the amount of acid equals the amount of base.</p>
+              <div class="worked__math"><i>n</i>(HCl) = 2.160 × 10<sup>−3</sup> <span class="unit">mol</span></div>
+            </li>
+            <li data-title="Concentration of the acid">
+              <p class="worked__why">Divide by the volume of acid in dm<sup>3</sup>.</p>
+              <div class="worked__math"><i>c</i>(HCl) = 2.160 × 10<sup>−3</sup> / 0.02500 = <b>0.0864 <span class="unit">mol dm-3</span></b></div>
+            </li>
+            <li data-title="Starting pH">
+              <p class="worked__why">Before any base is added, [H<sup>+</sup>] equals the acid concentration (strong acid).</p>
+              <div class="worked__math">pH = −log<sub>10</sub>(0.0864) = 1.063… = <b>1.06</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>c(HCl) = 0.0864 mol dm<sup>−3</sup>; the curve starts at pH 1.06</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="0.126" data-tolerance="1%" data-sigfigs="3" data-unit="mol dm-3">
+          <div class="tryit__q"><p>20.00 cm<sup>3</sup> of nitric acid is titrated with 0.150 <span class="unit">mol dm-3</span> potassium hydroxide. The equivalence point is at 16.80 cm<sup>3</sup>. Calculate the concentration of the nitric acid.</p></div>
+          <ol class="tryit__hints">
+            <li>Find the amount of KOH: <i>n</i> = <i>cV</i>, with <i>V</i> in dm<sup>3</sup>.</li>
+            <li><span class="chem">HNO3 + KOH -> KNO3 + H2O</span> is 1 : 1. Divide the amount of acid by 0.02000 dm<sup>3</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>n</i>(KOH) = 0.150 × 0.01680 = 2.52 × 10<sup>−3</sup> <span class="unit">mol</span> = <i>n</i>(HNO<sub>3</sub>)</div>
+            <div class="worked__math"><i>c</i>(HNO<sub>3</sub>) = 2.52 × 10<sup>−3</sup> / 0.02000 = 0.126 <span class="unit">mol dm-3</span></div>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="0.8996" data-tolerance="0.02" data-label="pH">
+          <div class="tryit__q"><p>Use your answer above. At what pH does the pH curve for this titration start?</p></div>
+          <ol class="tryit__hints">
+            <li>Nitric acid is a strong acid, so [H<sup>+</sup>] equals its concentration.</li>
+            <li>pH = −log<sub>10</sub>(0.126). A concentration above 0.1 <span class="unit">mol dm-3</span> gives a pH below 1.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">pH = −log<sub>10</sub>(0.126) = 0.8996… = 0.90</div>
+          </div>
+        </div>
+
+        <h3>Doing the titration well</h3>
+        <ul>
+          <li>Rinse the burette with the solution it will hold, and the pipette with the solution it will deliver. Rinse the conical flask with distilled water only.</li>
+          <li>Read the burette at the bottom of the meniscus, at eye level. A burette reading has an uncertainty of ±0.05 cm<sup>3</sup>, and a titre (the difference of two readings) ±0.10 cm<sup>3</sup>.</li>
+          <li>Add the solution drop by drop near the equivalence point, and swirl. Repeat until you have concordant titres (within 0.10 cm<sup>3</sup> of each other).</li>
+        </ul>
+
+        <aside class="callout callout--mistake">
+          <p>The equivalence point is not where the curve starts to level off. It is the midpoint of the steep section. And the starting pH depends on the concentration of the acid: 0.0100 <span class="unit">mol dm-3</span> HCl starts at pH 2.00, not 1.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>A “sketch” of a pH curve earns marks for: the correct starting pH; a gradual rise; a vertical section at the equivalence volume; pH 7 at the equivalence point; and levelling off at a high pH. Label both axes: “pH” and “volume of base added / cm<sup>3</sup>”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>Only monoprotic acids are assessed here, so no curves with two steps (such as <span class="chem">H2SO4</span> or <span class="chem">H3PO4</span>). Curves involving weak acids or weak bases, buffer regions, reading p<i>K</i><sub>a</sub> from a curve, and choosing an indicator are Additional HL (Reactivity 3.1.13–3.1.15).</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r3-1" data-syllabus="Reactivity 3.1.8" data-count="4" data-title="pH curves: quick check"></div>
+      </section>
+
+      <hr class="spectrum">
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="linking" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>These questions connect this topic to others, with short answers.</p>
+
+        <h3>How does a titration find a concentration?</h3>
+        <p>A neutralization goes to completion in a known ratio. At the equivalence point, the amount of the base you added (<i>n</i> = <i>cV</i>) tells you the amount of acid in the flask, through the mole ratio in the equation. A pH curve or an indicator shows you when you have reached that point. (Reactivity 2.1)</p>
+
+        <h3>Why does a weak acid form an equilibrium?</h3>
+        <p>The ionization of a weak acid is reversible: the conjugate base takes protons back. A dynamic equilibrium forms, with the forward and backward rates equal. When H<sup>+</sup> is removed by a metal or a base, the equilibrium shifts to the right and more acid ionizes, which is why the total amount of gas is the same as for a strong acid. (Reactivity 2.3)</p>
+
+        <h3>How are oxides linked to acids and bases?</h3>
+        <p>Metal oxides are basic: their oxide ions accept protons, so they neutralize acids. Many non-metal oxides react with water to form acids, for example <span class="chem">CO2</span> gives carbonic acid. This is behind acid rain and ocean acidification. (Structure 3.1)</p>
+
+        <div data-level="ahl">
+          <h3>Why are logarithmic scales useful for [H<sup>+</sup>]?</h3>
+          <p>[H<sup>+</sup>] spans about 14 powers of ten. A log scale squeezes this range into numbers from about 0 to 14, and makes a tenfold change look like a step of 1. Successive ionization energies (Structure 1.3) are plotted on a log scale for the same reason.</p>
+          <h3>How are polyatomic anions related to common acids?</h3>
+          <p>Many polyatomic anions are conjugate bases of common acids: <span class="chem">NO3-</span> of nitric acid, <span class="chem">HSO4-</span> of sulfuric acid, <span class="chem">CH3COO-</span> of ethanoic acid. The stronger the acid, the more stable (and the weaker as a base) its conjugate anion. (Structure 2.1)</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to level 7. Questions you have not yet answered correctly come first. All questions are original and written in the style of the IB papers.</p>
+        <div data-s1-quiz data-topic="r3-1" data-tier="foundation" data-count="8" data-title="Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r3-1" data-tier="exam" data-count="8" data-title="Exam standard"></div>
+        <div data-s1-quiz data-topic="r3-1" data-tier="challenge" data-count="6" data-title="Challenge: level 7"></div>
+        <p><a class="btn" href="../practice.html">Open the practice arena</a></p>
+      </section>
+
+      <!-- ============================================================ HL POINTER -->
+      <section class="topic-section" id="next-hl" data-toc="Next: Additional HL">
+        <h2>Where this topic continues</h2>
+        <p>This is the end of the SL and HL core for Reactivity 3.1. SL students have now finished the topic.</p>
+        <p>HL students continue on the Additional HL page. It covers pOH, <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> and p<i>K</i><sub>b</sub>, the pH of salt solutions, pH curves for all four combinations of strong and weak acids and bases, indicators, and buffer solutions.</p>
+        <p><a class="btn btn--primary" href="r3-1h.html">Go to 3.1 Additional HL</a></p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r3-1.js"></script>
+<script src="../assets/js/widgets-r3-1.js"></script>
+</body>
+</html>

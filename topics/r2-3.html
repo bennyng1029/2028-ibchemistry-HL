@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.3 How far? The extent of chemical change | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 2.3: dynamic equilibrium, the equilibrium constant K, the extent of reaction and Le Châtelier’s principle. At HL: the reaction quotient Q, equilibrium calculations and the link between K and ΔG°.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 2.3. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.r23-note { margin: 0.5rem 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.r23-equation { margin: 0 0 0.75rem; font-size: 1.05rem; }
+.r23-kexpr { margin: 0.5rem 0 0.75rem; }
+.r23-steps { margin: 0.5rem 0 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink-2); }
+.r23-steps li { margin-bottom: 0.3rem; }
+.r23-actions { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.r23-sliders, .r23-fields { flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.6rem 1.25rem; }
+.r23-field { min-width: 0; }
+.r23-input { width: 100%; max-width: 100%; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.r23-work { margin-top: 0.75rem; max-width: 100%; }
+.r23-work:empty { display: none; }
+.widget__stage .table-scroll { margin: 0.5rem 0 0; }
+.widget__stage .frac { font-size: 0.92em; }
+.widget__stage .table-scroll > table.data.r23-ice { min-width: 0; font-size: 0.88rem; }
+.widget__stage table.data.r23-ice th, .widget__stage table.data.r23-ice td { padding: 0.45rem 0.55rem; }
+.r23-scale { list-style: none; margin: 1rem 0 1.25rem; padding: 0; border-top: 2px solid var(--ink); max-width: 46rem; }
+.r23-scale > li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.75rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.r23-scale b { font-family: var(--font-mono); }
+@media (max-width: 30em) { .r23-scale > li { grid-template-columns: 1fr; gap: 0.2rem; } }
+</style>
+</head>
+<body data-page="r2-3">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r2-3"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 2.3</p>
+      <h1>How far? The extent of chemical change</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can the extent of a reversible reaction be influenced?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>Many reactions do not go to completion. They stop changing while reactants and products are both still present. This topic is about where that point lies and how you can move it. The first four ideas are SL and HL core. The last three, marked Additional HL, are calculations for HL students.</p>
+        <ul class="checklist" data-s1-checklist="r2-3">
+          <li data-id="dynamic-eq" data-level="sl">Describe the characteristics of a physical and a chemical system at dynamic equilibrium.</li>
+          <li data-id="k-expression" data-level="sl">Deduce the equilibrium constant expression, <i>K</i>, from the equation for a homogeneous reaction.</li>
+          <li data-id="k-magnitude" data-level="sl">Use the size of <i>K</i> to judge the extent of a reaction (<i>K</i> ≪ 1, &lt; 1, ≈ 1, &gt; 1, ≫ 1), and know that <i>K</i> depends on temperature.</li>
+          <li data-id="k-reverse" data-level="sl">Find <i>K</i> for the reverse of a reaction at the same temperature.</li>
+          <li data-id="le-chatelier" data-level="sl">Apply Le Châtelier’s principle to predict and explain the effect of changing concentration, pressure or temperature, or adding a catalyst, on the position of equilibrium and on <i>K</i>.</li>
+          <li data-id="q-direction" data-level="ahl">Calculate the reaction quotient, <i>Q</i>, and compare it with <i>K</i> to predict the direction of net reaction.</li>
+          <li data-id="ice-calc" data-level="ahl">Solve equilibrium problems from initial and equilibrium data with an ICE table, converting amounts to concentrations.</li>
+          <li data-id="small-k" data-level="ahl">Use the approximation that, when <i>K</i> is very small, equilibrium and initial reactant concentrations are equal.</li>
+          <li data-id="k-gibbs" data-level="ahl">Calculate <i>K</i> from Δ<i>G</i>° and Δ<i>G</i>° from <i>K</i> with Δ<i>G</i>° = −<i>RT</i> ln <i>K</i>.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ 2.3.1 -->
+      <section class="topic-section" id="dynamic" data-toc="Dynamic equilibrium">
+        <span class="section-code">Reactivity 2.3.1</span>
+        <h2>Dynamic equilibrium</h2>
+        <p>Heat hydrogen and iodine in a sealed flask and they react to form hydrogen iodide. Heat pure hydrogen iodide in a second flask at the same temperature and it breaks down into hydrogen and iodine. The reaction goes both ways. It is <dfn data-def="A reaction that can go in both directions: reactants form products and products re-form reactants. Shown with the ⇌ sign.">reversible</dfn>, written with the sign ⇌:</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span></div>
+          <dl class="eq__legend">
+            <div><dt>→</dt><dd>the forward reaction (left to right)</dd></div>
+            <div><dt>←</dt><dd>the backward reaction (right to left)</dd></div>
+          </dl>
+        </div>
+        <p>Both flasks end up with a mixture of all three gases whose colour stops changing. Look closely at the particles, though, and nothing has stopped. HI molecules are still forming, and other HI molecules are still breaking up. The two reactions are going at the same rate, so they cancel out.</p>
+        <p>This state is called <dfn data-def="The state of a reversible reaction in a closed system when the rates of the forward and backward reactions are equal, so the concentrations of reactants and products stay constant.">dynamic equilibrium</dfn>. It can only be reached in a <dfn data-def="A system that no matter can enter or leave. Energy can still be exchanged with the surroundings.">closed system</dfn>: if a product could escape, the backward reaction would have nothing to work with.</p>
+
+        <aside class="callout callout--key">
+          <p>At dynamic equilibrium in a closed system, the rate of the forward reaction equals the rate of the backward reaction. Both reactions continue, so the concentrations stay constant. They are not, in general, equal.</p>
+        </aside>
+
+        <h3>How equilibrium is reached</h3>
+        <p>At the start there are only reactants, so only the forward reaction can happen, at its fastest. As reactants are used up, the forward rate falls. As products build up, the backward rate rises from zero. Eventually the two rates meet. From then on, every product particle that forms is matched by one that turns back, and the composition no longer changes.</p>
+
+        <figure data-s1-widget="r2-3.dynamic" data-title="Watching equilibrium arrive">
+          <p class="widget__fallback">For A ⇌ B starting with only A: [A] falls and [B] rises, each more and more slowly, then both level off. On the rate graph the forward rate falls and the backward rate rises until the two are equal. Starting with only B gives the same final mixture.</p>
+          <figcaption>Press Play, or drag the time slider. Then start from B instead of A: the same equilibrium mixture is reached from either side. A catalyst gets there sooner but does not change where the lines level off. A larger K gives more B at equilibrium.</figcaption>
+        </figure>
+
+        <h3>Characteristics of a system at equilibrium</h3>
+        <ul>
+          <li>It is a closed system, at constant temperature.</li>
+          <li>The forward and backward rates are equal, and both reactions continue.</li>
+          <li>The concentrations of reactants and products are constant.</li>
+          <li>Macroscopic properties, the ones you can see or measure such as colour, pressure and density, are constant.</li>
+          <li>The same equilibrium can be reached from either direction: from reactants, from products, or from any mixture.</li>
+        </ul>
+
+        <h3>Physical equilibrium</h3>
+        <p>Equilibrium is not only about chemical reactions. Put some water in a sealed flask. Molecules escape from the surface (evaporation) and vapour molecules return to the liquid (condensation). At first evaporation is faster. As the vapour builds up, condensation speeds up until the two rates are equal. The vapour pressure then stays constant even though molecules are still crossing the surface: <span class="chem">H2O(l) &lt;=&gt; H2O(g)</span>. The same is true for bromine in a stoppered jar, where you can see the orange-brown vapour reach a constant colour.</p>
+
+        <aside class="callout callout--mistake">
+          <p>“At equilibrium the reaction has stopped” and “at equilibrium the concentrations are equal” are both wrong. The reactions continue at equal rates, and the concentrations are constant but usually different. A mixture can be 99 % products and still be at equilibrium.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>When asked to describe dynamic equilibrium, say “closed system”, “rates of the forward and backward reactions are equal” and “concentrations remain constant”. Do not write “concentrations are equal”.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You may read that radioactive or heavy isotopes prove that equilibrium is dynamic: a labelled atom added to one side soon turns up on the other. That is good evidence to understand, but you do not need to describe particular experiments.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.1" data-count="4" data-title="Dynamic equilibrium: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.2 -->
+      <section class="topic-section" id="k-expression" data-toc="The equilibrium constant">
+        <span class="section-code">Reactivity 2.3.2</span>
+        <h2>The equilibrium law and the expression for <i>K</i></h2>
+        <p>Start many different mixtures of hydrogen, iodine and hydrogen iodide at the same temperature and let each reach equilibrium. The concentrations at the end are all different. But one combination of them always comes out the same. That combination is set by the equation, and its value is the <dfn data-def="The value of the equilibrium expression, products over reactants with each concentration raised to the power of its coefficient, calculated from equilibrium concentrations. It is constant at a given temperature.">equilibrium constant</dfn>, <i>K</i>.</p>
+        <p>The <dfn data-def="For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b), using equilibrium concentrations at a given temperature.">equilibrium law</dfn> says how to build it from the balanced equation:</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">aA + bB &lt;=&gt; cC + dD</span> &nbsp;&nbsp; <i>K</i> = <span class="frac"><span>[C]<sup><i>c</i></sup>[D]<sup><i>d</i></sup></span><span>[A]<sup><i>a</i></sup>[B]<sup><i>b</i></sup></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>[X]</dt><dd>concentration of X at equilibrium <span class="unit">mol dm-3</span></dd></div>
+            <div><dt>a, b, c, d</dt><dd>coefficients in the balanced equation, used as powers</dd></div>
+            <div><dt>K</dt><dd>equilibrium constant at that temperature (no unit needed)</dd></div>
+          </dl>
+        </div>
+        <ol>
+          <li>Products go on top, reactants underneath.</li>
+          <li>Square brackets mean concentration at equilibrium.</li>
+          <li>Each coefficient becomes the power of its concentration.</li>
+          <li>Terms are multiplied, never added.</li>
+        </ol>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Writing an expression for K</h3>
+          <div class="worked__problem">
+            <p>Deduce the equilibrium constant expression for <span class="chem">CH4(g) + H2O(g) &lt;=&gt; CO(g) + 3H2(g)</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Check that it is homogeneous">
+              <p class="worked__why">Every species is a gas, so they are all in one phase and all appear in K.</p>
+              <div class="worked__math">all (g): homogeneous</div>
+            </li>
+            <li data-title="Products on top">
+              <p class="worked__why">CO has coefficient 1, H<sub>2</sub> has coefficient 3.</p>
+              <div class="worked__math">top: [CO][H<sub>2</sub>]<sup>3</sup></div>
+            </li>
+            <li data-title="Reactants underneath">
+              <p class="worked__why">Both coefficients are 1, so no powers are written.</p>
+              <div class="worked__math">bottom: [CH<sub>4</sub>][H<sub>2</sub>O]</div>
+            </li>
+            <li data-title="Put it together">
+              <p class="worked__why">Check every species appears once, with its coefficient as the power.</p>
+              <div class="worked__math"><i>K</i> = <span class="frac"><span>[CO][H<sub>2</sub>]<sup>3</sup></span><span>[CH<sub>4</sub>][H<sub>2</sub>O]</span></span></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i> = [CO][H<sub>2</sub>]<sup>3</sup> / ([CH<sub>4</sub>][H<sub>2</sub>O])</p></div>
+        </div>
+
+        <p>A <dfn data-def="An equilibrium in which all the reactants and products are in the same phase, for example all gases or all in one solution.">homogeneous</dfn> equilibrium has everything in one phase: all gases, or all dissolved in one solution, or one liquid mixture. In an aqueous reaction, water that is only the solvent does not appear in the equation, so it is not in K. In a reaction such as esterification, where water is made as a product in a liquid mixture, [H<sub>2</sub>O] does appear.</p>
+
+        <figure data-s1-widget="r2-3.kbuilder" data-title="K expression builder">
+          <p class="widget__fallback">Example: for N₂ + 3H₂ ⇌ 2NH₃, K = [NH₃]² / ([N₂][H₂]³). Reversing the equation inverts K; doubling the coefficients squares it.</p>
+          <figcaption>Choose a reaction to see its expression built step by step. Then reverse it or scale it and watch how K changes. The readout uses the size of K to describe the extent of the reaction (the boundaries are a rough guide).</figcaption>
+        </figure>
+
+        <aside class="callout callout--mistake">
+          <p>Coefficients are powers, not multipliers: for <span class="chem">2SO2 + O2 &lt;=&gt; 2SO3</span> the top is [SO<sub>3</sub>]<sup>2</sup>, not 2[SO<sub>3</sub>]. And the expression is always products over reactants for the equation exactly as it is written.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You only need K for homogeneous reactions. Expressions for heterogeneous equilibria (with solids), K<sub>p</sub> in partial pressures, and K<sub>sp</sub> for solubility are not required. Some books write K<sub>c</sub>; the IB uses <i>K</i>. Units of K are not expected.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.2" data-count="4" data-title="Equilibrium constant expressions: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.3 -->
+      <section class="topic-section" id="extent" data-toc="Size of K and extent">
+        <span class="section-code">Reactivity 2.3.3</span>
+        <h2>What the size of <i>K</i> tells you</h2>
+        <p>Products are on top of the expression, so a large K means the equilibrium mixture has a lot of product compared with reactant. The <dfn data-def="The relative amounts of reactants and products in an equilibrium mixture. 'Lies to the right' means mostly products.">position of equilibrium</dfn> lies to the right. A small K means it lies to the left.</p>
+
+        <ul class="r23-scale">
+          <li><b>K ≪ 1</b><span>Mostly reactants. The reaction hardly proceeds (for example K = 10<sup>−10</sup>).</span></li>
+          <li><b>K &lt; 1</b><span>Reactants are favoured, but there is some product.</span></li>
+          <li><b>K ≈ 1</b><span>Significant amounts of both reactants and products.</span></li>
+          <li><b>K &gt; 1</b><span>Products are favoured, with some reactants left.</span></li>
+          <li><b>K ≫ 1</b><span>Mostly products. The reaction goes almost to completion (for example K = 10<sup>10</sup>).</span></li>
+        </ul>
+
+        <aside class="callout callout--key">
+          <p>K tells you how far a reaction goes, not how fast. A reaction with an enormous K can still be too slow to notice. The value of K depends only on temperature: change the temperature and K changes.</p>
+        </aside>
+
+        <h3>K for the reverse reaction</h3>
+        <p>If you write an equation backwards, the products become reactants and the expression turns upside down. So at the same temperature:</p>
+        <div class="eq">
+          <div class="eq__formula"><i>K</i>′ = <span class="frac"><span>1</span><span><i>K</i></span></span></div>
+          <dl class="eq__legend">
+            <div><dt>K</dt><dd>equilibrium constant for the equation as written</dd></div>
+            <div><dt>K′</dt><dd>equilibrium constant for the reverse equation, same temperature</dd></div>
+          </dl>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">K for a reversed equation</h3>
+          <div class="worked__problem">
+            <p>At 700 K, <i>K</i> = 54 for <span class="chem">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>. Calculate <i>K</i> for <span class="chem">2HI(g) &lt;=&gt; H2(g) + I2(g)</span> at 700 K.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write both expressions">
+              <p class="worked__why">Comparing them shows the relationship.</p>
+              <div class="worked__math"><i>K</i> = <span class="frac"><span>[HI]<sup>2</sup></span><span>[H<sub>2</sub>][I<sub>2</sub>]</span></span> &nbsp; <i>K</i>′ = <span class="frac"><span>[H<sub>2</sub>][I<sub>2</sub>]</span><span>[HI]<sup>2</sup></span></span></div>
+            </li>
+            <li data-title="Spot the inversion">
+              <p class="worked__why">One is the other turned upside down, so K′ = 1/K.</p>
+              <div class="worked__math"><i>K</i>′ = 1 / 54 = 0.018518…</div>
+            </li>
+            <li data-title="Round to the data">
+              <p class="worked__why">K was given to 2 significant figures.</p>
+              <div class="worked__math"><i>K</i>′ = <b>0.019</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i>′ = 0.019. Decomposition of HI hardly happens at 700 K, while its formation is favoured.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="1.25e-3" data-tolerance="1%" data-sigfigs="2-3">
+          <div class="tryit__q"><p>At a certain temperature, <i>K</i> = 800 for <span class="chem">2NO(g) + O2(g) &lt;=&gt; 2NO2(g)</span>. Calculate <i>K</i> for <span class="chem">2NO2(g) &lt;=&gt; 2NO(g) + O2(g)</span> at the same temperature.</p></div>
+          <ol class="tryit__hints">
+            <li>Is the second equation the first one reversed, with the same coefficients?</li>
+            <li>Yes, so <i>K</i>′ = 1 / 800.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i>′ = 1 / 800 = 1.25 × 10<sup>−3</sup></div>
+            <p>A large K one way means a small K the other way.</p>
+          </div>
+        </div>
+
+        <p>If you multiply all the coefficients by 2, every power doubles and K is squared. If you halve them, K becomes √K. The guide names only the reverse relationship, but scaling follows from the same rule: the coefficients are the powers.</p>
+
+        <div data-s1-numeric data-answer="400" data-tolerance="1%" data-sigfigs="2-3">
+          <div class="tryit__q"><p>At a certain temperature, <i>K</i> = 20 for <span class="chem">SO2(g) + ½O2(g) &lt;=&gt; SO3(g)</span>. Calculate <i>K</i> for <span class="chem">2SO2(g) + O2(g) &lt;=&gt; 2SO3(g)</span>.</p></div>
+          <ol class="tryit__hints">
+            <li>The second equation is the first with every coefficient doubled. What happens to each power?</li>
+            <li>Each power doubles, so the whole expression is squared: 20<sup>2</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i>′ = <i>K</i><sup>2</sup> = 20<sup>2</sup> = 400</div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The K for a reversed reaction is 1/K, not −K. K is a ratio of concentrations and is always positive.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>You need to know that K depends on temperature and which way it changes (next section). Calculating K at a new temperature (the van ’t Hoff equation) is not required.</p>
+        </aside>
+        <div data-level="ahl">
+          <p>At HL you will connect the size of K to the Gibbs energy change: a negative Δ<i>G</i>° means K &gt; 1. See <a href="#gibbs">K and ΔG°</a> below.</p>
+        </div>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.3" data-count="4" data-title="Size of K and the reverse reaction: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.4 -->
+      <section class="topic-section" id="le-chatelier" data-toc="Le Châtelier’s principle">
+        <span class="section-code">Reactivity 2.3.4</span>
+        <h2>Le Châtelier’s principle</h2>
+        <p>An equilibrium mixture is balanced. Disturb it, by adding a substance, squeezing it or heating it, and it stops being at equilibrium. It then reacts until it reaches a new equilibrium. <dfn data-def="If a system at equilibrium is subjected to a change, the position of equilibrium shifts so as to partially counteract (oppose) the change.">Le Châtelier’s principle</dfn> predicts which way it goes:</p>
+        <aside class="callout callout--key">
+          <p>If a system at equilibrium is subjected to a change, the position of equilibrium shifts in the direction that partially counteracts the change.</p>
+        </aside>
+        <p>“Partially” matters. The system never fully cancels the change. If you add a reactant, some of it is used up, but there is still more of it than before you added it.</p>
+
+        <h3>Changing a concentration</h3>
+        <p>Add a reactant, or remove a product, and the position shifts to the right: the system uses up some of the added reactant, or makes more of the removed product. Remove a reactant, or add a product, and it shifts to the left. K does not change. The new mixture has different concentrations that fit the same K.</p>
+        <p>Example: cobalt(II) chloride solution contains a pink and a blue complex in equilibrium.</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">[Co(H2O)6]^2+(aq) + 4Cl-(aq) &lt;=&gt; [CoCl4]^2-(aq) + 6H2O(l)</span></div>
+          <dl class="eq__legend">
+            <div><dt>[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></dt><dd>pink</dd></div>
+            <div><dt>[CoCl<sub>4</sub>]<sup>2−</sup></dt><dd>blue</dd></div>
+          </dl>
+        </div>
+        <p>Adding concentrated hydrochloric acid (more Cl<sup>−</sup>) turns the solution bluer. Adding silver nitrate removes Cl<sup>−</sup> as a white precipitate of silver chloride and turns it pinker.</p>
+
+        <h3>Changing the pressure</h3>
+        <p>For a reaction of gases, pressure depends on the number of gas molecules. Increasing the pressure (usually by squeezing the mixture into a smaller volume) shifts the position towards the side with fewer gas molecules, because that lowers the pressure again. Decreasing the pressure shifts it towards more gas molecules.</p>
+        <ul>
+          <li><span class="chem">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span>: 4 mol of gas → 2 mol. Higher pressure shifts it right, giving more ammonia.</li>
+          <li><span class="chem">H2(g) + I2(g) &lt;=&gt; 2HI(g)</span>: 2 mol → 2 mol. Pressure has no effect on the position.</li>
+        </ul>
+        <p>K does not change. Squeezing the mixture raises every concentration at once; the shift then brings the ratio back to the same K.</p>
+
+        <h3>Changing the temperature</h3>
+        <p>Temperature is different: it is the only change that alters K. Raising the temperature favours the <b>endothermic</b> direction, which absorbs some of the added heat. Lowering it favours the <b>exothermic</b> direction.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The effect of temperature on K</caption>
+            <thead><tr><th scope="col">Forward reaction</th><th scope="col">Raise the temperature</th><th scope="col">Lower the temperature</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Exothermic (Δ<i>H</i> &lt; 0)</th><td>shifts left; K decreases</td><td>shifts right; K increases</td></tr>
+              <tr><th scope="row">Endothermic (Δ<i>H</i> &gt; 0)</th><td>shifts right; K increases</td><td>shifts left; K decreases</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Example: <span class="chem">2NO2(g) &lt;=&gt; N2O4(g)</span>, Δ<i>H</i> = −57 kJ mol<sup>−1</sup>. NO<sub>2</sub> is brown and N<sub>2</sub>O<sub>4</sub> is colourless. A sealed tube of the mixture turns darker brown in hot water (shift left) and paler in ice (shift right).</p>
+
+        <h3>Adding a catalyst</h3>
+        <p>A catalyst provides an alternative pathway with a lower activation energy for the forward <em>and</em> the backward reaction, so both rates increase by the same factor. Equilibrium is reached sooner, but the position and K do not change.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Summary: effect on position and on K</caption>
+            <thead><tr><th scope="col">Change</th><th scope="col">Position of equilibrium</th><th scope="col">Value of K</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Add a reactant / remove a product</th><td>shifts right</td><td>no change</td></tr>
+              <tr><th scope="row">Increase pressure</th><td>shifts towards fewer gas molecules (no shift if equal)</td><td>no change</td></tr>
+              <tr><th scope="row">Raise temperature</th><td>shifts in the endothermic direction</td><td>changes (up if forward is endothermic)</td></tr>
+              <tr><th scope="row">Add a catalyst</th><td>no change (equilibrium reached sooner)</td><td>no change</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r2-3.lechatelier" data-title="Le Châtelier explorer">
+          <p class="widget__fallback">Adding a reactant or removing a product shifts the position right; K is unchanged. Higher pressure shifts towards fewer gas molecules; K is unchanged. Heating shifts in the endothermic direction and changes K. A catalyst changes neither the position nor K.</p>
+          <figcaption>Pick a system and make changes one at a time. Each change is numbered on the graph. Watch for a sudden jump (a concentration or pressure change) or a smooth drift (a temperature change), and check the readout to see whether K changed. The numbers come from a simple model and show the direction and rough size of each change, not data to learn.</figcaption>
+        </figure>
+
+        <h3>Reading concentration–time graphs</h3>
+        <ul>
+          <li>One line jumps suddenly, then the others adjust: that substance was added or removed.</li>
+          <li>All gas concentrations jump by the same factor at once: the volume (pressure) was changed.</li>
+          <li>No jump, but the lines drift smoothly to new levels: the temperature was changed, and K has a new value.</li>
+          <li>Nothing changes at all: a catalyst was added to a system already at equilibrium.</li>
+        </ul>
+
+        <h3>Rate against yield in industry</h3>
+        <p>In the Haber process, <span class="chem">N2(g) + 3H2(g) &lt;=&gt; 2NH3(g)</span> is exothermic. A low temperature would give a higher equilibrium yield, but the rate would be far too slow. Plants therefore use a compromise temperature, a high pressure (fewer gas molecules on the right; limited by the cost of equipment and energy), an iron catalyst to raise the rate, and they remove ammonia as it forms so that the position keeps shifting right. You will be given the conditions in a question; you do not need to memorize them.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Saying “a catalyst increases the yield” or “increasing pressure increases K” loses marks. A catalyst changes only how fast equilibrium is reached. Only temperature changes K. And for temperature, check both parts: the direction of the shift and the direction of K’s change go together.</p>
+        </aside>
+        <aside class="callout callout--exam">
+          <p>Le Châtelier answers usually score one mark for the direction of shift and one for the reason. Give a specific reason: “fewer moles of gas on the right (2 compared with 4)” or “the forward reaction is exothermic”. “It shifts to oppose the change” on its own does not earn the reason mark.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>Adding an unreactive gas to a container at constant volume, and explanations using partial pressures, are not in the guide. Stick to changes of concentration, pressure (by changing volume), temperature and catalysts.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.4" data-count="5" data-title="Le Châtelier’s principle: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.5 AHL -->
+      <section class="topic-section" id="q" data-level="ahl" data-toc="Reaction quotient Q">
+        <span class="section-code">Reactivity 2.3.5</span>
+        <h2>The reaction quotient, <i>Q</i></h2>
+        <p>K uses equilibrium concentrations. But you can put <em>any</em> set of concentrations into the same expression. The result is the <dfn data-def="The value of the equilibrium expression calculated with the concentrations at a given moment, which need not be equilibrium concentrations.">reaction quotient</dfn>, <i>Q</i>. Comparing Q with K tells you whether a mixture is at equilibrium and, if not, which way it will react.</p>
+        <div class="eq">
+          <div class="eq__formula"><i>Q</i> = <span class="frac"><span>[C]<sup><i>c</i></sup>[D]<sup><i>d</i></sup></span><span>[A]<sup><i>a</i></sup>[B]<sup><i>b</i></sup></span></span> &nbsp; (any moment)</div>
+          <dl class="eq__legend">
+            <div><dt>[X]</dt><dd>concentration of X at the moment considered <span class="unit">mol dm-3</span></dd></div>
+            <div><dt>Q</dt><dd>reaction quotient (same form as K)</dd></div>
+          </dl>
+        </div>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Comparing Q with K</caption>
+            <thead><tr><th scope="col">Comparison</th><th scope="col">Meaning</th><th scope="col">What happens</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><i>Q</i> &lt; <i>K</i></th><td>too little product for equilibrium</td><td>net forward reaction until Q = K</td></tr>
+              <tr><th scope="row"><i>Q</i> = <i>K</i></th><td>at equilibrium</td><td>no net change</td></tr>
+              <tr><th scope="row"><i>Q</i> &gt; <i>K</i></th><td>too much product for equilibrium</td><td>net backward reaction until Q = K</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>This is the reasoning behind Le Châtelier’s principle. Adding a reactant makes the bottom of Q bigger, so Q drops below K, and the forward reaction runs until Q is back up to K. Heating an exothermic reaction does not change Q at that moment, but it lowers K, so now Q &gt; K and the backward reaction runs.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Which way will it go?</h3>
+          <div class="worked__problem">
+            <p>For <span class="chem">N2O4(g) &lt;=&gt; 2NO2(g)</span>, <i>K</i> = 4.6 × 10<sup>−3</sup> at 298 K. A mixture at 298 K has [N<sub>2</sub>O<sub>4</sub>] = 0.050 mol dm<sup>−3</sup> and [NO<sub>2</sub>] = 0.020 mol dm<sup>−3</sup>. Determine the direction of net reaction.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the expression">
+              <p class="worked__why">Q has the same form as K.</p>
+              <div class="worked__math"><i>Q</i> = <span class="frac"><span>[NO<sub>2</sub>]<sup>2</sup></span><span>[N<sub>2</sub>O<sub>4</sub>]</span></span></div>
+            </li>
+            <li data-title="Substitute the concentrations you have">
+              <p class="worked__why">These are not equilibrium values, which is why the result is Q, not K.</p>
+              <div class="worked__math"><i>Q</i> = <span class="frac"><span>(0.020)<sup>2</sup></span><span>0.050</span></span> = 8.0 × 10<sup>−3</sup></div>
+            </li>
+            <li data-title="Compare with K">
+              <p class="worked__why">Q is bigger than K, so there is too much product.</p>
+              <div class="worked__math">8.0 × 10<sup>−3</sup> &gt; 4.6 × 10<sup>−3</sup>: <b>net backward reaction</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Q &gt; K, so NO<sub>2</sub> combines to form N<sub>2</sub>O<sub>4</sub> until Q falls to 4.6 × 10<sup>−3</sup>.</p></div>
+        </div>
+
+        <figure data-s1-widget="r2-3.qmeter" data-title="Q against K">
+          <p class="widget__fallback">If Q is less than K, the reaction goes forward; if Q is greater than K, it goes backward; if they are equal, the mixture is at equilibrium.</p>
+          <figcaption>Move the concentration sliders. Q moves along the powers-of-ten scale and the arrow shows which way it must travel to reach K. Try to find a mixture that is exactly at equilibrium.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="0.125" data-tolerance="1%" data-sigfigs="2-3">
+          <div class="tryit__q"><p>For <span class="chem">2SO2(g) + O2(g) &lt;=&gt; 2SO3(g)</span>, <i>K</i> = 85. A mixture contains [SO<sub>2</sub>] = 0.80, [O<sub>2</sub>] = 0.50 and [SO<sub>3</sub>] = 0.20 mol dm<sup>−3</sup>. Calculate Q. (Then decide which way it will react.)</p></div>
+          <ol class="tryit__hints">
+            <li><i>Q</i> = [SO<sub>3</sub>]<sup>2</sup> / ([SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]).</li>
+            <li><i>Q</i> = 0.040 / (0.64 × 0.50).</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>Q</i> = (0.20)<sup>2</sup> / ((0.80)<sup>2</sup> × 0.50) = 0.040 / 0.32 = 0.125</div>
+            <p>Q = 0.125, much less than K = 85, so there is a net forward reaction: more SO<sub>3</sub> forms.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Do not reverse the comparison. Q &lt; K means the mixture is short of products, so it moves forward. A quick check: the reaction always moves so that Q gets closer to K.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.5" data-count="4" data-title="Reaction quotient: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.6 AHL -->
+      <section class="topic-section" id="ice" data-level="ahl" data-toc="Equilibrium calculations">
+        <span class="section-code">Reactivity 2.3.6</span>
+        <h2>Equilibrium calculations</h2>
+        <p>The equilibrium law lets you work out the composition of an equilibrium mixture. The tool is an <dfn data-def="A table with rows for Initial amounts, the Change on reaching equilibrium, and the Equilibrium amounts, used to organize an equilibrium calculation.">ICE table</dfn>: a row of Initial amounts, a row of Changes, and a row of Equilibrium amounts, with one column per species.</p>
+        <h3>Method in words</h3>
+        <ol>
+          <li>Write the balanced equation and the K expression.</li>
+          <li>Fill in the initial amounts (or concentrations).</li>
+          <li>Use the coefficients as a mole ratio to write every change in terms of one value: known from the data, or <i>x</i>.</li>
+          <li>Equilibrium = initial + change, for every species.</li>
+          <li>If you have amounts in mol, divide by the volume to get concentrations.</li>
+          <li>Substitute equilibrium concentrations into K.</li>
+        </ol>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">K from initial and equilibrium amounts</h3>
+          <div class="worked__problem">
+            <p>0.200 mol of PCl<sub>5</sub> is heated in a sealed 1.50 dm<sup>3</sup> flask. At equilibrium the flask contains 0.120 mol of Cl<sub>2</sub>. <span class="chem">PCl5(g) &lt;=&gt; PCl3(g) + Cl2(g)</span>. Calculate K at this temperature.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Initial row">
+              <p class="worked__why">Only PCl<sub>5</sub> is present at the start.</p>
+              <div class="worked__math">PCl<sub>5</sub> 0.200 mol; PCl<sub>3</sub> 0; Cl<sub>2</sub> 0</div>
+            </li>
+            <li data-title="Change row from the known value">
+              <p class="worked__why">0.120 mol of Cl<sub>2</sub> formed. The ratio is 1 : 1 : 1.</p>
+              <div class="worked__math">PCl<sub>5</sub> −0.120; PCl<sub>3</sub> +0.120; Cl<sub>2</sub> +0.120 mol</div>
+            </li>
+            <li data-title="Equilibrium row">
+              <p class="worked__why">Initial + change.</p>
+              <div class="worked__math">PCl<sub>5</sub> 0.080; PCl<sub>3</sub> 0.120; Cl<sub>2</sub> 0.120 mol</div>
+            </li>
+            <li data-title="Convert to concentrations">
+              <p class="worked__why">1 mol of gas becomes 2 mol, so the volume does not cancel.</p>
+              <div class="worked__math">[PCl<sub>5</sub>] = 0.080 / 1.50 = 0.05333…; [PCl<sub>3</sub>] = [Cl<sub>2</sub>] = 0.120 / 1.50 = 0.0800 mol dm<sup>−3</sup></div>
+            </li>
+            <li data-title="Substitute into K">
+              <p class="worked__why">Round once, at the end, to 3 significant figures.</p>
+              <div class="worked__math"><i>K</i> = <span class="frac"><span>0.0800 × 0.0800</span><span>0.05333</span></span> = <b>0.120</b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i> = 0.120</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Two common slips: forgetting to use the mole ratio in the Change row (2<i>x</i>, not <i>x</i>, for a coefficient of 2), and putting amounts in mol straight into K. Divide by the volume unless the total moles of gas are the same on both sides, and even then it is safer to divide.</p>
+        </aside>
+
+        <h3>When K is very small</h3>
+        <p>If K is very small, the reaction hardly proceeds. The change <i>x</i> is then tiny compared with the starting concentrations of the reactants, so you can treat each reactant’s equilibrium concentration as equal to its initial concentration: <span class="mono">c − <i>x</i> ≈ c</span>. This turns the problem into one you can solve with a square root.</p>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Using the small-K approximation</h3>
+          <div class="worked__problem">
+            <p>At a certain temperature, <i>K</i> = 1.0 × 10<sup>−13</sup> for <span class="chem">2HF(g) &lt;=&gt; H2(g) + F2(g)</span>. Pure HF with an initial concentration of 2.00 mol dm<sup>−3</sup> is allowed to reach equilibrium. Calculate [H<sub>2</sub>] at equilibrium.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Set up the ICE rows with x">
+              <p class="worked__why">Let [H<sub>2</sub>] = [F<sub>2</sub>] = <i>x</i>. By the ratio, 2<i>x</i> of HF reacts.</p>
+              <div class="worked__math">[HF] = 2.00 − 2<i>x</i>; [H<sub>2</sub>] = <i>x</i>; [F<sub>2</sub>] = <i>x</i></div>
+            </li>
+            <li data-title="Make the approximation">
+              <p class="worked__why">K is tiny, so 2<i>x</i> is negligible next to 2.00.</p>
+              <div class="worked__math">2.00 − 2<i>x</i> ≈ 2.00</div>
+            </li>
+            <li data-title="Solve">
+              <p class="worked__why">Substitute and take the square root.</p>
+              <div class="worked__math">1.0 × 10<sup>−13</sup> = <span class="frac"><span><i>x</i><sup>2</sup></span><span>(2.00)<sup>2</sup></span></span>; <i>x</i><sup>2</sup> = 4.0 × 10<sup>−13</sup></div>
+              <div class="worked__math"><i>x</i> = <b>6.3 × 10<sup>−7</sup> mol dm<sup>−3</sup></b></div>
+            </li>
+            <li data-title="Check the approximation">
+              <p class="worked__why">2<i>x</i> is about 1.3 × 10<sup>−6</sup>, far less than 5 % of 2.00.</p>
+              <div class="worked__math">approximation justified</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>[H<sub>2</sub>] = 6.3 × 10<sup>−7</sup> mol dm<sup>−3</sup></p></div>
+        </div>
+
+        <figure data-s1-widget="r2-3.ice" data-title="ICE-table solver">
+          <p class="widget__fallback">ICE tables: Initial, Change (from the mole ratio), Equilibrium, then divide by the volume and substitute into K. For very small K, assume each reactant concentration stays at its initial value.</p>
+          <figcaption>Choose a problem type and a reaction, then change the data. The table and working update as you type. In small-K mode the check compares the approximate answer with the exact one, so you can see when the approximation starts to fail.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="0.0212" data-tolerance="1%" data-sigfigs="3">
+          <div class="tryit__q"><p>0.400 mol of N<sub>2</sub>O<sub>4</sub> is placed in a 2.00 dm<sup>3</sup> vessel. At equilibrium there is 0.120 mol of NO<sub>2</sub>. Calculate K for <span class="chem">N2O4(g) &lt;=&gt; 2NO2(g)</span>.</p></div>
+          <ol class="tryit__hints">
+            <li>By the 1 : 2 ratio, 0.060 mol of N<sub>2</sub>O<sub>4</sub> reacted, so 0.340 mol is left.</li>
+            <li>[N<sub>2</sub>O<sub>4</sub>] = 0.170 and [NO<sub>2</sub>] = 0.0600 mol dm<sup>−3</sup>. K = (0.0600)<sup>2</sup> / 0.170.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i> = (0.0600)<sup>2</sup> / 0.170 = 0.0212</div>
+            <p>Using amounts instead of concentrations would give 0.0424, twice too big.</p>
+          </div>
+        </div>
+
+        <div data-s1-numeric data-answer="8.0e-4" data-tolerance="2%" data-sigfigs="2-3" data-unit="mol dm-3">
+          <div class="tryit__q"><p>For <span class="chem">N2(g) + O2(g) &lt;=&gt; 2NO(g)</span>, <i>K</i> = 4.0 × 10<sup>−6</sup>. Starting with [N<sub>2</sub>] = 0.80 and [O<sub>2</sub>] = 0.20 mol dm<sup>−3</sup>, calculate [NO] at equilibrium.</p></div>
+          <ol class="tryit__hints">
+            <li>Assume [N<sub>2</sub>] and [O<sub>2</sub>] do not change noticeably.</li>
+            <li>[NO]<sup>2</sup> = 4.0 × 10<sup>−6</sup> × 0.80 × 0.20.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">[NO]<sup>2</sup> = 6.4 × 10<sup>−7</sup>; [NO] = 8.0 × 10<sup>−4</sup> mol dm<sup>−3</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>State the approximation in words when you use it: “K is very small, so [reactant] at equilibrium ≈ [reactant] initially”. The markscheme often gives a mark for it.</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>Quadratic equations will not be assessed. If an equilibrium problem seems to need the quadratic formula, look for a perfect square or for the small-K approximation.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.6" data-count="5" data-title="Equilibrium calculations: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.3.7 AHL -->
+      <section class="topic-section" id="gibbs" data-level="ahl" data-toc="K and ΔG°">
+        <span class="section-code">Reactivity 2.3.7</span>
+        <h2>The equilibrium constant and Gibbs energy</h2>
+        <p>In <a href="r1-4.html">Reactivity 1.4</a> you use the standard Gibbs energy change, Δ<i>G</i>°, to judge whether a reaction is spontaneous. K and Δ<i>G</i>° are two measures of the same thing: where the position of equilibrium lies. They are linked by:</p>
+        <div class="eq">
+          <div class="eq__formula">Δ<i>G</i>° = −<i>RT</i> ln <i>K</i></div>
+          <dl class="eq__legend">
+            <div><dt>ΔG°</dt><dd>standard Gibbs energy change <span class="unit">J mol-1</span></dd></div>
+            <div><dt>R</dt><dd>gas constant, 8.31 <span class="unit">J K-1 mol-1</span></dd></div>
+            <div><dt>T</dt><dd>temperature <span class="unit">K</span></dd></div>
+            <div><dt>K</dt><dd>equilibrium constant at T</dd></div>
+          </dl>
+        </div>
+        <aside class="callout callout--booklet">
+          <p>Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> and <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> are in the data booklet. Rearranged: ln <i>K</i> = −Δ<i>G</i>° / <i>RT</i>, so <i>K</i> = e<sup>−Δ<i>G</i>°/<i>RT</i></sup>.</p>
+        </aside>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Sign of ΔG° and size of K</caption>
+            <thead><tr><th scope="col">Δ<i>G</i>°</th><th scope="col">ln <i>K</i></th><th scope="col"><i>K</i></th><th scope="col">Position</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">negative</th><td>positive</td><td>&gt; 1</td><td>products favoured</td></tr>
+              <tr><th scope="row">zero</th><td>0</td><td>1</td><td>similar amounts of both</td></tr>
+              <tr><th scope="row">positive</th><td>negative</td><td>&lt; 1</td><td>reactants favoured</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">K from ΔG°</h3>
+          <div class="worked__problem">
+            <p>For a reaction at 298 K, Δ<i>G</i>° = −33.0 kJ mol<sup>−1</sup>. Calculate K.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Convert to joules">
+              <p class="worked__why">R is in J K<sup>−1</sup> mol<sup>−1</sup>, so ΔG° must be in J mol<sup>−1</sup>.</p>
+              <div class="worked__math">Δ<i>G</i>° = −33.0 kJ mol<sup>−1</sup> = −33 000 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Find ln K">
+              <p class="worked__why">Rearrange ΔG° = −RT ln K.</p>
+              <div class="worked__math">ln <i>K</i> = <span class="frac"><span>−(−33 000)</span><span>8.31 × 298</span></span> = 13.326</div>
+            </li>
+            <li data-title="Take the exponential">
+              <p class="worked__why">Use e<sup>x</sup>, not 10<sup>x</sup>: the equation uses the natural logarithm.</p>
+              <div class="worked__math"><i>K</i> = e<sup>13.326</sup> = 6.13 × 10<sup>5</sup></div>
+            </li>
+            <li data-title="Round and check">
+              <p class="worked__why">ΔG° is negative, so K must be greater than 1. It is.</p>
+              <div class="worked__math"><i>K</i> = <b>6.13 × 10<sup>5</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>K</i> = 6.13 × 10<sup>5</sup>: products strongly favoured.</p></div>
+        </div>
+
+        <figure data-s1-widget="r2-3.gibbs" data-title="From ΔG° to K and back">
+          <p class="widget__fallback">ln K = −ΔG° / RT, with ΔG° in J mol⁻¹ and T in K. A ΔG° of −20 kJ mol⁻¹ at 298 K gives K ≈ 3.2 × 10³; +20 kJ mol⁻¹ gives K ≈ 3.1 × 10⁻⁴.</p>
+          <figcaption>Move ΔG° and the temperature, or switch to “ΔG° from K” and type a value of K. Notice how a few tens of kJ mol<sup>−1</sup> change K by many powers of ten.</figcaption>
+        </figure>
+
+        <div data-s1-numeric data-answer="27.05" data-tolerance="1%" data-sigfigs="2-3" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>An equilibrium has <i>K</i> = 1.8 × 10<sup>−5</sup> at 298 K. Calculate Δ<i>G</i>°, in kJ mol<sup>−1</sup>.</p></div>
+          <ol class="tryit__hints">
+            <li>Δ<i>G</i>° = −<i>RT</i> ln <i>K</i>. ln(1.8 × 10<sup>−5</sup>) is negative, so expect a positive answer.</li>
+            <li>−8.31 × 298 × (−10.93) gives J mol<sup>−1</sup>. Divide by 1000.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">Δ<i>G</i>° = −8.31 × 298 × ln(1.8 × 10<sup>−5</sup>) = +27 055 J mol<sup>−1</sup> = +27.1 kJ mol<sup>−1</sup></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Putting ΔG° in kJ mol<sup>−1</sup> with R = 8.31 gives a K close to 1 every time, which is a factor-of-1000 error in the exponent. Use J mol<sup>−1</sup>, T in kelvin, and ln (not log).</p>
+        </aside>
+        <aside class="callout callout--scope">
+          <p>The equation Δ<i>G</i> = Δ<i>G</i>° + <i>RT</i> ln <i>Q</i>, for mixtures that are not at equilibrium, belongs to Reactivity 1.4, not here. In this topic you only need Δ<i>G</i>° = −<i>RT</i> ln <i>K</i>.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-3" data-syllabus="Reactivity 2.3.7" data-count="4" data-title="K and ΔG°: quick check"></div>
+      </section>
+
+      <!-- ============================================================ SCOPE -->
+      <section class="topic-section" id="not-here" data-toc="What is not in 2.3">
+        <h2>Where this topic stops</h2>
+        <p>Equilibrium is a big subject in university chemistry. This table shows what the IB asks for and what you can leave alone.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>In, elsewhere, or not needed</caption>
+            <thead><tr><th scope="col">Idea</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Dynamic equilibrium, K expressions for homogeneous reactions, size of K, K for the reverse reaction, Le Châtelier</th><td>SL and HL core (2.3.1–2.3.4)</td></tr>
+              <tr><th scope="row">Q, ICE-table calculations, the small-K approximation, Δ<i>G</i>° = −<i>RT</i> ln <i>K</i></th><td>Additional HL (2.3.5–2.3.7)</td></tr>
+              <tr><th scope="row">K<sub>a</sub>, K<sub>b</sub>, K<sub>w</sub> and pH</th><td>Elsewhere: Reactivity 3.1</td></tr>
+              <tr><th scope="row">Δ<i>G</i> = Δ<i>G</i>° + <i>RT</i> ln <i>Q</i>; Δ<i>G</i>° = Δ<i>H</i>° − <i>T</i>Δ<i>S</i>°</th><td>Elsewhere: Reactivity 1.4 (HL)</td></tr>
+              <tr><th scope="row">K for heterogeneous equilibria, K<sub>p</sub> and partial pressures, K<sub>sp</sub></th><td>Not in the IB guide</td></tr>
+              <tr><th scope="row">Solving quadratic equations for equilibrium concentrations</th><td>Not assessed</td></tr>
+              <tr><th scope="row">Van ’t Hoff equation; adding an inert gas at constant volume</th><td>Not in the IB guide</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links" data-toc="Linking it up">
+        <h2>Linking it up</h2>
+        <p>These questions connect equilibrium with other parts of the course. Here are short answers.</p>
+
+        <h3>How are physical equilibria such as liquid–vapour related to the particle model?</h3>
+        <p>In a sealed container, the fastest particles at the surface of a liquid escape, and vapour particles that hit the surface are captured. When the two rates are equal the vapour pressure is constant. Structure 1.1 describes the particles; this topic adds the idea that both processes keep going.</p>
+
+        <h3>Why do industrial processes often run at conditions that do not give the highest yield?</h3>
+        <p>Because rate matters as much as yield. Conditions that favour a high equilibrium yield, such as a low temperature for an exothermic reaction, can make the rate too slow (Reactivity 2.2). Plants choose a compromise and use a catalyst to get to equilibrium faster.</p>
+
+        <h3>How are K<sub>a</sub>, K<sub>b</sub> and K<sub>w</sub> related to K?</h3>
+        <p>They are equilibrium constants for particular reactions with water: ionization of an acid, a base, or water itself. They follow the same equilibrium law and depend only on temperature. You meet them in Reactivity 3.1.</p>
+
+        <div data-level="ahl">
+          <h3>Where else is the small-K approximation used?</h3>
+          <p>In weak-acid pH calculations (Reactivity 3.1, HL). A weak acid ionizes so little that its equilibrium concentration is taken as equal to its starting concentration, exactly as in this topic.</p>
+
+          <h3>How are ΔG°, K and E° connected?</h3>
+          <p>Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> links Gibbs energy to the position of equilibrium. In Reactivity 3.2 (HL), Δ<i>G</i>° = −<i>nFE</i>° links it to cell potentials. So a large positive E° means a negative Δ<i>G</i>° and a large K.</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice" data-toc="Exam-style practice">
+        <h2>Exam-style practice</h2>
+        <p>Work through the three levels in order. Questions you have not yet answered correctly come up first. In “SL core only” mode the Additional HL questions are left out.</p>
+
+        <h3>Foundation: one idea at a time</h3>
+        <div data-s1-quiz data-topic="r2-3" data-tier="foundation" data-count="6" data-title="2.3 foundation"></div>
+
+        <h3>Exam standard</h3>
+        <div data-s1-quiz data-topic="r2-3" data-tier="exam" data-count="6" data-title="2.3 exam standard"></div>
+
+        <h3>Challenge: level 7 stretch</h3>
+        <div data-s1-quiz data-topic="r2-3" data-tier="challenge" data-count="4" data-title="2.3 challenge"></div>
+
+        <div data-level="ahl" data-no-badge>
+          <h3>Additional HL only</h3>
+          <div data-s1-quiz data-topic="r2-3" data-level="ahl" data-count="6" data-title="2.3 Additional HL: Q, K calculations and ΔG°"></div>
+        </div>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../data/questions-r2-3.js"></script>
+<script src="../assets/js/widgets-r2-3.js"></script>
+</body>
+</html>

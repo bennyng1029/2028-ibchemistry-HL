@@ -1,14 +1,23 @@
 # Structure Lab
 
-An interactive study guide to the **Structure** theme of **IB Chemistry** (SL and Additional HL, syllabus
-for first assessment 2025):
+An interactive study guide to the **Structure** and **Reactivity** themes of **IB Chemistry** (SL and
+Additional HL, syllabus for first assessment 2025):
 
 - **Structure 1.** Models of the particulate nature of matter (1.1 to 1.5)
 - **Structure 2.** Models of bonding and structure (2.1 to 2.4)
 - **Structure 3.** Classification of matter (3.1 and 3.2)
+- **Reactivity 1.** What drives chemical reactions? (1.1 to 1.4)
+- **Reactivity 2.** How much, how fast and how far? (2.1 to 2.3)
+- **Reactivity 3.** What are the mechanisms of chemical change? (3.1 to 3.4)
 
-There are 13 topic pages (1.1 to 1.5, 2.1 to 2.4 and 3.1 to 3.2, with separate Additional HL pages for
-2.2 and 3.2), ten guided virtual labs, a home page and a mixed practice page.
+There are 28 topic pages: 13 for Structure (1.1 to 1.5, 2.1 to 2.4 and 3.1 to 3.2, with separate
+Additional HL pages for 2.2 and 3.2) and 15 for Reactivity (1.1 to 1.4, 2.1 to 2.3 and 3.1 to 3.4, with
+separate Additional HL pages for 2.2, 3.1, 3.2 and 3.4; 1.4 is Additional HL only). There are also ten
+guided virtual labs, a home page and a mixed practice page.
+
+The Reactivity pages are in English only so far: they have no translation overlays yet, so they show
+English in every language. Their scope notes (`docs/research/*-reactivity*.md`) were written from
+secondary sources and still need checking line by line against the official guide and data booklet.
 
 The **Labs** are practicals you might do in school, run as virtual experiments: separating mixtures,
 chromatography, heating curves, flame tests and spectra, empirical formulas, standard solutions and
@@ -49,10 +58,11 @@ account and no server. Progress is saved in your own browser (`localStorage`) an
 ## Structure
 
 ```
-index.html                  home: the three strands and their topics, how to study, exam facts, progress
+index.html                  home: the six strands and their topics, how to study, exam facts, progress
 practice.html               mixed practice across all topics, with filters and mistake review
 labs.html                   the labs, grouped by strand, with progress
-topics/<id>.html            one page per topic: s1-1 … s1-5, s2-1, s2-2, s2-2h, s2-3, s2-4, s3-1, s3-2, s3-2h
+topics/<id>.html            one page per topic: s1-1 … s1-5, s2-1, s2-2, s2-2h, s2-3, s2-4, s3-1, s3-2, s3-2h,
+                            r1-1 … r1-4, r2-1, r2-2, r2-2h, r2-3, r3-1, r3-1h, r3-2, r3-2h, r3-3, r3-4, r3-4h
 labs/<id>.html              one page per lab: lab-separation, lab-chromatography … lab-periodicity
 assets/css/site.css         the design system (tokens, light and dark themes, all components)
 assets/js/chem.js           formulas, numbers, sig figs, answer checking, constants, element table (Z = 1–118)

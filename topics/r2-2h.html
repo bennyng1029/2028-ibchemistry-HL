@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.2 How fast? Additional HL | Structure Lab</title>
+<meta name="description" content="IB Chemistry Reactivity 2.2, Additional HL: rate equations from initial rates, orders of reaction and their graphs, the rate constant and its units, reaction mechanisms, the rate-determining step, molecularity, multistep energy profiles and the Arrhenius equation.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Reactivity 2.2 Additional HL. Existing tokens only. */
+.r22h-ctl, .r22h-ctlgroup { flex: 0 1 auto; min-width: 0; }
+.r22h-ctlgroup { display: flex; }
+.r22h-seg { flex-wrap: wrap; max-width: 100%; }
+.r22h-msg { margin: 0.75rem auto 0; padding: 0.6rem 0.8rem; border: 1px solid var(--line-strong); border-left-width: 4px; background: var(--surface-2); max-width: 44rem; }
+.r22h-msg[hidden] { display: none; }
+.r22h-msg p { margin: 0; }
+.r22h-msg[data-tone="bad"] { border-color: var(--bad); background: var(--bad-soft); }
+.r22h-msg[data-tone="ok"] { border-color: var(--ok); background: var(--ok-soft); }
+.r22h-msg[data-tone="warn"] { border-color: var(--amber-line); background: var(--amber-soft); }
+.r22h-note { max-width: 44rem; margin: 0 auto 0.6rem; font-size: 0.95rem; }
+.r22h-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.6rem 1rem; max-width: 44rem; margin: 0.9rem auto 0; align-items: end; }
+.r22h-form .btn-row { grid-column: 1 / -1; }
+.r22h-field { min-width: 0; }
+.r22h-field .select, .r22h-num { width: 100%; max-width: 13rem; }
+.r22h-working { max-width: 44rem; margin: 0.75rem auto 0; }
+.r22h-working[hidden] { display: none; }
+.r22h-table { margin: 0 auto; }
+.r22h-mech-head { max-width: 46rem; margin: 0 auto; }
+.r22h-mech-head p { margin: 0 0 0.35rem; }
+.r22h-steps { max-width: 46rem; margin: 0.4rem auto 0.8rem; padding-left: 0; list-style: none; display: grid; gap: 0.4rem; }
+.r22h-step { border: 1px solid var(--line); border-left-width: 4px; padding: 0.4rem 0.6rem; background: var(--surface); }
+.r22h-step.is-slow { border-color: var(--accent); }
+.r22h-step__n { font-weight: 700; margin-right: 0.3rem; }
+.r22h-tag { display: inline-block; font-size: 0.8rem; font-family: var(--font-mono); border: 1px solid var(--line-strong); padding: 0 0.35rem; margin: 0.15rem 0.15rem 0 0; color: var(--ink-2); }
+.r22h-tag--on { border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.r22h-checks { max-width: 46rem; margin: 0.8rem auto 0; padding-left: 1.2rem; }
+.r22h-checks li { margin: 0.2rem 0; }
+.r22h-chart { max-width: 46rem; margin: 0 auto 0.8rem; }
+</style>
+</head>
+<body data-page="r2-2h">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="r2-2h"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Reactivity 2.2 · Additional HL</p>
+      <h1>How fast? Additional HL</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can the rate of a reaction be controlled?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <!-- ============================================================ GOALS -->
+      <section class="topic-section" id="goals" data-toc="What you need to do">
+        <h2>What you need to be able to do</h2>
+        <p>Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.</p>
+        <ul class="checklist" data-s1-checklist="r2-2h">
+          <li data-id="rate-eq-exp" data-level="ahl">Explain why a rate equation can only be found by experiment.</li>
+          <li data-id="initial-rates" data-level="ahl">Deduce the orders and the rate equation from a table of initial rates.</li>
+          <li data-id="order-def" data-level="ahl">State what the order with respect to a reactant and the overall order mean.</li>
+          <li data-id="order-graphs" data-level="ahl">Sketch and identify concentration–time and rate–concentration graphs for zero, first and second order.</li>
+          <li data-id="k-calc" data-level="ahl">Calculate k, or a missing rate or concentration, from the rate equation.</li>
+          <li data-id="k-units" data-level="ahl">Deduce the units of k from the overall order.</li>
+          <li data-id="mech-steps" data-level="ahl">Explain that many reactions happen in elementary steps, and that the slowest step sets the rate.</li>
+          <li data-id="mech-evaluate" data-level="ahl">Evaluate a proposed mechanism against the overall equation and the rate equation.</li>
+          <li data-id="mech-intermediate" data-level="ahl">Recognize the intermediates (and any catalyst) in a mechanism.</li>
+          <li data-id="profile-ts" data-level="ahl">Distinguish an intermediate from a transition state, and find both on an energy profile.</li>
+          <li data-id="profile-construct" data-level="ahl">Sketch and interpret the energy profile of a multistep reaction, including the Ea of the rate-determining step.</li>
+          <li data-id="molecularity" data-level="ahl">Use the terms unimolecular, bimolecular and termolecular for an elementary step.</li>
+          <li data-id="k-temp" data-level="ahl">Describe how the rate constant changes with temperature.</li>
+          <li data-id="arrhenius-plot" data-level="ahl">Use a graph of ln k against 1/T to find the activation energy.</li>
+          <li data-id="arrhenius-two" data-level="ahl">Find the activation energy from rate constants at two temperatures.</li>
+          <li data-id="arrhenius-a" data-level="ahl">Explain what the Arrhenius factor A stands for, and find it from data.</li>
+        </ul>
+      </section>
+
+      <!-- ============================================================ RECAP -->
+      <section class="topic-section" id="recap" data-toc="Before you start">
+        <h2>Before you start</h2>
+        <p>This page builds on the SL and HL core content of Reactivity 2.2. Check that you can do these things first. If one is not secure, go back to <a href="r2-2.html">2.2 How fast? The rate of chemical change</a>.</p>
+        <ul>
+          <li>Define the <strong>rate of reaction</strong> as the change in concentration of a reactant or product per unit time, in <span class="unit">mol dm-3 s-1</span>.</li>
+          <li>Find a rate from the gradient of a <strong>tangent</strong> to a concentration–time graph. The <strong>initial rate</strong> is the gradient at time zero.</li>
+          <li>Explain that particles react only when they collide with energy of at least the <strong>activation energy</strong>, E<sub>a</sub>, and with the right orientation.</li>
+          <li>Use a <strong>Maxwell–Boltzmann</strong> curve to explain why a higher temperature gives a larger proportion of collisions with E ≥ E<sub>a</sub>.</li>
+          <li>Explain that a <strong>catalyst</strong> provides an alternative reaction pathway with a lower activation energy, and sketch a one-step energy profile with and without one.</li>
+        </ul>
+        <p>The core page explains rate in words and pictures. This page makes it quantitative. It takes the <strong>rate equation</strong> first, because you need it to test a mechanism. Then it looks at <strong>mechanisms</strong> step by step, and finishes with the <strong>Arrhenius equation</strong>, which links the rate constant to temperature and activation energy.</p>
+      </section>
+
+      <!-- ============================================================ 2.2.9 -->
+      <section class="topic-section" id="rate-equations" data-toc="Rate equations">
+        <span class="section-code">Reactivity 2.2.9</span>
+        <h2>Rate equations come from experiments</h2>
+
+        <p>For a reaction between A and B, the rate usually depends on the concentrations of the reactants. The <dfn data-def="An equation that shows how the rate depends on the concentration of each reactant: rate = k[A]^m[B]^n.">rate equation</dfn> (or rate law) shows exactly how:</p>
+
+        <div class="eq">
+          <div class="eq__formula">rate = <i>k</i>[A]<sup><i>m</i></sup>[B]<sup><i>n</i></sup></div>
+          <dl class="eq__legend">
+            <div><dt>rate</dt><dd>rate of reaction <span class="unit">mol dm-3 s-1</span></dd></div>
+            <div><dt>k</dt><dd>rate constant (its units depend on <i>m</i> + <i>n</i>)</dd></div>
+            <div><dt>[A], [B]</dt><dd>concentrations of the reactants <span class="unit">mol dm-3</span></dd></div>
+            <div><dt>m, n</dt><dd>orders with respect to A and B (0, 1 or 2; no units)</dd></div>
+          </dl>
+        </div>
+
+        <p>The powers <i>m</i> and <i>n</i> are <strong>not</strong> the coefficients in the balanced equation. They depend on the mechanism, the series of steps by which the reaction really happens. You cannot see the mechanism in the equation, so the rate equation can only be found by experiment.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: for <span class="chem">2NO + 2H2 -> N2 + 2H2O</span> the rate equation is rate = <i>k</i>[NO]<sup>2</sup>[H<sub>2</sub>]<sup>2</sup>. In fact experiments give rate = <i>k</i>[NO]<sup>2</sup>[H<sub>2</sub>]. Never write a rate equation from the coefficients. The one exception is a single elementary step, which you will meet in the mechanisms section.</p>
+        </aside>
+
+        <h3>The initial-rates method</h3>
+        <p>You run the reaction several times at the same temperature. Each time you change the starting concentration of <strong>one</strong> reactant and keep the others the same. You measure the <strong>initial rate</strong>, because at time zero you know every concentration exactly, and no product has yet built up.</p>
+        <ul>
+          <li>Concentration × 2, rate unchanged: order 0 (2<sup>0</sup> = 1).</li>
+          <li>Concentration × 2, rate × 2: order 1 (2<sup>1</sup> = 2).</li>
+          <li>Concentration × 2, rate × 4: order 2 (2<sup>2</sup> = 4).</li>
+        </ul>
+        <p>The factor is not always 2. If a concentration is tripled, a first-order rate triples and a second-order rate goes up 3<sup>2</sup> = 9 times.</p>
+
+        <figure data-s1-widget="r2-2h.rates" data-title="Initial-rates explorer" data-kicker="Virtual experiment">
+          <p class="widget__fallback">An interactive initial-rates table appears here. Example data: doubling [A] doubles the rate (first order in A); doubling [B] leaves the rate unchanged (zero order in B), so rate = k[A].</p>
+          <figcaption>Each mystery reaction has a hidden rate equation. Choose [A] and [B] and run an experiment. Change one concentration at a time, deduce both orders, then calculate k from any one experiment and choose its units. The rates are simulated and given to 3 significant figures.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 1">
+          <h3 class="worked__title">A rate equation with three reactants</h3>
+          <div class="worked__problem">
+            <p>Propanone reacts with iodine in acid solution. The acid (<span class="chem">H+</span>) is a catalyst.</p>
+            <p><span class="chem">CH3COCH3 + I2 -> CH3COCH2I + HI</span></p>
+            <div class="table-scroll">
+              <table class="data">
+                <caption>Initial rates at 25 °C (given data)</caption>
+                <thead><tr><th scope="col">Experiment</th><th scope="col" class="num">[<span class="chem">CH3COCH3</span>] / <span class="unit">mol dm-3</span></th><th scope="col" class="num">[<span class="chem">I2</span>] / <span class="unit">mol dm-3</span></th><th scope="col" class="num">[<span class="chem">H+</span>] / <span class="unit">mol dm-3</span></th><th scope="col" class="num">Initial rate / <span class="unit">mol dm-3 s-1</span></th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">1</th><td class="num">0.200</td><td class="num">0.00200</td><td class="num">0.100</td><td class="num">8.40 × 10<sup>−7</sup></td></tr>
+                  <tr><th scope="row">2</th><td class="num">0.400</td><td class="num">0.00200</td><td class="num">0.100</td><td class="num">1.68 × 10<sup>−6</sup></td></tr>
+                  <tr><th scope="row">3</th><td class="num">0.400</td><td class="num">0.00400</td><td class="num">0.100</td><td class="num">1.68 × 10<sup>−6</sup></td></tr>
+                  <tr><th scope="row">4</th><td class="num">0.200</td><td class="num">0.00200</td><td class="num">0.300</td><td class="num">2.52 × 10<sup>−6</sup></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Deduce the order with respect to each reactant and the rate equation.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Propanone: experiments 1 and 2">
+              <p class="worked__why">Only [propanone] changes between these two experiments.</p>
+              <div class="worked__math">[propanone] × 2;  rate × (1.68 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 2</div>
+              <div class="worked__math">2 = 2<sup>1</sup>, so <b>first order</b> in propanone</div>
+            </li>
+            <li data-title="Iodine: experiments 2 and 3">
+              <p class="worked__why">Only [<span class="chem">I2</span>] changes between these two.</p>
+              <div class="worked__math">[I<sub>2</sub>] × 2;  rate × 1 (no change)</div>
+              <div class="worked__math">1 = 2<sup>0</sup>, so <b>zero order</b> in iodine</div>
+            </li>
+            <li data-title="Acid: experiments 1 and 4">
+              <p class="worked__why">Only [<span class="chem">H+</span>] changes. This time the factor is 3, not 2.</p>
+              <div class="worked__math">[H<sup>+</sup>] × 3;  rate × (2.52 × 10<sup>−6</sup> ÷ 8.40 × 10<sup>−7</sup>) = × 3</div>
+              <div class="worked__math">3 = 3<sup>1</sup>, so <b>first order</b> in H<sup>+</sup></div>
+            </li>
+            <li data-title="Write the rate equation">
+              <p class="worked__why">A zero-order reactant is left out, because [I<sub>2</sub>]<sup>0</sup> = 1.</p>
+              <div class="worked__math">rate = <i>k</i>[CH<sub>3</sub>COCH<sub>3</sub>][H<sup>+</sup>]</div>
+              <p>Iodine is in the overall equation but not in the rate equation. So iodine must react only in a fast step that comes after the slow step. The catalyst, <span class="chem">H+</span>, does appear in the rate equation.</p>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>First order in propanone, zero order in iodine, first order in <span class="chem">H+</span>: rate = <i>k</i>[CH<sub>3</sub>COCH<sub>3</sub>][H<sup>+</sup>], second order overall.</p></div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>Show which two experiments you compared and the factor for the concentration and for the rate, for example “experiments 1 and 2: [A] doubles, rate doubles, so first order”. A bare order with no comparison can lose the mark.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="5.00e-4" data-tolerance="1%" data-sigfigs="2-3" data-unit="mol dm-3 s-1">
+          <div class="tryit__q">
+            <p>For the reaction of P with Q at constant temperature:</p>
+            <div class="table-scroll">
+              <table class="data">
+                <caption>Initial rates (given data)</caption>
+                <thead><tr><th scope="col">Experiment</th><th scope="col" class="num">[P] / <span class="unit">mol dm-3</span></th><th scope="col" class="num">[Q] / <span class="unit">mol dm-3</span></th><th scope="col" class="num">Initial rate / <span class="unit">mol dm-3 s-1</span></th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">1</th><td class="num">0.10</td><td class="num">0.10</td><td class="num">2.00 × 10<sup>−4</sup></td></tr>
+                  <tr><th scope="row">2</th><td class="num">0.30</td><td class="num">0.10</td><td class="num">6.00 × 10<sup>−4</sup></td></tr>
+                  <tr><th scope="row">3</th><td class="num">0.10</td><td class="num">0.20</td><td class="num">2.00 × 10<sup>−4</sup></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Calculate the initial rate when [P] = 0.25 <span class="unit">mol dm-3</span> and [Q] = 0.40 <span class="unit">mol dm-3</span>.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>Find the order in P from experiments 1 and 2, and the order in Q from experiments 1 and 3.</li>
+            <li>The rate equation is rate = <i>k</i>[P]. Find <i>k</i> from experiment 1, or scale experiment 1: [P] goes from 0.10 to 0.25.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">[P] × 3, rate × 3: first order.  [Q] × 2, rate × 1: zero order.</div>
+            <div class="worked__math"><i>k</i> = 2.00 × 10<sup>−4</sup> ÷ 0.10 = 2.0 × 10<sup>−3</sup> s<sup>−1</sup></div>
+            <div class="worked__math">rate = 2.0 × 10<sup>−3</sup> × 0.25 = <b>5.0 × 10<sup>−4</sup> mol dm<sup>−3</sup> s<sup>−1</sup></b></div>
+            <p>[Q] = 0.40 makes no difference, because the reaction is zero order in Q.</p>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>You do not need the “isolation method” or the term pseudo-first-order. You may be told that one reactant is in large excess, but you only need to use the data you are given.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.9" data-count="4" data-title="Rate equations: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.10 -->
+      <section class="topic-section" id="orders" data-toc="Orders and their graphs">
+        <span class="section-code">Reactivity 2.2.10</span>
+        <h2>Orders of reaction and their graphs</h2>
+
+        <p>The <dfn data-def="The exponent to which the concentration of that reactant is raised in the rate equation.">order with respect to a reactant</dfn> is the power of its concentration in the rate equation. The <dfn data-def="The sum of the orders with respect to each reactant.">overall order</dfn> is the sum of the orders. For rate = <i>k</i>[A]<sup>2</sup>[B], the reaction is second order in A, first order in B and third order overall.</p>
+        <p>The order of a reactant can tell you how many particles of it take part in the rate-determining step. You will use this idea in the mechanisms section.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The three orders you need, for one reactant A</caption>
+            <thead><tr><th scope="col">Order</th><th scope="col">Rate equation</th><th scope="col">[A] × 2 makes the rate</th><th scope="col">[A]–time graph</th><th scope="col">Rate–[A] graph</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">0</th><td>rate = <i>k</i></td><td>× 1 (no change)</td><td>straight line sloping down: constant gradient</td><td>horizontal straight line</td></tr>
+              <tr><th scope="row">1</th><td>rate = <i>k</i>[A]</td><td>× 2</td><td>curve; the gradient gets smaller as [A] falls</td><td>straight line through the origin</td></tr>
+              <tr><th scope="row">2</th><td>rate = <i>k</i>[A]<sup>2</sup></td><td>× 4</td><td>curve, steep at first, then levelling off with a long tail</td><td>upward curve (parabola) through the origin</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure data-s1-widget="r2-2h.orders" data-title="Order graph gallery" data-kicker="Model">
+          <p class="widget__fallback">Zero order: [A] falls in a straight line and the rate–[A] graph is horizontal. First order: [A] falls in a curve and the rate–[A] graph is a straight line through the origin. Second order: [A] falls in a curve and the rate–[A] graph curves upwards from the origin.</p>
+          <figcaption>Choose an order and move the time slider. The dashed tangent on the [A]–time graph has a gradient equal to minus the rate. The same moment is marked on the rate–[A] graph. In this model k = 0.0200 in the units for each order, so all three rates are equal when [A] = 1.00 mol dm<sup>−3</sup>.</figcaption>
+        </figure>
+
+        <p>The two kinds of graph are linked. Each point on a rate–[A] graph is the gradient of a tangent to the [A]–time graph. A zero-order reaction has the same gradient all the way down, so it is a straight line until A runs out. In a first- or second-order reaction the gradient gets smaller as [A] falls, so the line curves.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Two graphs are straight lines, and students swap them. A <strong>straight, sloping [A]–time</strong> line means zero order. A <strong>straight rate–[A]</strong> line through the origin means first order. Always read the axis labels first.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>When you sketch, label both axes with quantity and unit, start a rate–[A] line at the origin for first and second order, and draw the second-order curve bending upwards. A sketch needs the right shape, not exact values.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="9" data-tolerance="0.01" data-label="Rate multiplied by">
+          <div class="tryit__q"><p>A reaction is second order with respect to X. At constant temperature, [X] is tripled and nothing else changes. By what factor does the rate increase?</p></div>
+          <ol class="tryit__hints">
+            <li>The rate is proportional to [X]<sup>2</sup>.</li>
+            <li>Raise the concentration factor to the power of the order.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">rate factor = 3<sup>2</sup> = <b>9</b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--scope">
+          <p>Only orders 0, 1 and 2 (whole numbers) are assessed. Half-life, integrated rate equations such as ln[A] = ln[A]<sub>0</sub> − <i>kt</i>, and straight-line plots of ln[A] or 1/[A] against time are not in the IB course. You only need concentration–time and rate–concentration graphs.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.10" data-count="4" data-title="Orders and graphs: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.11 -->
+      <section class="topic-section" id="rate-constant" data-toc="The rate constant k">
+        <span class="section-code">Reactivity 2.2.11</span>
+        <h2>The rate constant, <i>k</i>, and its units</h2>
+
+        <p>The <dfn data-def="The proportionality constant in the rate equation. It depends on temperature, and its units depend on the overall order.">rate constant</dfn>, <i>k</i>, is the constant of proportionality in the rate equation. At a fixed temperature it stays the same whatever the concentrations. Change the temperature and <i>k</i> changes: for almost all reactions, <i>k</i> gets larger as the temperature rises. A catalyst also gives a larger <i>k</i>, because it provides a pathway with a lower E<sub>a</sub>.</p>
+
+        <h3>Units of k</h3>
+        <p>The units are not given in the data booklet. Work them out each time: rearrange the rate equation for <i>k</i>, then put in the units of rate (<span class="unit">mol dm-3 s-1</span>) and of each concentration (<span class="unit">mol dm-3</span>).</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Units of k for each overall order (time in seconds)</caption>
+            <thead><tr><th scope="col" class="num">Overall order</th><th scope="col">Example rate equation</th><th scope="col">Units of <i>k</i></th></tr></thead>
+            <tbody>
+              <tr><td class="num">0</td><td>rate = <i>k</i></td><td><span class="unit">mol dm-3 s-1</span></td></tr>
+              <tr><td class="num">1</td><td>rate = <i>k</i>[A]</td><td><span class="unit">s-1</span></td></tr>
+              <tr><td class="num">2</td><td>rate = <i>k</i>[A][B] or <i>k</i>[A]<sup>2</sup></td><td><span class="unit">dm3 mol-1 s-1</span></td></tr>
+              <tr><td class="num">3</td><td>rate = <i>k</i>[A]<sup>2</sup>[B]</td><td><span class="unit">dm6 mol-2 s-1</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Each extra order adds one more <span class="unit">dm3 mol-1</span>. If the time is in minutes, write <span class="unit">min-1</span> in place of <span class="unit">s-1</span>.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 2">
+          <h3 class="worked__title">The value and units of k</h3>
+          <div class="worked__problem">
+            <p>For <span class="chem">2NO + 2H2 -> N2 + 2H2O</span>, rate = <i>k</i>[NO]<sup>2</sup>[H<sub>2</sub>]. When [NO] = 0.0100 <span class="unit">mol dm-3</span> and [H<sub>2</sub>] = 0.0100 <span class="unit">mol dm-3</span>, the initial rate is 3.15 × 10<sup>−5</sup> <span class="unit">mol dm-3 s-1</span>. Calculate <i>k</i> and give its units.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Rearrange for k">
+              <p class="worked__why">Make k the subject before you put in any numbers.</p>
+              <div class="worked__math"><i>k</i> = rate ÷ ([NO]<sup>2</sup>[H<sub>2</sub>])</div>
+            </li>
+            <li data-title="Substitute the values">
+              <p class="worked__why">Square [NO], because the reaction is second order in NO.</p>
+              <div class="worked__math"><i>k</i> = 3.15 × 10<sup>−5</sup> ÷ ((0.0100)<sup>2</sup> × 0.0100)</div>
+              <div class="worked__math"><i>k</i> = 3.15 × 10<sup>−5</sup> ÷ (1.00 × 10<sup>−6</sup>) = 31.5</div>
+            </li>
+            <li data-title="Work out the units">
+              <p class="worked__why">Do the same rearrangement with the units. The reaction is third order overall.</p>
+              <div class="worked__math">units = mol dm<sup>−3</sup> s<sup>−1</sup> ÷ (mol dm<sup>−3</sup>)<sup>3</sup></div>
+              <div class="worked__math">= mol<sup>1−3</sup> dm<sup>−3+9</sup> s<sup>−1</sup> = mol<sup>−2</sup> dm<sup>6</sup> s<sup>−1</sup></div>
+            </li>
+            <li data-title="Give the answer">
+              <p class="worked__why">The data have 3 significant figures.</p>
+              <div class="worked__math"><i>k</i> = <b>31.5 dm<sup>6</sup> mol<sup>−2</sup> s<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>k</i> = 31.5 <span class="unit">dm6 mol-2 s-1</span> (the same as <span class="unit">mol-2 dm6 s-1</span>).</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>A common slip is to write the units upside down, for example <span class="unit">mol2 dm-6 s-1</span> for a third-order k. Check by putting your units back into the rate equation: you must get <span class="unit">mol dm-3 s-1</span>.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="0.0720" data-tolerance="1%" data-sigfigs="3" data-unit="dm3 mol-1 s-1">
+          <div class="tryit__q"><p>A reaction has rate = <i>k</i>[A]<sup>2</sup>. When [A] = 0.0250 <span class="unit">mol dm-3</span>, the rate is 4.50 × 10<sup>−5</sup> <span class="unit">mol dm-3 s-1</span>. Calculate the value of <i>k</i>.</p></div>
+          <ol class="tryit__hints">
+            <li><i>k</i> = rate ÷ [A]<sup>2</sup>.</li>
+            <li>(0.0250)<sup>2</sup> = 6.25 × 10<sup>−4</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>k</i> = 4.50 × 10<sup>−5</sup> ÷ 6.25 × 10<sup>−4</sup> = <b>0.0720 dm<sup>3</sup> mol<sup>−1</sup> s<sup>−1</sup></b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>Markschemes accept any equivalent order of the units, so <span class="unit">dm3 mol-1 s-1</span> and <span class="unit">mol-1 dm3 s-1</span> both score. When a question asks for units, they usually carry their own mark.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.11" data-count="4" data-title="The rate constant: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.6 -->
+      <section class="topic-section" id="mechanisms" data-toc="Mechanisms and the slow step">
+        <span class="section-code">Reactivity 2.2.6</span>
+        <h2>Reaction mechanisms and the rate-determining step</h2>
+
+        <p>Most reactions do not happen in one collision. They happen in a series of simple steps. Each one is an <dfn data-def="A single step in a reaction mechanism: one collision or one particle breaking apart.">elementary step</dfn>. The full list of steps is the <dfn data-def="The series of elementary steps by which a reaction happens.">reaction mechanism</dfn>.</p>
+        <p>The steps run at different speeds. The overall reaction cannot go faster than its slowest step, in the same way that a queue moves only as fast as its slowest checkout. The slowest step is the <dfn data-def="The slowest step in a mechanism. It determines the rate of the overall reaction.">rate-determining step</dfn> (RDS).</p>
+
+        <h3>An example</h3>
+        <p>Below about 500 K, nitrogen dioxide and carbon monoxide react: <span class="chem">NO2 + CO -> NO + CO2</span>. The experimental rate equation is rate = <i>k</i>[NO<sub>2</sub>]<sup>2</sup>. Carbon monoxide is not in it. A mechanism that fits is:</p>
+        <ul>
+          <li>Step 1 (slow): <span class="chem">NO2 + NO2 -> NO3 + NO</span></li>
+          <li>Step 2 (fast): <span class="chem">NO3 + CO -> NO2 + CO2</span></li>
+        </ul>
+        <p><span class="chem">NO3</span> is made in step 1 and used up in step 2. It is an <dfn data-def="A species formed in one step of a mechanism and used up in a later step. It does not appear in the overall equation.">intermediate</dfn>. Intermediates never appear in the overall equation. If you add the two steps and cancel what appears on both sides, you get the overall equation back.</p>
+
+        <h3>How to evaluate a proposed mechanism</h3>
+        <p>A mechanism is a hypothesis. To be acceptable it must pass two tests:</p>
+        <ol>
+          <li><strong>Stoichiometry:</strong> the steps must add up to the overall balanced equation.</li>
+          <li><strong>Kinetics:</strong> it must give the experimental rate equation. The species in the rate equation are the reactants in the rate-determining step, plus the reactants in any steps before it. An intermediate is replaced by the reactants that formed it. Species that react only after the RDS do not appear.</li>
+        </ol>
+
+        <figure data-s1-widget="r2-2h.mechanism" data-title="Mechanism builder" data-kicker="Model">
+          <p class="widget__fallback">For NO₂ + CO → NO + CO₂ (rate = k[NO₂]²), the mechanism 2NO₂ → NO₃ + NO (slow), NO₃ + CO → NO₂ + CO₂ (fast) adds up to the overall equation and gives the right rate equation. A one-step mechanism NO₂ + CO → NO + CO₂ would give rate = k[NO₂][CO], which does not match.</p>
+          <figcaption>Choose a reaction, a proposed mechanism and which step is slow. The tool checks both tests, names the intermediates and any catalyst, and gives the molecularity of each step. The energy profile is a sketch, not to scale: it shows only which barrier is biggest.</figcaption>
+        </figure>
+
+        <p>Look at the iodide-catalysed decomposition of hydrogen peroxide in the mechanism builder. The iodide ion is used in step 1 and made again in step 2. A species like that is a <strong>catalyst</strong>: it is used up and then regenerated, so it is not in the overall equation, but it can appear in the rate equation. An intermediate is the other way round: made first, then used up.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 3">
+          <h3 class="worked__title">Evaluate a proposed mechanism</h3>
+          <div class="worked__problem">
+            <p>Hydrogen reacts with iodine monochloride: <span class="chem">H2 + 2ICl -> I2 + 2HCl</span>. The experimental rate equation is rate = <i>k</i>[H<sub>2</sub>][ICl]. A student proposes:</p>
+            <ul>
+              <li>Step 1 (slow): <span class="chem">H2 + ICl -> HI + HCl</span></li>
+              <li>Step 2 (fast): <span class="chem">HI + ICl -> I2 + HCl</span></li>
+            </ul>
+            <p>Evaluate this mechanism and identify the intermediate.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Add the steps">
+              <p class="worked__why">Test 1: the steps must give the overall equation.</p>
+              <div class="worked__math">H<sub>2</sub> + ICl + HI + ICl → HI + HCl + I<sub>2</sub> + HCl</div>
+              <div class="worked__math">cancel HI: H<sub>2</sub> + 2ICl → I<sub>2</sub> + 2HCl  ✓</div>
+            </li>
+            <li data-title="Predict the rate equation">
+              <p class="worked__why">Test 2: the slow step is step 1, and nothing comes before it.</p>
+              <div class="worked__math">reactants in the RDS: one H<sub>2</sub>, one ICl → rate = <i>k</i>[H<sub>2</sub>][ICl]  ✓</div>
+            </li>
+            <li data-title="Find the intermediate">
+              <p class="worked__why">Look for a species made in one step and used in a later one.</p>
+              <p>HI is formed in step 1 and used in step 2, so HI is the intermediate.</p>
+            </li>
+            <li data-title="Conclude carefully">
+              <p class="worked__why">Agreement with the data supports a mechanism. It cannot prove it.</p>
+              <p>The mechanism is consistent with both the equation and the rate equation, so it is a possible mechanism.</p>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Consistent: the steps add up to the overall equation and the slow step gives rate = <i>k</i>[H<sub>2</sub>][ICl]. HI is the intermediate.</p></div>
+        </div>
+
+        <h3>When the slow step is not the first step</h3>
+        <p>For <span class="chem">2NO + Br2 -> 2NOBr</span>, rate = <i>k</i>[NO]<sup>2</sup>[Br<sub>2</sub>]. A possible mechanism has a fast first step and a slow second step:</p>
+        <ul>
+          <li>Step 1 (fast): <span class="chem">NO + Br2 -> NOBr2</span></li>
+          <li>Step 2 (slow): <span class="chem">NOBr2 + NO -> 2NOBr</span></li>
+        </ul>
+        <p>The RDS contains the intermediate <span class="chem">NOBr2</span>. Replace it with the species that made it, NO and Br<sub>2</sub>. The RDS then involves two NO and one Br<sub>2</sub> in total, so rate = <i>k</i>[NO]<sup>2</sup>[Br<sub>2</sub>], as observed.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “the mechanism agrees with the rate equation, so it is proved”. Data can only support a mechanism or rule it out. Another mechanism might fit the same data equally well.</p>
+        </aside>
+
+        <aside class="callout callout--exam">
+          <p>To evaluate a mechanism, make two points: the steps add up to the overall equation, and the slow step (with any steps before it) matches the rate equation. An intermediate must never appear in your final rate equation.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need the steady-state approximation, the algebra of pre-equilibria, or the detailed mechanisms of homogeneous and heterogeneous catalysts (such as adsorption on a surface). Use the simple rule above.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.6" data-count="4" data-title="Mechanisms: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.7 -->
+      <section class="topic-section" id="profiles" data-toc="Multistep energy profiles">
+        <span class="section-code">Reactivity 2.2.7</span>
+        <h2>Energy profiles of multistep reactions</h2>
+
+        <p>Each elementary step has its own energy barrier. So the energy profile of a two-step reaction has two humps, and a three-step reaction has three. The mechanism builder above draws one for each mechanism.</p>
+        <ul>
+          <li>Every <strong>peak</strong> is a <dfn data-def="The highest-energy arrangement of atoms at the top of the energy barrier of a step. Bonds are partly broken and partly made, and it cannot be isolated.">transition state</dfn> (also called an activated complex). Bonds are partly broken and partly made. It exists for an instant and cannot be isolated.</li>
+          <li>Every <strong>trough</strong> between two peaks is an <strong>intermediate</strong>. It is a real species with complete bonds. It can last long enough to be detected, though it is usually used up quickly.</li>
+          <li>The <strong>rate-determining step</strong> has the largest activation energy, measured from the level where that step starts up to its own peak. In the profiles you will meet, its transition state is also the highest point.</li>
+          <li>Δ<i>H</i> is still measured from the reactants to the products. The intermediates do not change it.</li>
+        </ul>
+
+        <aside class="callout callout--key">
+          <p>Peaks are transition states. Troughs are intermediates. The number of peaks equals the number of steps, and there is one trough fewer than there are peaks.</p>
+        </aside>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 4">
+          <h3 class="worked__title">Read a two-step profile</h3>
+          <div class="worked__problem">
+            <p>The energy profile of a two-step reaction has these levels, relative to the reactants at 0 <span class="unit">kJ mol-1</span>: first peak +62, trough +18, second peak +95, products −35. Identify the rate-determining step and its activation energy, and state Δ<i>H</i>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Activation energy of step 1">
+              <p class="worked__why">Step 1 starts at the reactants and rises to the first peak.</p>
+              <div class="worked__math">E<sub>a</sub>(1) = 62 − 0 = 62 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Activation energy of step 2">
+              <p class="worked__why">Step 2 starts at the intermediate in the trough, not at the reactants.</p>
+              <div class="worked__math">E<sub>a</sub>(2) = 95 − 18 = 77 kJ mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Choose the slow step">
+              <p class="worked__why">The larger barrier makes a step slower.</p>
+              <p>Step 2 has the larger activation energy (and the higher peak), so step 2 is the rate-determining step.</p>
+            </li>
+            <li data-title="Find ΔH">
+              <p class="worked__why">ΔH = products − reactants.</p>
+              <div class="worked__math">Δ<i>H</i> = −35 − 0 = −35 kJ mol<sup>−1</sup> (exothermic)</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Step 2 is rate-determining, with E<sub>a</sub> = 77 <span class="unit">kJ mol-1</span>. Δ<i>H</i> = −35 <span class="unit">kJ mol-1</span>.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Students often measure the activation energy of a later step from the reactants instead of from the trough it starts in. Another slip is to label a peak as an intermediate. An intermediate sits in a trough.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="78" data-tolerance="0.5" data-unit="kJ mol-1" data-label="Ea of the rate-determining step">
+          <div class="tryit__q"><p>A two-step reaction has these levels, relative to the reactants at 0 <span class="unit">kJ mol-1</span>: first peak +35, trough +10, second peak +88, products −20. What is the activation energy of the rate-determining step?</p></div>
+          <ol class="tryit__hints">
+            <li>Work out the barrier of each step from the level where that step starts.</li>
+            <li>Step 2 starts at the trough, +10 <span class="unit">kJ mol-1</span>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">E<sub>a</sub>(1) = 35 − 0 = 35;  E<sub>a</sub>(2) = 88 − 10 = 78 kJ mol<sup>−1</sup></div>
+            <p>Step 2 has the larger barrier, so it is rate-determining: E<sub>a</sub> = <b>78 kJ mol<sup>−1</sup></b>.</p>
+          </div>
+        </div>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.7" data-count="3" data-title="Multistep energy profiles: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.8 -->
+      <section class="topic-section" id="molecularity" data-toc="Molecularity">
+        <span class="section-code">Reactivity 2.2.8</span>
+        <h2>Molecularity of an elementary step</h2>
+
+        <p>The <dfn data-def="The number of reacting particles taking part in an elementary step.">molecularity</dfn> of an elementary step is the number of reacting particles that take part in it.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <caption>The three kinds of elementary step</caption>
+            <thead><tr><th scope="col">Molecularity</th><th scope="col" class="num">Particles</th><th scope="col">Example step</th><th scope="col">What happens</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">unimolecular</th><td class="num">1</td><td><span class="chem">N2O4 -> 2NO2</span></td><td>one particle breaks apart or rearranges</td></tr>
+              <tr><th scope="row">bimolecular</th><td class="num">2</td><td><span class="chem">NO2 + NO2 -> NO3 + NO</span></td><td>two particles collide</td></tr>
+              <tr><th scope="row">termolecular</th><td class="num">3</td><td><span class="chem">2NO + O2 -> 2NO2</span></td><td>three particles collide at the same moment</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Termolecular steps are rare. Three particles must meet at the same instant, with enough energy and the right orientation, and that seldom happens. Steps with four or more particles are not proposed at all.</p>
+
+        <h3>Molecularity is not the same as order</h3>
+        <p>For an elementary step, and only for an elementary step, you can write the rate equation from the equation of the step: a bimolecular step <span class="chem">A + B -> products</span> has rate = <i>k</i>[A][B]. Molecularity belongs to one step of a proposed mechanism. Order is measured for the whole reaction. The orders match the molecularity of the rate-determining step only when that step is the first step of the mechanism.</p>
+
+        <aside class="callout callout--mistake">
+          <p>Wrong idea: “the reaction is second order, so it is bimolecular”. Overall order comes from experiment. Molecularity is a property of a single step in a mechanism. A reaction can be second order even if its slow step is unimolecular: a fast step <span class="chem">A + B -> AB</span> followed by a slow step <span class="chem">AB -> products</span> gives rate = <i>k</i>[A][B].</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.8" data-count="3" data-title="Molecularity: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.12 -->
+      <section class="topic-section" id="arrhenius" data-toc="The Arrhenius equation">
+        <span class="section-code">Reactivity 2.2.12</span>
+        <h2>The Arrhenius equation</h2>
+
+        <p>As the temperature rises, the rate constant increases, and not in a straight line: it rises faster and faster. The reason is in the Maxwell–Boltzmann curve. A small rise in temperature makes a large difference to the fraction of collisions with energy of at least E<sub>a</sub>. The Arrhenius equation puts this into numbers.</p>
+
+        <div class="eq">
+          <div class="eq__formula"><i>k</i> = <i>A</i>e<sup>−<i>E</i><sub>a</sub>/<i>RT</i></sup></div>
+          <dl class="eq__legend">
+            <div><dt>k</dt><dd>rate constant (units depend on the order)</dd></div>
+            <div><dt>A</dt><dd>Arrhenius factor (same units as <i>k</i>)</dd></div>
+            <div><dt>Ea</dt><dd>activation energy <span class="unit">J mol-1</span></dd></div>
+            <div><dt>R</dt><dd>gas constant, 8.31 <span class="unit">J K-1 mol-1</span></dd></div>
+            <div><dt>T</dt><dd>temperature <span class="unit">K</span></dd></div>
+          </dl>
+        </div>
+
+        <p>The term e<sup>−Ea/RT</sup> is always less than 1. You can think of it as the fraction of collisions that have enough energy to react. A larger E<sub>a</sub> makes it smaller; a higher T makes it larger.</p>
+
+        <h3>The straight-line form</h3>
+        <p>Take natural logarithms of both sides:</p>
+        <div class="eq">
+          <div class="eq__formula">ln <i>k</i> = −<span class="frac"><span><i>E</i><sub>a</sub></span><span><i>R</i></span></span> × <span class="frac"><span>1</span><span><i>T</i></span></span> + ln <i>A</i></div>
+          <dl class="eq__legend">
+            <div><dt>y</dt><dd>ln <i>k</i></dd></div>
+            <div><dt>x</dt><dd>1/<i>T</i> <span class="unit">K-1</span></dd></div>
+            <div><dt>gradient</dt><dd>−<i>E</i><sub>a</sub>/<i>R</i> <span class="unit">K</span></dd></div>
+            <div><dt>intercept</dt><dd>ln <i>A</i> (at 1/<i>T</i> = 0)</dd></div>
+          </dl>
+        </div>
+        <p>This has the form y = mx + c. So a graph of ln <i>k</i> against 1/<i>T</i> is a straight line with a negative gradient. The gradient is −E<sub>a</sub>/R, so E<sub>a</sub> = −gradient × R.</p>
+
+        <aside class="callout callout--booklet">
+          <p>The data booklet gives both forms of the Arrhenius equation and R = 8.31 <span class="unit">J K-1 mol-1</span>. You need to know how to use them, not memorize them.</p>
+        </aside>
+
+        <figure data-s1-widget="r2-2h.arrhenius" data-title="Arrhenius plot" data-kicker="Simulated data">
+          <p class="widget__fallback">For a reaction with Ea = 75 kJ mol⁻¹, a graph of ln k against 1/T is a straight line with gradient −Ea/R = −9030 K. Multiplying minus the gradient by 8.31 J K⁻¹ mol⁻¹ gives back 75 kJ mol⁻¹.</p>
+          <figcaption>Set the activation energy, then look at the data and the best-fit line. Switch to “k against T” to see the curve. With realistic scatter, the points do not lie exactly on the line, so the Ea from the gradient is close to, but not exactly, the value used. The best-fit line is calculated by least squares.</figcaption>
+        </figure>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 5">
+          <h3 class="worked__title">Activation energy from an Arrhenius plot</h3>
+          <div class="worked__problem">
+            <p>A best-fit line on a graph of ln <i>k</i> against 1/<i>T</i> passes through the points (3.00 × 10<sup>−3</sup> <span class="unit">K-1</span>, −4.20) and (3.40 × 10<sup>−3</sup> <span class="unit">K-1</span>, −8.40). Determine the activation energy in <span class="unit">kJ mol-1</span>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Find the gradient">
+              <p class="worked__why">Use two points on the line, far apart, not two raw data points.</p>
+              <div class="worked__math">gradient = (−8.40 − (−4.20)) ÷ (3.40 × 10<sup>−3</sup> − 3.00 × 10<sup>−3</sup>)</div>
+              <div class="worked__math">= −4.20 ÷ 4.0 × 10<sup>−4</sup> = −1.05 × 10<sup>4</sup> K</div>
+            </li>
+            <li data-title="Use gradient = −Ea / R">
+              <p class="worked__why">The minus signs cancel, so Ea comes out positive.</p>
+              <div class="worked__math"><i>E</i><sub>a</sub> = −(−1.05 × 10<sup>4</sup> K) × 8.31 J K<sup>−1</sup> mol<sup>−1</sup> = 87 255 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Convert to kJ mol−1">
+              <p class="worked__why">R is in joules, so the answer is in J mol<sup>−1</sup> until you divide by 1000.</p>
+              <div class="worked__math"><i>E</i><sub>a</sub> = <b>87.3 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>E</i><sub>a</sub> = 87.3 <span class="unit">kJ mol-1</span> (3 s.f.).</p></div>
+        </div>
+
+        <h3>Two temperatures, two rate constants</h3>
+        <p>Write the linear form at each temperature and subtract. ln <i>A</i> cancels:</p>
+        <div class="eq">
+          <div class="eq__formula">ln <span class="frac"><span><i>k</i><sub>2</sub></span><span><i>k</i><sub>1</sub></span></span> = <span class="frac"><span><i>E</i><sub>a</sub></span><span><i>R</i></span></span> (<span class="frac"><span>1</span><span><i>T</i><sub>1</sub></span></span> − <span class="frac"><span>1</span><span><i>T</i><sub>2</sub></span></span>)</div>
+          <dl class="eq__legend">
+            <div><dt>k1, k2</dt><dd>rate constants at <i>T</i><sub>1</sub> and <i>T</i><sub>2</sub> (same units)</dd></div>
+            <div><dt>T1, T2</dt><dd>temperatures <span class="unit">K</span></dd></div>
+            <div><dt>Ea, R</dt><dd>as above</dd></div>
+          </dl>
+        </div>
+        <p>Because only the ratio <i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> is used, you can use the ratio of two initial rates instead, if everything except the temperature was kept the same.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 6">
+          <h3 class="worked__title">Activation energy from two temperatures</h3>
+          <div class="worked__problem">
+            <p>A reaction has <i>k</i> = 1.20 × 10<sup>−3</sup> <span class="unit">s-1</span> at 25.0 °C and <i>k</i> = 8.10 × 10<sup>−3</sup> <span class="unit">s-1</span> at 45.0 °C. Calculate the activation energy.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Convert to kelvin">
+              <p class="worked__why">The Arrhenius equation needs absolute temperature.</p>
+              <div class="worked__math"><i>T</i><sub>1</sub> = 298.15 K;  <i>T</i><sub>2</sub> = 318.15 K</div>
+            </li>
+            <li data-title="Work out both sides">
+              <p class="worked__why">Keep plenty of digits: 1/T values are close together.</p>
+              <div class="worked__math">ln (8.10 × 10<sup>−3</sup> ÷ 1.20 × 10<sup>−3</sup>) = ln 6.75 = 1.9095</div>
+              <div class="worked__math">1/298.15 − 1/318.15 = 2.1084 × 10<sup>−4</sup> K<sup>−1</sup></div>
+            </li>
+            <li data-title="Rearrange for Ea">
+              <p class="worked__why">Ea = R × ln(k2/k1) ÷ (1/T1 − 1/T2).</p>
+              <div class="worked__math"><i>E</i><sub>a</sub> = 8.31 × 1.9095 ÷ 2.1084 × 10<sup>−4</sup> = 75 260 J mol<sup>−1</sup></div>
+            </li>
+            <li data-title="Give the answer">
+              <p class="worked__why">Convert to kJ mol<sup>−1</sup> and round to 3 s.f.</p>
+              <div class="worked__math"><i>E</i><sub>a</sub> = <b>75.3 kJ mol<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>E</i><sub>a</sub> = 75.3 <span class="unit">kJ mol-1</span>.</p></div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>The three classic slips: using °C instead of K, leaving E<sub>a</sub> in J when the question asks for kJ (or putting E<sub>a</sub> in kJ with R = 8.31), and losing the minus sign so that E<sub>a</sub> comes out negative. E<sub>a</sub> is always positive. Also use ln, not log<sub>10</sub>.</p>
+        </aside>
+
+        <div data-s1-numeric data-answer="60.9" data-tolerance="1.5%" data-sigfigs="2-3" data-unit="kJ mol-1">
+          <div class="tryit__q"><p>A reaction has <i>k</i> = 4.60 × 10<sup>−4</sup> <span class="unit">s-1</span> at 30.0 °C and <i>k</i> = 2.90 × 10<sup>−3</sup> <span class="unit">s-1</span> at 55.0 °C. Calculate the activation energy, in <span class="unit">kJ mol-1</span>.</p></div>
+          <ol class="tryit__hints">
+            <li>Convert both temperatures to kelvin: 303.15 K and 328.15 K.</li>
+            <li><i>E</i><sub>a</sub> = 8.31 × ln(<i>k</i><sub>2</sub>/<i>k</i><sub>1</sub>) ÷ (1/<i>T</i><sub>1</sub> − 1/<i>T</i><sub>2</sub>). Then divide by 1000.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">ln (2.90 × 10<sup>−3</sup> ÷ 4.60 × 10<sup>−4</sup>) = ln 6.304 = 1.8412</div>
+            <div class="worked__math">1/303.15 − 1/328.15 = 2.5131 × 10<sup>−4</sup> K<sup>−1</sup></div>
+            <div class="worked__math"><i>E</i><sub>a</sub> = 8.31 × 1.8412 ÷ 2.5131 × 10<sup>−4</sup> = 60 884 J mol<sup>−1</sup> = <b>60.9 kJ mol<sup>−1</sup></b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--exam">
+          <p>In a Paper 1B graph question: plot ln <i>k</i> (no units inside the log) against 1/<i>T</i>, draw one straight best-fit line, and take the gradient from two points on your line that are far apart. Markschemes accept a range of answers for a gradient read from a graph.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.12" data-count="4" data-title="The Arrhenius equation: quick check"></div>
+      </section>
+
+      <!-- ============================================================ 2.2.13 -->
+      <section class="topic-section" id="arrhenius-factor" data-toc="The Arrhenius factor A">
+        <span class="section-code">Reactivity 2.2.13</span>
+        <h2>The Arrhenius factor, <i>A</i></h2>
+
+        <p>Collision theory says a reaction needs collisions that have enough energy <strong>and</strong> the right orientation. The Arrhenius equation has one factor for each idea:</p>
+        <ul>
+          <li>e<sup>−Ea/RT</sup> deals with <strong>energy</strong>: the fraction of collisions with at least E<sub>a</sub>.</li>
+          <li>The <dfn data-def="The pre-exponential factor in the Arrhenius equation. It takes into account the frequency of collisions with proper orientation.">Arrhenius factor</dfn>, <i>A</i>, deals with <strong>frequency and orientation</strong>: how often particles collide with a proper orientation.</li>
+        </ul>
+        <p>So <i>A</i> is the value <i>k</i> would have if every correctly oriented collision had enough energy. It has the same units as <i>k</i>. Over a normal range of temperatures, it is treated as a constant. Reactions between large molecules, which must line up in one particular way, tend to have smaller values of <i>A</i>.</p>
+
+        <h3>Finding A from data</h3>
+        <p>On a graph of ln <i>k</i> against 1/<i>T</i>, the intercept at 1/<i>T</i> = 0 is ln <i>A</i>. That point is far off the left of any real graph, so calculate it: put the gradient and one point on the line into ln <i>k</i> = gradient × (1/<i>T</i>) + ln <i>A</i>.</p>
+
+        <div class="worked" data-s1-worked data-kicker="Worked example 7">
+          <h3 class="worked__title">The Arrhenius factor from the best-fit line</h3>
+          <div class="worked__problem">
+            <p>Use the line in worked example 5 (gradient −1.05 × 10<sup>4</sup> K, passing through (3.00 × 10<sup>−3</sup> <span class="unit">K-1</span>, −4.20)). The reaction is first order, with <i>k</i> in <span class="unit">s-1</span>. Determine <i>A</i>.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Write the line">
+              <p class="worked__why">The linear Arrhenius equation is y = mx + c, with c = ln A.</p>
+              <div class="worked__math">ln <i>k</i> = −1.05 × 10<sup>4</sup> × (1/<i>T</i>) + ln <i>A</i></div>
+            </li>
+            <li data-title="Substitute a point on the line">
+              <p class="worked__why">Any point on the best-fit line will do.</p>
+              <div class="worked__math">−4.20 = −1.05 × 10<sup>4</sup> × 3.00 × 10<sup>−3</sup> + ln <i>A</i></div>
+              <div class="worked__math">ln <i>A</i> = −4.20 + 31.5 = 27.3</div>
+            </li>
+            <li data-title="Undo the logarithm">
+              <p class="worked__why">A = e<sup>ln A</sup>. The units are the units of k.</p>
+              <div class="worked__math"><i>A</i> = e<sup>27.3</sup> = <b>7.2 × 10<sup>11</sup> s<sup>−1</sup></b></div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p><i>A</i> = 7.2 × 10<sup>11</sup> <span class="unit">s-1</span> (2 s.f.: a small error in ln A makes a large error in A).</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="2.905e11" data-tolerance="3%" data-sigfigs="2-3" data-unit="s-1">
+          <div class="tryit__q"><p>A first-order reaction has E<sub>a</sub> = 85.0 <span class="unit">kJ mol-1</span> and <i>k</i> = 3.60 × 10<sup>−4</sup> <span class="unit">s-1</span> at 298 K. Calculate the Arrhenius factor, <i>A</i>.</p></div>
+          <ol class="tryit__hints">
+            <li>Rearrange <i>k</i> = <i>A</i>e<sup>−Ea/RT</sup> to <i>A</i> = <i>k</i> × e<sup>Ea/RT</sup>.</li>
+            <li>Use E<sub>a</sub> = 85 000 <span class="unit">J mol-1</span>: Ea/RT = 85 000 ÷ (8.31 × 298) = 34.32.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math">E<sub>a</sub>/<i>RT</i> = 85 000 ÷ (8.31 × 298) = 34.324</div>
+            <div class="worked__math"><i>A</i> = 3.60 × 10<sup>−4</sup> × e<sup>34.324</sup> = <b>2.9 × 10<sup>11</sup> s<sup>−1</sup></b></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--key">
+          <p>Temperature changes <i>k</i> through the e<sup>−Ea/RT</sup> term. A catalyst changes <i>k</i> by lowering E<sub>a</sub>. Neither changes the orders in the rate equation.</p>
+        </aside>
+
+        <aside class="callout callout--scope">
+          <p>You do not need a formula for collision frequency, a separate “steric factor”, or transition-state theory. You only need to say that <i>A</i> takes into account the frequency of collisions with the proper orientation.</p>
+        </aside>
+
+        <div data-s1-quiz data-topic="r2-2h" data-syllabus="Reactivity 2.2.13" data-count="3" data-title="The Arrhenius factor: quick check"></div>
+      </section>
+
+      <!-- ============================================================ LINKS -->
+      <section class="topic-section" id="links">
+        <h2>Linking it up</h2>
+        <p>The syllabus asks questions that connect this topic to others. Here are short answers to four of them.</p>
+
+        <h3>How are the SN1 and SN2 mechanisms supported by kinetic data?</h3>
+        <p>For a tertiary halogenoalkane, the rate depends only on [halogenoalkane]: rate = <i>k</i>[RX]. That fits a slow first step in which the C–X bond breaks on its own (unimolecular), followed by a fast attack of the nucleophile. For a primary halogenoalkane, rate = <i>k</i>[RX][OH<sup>−</sup>]. That fits one bimolecular step in which the nucleophile attacks as the halide leaves. You will study these mechanisms in Reactivity 3.4. The mechanism builder includes the tertiary case.</p>
+
+        <h3>Can a reaction mechanism ever be proved?</h3>
+        <p>No. A mechanism is a scientific hypothesis. Kinetic data can rule a mechanism out, or show it is consistent, but more than one mechanism may fit the same data. Detecting a proposed intermediate makes a mechanism more convincing. This is how much of science works: models are supported by evidence, not proved by it.</p>
+
+        <h3>Why is the rate usually measured as an initial rate?</h3>
+        <p>At the start, every concentration is known from how the mixture was made, and no products are present to react back or interfere. Later, concentrations have changed by amounts you would have to calculate, and the rate must be found from a tangent drawn by eye, which adds uncertainty (Tool 3).</p>
+
+        <h3>How can technology help to find an activation energy?</h3>
+        <p>A data logger with a colorimeter or gas pressure sensor can follow a reaction at several temperatures. A spreadsheet then calculates 1/<i>T</i> and ln <i>k</i>, plots them, and fits a straight line. Minus the gradient times R gives E<sub>a</sub> (Tools 2 and 3).</p>
+      </section>
+
+      <!-- ============================================================ PRACTICE -->
+      <section class="topic-section" id="practice">
+        <h2>Exam-style practice</h2>
+        <p>Three sets, from first steps to stretch. Every question here is Additional HL. You get feedback after each question, and questions you have not yet answered correctly come up first.</p>
+        <div data-s1-quiz data-topic="r2-2h" data-tier="foundation" data-count="6" data-title="2.2 HL Foundation: one idea at a time"></div>
+        <div data-s1-quiz data-topic="r2-2h" data-tier="exam" data-count="8" data-title="2.2 HL Exam standard"></div>
+        <div data-s1-quiz data-topic="r2-2h" data-tier="challenge" data-count="5" data-title="2.2 HL Challenge"></div>
+        <p>For rates from graphs, collision theory, Maxwell–Boltzmann curves and catalysts, go back to <a href="r2-2.html">2.2 How fast? The rate of chemical change</a>.</p>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-r2-2h.js"></script>
+<script src="../assets/js/widgets-r2-2h.js"></script>
+</body>
+</html>
