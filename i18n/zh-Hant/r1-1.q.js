@@ -296,27 +296,27 @@ S1.i18n.register('zh-Hant', 'r1-1', {
       stem: "<p>哪一項描述與<strong>放熱</strong>反應的能量曲線圖相符？</p>",
       options: [
         // EN: Products drawn above the reactants; Δ<i>H</i> arrow pointing up.
-        "產物畫在反應物之上；Δ<i>H</i> 箭咀向上指。",
+        "產物畫在反應物之上；Δ<i>H</i> 箭嘴向上指。",
         // EN: Products drawn below the reactants; Δ<i>H</i> arrow pointing down from the reactant level to the product level.
-        "產物畫在反應物之下；Δ<i>H</i> 箭咀由反應物能級向下指向產物能級。",
+        "產物畫在反應物之下；Δ<i>H</i> 箭嘴由反應物能級向下指向產物能級。",
         // EN: Products drawn below the reactants; Δ<i>H</i> arrow drawn from the top of the hump down to the products.
-        "產物畫在反應物之下；Δ<i>H</i> 箭咀由小山頂部向下畫到產物。",
+        "產物畫在反應物之下；Δ<i>H</i> 箭嘴由小山頂部向下畫到產物。",
         // EN: Products drawn below the reactants; Δ<i>H</i> arrow pointing up from the products to the reactants.
-        "產物畫在反應物之下；Δ<i>H</i> 箭咀由產物向上指向反應物。",
+        "產物畫在反應物之下；Δ<i>H</i> 箭嘴由產物向上指向反應物。",
       ],
       hints: [
         // EN: In an exothermic reaction energy is released. Do the products end up with more or less energy?
         "在放熱反應中，能量被釋放。產物最終的能量是較多還是較少？",
       ],
       // EN: <p>Exothermic: the products are lower in energy than the reactants. The Δ<i>H</i> arrow starts at the reactant level and points down to the product level, and Δ<i>H</i> is negative.</p>
-      solution: "<p>放熱：產物的能量低於反應物。Δ<i>H</i> 箭咀從反應物能級開始，向下指向產物能級，而 Δ<i>H</i> 為負。</p>",
+      solution: "<p>放熱：產物的能量低於反應物。Δ<i>H</i> 箭嘴從反應物能級開始，向下指向產物能級，而 Δ<i>H</i> 為負。</p>",
       misconception: {
         // EN (option A): That is an endothermic profile: the products have more energy than the reactants.
         "0": "這是吸熱的能量曲線圖：產物的能量比反應物多。",
         // EN (option C): The levels are right, but Δ<i>H</i> compares reactants with products only. An arrow from the top of the hump is a different quantity.
-        "2": "能級是對的，但 Δ<i>H</i> 只是比較反應物和產物。由小山頂部畫出的箭咀，是另一個量。",
+        "2": "能級是對的，但 Δ<i>H</i> 只是比較反應物和產物。由小山頂部畫出的箭嘴，是另一個量。",
         // EN (option D): The levels are right, but Δ<i>H</i> always goes <em>from</em> reactants <em>to</em> products, so the arrow points down here.
-        "3": "能級是對的，但 Δ<i>H</i> 一定是<em>由</em>反應物<em>指向</em>產物，所以這裏箭咀應向下。",
+        "3": "能級是對的，但 Δ<i>H</i> 一定是<em>由</em>反應物<em>指向</em>產物，所以這裏箭嘴應向下。",
       },
     },
 
@@ -346,7 +346,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
         // EN (option C): The x-axis shows the progress from reactants to products, not time. A reaction does not move along the profile at a steady pace.
         "2": "x 軸顯示的是由反應物到產物的進度，不是時間。反應並不會以穩定的速度沿着曲線前進。",
         // EN (option D): Δ<i>H</i> is shown as an arrow <em>on</em> the profile, not as an axis.
-        "3": "Δ<i>H</i> 是以曲線<em>上</em>的一支箭咀來表示，不是坐標軸。",
+        "3": "Δ<i>H</i> 是以曲線<em>上</em>的一支箭嘴來表示，不是坐標軸。",
       },
     },
 
@@ -448,19 +448,19 @@ S1.i18n.register('zh-Hant', 'r1-1', {
         // EN: Positive Δ<i>H</i>: the products have more energy than the reactants.
         "Δ<i>H</i> 為正：產物的能量比反應物多。",
         // EN: The arrow starts at the reactants and ends at the products.
-        "箭咀從反應物開始，在產物結束。",
+        "箭嘴從反應物開始，在產物結束。",
       ],
       // EN: <p>The reaction is endothermic, so the products sit above the reactant. The Δ<i>H</i> arrow points up from the reactant level to the product level. Label everything: the axes, the two levels, and the arrow with its sign.</p>
-      solution: "<p>反應是吸熱的，所以產物位於反應物之上。Δ<i>H</i> 箭咀由反應物能級向上指向產物能級。要標示清楚每一項：坐標軸、兩個能級，以及附有正負號的箭咀。</p>",
+      solution: "<p>反應是吸熱的，所以產物位於反應物之上。Δ<i>H</i> 箭嘴由反應物能級向上指向產物能級。要標示清楚每一項：坐標軸、兩個能級，以及附有正負號的箭嘴。</p>",
       // EN: <p>Axes labelled potential energy (y) and reaction coordinate (x). A reactant level labelled <span class="chem">CaCO3(s)</span> on the left and a product level labelled <span class="chem">CaO(s) + CO2(g)</span> on the right, <em>higher</em> than the reactants. A vertical arrow from the reactant level up to the product level, labelled Δ<i>H</i> = +178 kJ mol<sup>−1</sup>. (A hump between the levels may be drawn but is not needed.)</p>
-      answer: "<p>坐標軸分別標示為勢能（y）和反應坐標（x）。左邊的反應物能級標示為 <span class=\"chem\">CaCO3(s)</span>，右邊的產物能級標示為 <span class=\"chem\">CaO(s) + CO2(g)</span>，並且<em>高於</em>反應物。一支由反應物能級垂直向上指向產物能級的箭咀，標示為 Δ<i>H</i> = +178 kJ mol<sup>−1</sup>。（兩個能級之間可以畫一個小山，但不是必需的。）</p>",
+      answer: "<p>坐標軸分別標示為勢能（y）和反應坐標（x）。左邊的反應物能級標示為 <span class=\"chem\">CaCO3(s)</span>，右邊的產物能級標示為 <span class=\"chem\">CaO(s) + CO2(g)</span>，並且<em>高於</em>反應物。一支由反應物能級垂直向上指向產物能級的箭嘴，標示為 Δ<i>H</i> = +178 kJ mol<sup>−1</sup>。（兩個能級之間可以畫一個小山，但不是必需的。）</p>",
       markscheme: [
         // EN: Both axes labelled: potential energy (or enthalpy) and reaction coordinate (or progress of reaction). Not “time”.
         "兩條坐標軸都有標示：勢能（或焓）和反應坐標（或反應進度）。不是「時間」。",
         // EN: Products (CaO + CO₂) drawn higher than the reactant (CaCO₃), both levels labelled.
         "產物（CaO + CO₂）畫得比反應物（CaCO₃）高，兩個能級都有標示。",
         // EN: ΔH arrow from the reactant level to the product level, pointing up, labelled +178 kJ mol⁻¹ (or ΔH positive).
-        "ΔH 箭咀由反應物能級指向產物能級，向上指，標示為 +178 kJ mol⁻¹（或 ΔH 為正）。",
+        "ΔH 箭嘴由反應物能級指向產物能級，向上指，標示為 +178 kJ mol⁻¹（或 ΔH 為正）。",
       ],
     },
 
@@ -725,7 +725,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     // ── r1-1-q029 · short · exam · SL · Reactivity 1.1.4 · 2 marks
     "r1-1-q029": {
       // EN: <p>A student calculates the enthalpy change of a reaction between two aqueous solutions from the temperature rise in a polystyrene cup.</p><p>State <strong>two</strong> assumptions the student makes in the calculation.</p>
-      stem: "<p>一位學生根據聚苯乙烯杯中的升溫，計算兩種水溶液之間反應的焓變。</p><p>說出該學生在計算中作出的<strong>兩個</strong>假設。</p>",
+      stem: "<p>一位學生根據聚苯乙烯杯中的升溫，計算兩種水溶液之間反應的焓變。</p><p>寫出該學生在計算中作出的<strong>兩個</strong>假設。</p>",
       hints: [
         // EN: How does the student turn a volume into a mass, and which value of <i>c</i> do they use?
         "學生怎樣把體積變成質量？他們用的是哪一個 <i>c</i> 值？",
@@ -764,7 +764,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
         // EN: A second reason: incomplete combustion (soot / CO) OR evaporation of the fuel from the wick, so n is overestimated.
         "第二個原因：不完全燃燒（煙炱／CO） 或 燃料從燈芯蒸發，所以 n 被高估。",
         // EN: An improvement that matches a stated reason: draught shield / lid / insulation / flame closer to the can / cap the burner and weigh straight away. (Do not accept “be more careful” or “repeat”.)
-        "與所述原因相配的改善：擋風罩／蓋／隔熱／火焰靠近罐／蓋上燈帽並立即稱重。（不接受「更小心」或「重複」。）",
+        "與所述原因相配的改善：擋風罩／蓋／隔熱／火焰靠近罐／蓋上燈帽並立即稱量。（不接受「更小心」或「重複」。）",
       ],
     },
 
@@ -899,7 +899,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     // ── r1-1-q036 · short · exam · SL · Reactivity 1.1.4 · 2 marks
     "r1-1-q036": {
       // EN: <p>State what is meant by the <strong>standard enthalpy change of a reaction</strong>, Δ<i>H</i><sup>⦵</sup>, including the conditions.</p>
-      stem: "<p>說明<strong>反應的標準焓變</strong> Δ<i>H</i><sup>⦵</sup> 是甚麼意思，包括條件。</p>",
+      stem: "<p>寫出<strong>反應的標準焓變</strong> Δ<i>H</i><sup>⦵</sup> 的意思，包括條件。</p>",
       hints: [
         // EN: Two parts: what Δ<i>H</i> is, and what “standard” adds.
         "有兩部分：Δ<i>H</i> 是甚麼，以及「標準」加入了甚麼。",

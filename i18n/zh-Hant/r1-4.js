@@ -39,7 +39,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Use ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> to calculate any one of the terms, with consistent units.": "用 ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> 計算其中任何一項，並使單位一致。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Interpret the sign of ΔG: a change is spontaneous when ΔG is negative.": "解讀 ΔG 的正負號：ΔG 為負時，變化是自發的。",
+    "Interpret the sign of ΔG: a change is spontaneous when ΔG is negative.": "詮釋 ΔG 的正負號：ΔG 為負時，變化是自發的。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Determine the temperature at which a reaction becomes spontaneous, and say whether it is above or below that temperature.": "求出反應變成自發的溫度，並說明反應在高於還是低於該溫度時是自發的。",
@@ -64,7 +64,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "Say that an <strong>exothermic</strong> change has a negative ΔH and an <strong>endothermic</strong> change has a positive ΔH, and give ΔH in <span class=\"unit\">kJ mol-1</span> with its sign. If not, go back to <a href=\"r1-1.html\">1.1 Measuring enthalpy changes</a>.": "說明<strong>放熱</strong>變化的 ΔH 為負，<strong>吸熱</strong>變化的 ΔH 為正，並以 <span class=\"unit\">kJ mol-1</span> 寫出帶正負號的 ΔH。如果做不到，請回到 <a href=\"r1-1.html\">1.1 量度焓變</a>。",
 
     // Before you start > li
-    "Calculate ΔH<sup>⦵</sup> from standard enthalpies of formation: products minus reactants, each multiplied by its coefficient, with ΔH<sub>f</sub><sup>⦵</sup> = 0 for an element in its standard state. If not, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a> (the HL part).": "由標準生成焓計算 ΔH<sup>⦵</sup>：產物減反應物，各項乘以各自的係數，而處於標準狀態的元素，其 ΔH<sub>f</sub><sup>⦵</sup> = 0。如果做不到，請回到 <a href=\"r1-2.html\">1.2 反應中的能量循環</a>（HL 部分）。",
+    "Calculate ΔH<sup>⦵</sup> from standard enthalpies of formation: products minus reactants, each multiplied by its coefficient, with ΔH<sub>f</sub><sup>⦵</sup> = 0 for an element in its standard state. If not, go back to <a href=\"r1-2.html\">1.2 Energy cycles in reactions</a> (the HL part).": "由標準生成焓計算 ΔH<sup>⦵</sup>：產物減反應物，各項乘以各自的系數，而處於標準狀態的元素，其 ΔH<sub>f</sub><sup>⦵</sup> = 0。如果做不到，請回到 <a href=\"r1-2.html\">1.2 反應中的能量循環</a>（HL 部分）。",
 
     // Before you start > li
     "Convert a temperature from °C to K by adding 273 (Structure 1.1).": "把溫度由 °C 換算成 K，方法是加 273（Structure 1.1）。",
@@ -235,7 +235,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "standard entropy change of reaction <span class=\"unit\">J K-1 mol-1</span>": "反應的標準熵變 <span class=\"unit\">J K-1 mol-1</span>",
 
     // Calculating ΔS⦵ from standard entropies > equation > dd
-    "standard entropy of each substance, multiplied by its coefficient <span class=\"unit\">J K-1 mol-1</span>": "各物質的標準熵，乘以它的係數 <span class=\"unit\">J K-1 mol-1</span>",
+    "standard entropy of each substance, multiplied by its coefficient <span class=\"unit\">J K-1 mol-1</span>": "各物質的標準熵，乘以它的系數 <span class=\"unit\">J K-1 mol-1</span>",
 
     // Calculating ΔS⦵ from standard entropies > common mistake > p
     "Wrong idea: “elements have zero entropy, like their zero ΔH<sub>f</sub><sup>⦵</sup>”. They do not. <span class=\"chem\">H2(g)</span> has <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>. ΔH<sub>f</sub><sup>⦵</sup> is a <em>change</em> measured from the elements, so it is zero for them. <i>S</i><sup>⦵</sup> is an absolute value of the substance itself.": "錯誤想法：「元素的熵是零，就像它們的 ΔH<sub>f</sub><sup>⦵</sup> 是零一樣」。事實並非如此。<span class=\"chem\">H2(g)</span> 的 <i>S</i><sup>⦵</sup> = 130.7 <span class=\"unit\">J K-1 mol-1</span>。ΔH<sub>f</sub><sup>⦵</sup> 是由元素量度起的<em>變化</em>，所以元素的這個值為零。<i>S</i><sup>⦵</sup> 則是物質本身的絕對值。",
@@ -292,7 +292,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     "moles of gas: 4 → 2, so Δ<i>S</i><sup>⦵</sup> should be negative": "氣體的摩爾數：4 → 2，所以 Δ<i>S</i><sup>⦵</sup> 應為負",
 
     // Calculating ΔS⦵ from standard entropies > worked example > data-title attribute
-    "Products: multiply by coefficients": "產物：乘以係數",
+    "Products: multiply by coefficients": "產物：乘以系數",
 
     // Calculating ΔS⦵ from standard entropies > worked example > p
     "<i>S</i><sup>⦵</sup> is per mole, and there are 2 mol of ammonia.": "<i>S</i><sup>⦵</sup> 是每摩爾的數值，而氨有 2 mol。",
@@ -407,7 +407,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
 
     // Gibbs energy: combining ΔH and ΔS > worked example > data-title attribute
     // Gibbs energy and equilibrium > worked example > data-title attribute
-    "Interpret the sign": "解讀正負號",
+    "Interpret the sign": "詮釋正負號",
 
     // Gibbs energy: combining ΔH and ΔS > worked example > p
     "A change is spontaneous only if ΔG is negative.": "只有 ΔG 為負，變化才是自發的。",

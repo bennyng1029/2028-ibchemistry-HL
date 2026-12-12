@@ -246,7 +246,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN: The student is wrong: only solid elements have S<sup>⦵</sup> = 0.
         "這位同學是錯的：只有固態元素的 S<sup>⦵</sup> = 0。",
         // EN: The student is wrong: S<sup>⦵</sup> is an absolute value for the substance itself and is positive for every substance at 298 K.
-        "這位同學是錯的：S<sup>⦵</sup> 是物質本身的絕對值，在 298 K 時每種物質的 S<sup>⦵</sup> 都是正值。",
+        "這位同學是錯的：S<sup>⦵</sup> 是物質本身的絕對值，在 298 K 時每種物質的此值都是正數。",
         // EN: The student is right for gases, because gas molecules are already fully dispersed.
         "這位同學對氣體來說是對的，因為氣體分子已經完全分散。",
       ],
@@ -257,10 +257,10 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         "物質在甚麼情況下熵為零？",
       ],
       // EN: <p>S<sup>⦵</sup> is the absolute entropy of one mole of the substance. Above 0 K every substance has some dispersal of matter and energy, so S<sup>⦵</sup> is positive. For <span class="chem">O2(g)</span> it is about 205 <span class="unit">J K-1 mol-1</span>. Forgetting this is a classic error when calculating ΔS<sup>⦵</sup>.</p>
-      solution: "<p>S<sup>⦵</sup> 是 1 mol 該物質的絕對熵。在 0 K 以上，每種物質的物質和能量都有一定程度的分散，所以 S<sup>⦵</sup> 為正。<span class=\"chem\">O2(g)</span> 的 S<sup>⦵</sup> 約為 205 <span class=\"unit\">J K-1 mol-1</span>。計算 ΔS<sup>⦵</sup> 時忘記這點，是典型的錯誤。</p>",
+      solution: "<p>S<sup>⦵</sup> 是 1 mol 該物質的絕對熵。在 0 K 以上，每種物質的物質和能量都有一定程度的分散，所以 S<sup>⦵</sup> 為正。<span class=\"chem\">O2(g)</span> 的此值約為 205 <span class=\"unit\">J K-1 mol-1</span>。計算 ΔS<sup>⦵</sup> 時忘記這點，是典型的錯誤。</p>",
       misconception: {
         // EN (option A): ΔH<sub>f</sub><sup>⦵</sup> is a change measured from the elements, so it is zero for them. S<sup>⦵</sup> is not a change: it measures the dispersal in the substance itself.
-        "0": "ΔH<sub>f</sub><sup>⦵</sup> 是由元素量度起的變化，所以元素的 ΔH<sub>f</sub><sup>⦵</sup> 為零。S<sup>⦵</sup> 不是變化：它量度物質本身的分散程度。",
+        "0": "ΔH<sub>f</sub><sup>⦵</sup> 是由元素量度起的變化，所以元素的此值為零。S<sup>⦵</sup> 不是變化：它量度物質本身的分散程度。",
         // EN (option B): Solid elements also have positive standard entropies at 298 K (for example graphite, 5.7 <span class="unit">J K-1 mol-1</span>). Only a perfect crystal at 0 K has zero entropy.
         "1": "固態元素在 298 K 時的標準熵同樣是正值（例如石墨是 5.7 <span class=\"unit\">J K-1 mol-1</span>）。只有 0 K 的完美晶體，熵才是零。",
         // EN (option D): Gases have the <em>highest</em> entropies, not zero. Being dispersed means high entropy.
@@ -300,13 +300,13 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN: Products minus reactants.
         "產物減反應物。",
         // EN: Multiply each S<sup>⦵</sup> by its coefficient, and include the elements.
-        "每個 S<sup>⦵</sup> 乘以它的係數，並且要包括元素。",
+        "每個 S<sup>⦵</sup> 乘以它的系數，並且要包括元素。",
       ],
       // EN: <p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(products) − ΣS<sup>⦵</sup>(reactants) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]. Every term is multiplied by its coefficient, and the elements are included because their S<sup>⦵</sup> is not zero.</p>
-      solution: "<p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(產物) − ΣS<sup>⦵</sup>(反應物) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]。每一項都要乘以它的係數，而且要包括元素，因為它們的 S<sup>⦵</sup> 不是零。</p>",
+      solution: "<p>Δ<i>S</i><sup>⦵</sup> = ΣS<sup>⦵</sup>(產物) − ΣS<sup>⦵</sup>(反應物) = 2S<sup>⦵</sup>(NH<sub>3</sub>) − [S<sup>⦵</sup>(N<sub>2</sub>) + 3S<sup>⦵</sup>(H<sub>2</sub>)]。每一項都要乘以它的系數，而且要包括元素，因為它們的 S<sup>⦵</sup> 不是零。</p>",
       misconception: {
         // EN (option B): The coefficients are missing. S<sup>⦵</sup> is per mole, so each value must be multiplied by the number of moles in the equation.
-        "1": "漏了係數。S<sup>⦵</sup> 是每摩爾的數值，所以每個數值都要乘以方程式中的摩爾數。",
+        "1": "漏了系數。S<sup>⦵</sup> 是每摩爾的數值，所以每個數值都要乘以方程式中的摩爾數。",
         // EN (option C): This is reactants minus products, which gives the right size but the wrong sign.
         "2": "這是反應物減產物，大小正確但正負號錯誤。",
         // EN (option D): This treats the elements as having zero entropy. Elements have positive standard entropies, so they must be included.
@@ -320,7 +320,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>計算 <span class=\"chem\">2SO2(g) + O2(g) -> 2SO3(g)</span> 的 ΔS<sup>⦵</sup>，單位 <span class=\"unit\">J K-1 mol-1</span>。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">S<sup>⦵</sup> / J K<sup>−1</sup> mol<sup>−1</sup></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">SO2(g)</span></th><td class=\"num\">248.2</td></tr><tr><th scope=\"row\"><span class=\"chem\">O2(g)</span></th><td class=\"num\">205.2</td></tr><tr><th scope=\"row\"><span class=\"chem\">SO3(g)</span></th><td class=\"num\">256.8</td></tr></tbody></table></div>",
       hints: [
         // EN: Multiply each value by its coefficient: two of SO<sub>2</sub> and two of SO<sub>3</sub>.
-        "每個數值乘以它的係數：2 個 SO<sub>2</sub> 和 2 個 SO<sub>3</sub>。",
+        "每個數值乘以它的系數：2 個 SO<sub>2</sub> 和 2 個 SO<sub>3</sub>。",
         // EN: Products: 2(256.8). Reactants: 2(248.2) + 205.2.
         "產物：2(256.8)。反應物：2(248.2) + 205.2。",
       ],
@@ -358,7 +358,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       ],
       hints: [
         // EN: Products minus reactants, each multiplied by its coefficient.
-        "產物減反應物，每項乘以它的係數。",
+        "產物減反應物，每項乘以它的系數。",
         // EN: Predict the sign from the moles of gas before you calculate.
         "計算前，先由氣體的摩爾數預測正負號。",
       ],
@@ -368,7 +368,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
         // EN (option B): Right size, wrong sign: you subtracted products from reactants. Moles of gas fall from 4 to 2, so ΔS must be negative.
         "1": "大小正確，正負號錯誤：你用了反應物減產物。氣體的摩爾數由 4 減至 2，所以 ΔS 必須為負。",
         // EN (option C): You left out the coefficients. There are 2 mol of NH<sub>3</sub> and 3 mol of H<sub>2</sub> in the equation.
-        "2": "你漏了係數。方程式中有 2 mol NH<sub>3</sub> 和 3 mol H<sub>2</sub>。",
+        "2": "你漏了系數。方程式中有 2 mol NH<sub>3</sub> 和 3 mol H<sub>2</sub>。",
         // EN (option D): You treated the elements N<sub>2</sub> and H<sub>2</sub> as having zero entropy. Their S<sup>⦵</sup> values are positive and must be subtracted.
         "3": "你把元素 N<sub>2</sub> 和 H<sub>2</sub> 當作熵為零。它們的 S<sup>⦵</sup> 是正值，必須減去。",
       },
@@ -404,7 +404,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       answer: "<p>(a) ΔS<sup>⦵</sup> = 2(186.9) − (130.7 + 223.1) = 373.8 − 353.8 = +20.0 J K<sup>−1</sup> mol<sup>−1</sup>。</p><p>(b) 兩邊各有 2 mol 氣體，所以氣體的摩爾數沒有改變，物質的分散程度幾乎沒有改變。</p>",
       markscheme: [
         // EN: M1: products 2 × 186.9 = 373.8 AND reactants 130.7 + 223.1 = 353.8 (coefficients used, elements included).
-        "M1：產物 2 × 186.9 = 373.8 以及反應物 130.7 + 223.1 = 353.8（使用了係數，包括元素）。",
+        "M1：產物 2 × 186.9 = 373.8 以及反應物 130.7 + 223.1 = 353.8（使用了系數，包括元素）。",
         // EN: M2: ΔS⦵ = +20.0 J K⁻¹ mol⁻¹ (sign needed).
         "M2：ΔS⦵ = +20.0 J K⁻¹ mol⁻¹（必須有正負號）。",
         // EN: M3: no change in the number of moles of gas (2 → 2), so little change in dispersal.
@@ -524,7 +524,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>氨由 <span class=\"chem\">N2(g) + 3H2(g) -> 2NH3(g)</span> 製成，ΔH<sup>⦵</sup> = −91.8 <span class=\"unit\">kJ mol-1</span>。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">物質</th><th scope=\"col\" class=\"num\">S<sup>⦵</sup> / J K<sup>−1</sup> mol<sup>−1</sup></th></tr></thead><tbody><tr><th scope=\"row\"><span class=\"chem\">N2(g)</span></th><td class=\"num\">191.6</td></tr><tr><th scope=\"row\"><span class=\"chem\">H2(g)</span></th><td class=\"num\">130.7</td></tr><tr><th scope=\"row\"><span class=\"chem\">NH3(g)</span></th><td class=\"num\">192.8</td></tr></tbody></table></div><p>(a) 計算 (calculate) ΔS<sup>⦵</sup>。[1]</p><p>(b) 計算 298 K 時的 ΔG<sup>⦵</sup>，並指出 (state) 反應在這個溫度下是否自發。[2]</p>",
       hints: [
         // EN: Products minus reactants, with coefficients, for ΔS<sup>⦵</sup>.
-        "計算 ΔS<sup>⦵</sup>：帶係數的產物減反應物。",
+        "計算 ΔS<sup>⦵</sup>：帶系數的產物減反應物。",
         // EN: Divide ΔS<sup>⦵</sup> by 1000 before using ΔG = ΔH − TΔS.
         "使用 ΔG = ΔH − TΔS 之前，先把 ΔS<sup>⦵</sup> 除以 1000。",
       ],
@@ -738,7 +738,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
       stem: "<p>把這些步驟排成正確次序，以求出熱分解成為自發所需的最低溫度，由 ΔH<sub>f</sub><sup>⦵</sup> 和 S<sup>⦵</sup> 的數據表開始。</p>",
       options: [
         // EN: Calculate ΔH<sup>⦵</sup> from the enthalpies of formation (products − reactants).
-        "由生成焓計算 Δ<i>H</i><sup>⦵</sup>（產物減反應物）。",
+        "由生成焓計算 ΔH<sup>⦵</sup>（產物減反應物）。",
         // EN: Calculate ΔS<sup>⦵</sup> from the standard entropies (products − reactants).
         "由標準熵計算 ΔS<sup>⦵</sup>（產物減反應物）。",
         // EN: Convert ΔS<sup>⦵</sup> from J K<sup>−1</sup> mol<sup>−1</sup> to kJ K<sup>−1</sup> mol<sup>−1</sup>.
@@ -993,7 +993,7 @@ S1.i18n.register('zh-Hant', 'r1-4', {
     // ── r1-4-q042 · mcq · challenge · AHL · Reactivity 1.4.4 · 1 mark
     "r1-4-q042": {
       // EN: <p>The equation for a reaction is doubled: every coefficient is multiplied by 2. How do ΔG<sup>⦵</sup> and K change for the doubled equation?</p>
-      stem: "<p>某反應的方程式乘以 2：每個係數都乘以 2。加倍後的方程式，ΔG<sup>⦵</sup> 和 K 怎樣改變？</p>",
+      stem: "<p>某反應的方程式乘以 2：每個系數都乘以 2。加倍後的方程式，ΔG<sup>⦵</sup> 和 K 怎樣改變？</p>",
       options: [
         // EN: ΔG<sup>⦵</sup> doubles and K doubles.
         "ΔG<sup>⦵</sup> 加倍，K 也加倍。",

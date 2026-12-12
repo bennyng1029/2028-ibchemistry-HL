@@ -567,7 +567,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q023 · numeric · exam · AHL · Reactivity 3.2.14 · 3 marks
     "r3-2h-q023": {
       // EN: <p>Iron(III) ions oxidize iodide ions:</p><p><span class="chem">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr></tbody></table></div><p>Determine Δ<i>G</i><sup>⦵</sup> for this reaction, in <span class="unit">kJ mol-1</span>.</p>
-      stem: "<p>鐵(III)離子氧化碘離子：</p><p><span class=\"chem\">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">Fe^3+ + e- <=> Fe^2+</span></td><td class=\"num\">+0.77</td></tr></tbody></table></div><p>求這個反應的 Δ<i>G</i><sup>⦵</sup>，以 <span class=\"unit\">kJ mol-1</span> 表示。</p>",
+      stem: "<p>鐵(III)離子氧化碘離子：</p><p><span class=\"chem\">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">Fe^3+ + e- <=> Fe^2+</span></td><td class=\"num\">+0.77</td></tr></tbody></table></div><p>求出這個反應的 Δ<i>G</i><sup>⦵</sup>，以 <span class=\"unit\">kJ mol-1</span> 表示。</p>",
       hints: [
         // EN: First find <i>E</i><sup>⦵</sup><sub>cell</sub>. Which species is reduced?
         "先求 <i>E</i><sup>⦵</sup><sub>cell</sub>。哪個物種被還原？",
@@ -594,7 +594,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
       answer: "<p>兩者的 <i>E</i><sup>⦵</sup><sub>cell</sub> 相同（+0.46 V），因為電勢不取決於物質的量。(2) 的 Δ<i>G</i><sup>⦵</sup> 是 (1) 的兩倍，因為 <i>n</i> 由 2 加倍為 4：Δ<i>G</i><sup>⦵</sup> 是按<em>所寫的</em>反應每摩爾計。</p>",
       markscheme: [
         // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> is the same for both equations (it does not depend on the amount / coefficients).
-        "兩條方程式的 <i>E</i><sup>⦵</sup><sub>cell</sub> 相同（它不取決於量 / 係數）。",
+        "兩條方程式的 <i>E</i><sup>⦵</sup><sub>cell</sub> 相同（它不取決於量 / 系數）。",
         // EN: Δ<i>G</i><sup>⦵</sup>(2) = 2 × Δ<i>G</i><sup>⦵</sup>(1), because <i>n</i> is 4 instead of 2 (Δ<i>G</i><sup>⦵</sup> refers to the equation as written).
         "Δ<i>G</i><sup>⦵</sup>(2) = 2 × Δ<i>G</i><sup>⦵</sup>(1)，因為 <i>n</i> 是 4 而不是 2（Δ<i>G</i><sup>⦵</sup> 是指所寫的方程式）。",
       ],
@@ -606,7 +606,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
       stem: "<p>某氧化還原反應轉移兩個電子，Δ<i>G</i><sup>⦵</sup> = −409 <span class=\"unit\">kJ mol-1</span>。</p><p>計算 <i>E</i><sup>⦵</sup><sub>cell</sub>，以 V 表示。</p>",
       hints: [
         // EN: Rearrange: <i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>).
-        "重新整理：<i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)。",
+        "重排：<i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)。",
         // EN: Convert Δ<i>G</i><sup>⦵</sup> to J mol<sup>−1</sup> first.
         "先把 Δ<i>G</i><sup>⦵</sup> 換算成 J mol<sup>−1</sup>。",
       ],
@@ -631,7 +631,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q027 · multi · exam · AHL · Reactivity 3.2.14 · 2 marks
     "r3-2h-q027": {
       // EN: <p>Which statements about Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> are correct? Select <strong>all</strong> that apply.</p>
-      stem: "<p>關於 Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>，以下哪些陳述是正確的？選出<strong>所有</strong>適用的。</p>",
+      stem: "<p>關於 Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>，以下哪些陳述是正確的？選出<strong>所有正確選項</strong>。</p>",
       options: [
         // EN: <i>n</i> is the number of moles of electrons transferred in the equation as written.
         "<i>n</i> 是按所寫方程式轉移的電子的摩爾數。",
@@ -721,7 +721,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q030 · mcq · exam · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q030": {
       // EN: <p>Aqueous sodium chloride is electrolysed with inert electrodes, first as a concentrated solution and then as a very dilute solution. What is the main product at the anode in each case?</p>
-      stem: "<p>用惰性電極電解氯化鈉水溶液，先用濃溶液，再用很稀的溶液。兩種情況下，陽極的主要產物各是甚麼？</p>",
+      stem: "<p>用惰性電極電解氯化鈉水溶液，先用濃溶液，再用很稀的溶液。兩種情況下，陽極的主要生成物各是甚麼？</p>",
       options: [
         // EN: concentrated: chlorine; dilute: chlorine
         "濃溶液：氯；稀溶液：氯",
@@ -739,12 +739,12 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
         "濃溶液中哪種離子的含量很多？",
       ],
       // EN: <p><i>E</i><sup>⦵</sup> values favour oxidation of water slightly. In concentrated solution, the high <span class="chem">Cl^-</span> concentration makes chlorine the main product. In dilute solution, mainly oxygen forms.</p>
-      solution: "<p><i>E</i><sup>⦵</sup> 值稍為有利於水被氧化。在濃溶液中，<span class=\"chem\">Cl^-</span> 的濃度高，令氯成為主要產物。在稀溶液中，主要生成氧。</p>",
+      solution: "<p><i>E</i><sup>⦵</sup> 值稍為有利於水被氧化。在濃溶液中，<span class=\"chem\">Cl^-</span> 的濃度高，令氯成為主要生成物。在稀溶液中，主要生成氧。</p>",
       misconception: {
         // EN (option A): In a very dilute solution there are few chloride ions, and <i>E</i><sup>⦵</sup> favours water (+1.23 V against +1.36 V). Mainly oxygen forms.
         "0": "在很稀的溶液中，氯離子很少，而 <i>E</i><sup>⦵</sup> 有利於水（+1.23 V 對 +1.36 V）。主要生成氧。",
         // EN (option B): This is the wrong way round. A high chloride concentration makes chlorine the main product.
-        "1": "這剛好顛倒了。氯離子濃度高，氯才是主要產物。",
+        "1": "這剛好顛倒了。氯離子濃度高，氯才是主要生成物。",
         // EN (option C): Sodium and hydrogen would both come from reduction, which happens at the cathode, not the anode.
         "2": "鈉和氫都來自還原，而還原發生在陰極，不是陽極。",
       },
@@ -799,7 +799,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q033 · multi · exam · AHL · Reactivity 3.2.15 · 2 marks
     "r3-2h-q033": {
       // EN: <p>Aqueous copper(II) sulfate is electrolysed using two <strong>copper</strong> electrodes. Which observations are expected? Select <strong>all</strong> that apply.</p>
-      stem: "<p>用兩支<strong>銅</strong>電極電解硫酸銅(II)水溶液。預期會有哪些觀察結果？選出<strong>所有</strong>適用的。</p>",
+      stem: "<p>用兩支<strong>銅</strong>電極電解硫酸銅(II)水溶液。預期會有哪些觀察結果？選出<strong>所有正確選項</strong>。</p>",
       options: [
         // EN: The cathode gains mass.
         "陰極的質量增加。",
@@ -831,7 +831,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q034 · short · challenge · AHL · Reactivity 3.2.15 · 4 marks
     "r3-2h-q034": {
       // EN: <p>Aqueous potassium iodide is electrolysed with inert electrodes.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">K^+ + e- <=> K</span></td><td class="num">−2.93</td></tr><tr><td><span class="chem">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class="num">+1.23</td></tr></tbody></table></div><p>Deduce the product at each electrode, with half-equations, and state what happens to the pH of the solution.</p>
-      stem: "<p>用惰性電極電解碘化鉀水溶液。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">K^+ + e- <=> K</span></td><td class=\"num\">−2.93</td></tr><tr><td><span class=\"chem\">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class=\"num\">−0.83</td></tr><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class=\"num\">+1.23</td></tr></tbody></table></div><p>推斷 (deduce) 每個電極上的產物，並寫出半方程式，然後說明溶液的 pH 會怎樣變化。</p>",
+      stem: "<p>用惰性電極電解碘化鉀水溶液。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">K^+ + e- <=> K</span></td><td class=\"num\">−2.93</td></tr><tr><td><span class=\"chem\">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class=\"num\">−0.83</td></tr><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class=\"num\">+1.23</td></tr></tbody></table></div><p>推斷 (deduce) 每個電極上的生成物，並寫出半方程式，然後說明溶液的 pH 會怎樣變化。</p>",
       hints: [
         // EN: At the anode, the half-equation with the less positive <i>E</i><sup>⦵</sup> runs backwards (oxidation).
         "在陽極，<i>E</i><sup>⦵</sup> 較不正的半方程式反方向進行（氧化）。",
@@ -933,7 +933,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q038 · multi · foundation · AHL · Reactivity 3.2.16 · 2 marks
     "r3-2h-q038": {
       // EN: <p>A brass key is to be nickel-plated. Which features of the set-up are correct? Select <strong>all</strong> that apply.</p>
-      stem: "<p>要給一把黃銅鑰匙鍍鎳。裝置的哪些特點是正確的？選出<strong>所有</strong>適用的。</p>",
+      stem: "<p>要給一把黃銅鑰匙鍍鎳。裝置的哪些特點是正確的？選出<strong>所有正確選項</strong>。</p>",
       options: [
         // EN: The key is the cathode.
         "鑰匙是陰極。",

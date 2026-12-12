@@ -275,7 +275,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Complex ions and their charge": "錯イオンとその電荷",
 
     // Complex ions and their charge > p
-    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "遷移元素のイオンは、よいルイス酸です。正電荷をもち、電子対を受け入れられる空の軌道があるからです。非共有電子対をもつ分子やイオンがそのまわりに集まり、配位結合をつくります。これらの供与体を<dfn data-def=\"遷移元素の陽イオンに電子対を与えて、配位結合をつくる化学種。\">配位子 <span class=\"en-term\">(ligand)</span></dfn>といいます。生成物は<dfn>錯イオン <span class=\"en-term\">(complex ion)</span></dfn>です。",
+    "Transition element ions are good Lewis acids. They are positive and have empty orbitals that can take electron pairs. Molecules or ions with a lone pair crowd around them and form coordination bonds. These donors are called <dfn data-def=\"A species that donates an electron pair to a transition element cation, forming a coordination bond.\">ligands</dfn>. The product is a <dfn>complex ion</dfn>.": "遷移元素のイオンは、よいルイス酸です。正電荷をもち、電子対を受け入れられる空の軌道があるからです。非共有電子対をもつ分子やイオンがそのまわりに集まり、配位結合をつくります。これらの供与体を<dfn data-def=\"遷移元素の陽イオンに電子対を与えて、配位結合をつくる化学種。\">配位子 <span class=\"en-term\">(ligands)</span></dfn>といいます。生成物は<dfn>錯イオン <span class=\"en-term\">(complex ion)</span></dfn>です。",
 
     // Complex ions and their charge > data-def attribute
     "A species that donates an electron pair to a transition element cation, forming a coordination bond.": "遷移元素の陽イオンに電子対を与えて、配位結合をつくる化学種。",
@@ -847,7 +847,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Typical marks for one mechanism: the arrow from the C=C bond to the electrophile; the arrow from the H–Br (or Br–Br) bond to Br; the carbocation with + on the correct carbon; the arrow from a lone pair on the nucleophile to C<sup>+</sup>. For <span class=\"chem\">Br2</span>, show the δ+ and δ− you have induced.": "1 つの機構で、典型的に得点になるのは次の点です：C=C 結合から求電子剤への矢印、H–Br（または Br–Br）結合から Br への矢印、正しい炭素に + をつけたカルボカチオン、求核剤の非共有電子対から C<sup>+</sup> への矢印。<span class=\"chem\">Br2</span> では、誘起された δ+ と δ− も示しましょう。",
 
     // Electrophilic addition mechanisms > common mistake > p
-    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "最初の矢印は、二重結合<em>から</em> HBr の H<em>へ</em>向かいます。H から二重結合へ描くと、電子の流れが逆になります。また、カルボカチオンができるまで Br<sup>−</sup> は攻撃できません。Br<sup>−</sup> は第 2 段階に属します。",
+    "The first arrow goes <em>from</em> the double bond <em>to</em> the H of HBr. Drawing it from H to the double bond reverses the flow of electrons. Also, Br<sup>−</sup> cannot attack until the carbocation exists: it belongs to the second step.": "最初の矢印は、二重結合<em>から</em> HBr の H<em>へ</em>向かいます。H から二重結合へ描くと、電子の流れが逆になります。また、カルボカチオンができるまで Br<sup>−</sup> は攻撃できません。これは第 2 段階の反応です。",
 
     // Electrophilic addition mechanisms > not needed for IB > p
     "A carbocation intermediate is the mechanism expected here. Cyclic “bromonium ion” intermediates are not required. You need symmetric alkenes with halogens, water and hydrogen halides. Unsymmetrical alkenes are only needed with hydrogen halides and water (next section).": "ここで期待される機構は、カルボカチオン中間体です。環状の「ブロモニウムイオン」中間体は必須ではありません。必要なのは、対称なアルケンとハロゲン、水、ハロゲン化水素の組み合わせです。非対称なアルケンは、ハロゲン化水素と水の場合だけ必要です（次の節）。",
@@ -1054,7 +1054,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Step through the mechanism with E<sup>+</sup>, then with the nitronium ion as an example.": "E<sup>+</sup> の場合と、例としてニトロニウムイオンの場合について、機構を順に見ていきましょう。",
 
     // Electrophilic substitution of benzene > aria-label attribute
-    "A reaction profile for electrophilic substitution of benzene. Benzene plus an electrophile rises to a high first transition state, the slow step, and falls to a valley holding the arenium ion intermediate, which sits above the reactants. It then rises to a smaller second transition state and falls to the substituted benzene plus a hydrogen ion, which is below the reactants. Below the graph are three sketches: the benzene ring with E plus; the arenium ion, a ring with a gap in the delocalisation, a plus charge, and H and E on one carbon; and the product ring with E.": "ベンゼンの求電子置換反応の反応プロファイル。ベンゼンと求電子剤から、高い第 1 の遷移状態（遅い段階）まで上がり、アレニウムイオン中間体のある谷まで下がります。谷は反応物より上にあります。そのあと、小さい第 2 の遷移状態まで上がり、置換ベンゼンと水素イオンまで下がります。これは反応物より下です。グラフの下にスケッチが 3 つあります：E<sup>+</sup> をもつベンゼン環。アレニウムイオン（非局在化が途切れた環で、+ 電荷があり、1 つの炭素に H と E がついている）。E をもつ生成物の環。",
+    "A reaction profile for electrophilic substitution of benzene. Benzene plus an electrophile rises to a high first transition state, the slow step, and falls to a valley holding the arenium ion intermediate, which sits above the reactants. It then rises to a smaller second transition state and falls to the substituted benzene plus a hydrogen ion, which is below the reactants. Below the graph are three sketches: the benzene ring with E plus; the arenium ion, a ring with a gap in the delocalisation, a plus charge, and H and E on one carbon; and the product ring with E.": "ベンゼンの求電子置換反応の反応プロファイル。ベンゼンと求電子剤から、高い第 1 の遷移状態（遅い段階）まで上がり、アレニウムイオン中間体のある谷まで下がります。谷は反応物より上にあります。そのあと、小さい第 2 の遷移状態まで上がり、置換ベンゼンと水素イオンまで下がります。これは反応物より下です。グラフの下にスケッチが 3 つあります：E プラスをもつベンゼン環。アレニウムイオン（非局在化が途切れた環で、+ 電荷があり、1 つの炭素に H と E がついている）。E をもつ生成物の環。",
 
     // Electrophilic substitution of benzene > figure label
     "arenium ion": "アレニウムイオン",
@@ -1078,7 +1078,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Benzene and <span class=\"chem\">NO2+</span> then react by the mechanism above. The product is nitrobenzene, <span class=\"chem\">C6H5NO2</span>.": "ベンゼンと <span class=\"chem\">NO2+</span> は、上の機構で反応します。生成物はニトロベンゼン <span class=\"chem\">C6H5NO2</span> です。",
 
     // Electrophilic substitution of benzene > common mistake > p
-    "In the intermediate, the ring is <em>not</em> fully delocalized. Drawing a whole circle there is wrong: the carbon bonded to H and E is no longer part of the delocalized system. Also, do not forget the last step. Without the loss of H<sup>+</sup>, you have drawn addition, not substitution.": "中間体では、環は完全には非局在化していません。ここで円を丸ごと描くのは誤りです。H と E が結合した炭素は、もう非局在化した系の一部ではないからです。また、最後の段階を忘れないようにしましょう。H<sup>+</sup> の脱離がなければ、描いたのは置換ではなく付加です。",
+    "In the intermediate, the ring is <em>not</em> fully delocalized. Drawing a whole circle there is wrong: the carbon bonded to H and E is no longer part of the delocalized system. Also, do not forget the last step. Without the loss of H<sup>+</sup>, you have drawn addition, not substitution.": "中間体では、環は<em>完全には</em>非局在化していません。ここで円を丸ごと描くのは誤りです。H と E が結合した炭素は、もう非局在化した系の一部ではないからです。また、最後の段階を忘れないようにしましょう。H<sup>+</sup> の脱離がなければ、描いたのは置換ではなく付加です。",
 
     // Electrophilic substitution of benzene > exam tip (shown in English + translation) > p
     "Marks usually go to: the arrow from the ring (inside the circle) to E<sup>+</sup>; the intermediate with a horseshoe and a + charge, with H and E on the same carbon; the arrow from the C–H bond back into the ring; and the products, including H<sup>+</sup>.": "得点になるのは、たいてい次の点です：環（円の内側）から E<sup>+</sup> への矢印、馬蹄形と + 電荷をもち、H と E が同じ炭素についた中間体、C–H 結合から環へ戻る矢印、そして H<sup>+</sup> を含む生成物。",
@@ -1795,7 +1795,7 @@ S1.i18n.register('ja', 'r3-4h', {
     "Sketch of the complex: the metal ion in the centre with {n} ligands. Each ligand donates a lone pair to the metal ion through a coordination bond, drawn as an arrow.": "錯イオンのスケッチ：中心に金属イオンがあり、配位子が {n} 個あります。それぞれの配位子は、配位結合を通して金属イオンに非共有電子対を与えます。配位結合は矢印で描かれています。",
 
     // widget string (assets/js/widgets-r3-4h.js)
-    "Each arrow is a coordination bond: the ligand gives both electrons. The flat sketch does not show the real 3-D shape.": "矢印はそれぞれ配位結合を表します：配位子が 2 つの電子を両方とも与えます。この平面のスケッチは、実際の立体的な形を表していません。",
+    "Each arrow is a coordination bond: the ligand gives both electrons. The flat sketch does not show the real 3-D shape.": "矢印はそれぞれ配位結合を表します：配位子が 2 つの電子を両方とも与えます。この平面のスケッチは、実際の 3D の形を表していません。",
 
     // widget string (assets/js/widgets-r3-4h.js)
     "Your answer": "あなたの答え",

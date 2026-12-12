@@ -18,10 +18,10 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "What can be deduced from the temperature change that accompanies chemical or physical change?": "伴隨化學變化或物理變化的溫度變化，可以推斷出甚麼？",
 
     // What you need to be able to do > h2
-    "What you need to be able to do": "你需要做到的事",
+    "What you need to be able to do": "你要做得到的事",
 
     // What you need to be able to do > p
-    "This topic is about reading energy changes from temperature changes. Half of it is ideas, half is one calculation that you will use for the rest of the course. Tick each item when you can do it without your notes. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.1.": "本課題講的是怎樣從溫度變化讀出能量變化。一半是概念，一半是一個你在餘下課程中會一再用到的計算。當你不看筆記也能做到某一項時，就把它剔選。所有內容都屬於 SL 和 HL 核心部分。Reactivity 1.1 沒有 Additional HL 的內容。",
+    "This topic is about reading energy changes from temperature changes. Half of it is ideas, half is one calculation that you will use for the rest of the course. Tick each item when you can do it without your notes. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.1.": "本課題講的是怎樣從溫度變化讀出能量變化。一半是概念，一半是一個你在餘下課程中會一再用到的計算。當你不看筆記也能做到某一項時，就把它剔選。所有內容都屬於 SL 和 HL 核心部分。Reactivity 1.1 沒有 HL 附加內容。",
 
     // What you need to be able to do > checklist > span
     "Say what the system and the surroundings are in a reaction, and explain that energy moves between them while the total energy stays the same.": "說出反應中的系統和周圍環境是甚麼，並解釋能量在兩者之間轉移，而總能量保持不變。",
@@ -36,7 +36,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Sketch and interpret energy profiles for exothermic and endothermic reactions, and use them to compare the stability of reactants and products.": "繪畫並解讀放熱和吸熱反應的能量曲線圖，並用它們比較反應物和產物的穩定性。",
 
     // What you need to be able to do > checklist > span
-    "State what Δ<i>H</i><sup>⦵</sup> means, including standard conditions and its unit, <span class=\"unit\">kJ mol-1</span>.": "說出 Δ<i>H</i><sup>⦵</sup> 的意思，包括標準條件及其單位 <span class=\"unit\">kJ mol-1</span>。",
+    "State what Δ<i>H</i><sup>⦵</sup> means, including standard conditions and its unit, <span class=\"unit\">kJ mol-1</span>.": "寫出 Δ<i>H</i><sup>⦵</sup> 的意思，包括標準條件及其單位 <span class=\"unit\">kJ mol-1</span>。",
 
     // What you need to be able to do > checklist > span
     "Use <i>Q</i> = <i>mc</i>Δ<i>T</i> and Δ<i>H</i> = −<i>Q</i>/<i>n</i> to calculate the enthalpy change of a reaction from calorimetry data.": "運用 <i>Q</i> = <i>mc</i>Δ<i>T</i> 和 Δ<i>H</i> = −<i>Q</i>/<i>n</i>，從量熱法數據計算反應的焓變。",
@@ -67,7 +67,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "During a reaction, energy is transferred between the system and the surroundings. Energy is not made or destroyed. Whatever the system loses, the surroundings gain, and the other way round. This is the law of conservation of energy, and every calculation in Reactivity 1 rests on it.": "反應進行時，能量會在系統和周圍環境之間轉移。能量不會被創造或消滅。系統失去多少，周圍環境就得到多少，反之亦然。這就是能量守恆定律，Reactivity 1 的每個計算都以它為基礎。",
 
     // System, surroundings, heat and temperature > aria-label attribute
-    "Two panels. Exothermic: arrows point out from the system to the surroundings, the surroundings warm up and delta H is negative. Endothermic: arrows point from the surroundings into the system, the surroundings cool down and delta H is positive.": "兩個圖。放熱：箭咀由系統指向周圍環境，周圍環境變熱，delta H 為負。吸熱：箭咀由周圍環境指向系統，周圍環境變冷，delta H 為正。",
+    "Two panels. Exothermic: arrows point out from the system to the surroundings, the surroundings warm up and delta H is negative. Endothermic: arrows point from the surroundings into the system, the surroundings cool down and delta H is positive.": "兩個圖。放熱：箭嘴由系統指向周圍環境，周圍環境變熱，delta H 為負。吸熱：箭嘴由周圍環境指向系統，周圍環境變冷，delta H 為正。",
 
     // System, surroundings, heat and temperature > figure label
     // Exothermic and endothermic reactions > figure label
@@ -111,7 +111,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "ΔH is positive": "ΔH 為正",
 
     // System, surroundings, heat and temperature > figcaption
-    "The system is the reacting chemicals; everything else, including the water, the cup and the thermometer, is the surroundings. The arrows show the direction of energy transfer, and the sign of Δ<i>H</i> is written from the point of view of the system.": "系統是起反應的化學物質；其餘一切，包括水、杯和溫度計，都是周圍環境。箭咀顯示能量轉移的方向，而 Δ<i>H</i> 的正負號是從系統的角度來寫的。",
+    "The system is the reacting chemicals; everything else, including the water, the cup and the thermometer, is the surroundings. The arrows show the direction of energy transfer, and the sign of Δ<i>H</i> is written from the point of view of the system.": "系統是起反應的化學物質；其餘一切，包括水、杯和溫度計，都是周圍環境。箭嘴顯示能量轉移的方向，而 Δ<i>H</i> 的正負號是從系統的角度來寫的。",
 
     // System, surroundings, heat and temperature > key idea > p
     "Energy lost by the system = energy gained by the surroundings. A thermometer cannot measure the system directly. It measures the surroundings, usually the water, and we work backwards to the reaction.": "系統失去的能量 = 周圍環境得到的能量。溫度計不能直接量度系統，它量度的是周圍環境（通常是水），然後我們再倒推回反應。",
@@ -196,7 +196,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Temperature as a measure of the average kinetic energy of particles, and converting °C to K, are from Structure 1.1. You do not need a definition of internal energy or any work terms here.": "溫度是粒子平均動能的量度，以及把 °C 換算成 K，都在 Structure 1.1 學過。這裏不需要內能的定義，也不需要任何功的術語。",
 
     // System, surroundings, heat and temperature > data-title attribute
-    "Heat and temperature: quick check": "熱和溫度：快速測驗",
+    "Heat and temperature: quick check": "熱和溫度：快速小測",
 
     // Exothermic and endothermic reactions > data-toc attribute
     "Exothermic and endothermic": "放熱與吸熱",
@@ -307,7 +307,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Always write the sign: −57 kJ mol<sup>−1</sup> for exothermic, <b>+</b>26 kJ mol<sup>−1</sup> for endothermic. A correct number with a missing or wrong sign normally loses the final mark. When you explain, name both the direction of energy transfer and what happens to the temperature of the surroundings.": "一定要寫出正負號：放熱寫 −57 kJ mol<sup>−1</sup>，吸熱寫 <b>+</b>26 kJ mol<sup>−1</sup>。數值正確但漏寫或寫錯正負號，通常會失去最後一分。解釋時，要說明能量轉移的方向，以及周圍環境的溫度會怎樣變化。",
 
     // Exothermic and endothermic reactions > data-title attribute
-    "Exothermic and endothermic: quick check": "放熱與吸熱：快速測驗",
+    "Exothermic and endothermic: quick check": "放熱與吸熱：快速小測",
 
     // Energy profiles and relative stability > data-toc attribute
     "Energy profiles": "能量曲線圖",
@@ -325,7 +325,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "If the products are <b>less stable</b> (higher in energy) than the reactants, energy must be absorbed from the surroundings. The reaction is endothermic.": "如果產物比反應物<b>較不穩定</b>（能量較高），就必須從周圍環境吸收能量。反應是吸熱的。",
 
     // Energy profiles and relative stability > p
-    "An <dfn data-def=\"A diagram of potential energy (y-axis) against reaction coordinate (x-axis), showing the energy levels of reactants and products.\">energy profile</dfn> shows this as a picture. Potential energy goes up the y-axis. The x-axis is the <dfn data-def=\"The progress of the reaction from reactants to products. It is not time.\">reaction coordinate</dfn>: the progress from reactants on the left to products on the right. Δ<i>H</i> is the vertical gap between the two levels, drawn as an arrow <em>from</em> the reactants <em>to</em> the products.": "<dfn data-def=\"勢能（y 軸）對反應坐標（x 軸）的圖，顯示反應物和產物的能級。\">能量曲線圖 <span class=\"en-term\">(energy profile)</span></dfn>把這一點畫成圖像。勢能在 y 軸向上增加。x 軸是<dfn data-def=\"反應由反應物進行到產物的進度。它不是時間。\">反應坐標 <span class=\"en-term\">(reaction coordinate)</span></dfn>：由左邊的反應物到右邊的產物的進度。Δ<i>H</i> 是兩個能級之間的垂直距離，畫成一支<em>由</em>反應物<em>指向</em>產物的箭咀。",
+    "An <dfn data-def=\"A diagram of potential energy (y-axis) against reaction coordinate (x-axis), showing the energy levels of reactants and products.\">energy profile</dfn> shows this as a picture. Potential energy goes up the y-axis. The x-axis is the <dfn data-def=\"The progress of the reaction from reactants to products. It is not time.\">reaction coordinate</dfn>: the progress from reactants on the left to products on the right. Δ<i>H</i> is the vertical gap between the two levels, drawn as an arrow <em>from</em> the reactants <em>to</em> the products.": "<dfn data-def=\"勢能（y 軸）對反應坐標（x 軸）的圖，顯示反應物和產物的能級。\">能量曲線圖 <span class=\"en-term\">(energy profile)</span></dfn>把這一點畫成圖像。勢能在 y 軸向上增加。x 軸是<dfn data-def=\"反應由反應物進行到產物的進度。它不是時間。\">反應坐標 <span class=\"en-term\">(reaction coordinate)</span></dfn>：由左邊的反應物到右邊的產物的進度。Δ<i>H</i> 是兩個能級之間的垂直距離，畫成一支<em>由</em>反應物<em>指向</em>產物的箭嘴。",
 
     // Energy profiles and relative stability > data-def attribute
     "A diagram of potential energy (y-axis) against reaction coordinate (x-axis), showing the energy levels of reactants and products.": "勢能（y 軸）對反應坐標（x 軸）的圖，顯示反應物和產物的能級。",
@@ -337,10 +337,10 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Energy profile explorer": "能量曲線圖探究",
 
     // Energy profiles and relative stability > widget > figcaption
-    "Choose a reaction or drag the slider. Watch which way the Δ<i>H</i> arrow points and which level is labelled as more stable. The energy barrier is optional: it belongs to Reactivity 2.2.": "選擇一個反應，或拖動滑桿。留意 Δ<i>H</i> 箭咀指向哪一邊，以及哪一個能級被標示為較穩定。能量障壁是可選的：它屬於 Reactivity 2.2。",
+    "Choose a reaction or drag the slider. Watch which way the Δ<i>H</i> arrow points and which level is labelled as more stable. The energy barrier is optional: it belongs to Reactivity 2.2.": "選擇一個反應，或拖動滑桿。留意 Δ<i>H</i> 箭嘴指向哪一邊，以及哪一個能級被標示為較穩定。能量障壁是可選的：它屬於 Reactivity 2.2。",
 
     // Energy profiles and relative stability > aria-label attribute
-    "Two energy profiles. Exothermic: products are drawn lower than reactants and the delta H arrow points down from the reactant level to the product level. Endothermic: products are higher than reactants and the arrow points up.": "兩個能量曲線圖。放熱：產物畫在反應物之下，delta H 箭咀由反應物能級向下指向產物能級。吸熱：產物高於反應物，箭咀向上指。",
+    "Two energy profiles. Exothermic: products are drawn lower than reactants and the delta H arrow points down from the reactant level to the product level. Endothermic: products are higher than reactants and the arrow points up.": "兩個能量曲線圖。放熱：產物畫在反應物之下，delta H 箭嘴由反應物能級向下指向產物能級。吸熱：產物高於反應物，箭嘴向上指。",
 
     // Energy profiles and relative stability > figure label
     // widget string (assets/js/widgets-r1-1.js)
@@ -386,16 +386,16 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Draw the products on the right: <em>lower</em> for exothermic, <em>higher</em> for endothermic.": "在右邊畫產物：放熱的畫得<em>較低</em>，吸熱的畫得<em>較高</em>。",
 
     // Energy profiles and relative stability > li
-    "Draw a vertical arrow from the reactant level to the product level. Label it Δ<i>H</i> with its sign and value if you know it.": "畫一支由反應物能級指向產物能級的垂直箭咀。如果知道數值，就把它標示為 Δ<i>H</i>，並寫上正負號和數值。",
+    "Draw a vertical arrow from the reactant level to the product level. Label it Δ<i>H</i> with its sign and value if you know it.": "畫一支由反應物能級指向產物能級的垂直箭嘴。如果知道數值，就把它標示為 Δ<i>H</i>，並寫上正負號和數值。",
 
     // Energy profiles and relative stability > common mistake > p
-    "Two common slips on a sketch: drawing the products <em>above</em> the reactants for an exothermic reaction, and starting the Δ<i>H</i> arrow at the top of the hump. Δ<i>H</i> only compares the reactants with the products, so the arrow goes from one level to the other.": "繪圖時有兩個常見的錯誤：放熱反應的產物畫在反應物<em>之上</em>，以及把 Δ<i>H</i> 箭咀由「小山」頂部開始畫。Δ<i>H</i> 只是比較反應物和產物，所以箭咀應由一個能級指向另一個能級。",
+    "Two common slips on a sketch: drawing the products <em>above</em> the reactants for an exothermic reaction, and starting the Δ<i>H</i> arrow at the top of the hump. Δ<i>H</i> only compares the reactants with the products, so the arrow goes from one level to the other.": "繪圖時有兩個常見的錯誤：放熱反應的產物畫在反應物<em>之上</em>，以及把 Δ<i>H</i> 箭嘴由「小山」頂部開始畫。Δ<i>H</i> 只是比較反應物和產物，所以箭嘴應由一個能級指向另一個能級。",
 
     // Energy profiles and relative stability > not needed for IB > data-title attribute
     "Comes later": "稍後學習",
 
     // Energy profiles and relative stability > not needed for IB > p
-    "You will often see a hump between the two levels. Its height, the activation energy, the transition state and the effect of a catalyst are Reactivity 2.2. In this topic you only need the relative positions of the reactants and products and the Δ<i>H</i> arrow. A hump is not wrong on your sketch, but it is not what is being tested here.": "你經常會看到兩個能級之間有一個小山。它的高度、活化能、過渡態，以及催化劑的作用，都屬於 Reactivity 2.2。在本課題中，你只需要知道反應物和產物的相對位置，以及 Δ<i>H</i> 箭咀。你的草圖畫了小山不算錯，但這裏並不考核它。",
+    "You will often see a hump between the two levels. Its height, the activation energy, the transition state and the effect of a catalyst are Reactivity 2.2. In this topic you only need the relative positions of the reactants and products and the Δ<i>H</i> arrow. A hump is not wrong on your sketch, but it is not what is being tested here.": "你經常會看到兩個能級之間有一個小山。它的高度、活化能、過渡態，以及催化劑的作用，都屬於 Reactivity 2.2。在本課題中，你只需要知道反應物和產物的相對位置，以及 Δ<i>H</i> 箭嘴。你的草圖畫了小山不算錯，但這裏並不考核它。",
 
     // Energy profiles and relative stability > h3
     "Stability is not the same as speed": "穩定性不等於速率",
@@ -404,7 +404,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Graphite and diamond are both pure carbon. Changing graphite into diamond is endothermic (about +1.9 kJ mol<sup>−1</sup>), so graphite is the more stable form. Diamonds still do not turn into graphite on a shelf, because that change is far too slow. “More stable” in this topic means lower in energy. How fast a reaction goes is a separate question, answered in Reactivity 2.2.": "石墨和金剛石都是純碳。把石墨變成金剛石是吸熱的（約 +1.9 kJ mol<sup>−1</sup>），所以石墨是較穩定的形態。但金剛石放在架上仍不會變成石墨，因為這個變化實在太慢。本課題中的「較穩定」指能量較低。反應進行得多快是另一個問題，會在 Reactivity 2.2 解答。",
 
     // Energy profiles and relative stability > data-title attribute
-    "Energy profiles: quick check": "能量曲線圖：快速測驗",
+    "Energy profiles: quick check": "能量曲線圖：快速小測",
 
     // The standard enthalpy change, ΔH⦵ > data-toc attribute
     "Standard enthalpy change": "標準焓變 ΔH⦵",
@@ -503,7 +503,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Energy for one experiment is in <span class=\"unit\">kJ</span>; an enthalpy change is in <span class=\"unit\">kJ mol-1</span>. Giving Δ<i>H</i> without “per mole” is a real error, not a style point.": "一次實驗的能量以 <span class=\"unit\">kJ</span> 表示；焓變則以 <span class=\"unit\">kJ mol-1</span> 表示。寫 Δ<i>H</i> 而不寫「每摩爾」是真正的錯誤，不只是格式問題。",
 
     // The standard enthalpy change, ΔH⦵ > data-title attribute
-    "Standard enthalpy change: quick check": "標準焓變：快速測驗",
+    "Standard enthalpy change: quick check": "標準焓變：快速小測",
 
     // Calorimetry: ΔH from a temperature change > data-toc attribute
     "Calorimetry": "量熱法",
@@ -518,7 +518,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Measuring the heat transferred in a reaction from the temperature change of a known mass of water or solution.": "由已知質量的水或溶液的溫度變化，量度反應中轉移的熱。",
 
     // Calorimetry: ΔH from a temperature change > aria-label attribute
-    "Two pieces of calorimetry apparatus. Left, a coffee-cup calorimeter: an insulated cup holding solution, with a lid, a thermometer and a stirrer. Right, a spirit burner heating water in a metal can with a thermometer in the water; the burner is weighed before and after.": "兩套量熱法儀器。左邊是咖啡杯量熱器：一個有蓋的隔熱杯，盛着溶液，附有溫度計和攪拌棒。右邊是酒精燈，加熱金屬罐中的水，水中放有溫度計；燈在前後都要稱重。",
+    "Two pieces of calorimetry apparatus. Left, a coffee-cup calorimeter: an insulated cup holding solution, with a lid, a thermometer and a stirrer. Right, a spirit burner heating water in a metal can with a thermometer in the water; the burner is weighed before and after.": "兩套量熱法儀器。左邊是咖啡杯量熱器：一個有蓋的隔熱杯，盛着溶液，附有溫度計和攪拌棒。右邊是酒精燈，加熱金屬罐中的水，水中放有溫度計；燈在前後都要稱量。",
 
     // Calorimetry: ΔH from a temperature change > figure label
     // Heat loss, the cooling-curve correction and evaluation > widget > data-title attribute
@@ -562,7 +562,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "weigh before": "燃燒前",
 
     // Calorimetry: ΔH from a temperature change > figure label
-    "and after": "和燃燒後稱重",
+    "and after": "和燃燒後稱量",
 
     // Calorimetry: ΔH from a temperature change > figcaption
     "Left: for reactions in solution, the temperature rise is measured in the solution itself. Right: for a fuel, the burner heats a known mass of water and the fuel burned is found from the loss in mass.": "左：對於溶液中的反應，直接在溶液中量度升溫。右：對於燃料，酒精燈加熱已知質量的水，而燃燒掉的燃料量則由質量的減少求得。",
@@ -742,7 +742,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Combustion of a fuel": "燃料的燃燒",
 
     // Calorimetry: ΔH from a temperature change > p
-    "To measure the enthalpy change of combustion of a liquid fuel, a spirit burner heats water in a metal can. You weigh the burner before and after, and record the temperature rise of the water.": "要量度液體燃料的燃燒焓變，可用酒精燈加熱金屬罐中的水。你在燃燒前後為酒精燈稱重，並記錄水的升溫。",
+    "To measure the enthalpy change of combustion of a liquid fuel, a spirit burner heats water in a metal can. You weigh the burner before and after, and record the temperature rise of the water.": "要量度液體燃料的燃燒焓變，可用酒精燈加熱金屬罐中的水。你在燃燒前後為酒精燈稱量，並記錄水的升溫。",
 
     // Calorimetry: ΔH from a temperature change > worked example > data-kicker attribute
     "Worked example 2": "例題 2",
@@ -808,7 +808,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "In every case Δ<i>H</i>, in kJ mol<sup>−1</sup>, stays the same. It is a property of the reaction, not of the experiment.": "無論哪一種情況，以 kJ mol<sup>−1</sup> 計的 Δ<i>H</i> 都不變。它是反應的性質，不是實驗的性質。",
 
     // Calorimetry: ΔH from a temperature change > data-title attribute
-    "Calorimetry calculations: quick check": "量熱法計算：快速測驗",
+    "Calorimetry calculations: quick check": "量熱法計算：快速小測",
 
     // Heat loss, the cooling-curve correction and evaluation > data-toc attribute
     "Heat loss and evaluation": "熱損失與評估",
@@ -835,7 +835,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "The same idea works in reverse. The solution cools, then slowly warms back up as it gains heat from the room. Extrapolate the warming line back to the time of mixing to find the lowest temperature it would have reached without that heat gain.": "同樣的想法反過來也適用。溶液先變冷，然後因為從室內吸熱而慢慢回暖。把回暖的線向後外推到混合的時間，就可以求出假如沒有這種得熱，溶液會達到的最低溫度。",
 
     // Heat loss, the cooling-curve correction and evaluation > aria-label attribute
-    "A spirit burner heating a metal can of water. A thick solid arrow from the flame into the water is the heat counted in Q. Dashed arrows show heat lost to the air around the flame, to the air around the can, and into the can and thermometer. Two notes: soot means incomplete combustion, and evaporation of fuel overstates the amount burned.": "一盞酒精燈加熱盛水的金屬罐。一支粗實線箭咀由火焰指向水，代表計入 Q 的熱。虛線箭咀顯示熱損失到火焰周圍的空氣、罐周圍的空氣，以及進入罐和溫度計。兩項附註：煙炱表示不完全燃燒，燃料蒸發會使燃燒掉的量被高估。",
+    "A spirit burner heating a metal can of water. A thick solid arrow from the flame into the water is the heat counted in Q. Dashed arrows show heat lost to the air around the flame, to the air around the can, and into the can and thermometer. Two notes: soot means incomplete combustion, and evaporation of fuel overstates the amount burned.": "一盞酒精燈加熱盛水的金屬罐。一支粗實線箭嘴由火焰指向水，代表計入 Q 的熱。虛線箭嘴顯示熱損失到火焰周圍的空氣、罐周圍的空氣，以及進入罐和溫度計。兩項附註：煙炱表示不完全燃燒，燃料蒸發會使燃燒掉的量被高估。",
 
     // Heat loss, the cooling-curve correction and evaluation > figure label
     "into the water: this is Q": "進入水：這就是 Q",
@@ -859,7 +859,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Fuel evaporating from the wick: mass loss overstates n": "燃料從燈芯蒸發：質量減少使 n 被高估",
 
     // Heat loss, the cooling-curve correction and evaluation > figcaption
-    "Only the solid arrow is counted in <i>Q</i> = <i>mc</i>Δ<i>T</i>. Everything that leaks away, and any fuel that did not burn, makes the measured |Δ<i>H</i>| too small.": "只有實線箭咀計入 <i>Q</i> = <i>mc</i>Δ<i>T</i>。所有漏走的熱，以及沒有燃燒的燃料，都會令量度所得的 |Δ<i>H</i>| 偏小。",
+    "Only the solid arrow is counted in <i>Q</i> = <i>mc</i>Δ<i>T</i>. Everything that leaks away, and any fuel that did not burn, makes the measured |Δ<i>H</i>| too small.": "只有實線箭嘴計入 <i>Q</i> = <i>mc</i>Δ<i>T</i>。所有漏走的熱，以及沒有燃燒的燃料，都會令量度所得的 |Δ<i>H</i>| 偏小。",
 
     // Heat loss, the cooling-curve correction and evaluation > h3
     "Why the measured value is too small, and what to do": "量度值為何偏小，以及怎樣改善",
@@ -910,7 +910,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Mass loss includes fuel that did not burn, so <i>n</i> too big and |Δ<i>H</i>| too small": "質量減少包括了沒有燃燒的燃料，所以 <i>n</i> 偏大，|Δ<i>H</i>| 偏小",
 
     // Heat loss, the cooling-curve correction and evaluation > table > td
-    "Put the cap on the burner as soon as it is put out; weigh straight away": "熄火後立即蓋上燈帽；立即稱重",
+    "Put the cap on the burner as soon as it is put out; weigh straight away": "熄火後立即蓋上燈帽；立即稱量",
 
     // Heat loss, the cooling-curve correction and evaluation > table > th
     "Solution assumed to have <i>c</i> and density of water": "假設溶液的 <i>c</i> 和密度與水相同",
@@ -990,7 +990,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "The heat absorbed by the calorimeter itself (a “calorimeter constant”), bomb calorimetry and the difference between Δ<i>H</i> and Δ<i>U</i> are not in the guide. In this topic <i>Q</i> = <i>mc</i>Δ<i>T</i> uses the water only. Named experiments (neutralization, displacement, dissolving, combustion) are contexts for practice, not a list to memorize.": "量熱器本身吸收的熱（「量熱器常數」）、彈式量熱法，以及 Δ<i>H</i> 和 Δ<i>U</i> 的分別，都不在指南之內。在本課題中，<i>Q</i> = <i>mc</i>Δ<i>T</i> 只用水來計算。有名稱的實驗（中和、置換、溶解、燃燒）是練習的情境，不是要背誦的清單。",
 
     // Heat loss, the cooling-curve correction and evaluation > data-title attribute
-    "Heat loss and evaluation: quick check": "熱損失與評估：快速測驗",
+    "Heat loss and evaluation: quick check": "熱損失與評估：快速小測",
 
     // Where this topic stops > data-toc attribute
     "What is not in 1.1": "1.1 不包括甚麼",
@@ -1035,7 +1035,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Calculations from tables of Δ<i>H</i><sub>f</sub><sup>⦵</sup> or Δ<i>H</i><sub>c</sub><sup>⦵</sup>, Born–Haber cycles": "由 Δ<i>H</i><sub>f</sub><sup>⦵</sup> 或 Δ<i>H</i><sub>c</sub><sup>⦵</sup> 的表格作計算、玻恩–哈伯循環",
 
     // Where this topic stops > table > td
-    "Reactivity 1.2, Additional HL": "Reactivity 1.2，Additional HL",
+    "Reactivity 1.2, Additional HL": "Reactivity 1.2，HL 附加內容",
 
     // Where this topic stops > table > th
     "Fuels, complete and incomplete combustion": "燃料、完全燃燒和不完全燃燒",
@@ -1112,10 +1112,10 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Reactivity 1.1 foundation": "Reactivity 1.1 基礎",
 
     // Exam-style practice > h3
-    "Exam standard": "考試水平",
+    "Exam standard": "考試程度",
 
     // Exam-style practice > data-title attribute
-    "Reactivity 1.1 exam standard": "Reactivity 1.1 考試水平",
+    "Reactivity 1.1 exam standard": "Reactivity 1.1 考試程度",
 
     // Exam-style practice > h3
     "Challenge: level 7 stretch": "挑戰：7 分程度的延伸",
@@ -1202,7 +1202,7 @@ S1.i18n.register('zh-Hant', 'r1-1', {
     "Show the energy barrier too": "同時顯示能量障壁",
 
     // widget string (assets/js/widgets-r1-1.js)
-    "Energy profile: potential energy of reactants and products against the reaction coordinate, with an arrow for ΔH": "能量曲線圖：反應物和產物的勢能對反應坐標，並附有 ΔH 的箭咀",
+    "Energy profile: potential energy of reactants and products against the reaction coordinate, with an arrow for ΔH": "能量曲線圖：反應物和產物的勢能對反應坐標，並附有 ΔH 的箭嘴",
 
     // widget string (assets/js/widgets-r1-1.js)
     "ΔH": "ΔH",

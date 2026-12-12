@@ -27,7 +27,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Everything on this page is Additional HL. Tick each one when you can do it without looking at your notes.": "本頁全部都是 HL 附加內容。不看筆記也做得到，就剔選該項。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "State that standard electrode potentials are measured against the standard hydrogen electrode (0.00 V) under standard conditions.": "說明標準電極電勢是在標準條件下，以標準氫電極（0.00 V）為參考而量度的。",
+    "State that standard electrode potentials are measured against the standard hydrogen electrode (0.00 V) under standard conditions.": "寫出標準電極電勢是在標準條件下，以標準氫電極（0.00 V）為參考而量度的。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Use E<sup>⦵</sup> values to rank oxidizing agents and reducing agents.": "利用 E<sup>⦵</sup> 值為氧化劑和還原劑排出強弱次序。",
@@ -36,7 +36,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Calculate E<sup>⦵</sup><sub>cell</sub> from two standard electrode potentials.": "由兩個標準電極電勢計算 E<sup>⦵</sup><sub>cell</sub>。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Identify the positive and negative electrodes and the direction of electron flow in a voltaic cell from E<sup>⦵</sup> values.": "由 E<sup>⦵</sup> 值找出伏打電池的正極和負極，以及電子流動的方向。",
+    "Identify the positive and negative electrodes and the direction of electron flow in a voltaic cell from E<sup>⦵</sup> values.": "由 E<sup>⦵</sup> 值辨認伏打電池的正極和負極，以及電子流動的方向。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Predict whether a redox reaction is spontaneous from the sign of E<sup>⦵</sup><sub>cell</sub>.": "由 E<sup>⦵</sup><sub>cell</sub> 的正負號，預測氧化還原反應是否自發。",
@@ -48,10 +48,10 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Link the signs of E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup> to spontaneity.": "把 E<sup>⦵</sup><sub>cell</sub> 和 ΔG<sup>⦵</sup> 的正負號與反應的自發性連繫起來。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Deduce the product at the cathode in the electrolysis of an aqueous solution: a metal or hydrogen.": "推斷水溶液電解時陰極的產物：金屬或氫。",
+    "Deduce the product at the cathode in the electrolysis of an aqueous solution: a metal or hydrogen.": "推斷水溶液電解時陰極的生成物：金屬或氫。",
 
     // What you need to be able to do > checklist > Additional HL > span
-    "Deduce the product at the anode: a halogen, oxygen, or a dissolving metal anode, including the effect of concentration.": "推斷陽極的產物：鹵素、氧，或溶解的金屬陽極，並包括濃度的影響。",
+    "Deduce the product at the anode: a halogen, oxygen, or a dissolving metal anode, including the effect of concentration.": "推斷陽極的生成物：鹵素、氧，或溶解的金屬陽極，並包括濃度的影響。",
 
     // What you need to be able to do > checklist > Additional HL > span
     "Write half-equations for the oxidation and reduction of water.": "寫出水的氧化和還原的半方程式。",
@@ -63,7 +63,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Deduce the equations for the electrode reactions in electroplating.": "推斷電鍍中電極反應的方程式。",
 
     // Before you start > data-toc attribute
-    "What you need first": "先要掌握的內容",
+    "What you need first": "先要懂得的事",
 
     // Before you start > h2
     "Before you start": "開始之前",
@@ -84,10 +84,10 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Describe a <strong>primary (voltaic) cell</strong>: two half-cells, an external wire for electrons and a salt bridge for ions. The anode is negative.": "描述<strong>原電池（伏打電池）</strong>：兩個半電池、讓電子流動的外部導線，以及讓離子移動的鹽橋。陽極是負極。",
 
     // Before you start > li
-    "Predict the products of the <strong>electrolysis of a molten salt</strong>. In an electrolytic cell the anode is positive.": "預測<strong>熔融鹽電解</strong>的產物。在電解池中，陽極是正極。",
+    "Predict the products of the <strong>electrolysis of a molten salt</strong>. In an electrolytic cell the anode is positive.": "預測<strong>熔融鹽電解</strong>的生成物。在電解池中，陽極是正極。",
 
     // Before you start > p
-    "The core page uses the activity series to say which metal is more reactive. This page puts a number on it. The number, the standard electrode potential, lets you calculate a cell's voltage, its Gibbs energy change, and the products of electrolysis when water is present.": "核心頁面用活動性序列說明哪種金屬較活潑。本頁用數值來表示這個次序。這個數值，即標準電極電勢，可用來計算電池的電壓、吉布斯自由能變，以及有水存在時電解的產物。",
+    "The core page uses the activity series to say which metal is more reactive. This page puts a number on it. The number, the standard electrode potential, lets you calculate a cell's voltage, its Gibbs energy change, and the products of electrolysis when water is present.": "核心頁面用活動性序列說明哪種金屬較活潑。本頁用數值來表示這個次序。這個數值，即標準電極電勢，可用來計算電池的電壓、吉布斯自由能變，以及有水存在時電解的生成物。",
 
     // Standard electrode potentials > data-toc attribute
     // Standard electrode potentials > h2
@@ -109,7 +109,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "The potential of a half-cell measured against the standard hydrogen electrode, under standard conditions (298 K, 100 kPa, 1.00 mol dm−3).": "在標準條件（298 K、100 kPa、1.00 mol dm−3）下，以標準氫電極為參考而量度的半電池電勢。",
 
     // Standard electrode potentials > aria-label attribute
-    "The standard hydrogen electrode. A beaker holds hydrogen ions at 1.00 mol per cubic decimetre. A platinum electrode dips into the solution. Hydrogen gas at 100 kilopascals is bubbled over the electrode through a glass tube. The temperature is 298 kelvin. The half-equation is two hydrogen ions plus two electrons in equilibrium with hydrogen gas, with an electrode potential of exactly 0.00 volts. A wire runs from the electrode to the voltmeter and a salt bridge runs to the other half-cell.": "標準氫電極。燒杯內盛有濃度為每立方分米 1.00 摩爾的氫離子。一支鉑電極浸入溶液中。壓強 100 千帕的氫氣經玻璃管通到電極上冒泡。溫度為 298 開爾文。半方程式是兩個氫離子加兩個電子，與氫氣處於平衡，電極電勢正好是 0.00 伏特。導線由電極連到伏特計，鹽橋通向另一個半電池。",
+    "The standard hydrogen electrode. A beaker holds hydrogen ions at 1.00 mol per cubic decimetre. A platinum electrode dips into the solution. Hydrogen gas at 100 kilopascals is bubbled over the electrode through a glass tube. The temperature is 298 kelvin. The half-equation is two hydrogen ions plus two electrons in equilibrium with hydrogen gas, with an electrode potential of exactly 0.00 volts. A wire runs from the electrode to the voltmeter and a salt bridge runs to the other half-cell.": "標準氫電極。燒杯內盛有濃度為每立方分米 1.00 摩爾的氫離子。一支鉑電極浸入溶液中。壓強 100 千帕斯卡的氫氣經玻璃管通到電極上冒泡。溫度為 298 開爾文。半方程式是兩個氫離子加兩個電子，與氫氣處於平衡，電極電勢正好是 0.00 伏特。導線由電極連到伏特計，鹽橋通向另一個半電池。",
 
     // Standard electrode potentials > figure label
     "to voltmeter": "接伏特計",
@@ -145,7 +145,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "stronger reducing agents below": "下：較強還原劑",
 
     // Standard electrode potentials > figcaption
-    "The E<sup>⦵</sup> number line. Every half-cell sits at its potential relative to the hydrogen electrode. Going up, the oxidized form (left of the arrow) is a stronger oxidizing agent. Going down, the reduced form (right of the arrow) is a stronger reducing agent.": "E<sup>⦵</sup> 數線。每個半電池都處於它相對於氫電極的電勢位置。越往上，氧化型（箭咀左邊）是越強的氧化劑。越往下，還原型（箭咀右邊）是越強的還原劑。",
+    "The E<sup>⦵</sup> number line. Every half-cell sits at its potential relative to the hydrogen electrode. Going up, the oxidized form (left of the arrow) is a stronger oxidizing agent. Going down, the reduced form (right of the arrow) is a stronger reducing agent.": "E<sup>⦵</sup> 數線。每個半電池都處於它相對於氫電極的電勢位置。越往上，氧化型（箭嘴左邊）是越強的氧化劑。越往下，還原型（箭嘴右邊）是越強的還原劑。",
 
     // Standard electrode potentials > h3
     "Reading the table of E<sup>⦵</sup> values": "怎樣讀 E<sup>⦵</sup> 值表",
@@ -227,7 +227,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Know that the standard hydrogen electrode is the reference half-cell, set at 0.00 V. Exam-style questions can also ask you to describe it, so learn the set-up: a platinum electrode in 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq), with hydrogen gas at 100 kPa bubbling over it, at 298 K.": "要知道標準氫電極是參考半電池，定為 0.00 V。考試題目也可能要求你描述它，所以要記住裝置：一支鉑電極浸在 1.00 mol dm<sup>−3</sup> H<sup>+</sup>(aq) 中，298 K 下 100 kPa 的氫氣在電極上冒泡。",
 
     // Standard electrode potentials > data-title attribute
-    "Electrode potentials: quick check": "電極電勢：小測",
+    "Electrode potentials: quick check": "電極電勢：快速小測",
 
     // Cell potentials and spontaneity > data-toc attribute
     "Cell potential and spontaneity": "電池電勢和自發性",
@@ -300,10 +300,10 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "A labelled zinc–copper cell with the calculation beside it. Electrons leave the anode (oxidation, negative) and arrive at the cathode (reduction, positive). E<sup>⦵</sup>(anode) is used with its own printed sign: the subtraction does the sign change.": "附有標示的鋅銅電池，旁邊是計算。電子離開陽極（氧化，負極），到達陰極（還原，正極）。E<sup>⦵</sup>(陽極) 用它本身印出的正負號：減法會處理符號的改變。",
 
     // Cell potentials and spontaneity > widget > data-title attribute
-    "Cell builder": "電池組合器",
+    "Cell builder": "電池建構工具",
 
     // Cell potentials and spontaneity > widget > figcaption
-    "Choose two half-cells. The cell builder shows which electrode is positive, the direction of electron flow in the wire, the movement of anions in the salt bridge, the overall equation, E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup>.": "選擇兩個半電池。電池組合器會顯示哪個電極是正極、導線中電子流動的方向、鹽橋中陰離子的移動、總方程式、E<sup>⦵</sup><sub>cell</sub> 和 ΔG<sup>⦵</sup>。",
+    "Choose two half-cells. The cell builder shows which electrode is positive, the direction of electron flow in the wire, the movement of anions in the salt bridge, the overall equation, E<sup>⦵</sup><sub>cell</sub> and ΔG<sup>⦵</sup>.": "選擇兩個半電池。電池建構工具會顯示哪個電極是正極、導線中電子流動的方向、鹽橋中陰離子的移動、總方程式、E<sup>⦵</sup><sub>cell</sub> 和 ΔG<sup>⦵</sup>。",
 
     // Cell potentials and spontaneity > worked example > data-kicker attribute
     "Worked example 2": "例題 2",
@@ -312,7 +312,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "A magnesium–silver cell": "鎂銀電池",
 
     // Cell potentials and spontaneity > worked example > p
-    "A voltaic cell is made from a magnesium half-cell (E<sup>⦵</sup> = −2.37 V) and a silver half-cell (E<sup>⦵</sup> = +0.80 V). Identify the anode and cathode, write the overall equation and calculate E<sup>⦵</sup><sub>cell</sub>.": "用鎂半電池（E<sup>⦵</sup> = −2.37 V）和銀半電池（E<sup>⦵</sup> = +0.80 V）組成伏打電池。指出陽極和陰極，寫出總方程式，並計算 E<sup>⦵</sup><sub>cell</sub>。",
+    "A voltaic cell is made from a magnesium half-cell (E<sup>⦵</sup> = −2.37 V) and a silver half-cell (E<sup>⦵</sup> = +0.80 V). Identify the anode and cathode, write the overall equation and calculate E<sup>⦵</sup><sub>cell</sub>.": "用鎂半電池（E<sup>⦵</sup> = −2.37 V）和銀半電池（E<sup>⦵</sup> = +0.80 V）組成伏打電池。辨認出陽極和陰極，寫出總方程式，並計算 E<sup>⦵</sup><sub>cell</sub>。",
 
     // Cell potentials and spontaneity > worked example > data-title attribute
     "Find the cathode": "找出陰極",
@@ -357,7 +357,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "E<sup>⦵</sup><sub>cell</sub> = E<sup>⦵</sup>(cathode) − E<sup>⦵</sup>(anode). Ignore the 2 and the 3 in the equation.": "E<sup>⦵</sup><sub>cell</sub> = E<sup>⦵</sup>(陰極) − E<sup>⦵</sup>(陽極)。忽略方程式中的 2 和 3。",
 
     // Cell potentials and spontaneity > common mistake > p
-    "Wrong idea: “there are three copper ions, so use 3 × 0.34 V.” An electrode potential does not depend on how much substance reacts. Never multiply E<sup>⦵</sup> by the coefficients in the equation.": "錯誤想法：「有三個銅離子，所以用 3 × 0.34 V。」電極電勢不取決於反應物質的量。永遠不要把 E<sup>⦵</sup> 乘以方程式中的係數。",
+    "Wrong idea: “there are three copper ions, so use 3 × 0.34 V.” An electrode potential does not depend on how much substance reacts. Never multiply E<sup>⦵</sup> by the coefficients in the equation.": "錯誤想法：「有三個銅離子，所以用 3 × 0.34 V。」電極電勢不取決於反應物質的量。永遠不要把 E<sup>⦵</sup> 乘以方程式中的系數。",
 
     // Cell potentials and spontaneity > aria-label attribute
     "A horizontal voltage axis. Zinc at minus 0.76 volts is marked at the left and copper at plus 0.34 volts at the right. A bracket between them spans 1.10 volts, which is the standard cell potential. The half-cell on the right is the more positive one, so it is the cathode. The half-cell on the left is the anode.": "水平的電壓軸。左邊標出鋅，為負 0.76 伏特；右邊標出銅，為正 0.34 伏特。兩者之間的括號相距 1.10 伏特，這是標準電池電勢。右邊的半電池較正，所以是陰極。左邊的半電池是陽極。",
@@ -440,7 +440,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Only standard cell potentials are needed. The Nernst equation, cell potentials at other concentrations, and concentration cells are not in the IB course. You may be asked, qualitatively, why a measured voltage differs from E<sup>⦵</sup><sub>cell</sub>: for example, the conditions are not standard.": "只需要標準電池電勢。能斯特方程、其他濃度下的電池電勢和濃差電池都不在 IB 課程內。題目可能會定性地問你，為甚麼量度到的電壓與 E<sup>⦵</sup><sub>cell</sub> 不同：例如條件不是標準條件。",
 
     // Cell potentials and spontaneity > data-title attribute
-    "Cell potential and spontaneity: quick check": "電池電勢和自發性：小測",
+    "Cell potential and spontaneity: quick check": "電池電勢和自發性：快速小測",
 
     // Gibbs energy and cell potential > data-toc attribute
     "ΔG⦵ from E⦵cell": "由 E⦵cell 求 ΔG⦵",
@@ -467,7 +467,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Because of the minus sign, a positive E<sup>⦵</sup><sub>cell</sub> always gives a negative ΔG<sup>⦵</sup>. Coulombs × volts = joules, so the answer comes out in J mol<sup>−1</sup>. Divide by 1000 to give kJ mol<sup>−1</sup>.": "由於有負號，正的 E<sup>⦵</sup><sub>cell</sub> 一定給出負的 ΔG<sup>⦵</sup>。庫侖 × 伏特 = 焦耳，所以答案的單位是 J mol<sup>−1</sup>。除以 1000 就得出 kJ mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > p
-    "Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.": "由配平的方程式求 <i>n</i>。它是把兩個半方程式相加時抵消掉的電子數目。",
+    "Find <i>n</i> from the balanced equation. It is the number of electrons that cancel when you add the two half-equations.": "由平衡方程式求 <i>n</i>。它是把兩個半方程式相加時抵消掉的電子數目。",
 
     // Gibbs energy and cell potential > aria-label attribute
     "Three rows linking the sign of the standard cell potential to the sign of delta G and the spontaneity. A positive cell potential gives a negative delta G, so the reaction is spontaneous under standard conditions and K is greater than 1. A negative cell potential gives a positive delta G, so it is not spontaneous and K is less than 1. A cell potential of zero gives delta G of zero and K equal to 1.": "三行把標準電池電勢的正負號、ΔG 的正負號和自發性連繫起來。電池電勢為正，ΔG 為負，所以反應在標準條件下是自發的，K 大於 1。電池電勢為負，ΔG 為正，所以反應不是自發的，K 小於 1。電池電勢為零，ΔG 為零，K 等於 1。",
@@ -542,14 +542,14 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "The data booklet gives ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> in its equations section and F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup> in its constants section.": "數據手冊在方程式部分提供 ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup>，在常數部分提供 F = 9.65 × 10<sup>4</sup> C mol<sup>−1</sup>。",
 
     // Gibbs energy and cell potential > data-title attribute
-    "ΔG⦵ and E⦵: quick check": "ΔG⦵ 和 E⦵：小測",
+    "ΔG⦵ and E⦵: quick check": "ΔG⦵ 和 E⦵：快速小測",
 
     // Electrolysis of aqueous solutions > data-toc attribute
     // Electrolysis of aqueous solutions > h2
     "Electrolysis of aqueous solutions": "水溶液的電解",
 
     // Electrolysis of aqueous solutions > p
-    "In a molten salt there is one cation and one anion, so the products are easy to predict. In an aqueous solution there is a competitor: water. Water can be reduced at the cathode and oxidized at the anode.": "在熔融鹽中，只有一種陽離子和一種陰離子，所以產物很容易預測。在水溶液中就多了一個競爭者：水。水可以在陰極被還原，也可以在陽極被氧化。",
+    "In a molten salt there is one cation and one anion, so the products are easy to predict. In an aqueous solution there is a competitor: water. Water can be reduced at the cathode and oxidized at the anode.": "在熔融鹽中，只有一種陽離子和一種陰離子，所以生成物很容易預測。在水溶液中就多了一個競爭者：水。水可以在陰極被還原，也可以在陽極被氧化。",
 
     // Electrolysis of aqueous solutions > table > caption
     "The two water half-equations": "水的兩個半方程式",
@@ -599,7 +599,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Oxygen forms": "生成氧",
 
     // Electrolysis of aqueous solutions > figcaption
-    "Decision tree for the products of electrolysis in aqueous solution. Work down each side separately: the cathode and the anode do not affect each other.": "水溶液電解產物的判斷樹。兩邊分開處理：陰極和陽極不會互相影響。",
+    "Decision tree for the products of electrolysis in aqueous solution. Work down each side separately: the cathode and the anode do not affect each other.": "水溶液電解生成物的判斷樹。兩邊分開處理：陰極和陽極不會互相影響。",
 
     // Electrolysis of aqueous solutions > h3
     "The rules": "規則",
@@ -611,13 +611,13 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "<strong>Anode:</strong> the species with the <strong>less positive</strong> E<sup>⦵</sup> is oxidized. <span class=\"chem\">I^-</span> (+0.54 V) and <span class=\"chem\">Br^-</span> (+1.07 V) beat water, so the halogen forms. Sulfate and nitrate ions are very hard to oxidize, so water is oxidized and oxygen forms.": "<strong>陽極：</strong><strong>E<sup>⦵</sup> 較不正</strong>的物種被氧化。<span class=\"chem\">I^-</span>（+0.54 V）和 <span class=\"chem\">Br^-</span>（+1.07 V）勝過水，所以生成鹵素。硫酸根離子和硝酸根離子非常難氧化，所以是水被氧化，生成氧。",
 
     // Electrolysis of aqueous solutions > li
-    "<strong>Chloride is the close case.</strong> <span class=\"chem\">Cl^-</span> (+1.36 V) and water (+1.23 V) are close. In a <strong>concentrated</strong> chloride solution chlorine is the main product. In a <strong>dilute</strong> solution, mainly oxygen forms.": "<strong>氯離子是很接近的情況。</strong><span class=\"chem\">Cl^-</span>（+1.36 V）和水（+1.23 V）很接近。在<strong>濃</strong>氯離子溶液中，主要產物是氯。在<strong>稀</strong>溶液中，主要生成氧。",
+    "<strong>Chloride is the close case.</strong> <span class=\"chem\">Cl^-</span> (+1.36 V) and water (+1.23 V) are close. In a <strong>concentrated</strong> chloride solution chlorine is the main product. In a <strong>dilute</strong> solution, mainly oxygen forms.": "<strong>氯離子是很接近的情況。</strong><span class=\"chem\">Cl^-</span>（+1.36 V）和水（+1.23 V）很接近。在<strong>濃</strong>氯離子溶液中，主要生成物是氯。在<strong>稀</strong>溶液中，主要生成氧。",
 
     // Electrolysis of aqueous solutions > li
     "<strong>The electrode can take part.</strong> A copper anode (+0.34 V) is oxidized more readily than water or any anion here. It dissolves: <span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>. Inert electrodes (graphite or platinum) do not react.": "<strong>電極可以參與反應。</strong>銅陽極（+0.34 V）比水或這裏的任何陰離子更容易被氧化，所以它會溶解：<span class=\"chem\">Cu -&gt; Cu^2+ + 2e-</span>。惰性電極（石墨或鉑）不會反應。",
 
     // Electrolysis of aqueous solutions > widget > data-title attribute
-    "Aqueous electrolysis explorer": "水溶液電解探究器",
+    "Aqueous electrolysis explorer": "水溶液電解探索工具",
 
     // Electrolysis of aqueous solutions > widget > figcaption
     "Choose a solution, its concentration (for chlorides) and the electrode material. The tables show which species compete at each electrode and which one wins.": "選擇溶液、濃度（氯化物適用）和電極材料。表格顯示每個電極上有哪些物種競爭，以及哪一個勝出。",
@@ -629,7 +629,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Concentrated and dilute sodium chloride": "濃和稀氯化鈉溶液",
 
     // Electrolysis of aqueous solutions > worked example > p
-    "Deduce the products at each electrode when aqueous sodium chloride is electrolysed with inert electrodes, (a) as a concentrated solution and (b) as a dilute solution. Write the half-equations.": "推斷用惰性電極電解氯化鈉水溶液時，每個電極上的產物，(a) 溶液為濃溶液，(b) 溶液為稀溶液。寫出半方程式。",
+    "Deduce the products at each electrode when aqueous sodium chloride is electrolysed with inert electrodes, (a) as a concentrated solution and (b) as a dilute solution. Write the half-equations.": "推斷用惰性電極電解氯化鈉水溶液時，每個電極上的生成物，(a) 溶液為濃溶液，(b) 溶液為稀溶液。寫出半方程式。",
 
     // Electrolysis of aqueous solutions > worked example > data-title attribute
     "List the species": "列出物種",
@@ -683,16 +683,16 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "With copper electrodes in copper(II) sulfate, there is no oxygen. The copper anode itself is oxidized and dissolves. Copper moves from the anode to the cathode, so the solution does not change.": "在硫酸銅(II)溶液中用銅電極，不會生成氧。銅陽極本身被氧化而溶解。銅由陽極移到陰極，所以溶液沒有改變。",
 
     // Electrolysis of aqueous solutions > exam tip (shown in English + translation) > p
-    "To explain a product, name the competing species at that electrode and compare their E<sup>⦵</sup> values. For sodium chloride, say how the concentration affects the anode product.": "解釋產物時，要說出該電極上互相競爭的物種，並比較它們的 E<sup>⦵</sup> 值。對氯化鈉來說，要說明濃度怎樣影響陽極的產物。",
+    "To explain a product, name the competing species at that electrode and compare their E<sup>⦵</sup> values. For sodium chloride, say how the concentration affects the anode product.": "解釋生成物時，要說出該電極上互相競爭的物種，並比較它們的 E<sup>⦵</sup> 值。對氯化鈉來說，要說明濃度怎樣影響陽極的生成物。",
 
     // Electrolysis of aqueous solutions > not needed for IB > data-title attribute
     "How far to go": "要學到多深",
 
     // Electrolysis of aqueous solutions > not needed for IB > p
-    "The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term \"overpotential\" and any explanation of it are not required.": "學習成果是由 E<sup>⦵</sup> 值推斷產物。這裏的例子（水、濃和稀氯化鈉溶液、用惰性電極和銅電極電解硫酸銅(II)）在上一版 IB 指引中列出，在現行指引中尚未確認，但它們是標準的說明例子。「過電勢」一詞及其任何解釋都不作要求。",
+    "The outcome is to deduce products from E<sup>⦵</sup> values. The examples here (water, concentrated and dilute sodium chloride, copper(II) sulfate with inert and copper electrodes) were named in the previous IB guide and have not been confirmed in the current one, but they are the standard illustrations. The term \"overpotential\" and any explanation of it are not required.": "學習成果是由 E<sup>⦵</sup> 值推斷生成物。這裏的例子（水、濃和稀氯化鈉溶液、用惰性電極和銅電極電解硫酸銅(II)）在上一版 IB 指引中列出，在現行指引中尚未確認，但它們是標準的說明例子。「過電勢」一詞及其任何解釋都不作要求。",
 
     // Electrolysis of aqueous solutions > data-title attribute
-    "Aqueous electrolysis: quick check": "水溶液電解：小測",
+    "Aqueous electrolysis: quick check": "水溶液電解：快速小測",
 
     // Electroplating > data-toc attribute
     // Electroplating > h2
@@ -756,7 +756,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Copper-plating an iron key": "給鐵鑰匙鍍銅",
 
     // Electroplating > worked example > p
-    "An iron key is to be plated with copper. State the electrode the key should be, choose the anode and the electrolyte, and deduce the equations at both electrodes.": "要給一把鐵鑰匙鍍銅。指出鑰匙應該是哪個電極，選擇陽極和電解質，並推斷兩個電極上的方程式。",
+    "An iron key is to be plated with copper. State the electrode the key should be, choose the anode and the electrolyte, and deduce the equations at both electrodes.": "要給一把鐵鑰匙鍍銅。寫出鑰匙應該是哪個電極，選擇陽極和電解質，並推斷兩個電極上的方程式。",
 
     // Electroplating > worked example > data-title attribute
     "Place the object": "放置物件",
@@ -810,10 +810,10 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Calculations with Faraday’s laws (charge Q = It, mass of metal deposited, volume of gas evolved from the charge passed) are not in the current IB course. They were in the previous guide, so you may see them in older books and past papers.": "利用法拉第定律的計算（電荷 Q = It、沉積金屬的質量、由通過的電荷求釋出氣體的體積）不在現行的 IB 課程內。它們在上一版指引中出現過，所以你可能會在舊的書本和歷屆試卷中見到。",
 
     // Electroplating > data-title attribute
-    "Electroplating: quick check": "電鍍：小測",
+    "Electroplating: quick check": "電鍍：快速小測",
 
     // Linking it up > h2
-    "Linking it up": "連繫各部分",
+    "Linking it up": "把知識連繫起來",
 
     // Linking it up > p
     "Questions that connect this topic to others, with short answers.": "把這個課題與其他課題連繫起來的問題，附有簡短答案。",
@@ -828,7 +828,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "How does ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> fit with the other Gibbs energy equations?": "ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> 與其他吉布斯自由能方程式有甚麼關係？",
 
     // Linking it up > p
-    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "三條方程式描述的是同一個量（Reactivity 1.4）。ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> 由焓和熵求得。ΔG<sup>⦵</sup> = −RT ln K 把它與平衡常數連繫起來。ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> 則由電壓求得。所以正的 E<sup>⦵</sup><sub>cell</sub> 表示 ΔG<sup>⦵</sup> 為負，K 大於 1：在平衡時，產物佔優勢。",
+    "All three describe the same quantity (Reactivity 1.4). ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> gets it from enthalpy and entropy. ΔG<sup>⦵</sup> = −RT ln K links it to the equilibrium constant. ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> gets it from a voltage. So a positive E<sup>⦵</sup><sub>cell</sub> means negative ΔG<sup>⦵</sup> and K greater than 1: at equilibrium, products are favoured.": "三條方程式描述的是同一個量（Reactivity 1.4）。ΔG<sup>⦵</sup> = ΔH<sup>⦵</sup> − TΔS<sup>⦵</sup> 由焓和熵求得。ΔG<sup>⦵</sup> = −RT ln K 把它與平衡常數連繫起來。ΔG<sup>⦵</sup> = −nFE<sup>⦵</sup> 則由電壓求得。所以正的 E<sup>⦵</sup><sub>cell</sub> 表示 ΔG<sup>⦵</sup> 為負，K 大於 1：在平衡時，生成物佔優勢。",
 
     // Linking it up > h3
     "Why can a reaction with a positive E<sup>⦵</sup><sub>cell</sub> still be very slow?": "為甚麼 E<sup>⦵</sup><sub>cell</sub> 為正的反應仍然可以非常慢？",
@@ -852,7 +852,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "3.2 HL Foundation: one idea at a time": "3.2 HL 基礎：一次一個概念",
 
     // Exam-style practice > data-title attribute
-    "3.2 HL Exam standard": "3.2 HL 考試水平",
+    "3.2 HL Exam standard": "3.2 HL 考試程度",
 
     // Exam-style practice > data-title attribute
     "3.2 HL Challenge": "3.2 HL 挑戰",
@@ -954,7 +954,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Overall equation: multiply to make the electrons equal, then add. Here {n} electrons are transferred.": "總方程式：先乘以適當倍數使電子數相等，再相加。這裏轉移了 {n} 個電子。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "E⦵ values are never multiplied by the coefficients in the equation.": "E⦵ 值永遠不要乘以方程式中的係數。",
+    "E⦵ values are never multiplied by the coefficients in the equation.": "E⦵ 值永遠不要乘以方程式中的系數。",
 
     // widget string (assets/js/widgets-r3-2h.js)
     "Oxidizing agent (left side)": "氧化劑（左邊）",
@@ -1065,10 +1065,10 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Electrolytic cell: a power supply, an anode on the left and a cathode on the right, dipping into the solution": "電解池：一個電源，陽極在左、陰極在右，浸在溶液中",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Cathode (−) product": "陰極 (−) 產物",
+    "Cathode (−) product": "陰極 (−) 生成物",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Anode (+) product": "陽極 (+) 產物",
+    "Anode (+) product": "陽極 (+) 生成物",
 
     // widget string (assets/js/widgets-r3-2h.js)
     "What happens to the solution": "溶液的變化",
@@ -1080,7 +1080,7 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     "Dilute: E⦵ predicts oxygen (+1.23 V is less positive than +1.36 V), and mainly oxygen forms. Some chlorine may also form.": "稀溶液：E⦵ 預測生成氧（+1.23 V 比 +1.36 V 較不正），主要生成氧。也可能生成一些氯。",
 
     // widget string (assets/js/widgets-r3-2h.js)
-    "Concentrated: the two E⦵ values are close, and the high concentration of Cl⁻ makes chlorine the main product, even though E⦵ alone predicts oxygen.": "濃溶液：兩個 E⦵ 值很接近，而 Cl⁻ 的濃度高，令氯成為主要產物，即使單憑 E⦵ 會預測生成氧。",
+    "Concentrated: the two E⦵ values are close, and the high concentration of Cl⁻ makes chlorine the main product, even though E⦵ alone predicts oxygen.": "濃溶液：兩個 E⦵ 值很接近，而 Cl⁻ 的濃度高，令氯成為主要生成物，即使單憑 E⦵ 會預測生成氧。",
 
     // widget string (assets/js/widgets-r3-2h.js)
     "The copper anode dissolves and copper is deposited on the cathode at the same rate. The Cu²⁺ concentration and the blue colour stay the same.": "銅陽極溶解，銅同時以相同速率沉積在陰極上。Cu²⁺ 的濃度和藍色保持不變。",

@@ -326,7 +326,7 @@ S1.i18n.register('ja', 'r3-4h', {
         // EN (option A): The direction is reversed. The metal ion is the Lewis acid (acceptor); the ligand is the Lewis base (donor).
         "0": "向きが逆です。金属イオンがルイス酸（受容体）で、配位子がルイス塩基（供与体）です。",
         // EN (option B): Neutral molecules with a lone pair, such as <span class="chem">H<sub>2</sub>O<span></span></span> and <span class="chem">NH<sub>3</sub><span></span></span>, are common ligands.
-        "1": "<span class=\"chem\">H<sub>2</sub>O</span> や <span class=\"chem\">NH<sub>3</sub></span> のように、非共有電子対をもつ中性分子も、よくある配位子です。",
+        "1": "<span class=\"chem\">H<sub>2</sub>O<span></span></span> や <span class=\"chem\">NH<sub>3</sub><span></span></span> のように、非共有電子対をもつ中性分子も、よくある配位子です。",
         // EN (option C): No electron is transferred. A whole pair is donated and then shared, forming a coordination bond.
         "2": "電子は 1 個も移りません。電子対がまるごと与えられ、共有されて、配位結合になります。",
       },
@@ -398,15 +398,15 @@ S1.i18n.register('ja', 'r3-4h', {
       stem: "<p>次の錯イオンを、電荷が<strong>最も負のものから</strong>順に並べなさい。各金属の酸化数は与えられています。</p>",
       options: [
         // EN: iron(II) with six <span class="chem">CN<sup>−</sup><span></span></span> ligands
-        "鉄(II) と <span class=\"chem\">CN<sup>−</sup></span> 配位子 6 個",
+        "鉄(II) と <span class=\"chem\">CN<sup>−</sup><span></span></span> 配位子 6 個",
         // EN: copper(II) with four <span class="chem">Cl<sup>−</sup><span></span></span> ligands
-        "銅(II) と <span class=\"chem\">Cl<sup>−</sup></span> 配位子 4 個",
+        "銅(II) と <span class=\"chem\">Cl<sup>−</sup><span></span></span> 配位子 4 個",
         // EN: chromium(III) with four <span class="chem">H<sub>2</sub>O<span></span></span> and two <span class="chem">Cl<sup>−</sup><span></span></span> ligands
-        "クロム(III) と <span class=\"chem\">H<sub>2</sub>O</span> 配位子 4 個、<span class=\"chem\">Cl<sup>−</sup></span> 配位子 2 個",
+        "クロム(III) と <span class=\"chem\">H<sub>2</sub>O<span></span></span> 配位子 4 個、<span class=\"chem\">Cl<sup>−</sup><span></span></span> 配位子 2 個",
         // EN: nickel(II) with six <span class="chem">NH<sub>3</sub><span></span></span> ligands
-        "ニッケル(II) と <span class=\"chem\">NH<sub>3</sub></span> 配位子 6 個",
+        "ニッケル(II) と <span class=\"chem\">NH<sub>3</sub><span></span></span> 配位子 6 個",
         // EN: iron(III) with six <span class="chem">H<sub>2</sub>O<span></span></span> ligands
-        "鉄(III) と <span class=\"chem\">H<sub>2</sub>O</span> 配位子 6 個",
+        "鉄(III) と <span class=\"chem\">H<sub>2</sub>O<span></span></span> 配位子 6 個",
       ],
       hints: [
         // EN: Work out each charge: metal charge + ligand charges.
@@ -1083,7 +1083,7 @@ S1.i18n.register('ja', 'r3-4h', {
         "H<sup>+</sup> を、すべての段階で追いかけましょう。",
       ],
       // EN: <p>Step 1: C=C attacks H<sup>+</sup> (electrophile). Step 2: water attacks C<sup>+</sup>. Step 3: the protonated alcohol loses H<sup>+</sup>. One H<sup>+</sup> in, one H<sup>+</sup> out: a catalyst.</p>
-      solution: "<p>第 1 段階：C=C が H<sup>+</sup>（求電子剤）を攻撃する。第 2 段階：水が C<sup>+</sup> を攻撃する。第 3 段階：プロトン化されたアルコールが H<sup>+</sup> を失う。H<sup>+</sup> が 1 個入り、1 個出る：触媒です。</p>",
+      solution: "<p>第 1 段階：C=C が H<sup>+</sup>（求電子剤）を攻撃する。第 2 段階：水が C<sup>+</sup> を攻撃する。第 3 段階：プロトン化されたアルコールが H<sup>+</sup> を失う。H<sup>+</sup> が入り、H<sup>+</sup> が出る：触媒です。</p>",
       misconception: {
         // EN (option B): <span class="chem">H<sup>+</sup><span></span></span> has no electron pair to give. Water is the nucleophile.
         "1": "<span class=\"chem\">H<sup>+</sup><span></span></span> には、与える電子対がありません。求核剤は水です。",
