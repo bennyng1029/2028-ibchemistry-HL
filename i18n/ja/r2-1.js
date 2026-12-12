@@ -18,7 +18,7 @@ S1.i18n.register('ja', 'r2-1', {
     "How are chemical equations used to calculate reacting ratios?": "化学反応式を使って、反応する量の比をどのように計算するのでしょうか。",
 
     // What you need to be able to do > h2
-    "What you need to be able to do": "身につけること",
+    "What you need to be able to do": "できるようになること",
 
     // What you need to be able to do > p
     "Structure 1.4 taught you to turn a mass, a gas volume or a solution into moles. This topic adds the chemical equation: it tells you how the moles of one substance are linked to the moles of another. All of Reactivity 2.1 is SL and HL core. There is no Additional HL content here.": "Structure 1.4 では、質量、気体の体積、溶液を物質量に直す方法を学びました。このトピックでは化学反応式を加えます。化学反応式からは、ある物質の物質量が別の物質の物質量とどう結びつくかがわかります。Reactivity 2.1 はすべて SL と HL に共通の内容で、HL 追加内容はありません。",
@@ -54,7 +54,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Explain the difference between percentage yield and atom economy, and link atom economy to waste in green chemistry.": "収率とアトムエコノミーの違いを説明し、アトムエコノミーをグリーンケミストリーの廃棄物の問題と結びつける。",
 
     // What you need to be able to do > key idea > p
-    "Every calculation on this page has the same three-step spine: <strong>convert what you know to moles, use the mole ratio from the equation, convert moles to what you want</strong>. The first and last steps are Structure 1.4 and 1.5. The middle step is new.": "このページのどの計算も、同じ 3 段階の流れでできています。<strong>わかっている量を物質量に直し、化学反応式の物質量の比を使い、物質量を求めたい量に直します</strong>。最初と最後の段階は Structure 1.4 と 1.5 で学びました。新しいのは真ん中の段階です。",
+    "Every calculation on this page has the same three-step spine: <strong>convert what you know to moles, use the mole ratio from the equation, convert moles to what you want</strong>. The first and last steps are Structure 1.4 and 1.5. The middle step is new.": "このページのどの計算も、同じ 3 ステップの流れでできています。<strong>わかっている量を物質量に直し、化学反応式の物質量の比を使い、物質量を求めたい量に直します</strong>。最初と最後のステップは Structure 1.4 と 1.5 で学びました。新しいのは真ん中のステップです。",
 
     // Balanced equations > data-toc attribute
     // Balanced equations > h2
@@ -142,7 +142,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Balance oxygen last": "最後に酸素を釣り合わせる",
 
     // Balanced equations > worked example > p
-    "There are 4 × 2 + 5 × 1 = 13 O atoms on the right. Oxygen is on its own on the left, so a fraction is allowed for now.": "右辺には O 原子が 4 × 2 + 5 × 1 = 13 個あります。酸素は左辺で単体として現れるので、この段階では分数を使ってかまいません。",
+    "There are 4 × 2 + 5 × 1 = 13 O atoms on the right. Oxygen is on its own on the left, so a fraction is allowed for now.": "右辺には O 原子が 4 × 2 + 5 × 1 = 13 個あります。酸素は左辺で単体として現れるので、このステップでは分数を使ってかまいません。",
 
     // Balanced equations > worked example > data-title attribute
     "Clear the fraction and add states": "分数をなくし、状態を付ける",
@@ -175,7 +175,7 @@ S1.i18n.register('ja', 'r2-1', {
     "You do not need to balance redox equations with half-equations here: that is Reactivity 3.2. Ionic equations for precipitation and neutralization appear in Reactivity 3, but the counting rule is the same.": "ここでは、半反応式を使った酸化還元反応式の係数合わせは必要ありません。それは Reactivity 3.2 の内容です。沈殿や中和のイオン反応式は Reactivity 3 に出てきますが、原子を数える規則は同じです。",
 
     // Balanced equations > data-title attribute
-    "Balanced equations: quick check": "釣り合った化学反応式：確認問題",
+    "Balanced equations: quick check": "釣り合った化学反応式：確認クイズ",
 
     // Reacting masses from the mole ratio > data-toc attribute
     "Reacting masses": "反応する質量",
@@ -247,13 +247,13 @@ S1.i18n.register('ja', 'r2-1', {
     "wanted substance": "求める物質",
 
     // Reacting masses from the mole ratio > figcaption
-    "The route for every reacting-quantity question. Always go through moles, and cross from one substance to the other only with the coefficient ratio of the balanced equation. The shaded boxes are the two amounts in moles; the middle step is the only one that uses the equation.": "反応する量を求める問題すべてに共通の道筋です。必ず物質量を通り、一方の物質からもう一方の物質へは、釣り合った化学反応式の係数の比だけで渡ります。色のついた 2 つの箱が物質量で表した 2 つの量です。化学反応式を使うのは真ん中の段階だけです。",
+    "The route for every reacting-quantity question. Always go through moles, and cross from one substance to the other only with the coefficient ratio of the balanced equation. The shaded boxes are the two amounts in moles; the middle step is the only one that uses the equation.": "反応する量を求める問題すべてに共通の道筋です。必ず物質量を通り、一方の物質からもう一方の物質へは、釣り合った化学反応式の係数の比だけで渡ります。色のついた 2 つの箱が物質量で表した 2 つの量です。化学反応式を使うのは真ん中のステップだけです。",
 
     // Reacting masses from the mole ratio > widget > data-title attribute
     "Reacting quantities: the equation route": "反応する量：化学反応式を使った道筋",
 
     // Reacting masses from the mole ratio > widget > figcaption
-    "Pick a reaction, the substance you know and the substance you want. The strip shows the three steps: to moles, across with the mole ratio, out of moles. You can give a mass, a gas volume at STP, or a solution's concentration and volume. The working appears line by line, with molar masses from the data booklet.": "反応、わかっている物質、求めたい物質を選びます。帯に 3 つの段階が表示されます。物質量に直す、物質量の比で渡る、物質量から直す、の 3 つです。与える量は、質量、STP での気体の体積、溶液の濃度と体積のどれでもかまいません。計算は 1 行ずつ表示され、モル質量にはデータブックレットの値を使います。",
+    "Pick a reaction, the substance you know and the substance you want. The strip shows the three steps: to moles, across with the mole ratio, out of moles. You can give a mass, a gas volume at STP, or a solution's concentration and volume. The working appears line by line, with molar masses from the data booklet.": "反応、わかっている物質、求めたい物質を選びます。帯に 3 つのステップが表示されます。物質量に直す、物質量の比で渡る、物質量から直す、の 3 つです。与える量は、質量、STP での気体の体積、溶液の濃度と体積のどれでもかまいません。計算は 1 行ずつ表示され、モル質量にはデータブックレットの値を使います。",
 
     // Reacting masses from the mole ratio > worked example > h3
     "Mass of product from mass of reactant": "反応物の質量から生成物の質量を求める",
@@ -268,7 +268,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Convert the given mass to moles": "与えられた質量を物質量に直す",
 
     // Reacting masses from the mole ratio > worked example > p
-    "The equation works in moles, so this is always step 1.": "化学反応式は物質量で成り立っているので、これがいつも段階 1 になります。",
+    "The equation works in moles, so this is always step 1.": "化学反応式は物質量で成り立っているので、これがいつもステップ 1 になります。",
 
     // Reacting masses from the mole ratio > worked example > data-title attribute
     "Use the mole ratio": "物質量の比を使う",
@@ -325,7 +325,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Use the relative atomic masses to two decimal places from the periodic table in the data booklet (H 1.01, C 12.01, O 16.00 …). <i>n</i> = <i>m</i> / <i>M</i> is printed there too.": "相対原子質量は、データブックレットの周期表にある小数第 2 位までの値を使います (H 1.01、C 12.01、O 16.00 …)。<i>n</i> = <i>m</i> / <i>M</i> もデータブックレットに載っています。",
 
     // Reacting masses from the mole ratio > data-title attribute
-    "Reacting masses: quick check": "反応する質量：確認問題",
+    "Reacting masses: quick check": "反応する質量：確認クイズ",
 
     // Reacting gas volumes > data-toc attribute
     // Reacting gas volumes > h2
@@ -423,7 +423,7 @@ S1.i18n.register('ja', 'r2-1', {
     "In a gas question, write the conditions next to the volume (“at STP”). If water is a product, check its state symbol: <span class=\"chem\">H2O(l)</span> has no gas volume.": "気体の問題では、体積の横に条件（「STP で」など）を書きましょう。水が生成物のときは、状態記号を確かめましょう。<span class=\"chem\">H2O(l)</span> には気体の体積はありません。",
 
     // Reacting gas volumes > data-title attribute
-    "Reacting gas volumes: quick check": "反応する気体の体積：確認問題",
+    "Reacting gas volumes: quick check": "反応する気体の体積：確認クイズ",
 
     // Reacting solutions and titration calculations > data-toc attribute
     "Solutions and titrations": "溶液と滴定",
@@ -585,7 +585,7 @@ S1.i18n.register('ja', 'r2-1', {
     "Back titrations are not named in the guide, and the acid–base theory behind indicators belongs to Reactivity 3.1. Here you only need the calculation: amounts from <i>n</i> = <i>CV</i>, the mole ratio, and a concentration or volume at the end.": "逆滴定は指導の手引きに書かれていません。指示薬の背景にある酸塩基の理論は Reactivity 3.1 の内容です。ここで必要なのは計算だけです。<i>n</i> = <i>CV</i> から物質量を求め、物質量の比を使い、最後に濃度か体積を求めます。",
 
     // Reacting solutions and titration calculations > data-title attribute
-    "Solutions and titrations: quick check": "溶液と滴定：確認問題",
+    "Solutions and titrations: quick check": "溶液と滴定：確認クイズ",
 
     // Limiting and excess reactants > data-toc attribute
     // widget string (assets/js/widgets-r2-1.js)
@@ -746,7 +746,7 @@ S1.i18n.register('ja', 'r2-1', {
     "“Identify the limiting reactant” earns no mark for the name alone. Show both amounts in moles and compare them using the mole ratio, then name it.": "「制限反応物を特定しなさい (identify)」という問題では、名前だけ書いても点になりません。2 つの量を物質量で示し、物質量の比を使って比べてから、名前を答えましょう。",
 
     // Limiting and excess reactants > data-title attribute
-    "Limiting reactant: quick check": "制限反応物：確認問題",
+    "Limiting reactant: quick check": "制限反応物：確認クイズ",
 
     // Percentage yield > data-toc attribute
     // Percentage yield > h2
@@ -872,10 +872,10 @@ S1.i18n.register('ja', 'r2-1', {
     "To 3 significant figures: <strong>10.5 g</strong>.": "有効数字 3 桁では、<strong>10.5 g</strong> です。",
 
     // Percentage yield > try it > p
-    "A product is made in two steps. Step 1 has a yield of 70.0 % and step 2 has a yield of 85.0 %. Calculate the overall percentage yield.": "ある生成物を 2 段階でつくります。段階 1 の収率は 70.0 %、段階 2 の収率は 85.0 % です。全体の収率 (%) を計算しなさい。",
+    "A product is made in two steps. Step 1 has a yield of 70.0 % and step 2 has a yield of 85.0 %. Calculate the overall percentage yield.": "ある生成物を 2 ステップでつくります。ステップ 1 の収率は 70.0 %、ステップ 2 の収率は 85.0 % です。全体の収率 (%) を計算しなさい。",
 
     // Percentage yield > try it > li
-    "Step 2 only gets 70.0 % of the material to start with. It then keeps 85.0 % of that.": "段階 2 は、最初に 70.0 % の物質しか受け取りません。そのうちの 85.0 % が残ります。",
+    "Step 2 only gets 70.0 % of the material to start with. It then keeps 85.0 % of that.": "ステップ 2 は、最初に 70.0 % の物質しか受け取りません。そのうちの 85.0 % が残ります。",
 
     // Percentage yield > try it > li
     "Multiply the yields as decimals: 0.700 × 0.850.": "収率を小数にして掛けます。0.700 × 0.850。",
@@ -884,34 +884,34 @@ S1.i18n.register('ja', 'r2-1', {
     "overall yield = 0.700 × 0.850 × 100 = 59.5 %": "全体の収率 = 0.700 × 0.850 × 100 = 59.5 %",
 
     // Percentage yield > try it > p
-    "<strong>59.5 %</strong>. Yields of steps multiply, so long syntheses lose a lot of material.": "<strong>59.5 %</strong> です。各段階の収率は掛け合わされるので、長い合成では多くの物質が失われます。",
+    "<strong>59.5 %</strong>. Yields of steps multiply, so long syntheses lose a lot of material.": "<strong>59.5 %</strong> です。各ステップの収率は掛け合わされるので、長い合成では多くの物質が失われます。",
 
     // Percentage yield > aria-label attribute
-    "Bars of material remaining through a two-step synthesis. 100 percent at the start, 70.0 percent after step 1, 59.5 percent after step 2.": "2 段階の合成で残る物質の棒グラフ。最初は 100 パーセント、段階 1 のあとは 70.0 パーセント、段階 2 のあとは 59.5 パーセントです。",
+    "Bars of material remaining through a two-step synthesis. 100 percent at the start, 70.0 percent after step 1, 59.5 percent after step 2.": "2 ステップの合成で残る物質の棒グラフ。最初は 100 パーセント、ステップ 1 のあとは 70.0 パーセント、ステップ 2 のあとは 59.5 パーセントです。",
 
     // Percentage yield > figure label
     "start: theoretical yield": "最初：理論収量",
 
     // Percentage yield > figure label
-    "step 1 keeps 70.0 %: × 0.700": "段階 1 で 70.0 % 残る：× 0.700",
+    "step 1 keeps 70.0 %: × 0.700": "ステップ 1 で 70.0 % 残る：× 0.700",
 
     // Percentage yield > figure label
-    "after step 1": "段階 1 のあと",
+    "after step 1": "ステップ 1 のあと",
 
     // Percentage yield > figure label
-    "step 2 keeps 85.0 % of that: × 0.850": "段階 2 でそのうち 85.0 % 残る：× 0.850",
+    "step 2 keeps 85.0 % of that: × 0.850": "ステップ 2 でそのうち 85.0 % 残る：× 0.850",
 
     // Percentage yield > figure label
-    "after step 2 (overall)": "段階 2 のあと (全体)",
+    "after step 2 (overall)": "ステップ 2 のあと (全体)",
 
     // Percentage yield > figcaption
-    "Yields of successive steps multiply: 0.700 × 0.850 = 0.595. Each step starts from what the last step delivered, so the bars shrink faster than the individual yields suggest.": "続く段階の収率は掛け合わされます。0.700 × 0.850 = 0.595。各段階は前の段階が渡したものから始まるので、棒は個々の収率から思うより速く縮みます。",
+    "Yields of successive steps multiply: 0.700 × 0.850 = 0.595. Each step starts from what the last step delivered, so the bars shrink faster than the individual yields suggest.": "続くステップの収率は掛け合わされます。0.700 × 0.850 = 0.595。各ステップは前のステップが渡したものから始まるので、棒は個々の収率から思うより速く縮みます。",
 
     // Percentage yield > exam tip (shown in English + translation) > p
-    "“Suggest why the yield is less than 100 %” wants a reason that fits the method described: name the step where product is lost or the reason the reaction is incomplete. A general phrase such as “human error” earns nothing.": "「収率が 100 % より小さい理由を示しなさい (suggest)」では、書かれた方法に合った理由が求められます。生成物が失われる段階や、反応が不完全になる理由を挙げましょう。「人為的ミス」のような一般的な言い方では点になりません。",
+    "“Suggest why the yield is less than 100 %” wants a reason that fits the method described: name the step where product is lost or the reason the reaction is incomplete. A general phrase such as “human error” earns nothing.": "「収率が 100 % より小さい理由を示しなさい (suggest)」では、書かれた方法に合った理由が求められます。生成物が失われるステップや、反応が不完全になる理由を挙げましょう。「人為的ミス」のような一般的な言い方では点になりません。",
 
     // Percentage yield > data-title attribute
-    "Percentage yield: quick check": "収率：確認問題",
+    "Percentage yield: quick check": "収率：確認クイズ",
 
     // Atom economy and green chemistry > data-toc attribute
     // Atom economy and green chemistry > table > th
@@ -1008,7 +1008,7 @@ S1.i18n.register('ja', 'r2-1', {
     "atom economy = <b>17.8 %</b>": "アトムエコノミー = <b>17.8 %</b>",
 
     // Atom economy and green chemistry > worked example > p
-    "17.8 %. Most of the mass ends up as carbon monoxide, which can still be used in a further step.": "17.8 %。質量の大部分は一酸化炭素になりますが、これはあとの段階でまだ使えます。",
+    "17.8 %. Most of the mass ends up as carbon monoxide, which can still be used in a further step.": "17.8 %。質量の大部分は一酸化炭素になりますが、これはあとのステップでまだ使えます。",
 
     // Atom economy and green chemistry > widget > data-title attribute
     "Compare two routes": "2 つの経路を比べる",
@@ -1077,7 +1077,7 @@ S1.i18n.register('ja', 'r2-1', {
     "The twelve principles of green chemistry and other green metrics, such as the E-factor, are not required. Atom economy is the only quantitative green measure in the guide.": "グリーンケミストリーの 12 の原則や、E ファクターなどのほかのグリーンな指標は必要ありません。指導の手引きで定量的なグリーンの尺度として扱われるのは、アトムエコノミーだけです。",
 
     // Atom economy and green chemistry > data-title attribute
-    "Atom economy: quick check": "アトムエコノミー：確認問題",
+    "Atom economy: quick check": "アトムエコノミー：確認クイズ",
 
     // Where this topic stops > data-toc attribute
     "What is not in 2.1": "2.1 に含まれないもの",

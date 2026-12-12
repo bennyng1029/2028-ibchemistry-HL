@@ -1135,7 +1135,7 @@ S1.i18n.register('ja', 'r2-3', {
         "K が非常に小さいことが、反応の進み具合について何を表すかと結びつけましょう。",
       ],
       // EN: <p>M1: assume [reactant]<sub>eqm</sub> ≈ [reactant]<sub>initial</sub>, that is, c − <i>x</i> ≈ c.</p><p>M2: with K very small, very little reacts, so <i>x</i> is tiny compared with c. This also avoids a quadratic equation, which you are not expected to solve.</p>
-      solution: "<p>M1：[反応物]<sub>平衡時</sub> ≈ [反応物]<sub>初め</sub>、つまり c − <i>x</i> ≈ c と仮定する。</p><p>M2：K が非常に小さいと、ほとんど反応しないので、<i>x</i> は c にくらべてごく小さい。これは二次方程式を避けることにもなり、二次方程式を解くことは求められない。</p>",
+      solution: "<p>M1：[反応物]<sub>eqm</sub> ≈ [反応物]<sub>initial</sub>、つまり c − <i>x</i> ≈ c と仮定する。</p><p>M2：K が非常に小さいと、ほとんど反応しないので、<i>x</i> は c にくらべてごく小さい。これは二次方程式を避けることにもなり、二次方程式を解くことは求められない。</p>",
       // EN: <p>The equilibrium concentration of each reactant is taken to be equal to its initial concentration. This is justified because, when K is very small, the position of equilibrium lies far to the left: so little reactant is used up that the change, <i>x</i>, is negligible compared with the initial concentration.</p>
       answer: "<p>各反応物の平衡時の濃度は、はじめの濃度に等しいとみなします。これが妥当なのは、K が非常に小さいとき、平衡の位置が大きく左に偏っているからです。使われる反応物がごくわずかなので、変化 <i>x</i> は、はじめの濃度にくらべて無視できます。</p>",
       markscheme: [
@@ -1207,7 +1207,7 @@ S1.i18n.register('ja', 'r2-3', {
     // ── r2-3-q047 · numeric · exam · AHL · Reactivity 2.3.7 · 2 marks
     "r2-3-q047": {
       // EN: <p>For a reaction, Δ<i>G</i>° = −20.0 <span class="unit">kJ mol-1</span> at 298 K. Calculate the equilibrium constant, <i>K</i>, at 298 K. (Use the data booklet.)</p>
-      stem: "<p>ある反応の 298 K での Δ<i>G</i>° は −20.0 <span class=\"unit\">kJ mol-1</span> です。298 K での平衡定数 <i>K</i> を計算しなさい (calculate)。（データ集を使ってよい。）</p>",
+      stem: "<p>ある反応の 298 K での Δ<i>G</i>° は −20.0 <span class=\"unit\">kJ mol-1</span> です。298 K での平衡定数 <i>K</i> を計算しなさい (calculate)。（データブックレットを使ってよい。）</p>",
       hints: [
         // EN: ΔG° = −RT ln K, with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. So ΔG° must be in J mol<sup>−1</sup>.
         "ΔG° = −RT ln K で、R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> です。したがって、ΔG° は J mol<sup>−1</sup> でなければなりません。",

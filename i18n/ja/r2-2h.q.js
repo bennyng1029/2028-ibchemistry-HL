@@ -1206,7 +1206,7 @@ S1.i18n.register('ja', 'r2-2h', {
         // EN: ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>). Use E<sub>a</sub> in J mol<sup>−1</sup>.
         "ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>)。E<sub>a</sub> は J mol<sup>−1</sup> を使います。",
         // EN: Find k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup>, then multiply by k<sub>1</sub>.
-        "k<sub>2</sub>/k<sub>1</sub> = e<sup>(その数)</sup> を求めて、k<sub>1</sub> をかけます。",
+        "k<sub>2</sub>/k<sub>1</sub> = e<sup>(that number)</sup> を求めて、k<sub>1</sub> をかけます。",
       ],
       // EN: <div class="worked__math">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class="worked__math"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class="worked__math"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>A 20 K rise makes this reaction about five times faster.</p>
       solution: "<div class=\"worked__math\">(E<sub>a</sub>/R)(1/T<sub>1</sub> − 1/T<sub>2</sub>) = (65 000 ÷ 8.31) × (1/300 − 1/320) = 1.6296</div><div class=\"worked__math\"><i>k</i><sub>2</sub>/<i>k</i><sub>1</sub> = e<sup>1.6296</sup> = 5.102</div><div class=\"worked__math\"><i>k</i><sub>2</sub> = 5.102 × 3.00 × 10<sup>−3</sup> = <b>0.0153 s<sup>−1</sup></b></div><p>20 K 上がると、この反応は約 5 倍速くなります。</p>",
@@ -1264,7 +1264,7 @@ S1.i18n.register('ja', 'r2-2h', {
         // EN: The intercept is ln A.
         "切片は ln A です。",
         // EN: A = e<sup>intercept</sup>.
-        "A = e<sup>切片</sup>。",
+        "A = e<sup>intercept</sup>。",
       ],
       // EN: <div class="worked__math"><i>A</i> = e<sup>25.4</sup> = <b>1.07 × 10<sup>11</sup> s<sup>−1</sup></b></div><p>A has the same units as k.</p>
       solution: "<div class=\"worked__math\"><i>A</i> = e<sup>25.4</sup> = <b>1.07 × 10<sup>11</sup> s<sup>−1</sup></b></div><p>A の単位は k の単位と同じです。</p>",

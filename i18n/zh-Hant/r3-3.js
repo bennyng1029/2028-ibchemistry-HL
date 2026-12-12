@@ -30,10 +30,10 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "Everything on this page is for SL and HL students. Tick each item when you can do it without your notes.": "本頁所有內容都適用於 SL 和 HL 學生。能夠不看筆記做到每一項時，就在方格內打剔。",
 
     // What you need to be able to do > checklist > span
-    "State what a radical is, and explain why radicals are very reactive.": "說明甚麼是自由基，並解釋自由基為何非常活潑。",
+    "State what a radical is, and explain why radicals are very reactive.": "寫出甚麼是自由基，並解釋自由基為何非常活潑。",
 
     // What you need to be able to do > checklist > span
-    "Identify radicals and write them with a dot for the unpaired electron, for example <span class=\"chem\">Cl•</span> and <span class=\"chem\">•CH3</span>.": "辨認自由基，並用一個點表示不成對電子來書寫，例如 <span class=\"chem\">Cl•</span> 和 <span class=\"chem\">•CH3</span>。",
+    "Identify radicals and write them with a dot for the unpaired electron, for example <span class=\"chem\">Cl•</span> and <span class=\"chem\">•CH3</span>.": "辨認自由基，並寫出它們，用一個點表示不成對電子，例如 <span class=\"chem\">Cl•</span> 和 <span class=\"chem\">•CH3</span>。",
 
     // What you need to be able to do > checklist > span
     "Explain homolytic fission of a halogen, with an equation, and state that it needs UV light or heat.": "解釋鹵素的均裂，並寫出方程式，同時指出均裂需要紫外線或加熱。",
@@ -199,7 +199,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "<span class=\"chem\">Cl2 -&gt; 2Cl•</span> &nbsp; (UV light or heat)": "<span class=\"chem\">Cl2 -&gt; 2Cl•</span> &nbsp; （紫外線或加熱）",
 
     // Homolytic fission makes radicals > aria-label attribute
-    "Homolytic fission of chlorine. The shared pair of electrons sits between two Cl atoms. Two fishhook arrows start at the bond: one curves to the left Cl, one to the right Cl. The products are two chlorine radicals.": "氯的均裂。共用電子對位於兩個 Cl 原子之間。兩支魚鈎箭嘴從鍵出發：一支彎向左邊的 Cl，一支彎向右邊的 Cl。產物是兩個氯自由基。",
+    "Homolytic fission of chlorine. The shared pair of electrons sits between two Cl atoms. Two fishhook arrows start at the bond: one curves to the left Cl, one to the right Cl. The products are two chlorine radicals.": "氯的均裂。共用電子對位於兩個 Cl 原子之間。兩支魚鈎箭嘴從鍵出發：一支彎向左邊的 Cl，一支彎向右邊的 Cl。生成物是兩個氯自由基。",
 
     // Homolytic fission makes radicals > figure label
     "UV": "UV",
@@ -293,7 +293,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
 
     // Homolytic fission makes radicals > table > th
     // widget string (assets/js/widgets-r3-3.js)
-    "Products": "產物",
+    "Products": "生成物",
 
     // Homolytic fission makes radicals > table > td
     "two radicals": "兩個自由基",
@@ -356,19 +356,19 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "2. Propagation: radicals react, and new radicals form": "2. 傳播：自由基反應，並產生新的自由基",
 
     // Radical substitution of alkanes > p
-    "A chlorine radical takes a hydrogen atom from methane. The products are hydrogen chloride and a methyl radical.": "氯自由基從甲烷取走一個氫原子，產物是氯化氫和甲基自由基。",
+    "A chlorine radical takes a hydrogen atom from methane. The products are hydrogen chloride and a methyl radical.": "氯自由基從甲烷取走一個氫原子，生成物是氯化氫和甲基自由基。",
 
     // Radical substitution of alkanes > p
     "<span class=\"chem\">CH4 + Cl• -&gt; •CH3 + HCl</span>": "<span class=\"chem\">CH4 + Cl• -&gt; •CH3 + HCl</span>",
 
     // Radical substitution of alkanes > p
-    "The methyl radical takes a chlorine atom from a chlorine molecule. This makes the product, chloromethane, and a <strong>new</strong> chlorine radical.": "甲基自由基從氯分子取走一個氯原子，這生成產物氯甲烷，以及一個<strong>新的</strong>氯自由基。",
+    "The methyl radical takes a chlorine atom from a chlorine molecule. This makes the product, chloromethane, and a <strong>new</strong> chlorine radical.": "甲基自由基從氯分子取走一個氯原子，這生成生成物氯甲烷，以及一個<strong>新的</strong>氯自由基。",
 
     // Radical substitution of alkanes > p
     "<span class=\"chem\">•CH3 + Cl2 -&gt; CH3Cl + Cl•</span>": "<span class=\"chem\">•CH3 + Cl2 -&gt; CH3Cl + Cl•</span>",
 
     // Radical substitution of alkanes > p
-    "That new <span class=\"chem\">Cl•</span> can start the first propagation step again. So the two steps repeat in a cycle, and one radical from initiation can make thousands of product molecules. That is why it is a chain reaction. Add the two propagation steps and cancel the radicals: you get the overall equation.": "這個新的 <span class=\"chem\">Cl•</span> 可以再次進行第一個傳播步驟。所以這兩個步驟循環重複，起始步驟產生的一個自由基可以生成數以千計的產物分子。這就是它屬於鏈式反應的原因。把兩個傳播步驟相加並約去自由基，就得到總方程式。",
+    "That new <span class=\"chem\">Cl•</span> can start the first propagation step again. So the two steps repeat in a cycle, and one radical from initiation can make thousands of product molecules. That is why it is a chain reaction. Add the two propagation steps and cancel the radicals: you get the overall equation.": "這個新的 <span class=\"chem\">Cl•</span> 可以再次進行第一個傳播步驟。所以這兩個步驟循環重複，起始步驟產生的一個自由基可以生成數以千計的生成物分子。這就是它屬於鏈式反應的原因。把兩個傳播步驟相加並約去自由基，就得到總方程式。",
 
     // Radical substitution of alkanes > aria-label attribute
     "The radical chain reaction of methane with chlorine as a cycle. At the top, initiation: UV light splits Cl2 into two Cl radicals, which enter the loop. In propagation step one, methane and a Cl radical give a methyl radical and HCl. The methyl radical passes down to propagation step two, where it reacts with Cl2 to give chloromethane and a new Cl radical. The new Cl radical returns up the left side to step one, so the loop repeats. Termination, at the bottom, happens when two radicals meet: Cl and Cl give Cl2, methyl and Cl give chloromethane, two methyls give ethane.": "甲烷與氯的自由基鏈式反應，以循環圖表示。圖頂是起始步驟：紫外線把 Cl2 分裂成兩個 Cl 自由基，進入循環。在傳播步驟一中，甲烷和一個 Cl 自由基生成甲基自由基和 HCl。甲基自由基向下進入傳播步驟二，與 Cl2 反應，生成氯甲烷和一個新的 Cl 自由基。新的 Cl 自由基沿左側回到步驟一，循環因而重複。圖底是終止步驟，在兩個自由基相遇時發生：Cl 和 Cl 生成 Cl2，甲基和 Cl 生成氯甲烷，兩個甲基生成乙烷。",
@@ -389,7 +389,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "Termination: no radical left": "終止：沒有自由基剩下",
 
     // Radical substitution of alkanes > figcaption
-    "The chain as a cycle. Each trip round the loop makes one molecule of product and one new chlorine radical, so one initiation can drive thousands of trips. The chain only stops when termination removes radicals.": "把鏈以循環表示。每繞一圈，生成一個產物分子和一個新的氯自由基，所以一次起始可以推動數以千計圈循環。只有當終止步驟移走自由基，鏈才會停止。",
+    "The chain as a cycle. Each trip round the loop makes one molecule of product and one new chlorine radical, so one initiation can drive thousands of trips. The chain only stops when termination removes radicals.": "把鏈以循環表示。每繞一圈，生成一個生成物分子和一個新的氯自由基，所以一次起始可以推動數以千計圈循環。只有當終止步驟移走自由基，鏈才會停止。",
 
     // Radical substitution of alkanes > h3
     "3. Termination: radicals are removed": "3. 終止：自由基被移走",
@@ -434,7 +434,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "propagation": "傳播",
 
     // Radical substitution of alkanes > table > td
-    "keeps the chain going and makes the product": "使鏈持續進行，並生成產物",
+    "keeps the chain going and makes the product": "使鏈持續進行，並生成生成物",
 
     // Radical substitution of alkanes > table > th
     // widget string (assets/js/widgets-r3-3.js)
@@ -453,13 +453,13 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "<strong>Further substitution.</strong> Chloromethane still has C–H bonds. A chlorine radical can attack it too, giving <span class=\"chem\">CH2Cl2</span>, then <span class=\"chem\">CHCl3</span> and <span class=\"chem\">CCl4</span>.": "<strong>進一步取代。</strong>氯甲烷仍有 C–H 鍵，氯自由基也可以攻擊它，生成 <span class=\"chem\">CH2Cl2</span>，然後是 <span class=\"chem\">CHCl3</span> 和 <span class=\"chem\">CCl4</span>。",
 
     // Radical substitution of alkanes > li
-    "<strong>Termination products.</strong> Two methyl radicals give ethane, <span class=\"chem\">C2H6</span>, which was not in the starting mixture.": "<strong>終止產物。</strong>兩個甲基自由基生成乙烷 <span class=\"chem\">C2H6</span>，而乙烷並不在起始混合物中。",
+    "<strong>Termination products.</strong> Two methyl radicals give ethane, <span class=\"chem\">C2H6</span>, which was not in the starting mixture.": "<strong>終止生成物。</strong>兩個甲基自由基生成乙烷 <span class=\"chem\">C2H6</span>，而乙烷並不在起始混合物中。",
 
     // Radical substitution of alkanes > li
     "<strong>Different hydrogen atoms.</strong> In a larger alkane, the halogen can replace different H atoms. Propane gives both 1-chloropropane and 2-chloropropane.": "<strong>不同的氫原子。</strong>在較大的烷烴中，鹵素可以取代不同的 H 原子。丙烷會生成 1-氯丙烷和 2-氯丙烷。",
 
     // Radical substitution of alkanes > p
-    "So radical substitution is not a clean way to make one product. Using a large excess of the alkane makes the monosubstituted product the main one, because a chlorine radical then usually meets an alkane molecule, not a product molecule.": "所以自由基取代並不是製備單一產物的乾淨方法。使用大過量的烷烴可令單取代產物成為主要產物，因為這時氯自由基通常遇到的是烷烴分子，而不是產物分子。",
+    "So radical substitution is not a clean way to make one product. Using a large excess of the alkane makes the monosubstituted product the main one, because a chlorine radical then usually meets an alkane molecule, not a product molecule.": "所以自由基取代並不是製備單一生成物的乾淨方法。使用大過量的烷烴可令單取代生成物成為主要生成物，因為這時氯自由基通常遇到的是烷烴分子，而不是生成物分子。",
 
     // Radical substitution of alkanes > widget > data-title attribute
     "Radical chain workbench": "自由基鏈式反應工作台",
@@ -489,13 +489,13 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "Second propagation step": "第二個傳播步驟",
 
     // Radical substitution of alkanes > worked example > p
-    "The alkyl radical takes a Br atom from Br<sub>2</sub>, making the product and a new Br•.": "烷基自由基從 Br<sub>2</sub> 取走一個 Br 原子，生成產物和新的 Br•。",
+    "The alkyl radical takes a Br atom from Br<sub>2</sub>, making the product and a new Br•.": "烷基自由基從 Br<sub>2</sub> 取走一個 Br 原子，生成生成物和新的 Br•。",
 
     // Radical substitution of alkanes > worked example > data-title attribute
     "Termination giving a hydrocarbon": "生成烴的終止步驟",
 
     // Radical substitution of alkanes > worked example > p
-    "Two ethyl radicals pair their electrons. The C4 chain is the unexpected product.": "兩個乙基自由基的電子配成對。C4 碳鏈是意外的產物。",
+    "Two ethyl radicals pair their electrons. The C4 chain is the unexpected product.": "兩個乙基自由基的電子配成對。C4 碳鏈是意外的生成物。",
 
     // Radical substitution of alkanes > worked example > data-title attribute
     // widget string (assets/js/widgets-r3-3.js)
@@ -511,7 +511,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "<span class=\"chem\">Br2 -&gt; 2Br•</span>; <span class=\"chem\">C2H6 + Br• -&gt; •C2H5 + HBr</span>; <span class=\"chem\">•C2H5 + Br2 -&gt; C2H5Br + Br•</span>; <span class=\"chem\">•C2H5 + •C2H5 -&gt; C4H10</span> (butane).": "<span class=\"chem\">Br2 -&gt; 2Br•</span>；<span class=\"chem\">C2H6 + Br• -&gt; •C2H5 + HBr</span>；<span class=\"chem\">•C2H5 + Br2 -&gt; C2H5Br + Br•</span>；<span class=\"chem\">•C2H5 + •C2H5 -&gt; C4H10</span>（丁烷）。",
 
     // Radical substitution of alkanes > aria-label attribute
-    "A ladder of products from repeated chlorination of methane. Methane, CH4, goes to chloromethane CH3Cl, then dichloromethane CH2Cl2, then trichloromethane CHCl3, then tetrachloromethane CCl4. Each step down needs another chlorine molecule and gives HCl. Ethane, C2H6, can also appear from termination.": "甲烷經重複氯化而得的產物階梯。甲烷 CH4 變成氯甲烷 CH3Cl，然後是二氯甲烷 CH2Cl2，三氯甲烷 CHCl3，再到四氯甲烷 CCl4。每向下一步，都需要多一個氯分子，並生成 HCl。乙烷 C2H6 也可能由終止步驟產生。",
+    "A ladder of products from repeated chlorination of methane. Methane, CH4, goes to chloromethane CH3Cl, then dichloromethane CH2Cl2, then trichloromethane CHCl3, then tetrachloromethane CCl4. Each step down needs another chlorine molecule and gives HCl. Ethane, C2H6, can also appear from termination.": "甲烷經重複氯化而得的生成物階梯。甲烷 CH4 變成氯甲烷 CH3Cl，然後是二氯甲烷 CH2Cl2，三氯甲烷 CHCl3，再到四氯甲烷 CCl4。每向下一步，都需要多一個氯分子，並生成 HCl。乙烷 C2H6 也可能由終止步驟產生。",
 
     // Radical substitution of alkanes > figure label
     "methane": "甲烷",
@@ -529,7 +529,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "tetrachloromethane": "四氯甲烷",
 
     // Radical substitution of alkanes > figcaption
-    "Why radical substitution gives a mixture. A chlorine radical cannot tell chloromethane from methane, so substitution continues down the ladder. A large excess of alkane keeps the first product the main one.": "為何自由基取代會得到混合物。氯自由基分辨不出氯甲烷和甲烷，所以取代會沿着階梯繼續向下。大過量的烷烴令第一個產物維持為主要產物。",
+    "Why radical substitution gives a mixture. A chlorine radical cannot tell chloromethane from methane, so substitution continues down the ladder. A large excess of alkane keeps the first product the main one.": "為何自由基取代會得到混合物。氯自由基分辨不出氯甲烷和甲烷，所以取代會沿着階梯繼續向下。大過量的烷烴令第一個生成物維持為主要生成物。",
 
     // Radical substitution of alkanes > h3
     "Energy changes in the propagation steps": "傳播步驟的能量變化",
@@ -850,10 +850,10 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "Two alkyl radicals combine and make a larger alkane. No radicals are left.": "兩個烷基自由基結合，生成較大的烷烴，沒有自由基剩下。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "One radical in, one radical out. The product molecule is attacked again: this leads to further substitution.": "一個自由基進，一個自由基出。產物分子再被攻擊：這導致進一步取代。",
+    "One radical in, one radical out. The product molecule is attacked again: this leads to further substitution.": "一個自由基進，一個自由基出。生成物分子再被攻擊：這導致進一步取代。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "One radical in, one radical out. A disubstituted product forms.": "一個自由基進，一個自由基出。生成二取代產物。",
+    "One radical in, one radical out. A disubstituted product forms.": "一個自由基進，一個自由基出。生成二取代生成物。",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Counting radicals makes this look like propagation, but it does not happen. The halogen radical takes an H atom (forming {hx}); H• radicals are not formed in this mechanism.": "數自由基會令這個步驟看似傳播，但它並不會發生。鹵素自由基取走一個 H 原子（生成 {hx}）；這個機理不會形成 H• 自由基。",
@@ -862,13 +862,13 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "This is heterolytic fission: it makes ions, not radicals. UV light breaks the halogen bond homolytically.": "這是異裂：它產生離子，而不是自由基。紫外線令鹵素的鍵均裂。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "the main monosubstituted product": "主要的單取代產物",
+    "the main monosubstituted product": "主要的單取代生成物",
 
     // widget string (assets/js/widgets-r3-3.js)
     "formed in the first propagation step": "在第一個傳播步驟中生成",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "further substitution of the product": "產物的進一步取代",
+    "further substitution of the product": "生成物的進一步取代",
 
     // widget string (assets/js/widgets-r3-3.js)
     "two ethyl radicals combine in a termination step": "兩個乙基自由基在終止步驟中結合",
@@ -913,7 +913,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "2. Find the chain carriers": "2. 找出鏈載體",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "3. Which products can form?": "3. 可以形成哪些產物？",
+    "3. Which products can form?": "3. 可以形成哪些生成物？",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Radicals in → out": "自由基：進 → 出",
@@ -934,7 +934,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "This step does happen. Count the radicals on each side.": "這個步驟確實會發生。數一數兩邊的自由基。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "Look closely at the products. Is every species one that this mechanism really makes?": "仔細看產物。每個物種都是這個機理真正會生成的嗎？",
+    "Look closely at the products. Is every species one that this mechanism really makes?": "仔細看生成物。每個物種都是這個機理真正會生成的嗎？",
 
     // widget string (assets/js/widgets-r3-3.js)
     "Count the radicals: initiation makes radicals from none, propagation uses one and makes one, termination uses two and leaves none.": "數一數自由基：起始步驟由零個自由基生成自由基，傳播步驟用掉一個並生成一個，終止步驟用掉兩個，並且不留下任何自由基。",
@@ -952,7 +952,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "You have found one. There are two radicals in these steps, and each one is used up in one step and made in the other.": "你找到了一個。這些步驟中有兩個自由基，每一個都在一個步驟中用掉，在另一個步驟中生成。",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "The propagation cycle: the halogen radical reacts with the alkane to give the alkyl radical and the hydrogen halide; the alkyl radical reacts with the halogen to give the product and a new halogen radical, which starts the cycle again.": "傳播循環：鹵素自由基與烷烴反應，生成烷基自由基和鹵化氫；烷基自由基與鹵素反應，生成產物和新的鹵素自由基，新的鹵素自由基再開始循環。",
+    "The propagation cycle: the halogen radical reacts with the alkane to give the alkyl radical and the hydrogen halide; the alkyl radical reacts with the halogen to give the product and a new halogen radical, which starts the cycle again.": "傳播循環：鹵素自由基與烷烴反應，生成烷基自由基和鹵化氫；烷基自由基與鹵素反應，生成生成物和新的鹵素自由基，新的鹵素自由基再開始循環。",
 
     // widget string (assets/js/widgets-r3-3.js)
     "A mixture of {rh} and {x2} is exposed to UV light. Select every substance that can be found in the mixture afterwards (apart from unreacted {rh} and {x2}), then press Check.": "把 {rh} 和 {x2} 的混合物置於紫外線下。選出之後可以在混合物中找到的每一種物質（未反應的 {rh} 和 {x2} 除外），然後按「檢查」。",
@@ -970,7 +970,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     "Correct. Radical substitution gives a mixture:": "正確。自由基取代會得到混合物：",
 
     // widget string (assets/js/widgets-r3-3.js)
-    "The mixture forms because the products can be attacked again (further substitution) and because any two radicals can combine in termination.": "混合物的形成，是因為產物可以再被攻擊（進一步取代），也因為任何兩個自由基都可以在終止步驟中結合。",
+    "The mixture forms because the products can be attacked again (further substitution) and because any two radicals can combine in termination.": "混合物的形成，是因為生成物可以再被攻擊（進一步取代），也因為任何兩個自由基都可以在終止步驟中結合。",
 
   }
 });

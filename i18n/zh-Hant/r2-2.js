@@ -21,10 +21,10 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "What you need to do": "你要做到的事",
 
     // What you need to be able to do > h2
-    "What you need to be able to do": "你需要做到的事",
+    "What you need to be able to do": "你要做得到的事",
 
     // What you need to be able to do > p
-    "This page covers the part of Reactivity 2.2 that SL and HL students share. Tick each item when you can do it without your notes.": "本頁涵蓋 Reactivity 2.2 中 SL 和 HL 同學共同學習的部分。每項能不看筆記完成時，就在方格內打勾。",
+    "This page covers the part of Reactivity 2.2 that SL and HL students share. Tick each item when you can do it without your notes.": "本頁涵蓋 Reactivity 2.2 中 SL 和 HL 同學共同學習的部分。每項能不看筆記完成時，就剔選該項。",
 
     // What you need to be able to do > checklist > span
     "Define rate of reaction and give its units.": "定義反應速率，並寫出它的單位。",
@@ -45,16 +45,16 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "Predict and explain the effects of concentration, pressure, surface area, temperature and a catalyst on rate.": "預測並解釋濃度、壓強、表面積、溫度和催化劑對速率的影響。",
 
     // What you need to be able to do > checklist > span
-    "Sketch a second curve on a product–time graph for a changed condition, with the correct start and final value.": "在產物對時間的圖上，為改變了的條件畫出第二條曲線，起點和最終數值都要正確。",
+    "Sketch a second curve on a product–time graph for a changed condition, with the correct start and final value.": "在產物對時間的線圖上，為改變了的條件繪畫第二條曲線，起點和最終數值都要正確。",
 
     // What you need to be able to do > checklist > span
     "Define activation energy.": "定義活化能。",
 
     // What you need to be able to do > checklist > span
-    "Sketch Maxwell–Boltzmann curves at two temperatures and use them to explain the effect of temperature on rate.": "繪出兩個溫度下的麥克斯韋–玻爾茲曼曲線，並用它們解釋溫度對速率的影響。",
+    "Sketch Maxwell–Boltzmann curves at two temperatures and use them to explain the effect of temperature on rate.": "繪畫兩個溫度下的麥克斯韋–玻爾茲曼曲線略圖，並用它們解釋溫度對速率的影響。",
 
     // What you need to be able to do > checklist > span
-    "Sketch and explain energy profiles with and without a catalyst for exothermic and endothermic reactions.": "繪出並解釋放熱和吸熱反應在有催化劑和沒有催化劑時的能量曲線圖。",
+    "Sketch and explain energy profiles with and without a catalyst for exothermic and endothermic reactions.": "繪畫略圖並解釋放熱和吸熱反應在有催化劑和沒有催化劑時的能量曲線圖。",
 
     // What you need to be able to do > checklist > span
     "Use a Maxwell–Boltzmann curve with two Ea values to explain how a catalyst increases the rate.": "利用標有兩個 Ea 值的麥克斯韋–玻爾茲曼曲線，解釋催化劑如何提高速率。",
@@ -217,7 +217,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "lamp": "燈",
 
     // Rate of reaction and how to measure it > figure label
-    "sample": "樣品",
+    "sample": "樣本",
 
     // Rate of reaction and how to measure it > figure label
     "sensor": "感應器",
@@ -271,7 +271,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "Drag on the graph, or use the slider, to move the tangent. The readout gives its gradient, worked out from the dashed triangle. Compare it with the average rate from 0 s. Then change the conditions: the dashed curve is the standard run. The data are model values with small random scatter.": "在圖上拖動，或使用滑桿來移動切線。讀數顯示由虛線三角形算出的切線斜率，可與從 0 s 起的平均速率比較。然後改變條件：虛線曲線是標準實驗。數據是模型數值，帶有少量隨機誤差。",
 
     // Rate of reaction and how to measure it > h3
-    "Method in words: rate from a tangent": "文字步驟：用切線求速率",
+    "Method in words: rate from a tangent": "文字說明方法：用切線求速率",
 
     // Rate of reaction and how to measure it > li
     "Draw a smooth curve of best fit through the points.": "通過各點畫一條平滑的最佳擬合曲線。",
@@ -410,7 +410,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "A collision with energy equal to or greater than Ea and the proper orientation, so that it leads to reaction.": "能量等於或大於 Ea，而且取向適當，因而導致反應的碰撞。",
 
     // Collision theory > aria-label attribute
-    "Low energy: the carbon atom of carbon monoxide meets an oxygen atom of nitrogen dioxide but with a short arrow showing too little energy, so the molecules bounce apart.": "低能量：一氧化碳的碳原子與二氧化氮的氧原子相遇，但短箭頭表示能量太低，所以分子彈開。",
+    "Low energy: the carbon atom of carbon monoxide meets an oxygen atom of nitrogen dioxide but with a short arrow showing too little energy, so the molecules bounce apart.": "低能量：一氧化碳的碳原子與二氧化氮的氧原子相遇，但短箭嘴表示能量太低，所以分子彈開。",
 
     // Collision theory > figure label
     "C meets O, but too slow": "C 遇上 O，但太慢",
@@ -437,7 +437,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "<b>Successful.</b> E ≥ E<sub>a</sub> and the C atom meets an O atom, so the new bond can form.": "<b>有效碰撞。</b>E ≥ E<sub>a</sub>，而且 C 原子遇上 O 原子，所以可以形成新鍵。",
 
     // Collision theory > figcaption
-    "Three collisions in <span class=\"chem\">CO(g) + NO2(g) -&gt; CO2(g) + NO(g)</span>. The arrow length stands for the collision energy. Schematic, not to scale.": "<span class=\"chem\">CO(g) + NO2(g) -&gt; CO2(g) + NO(g)</span> 中的三種碰撞。箭頭的長度代表碰撞的能量。示意圖，並非按比例繪製。",
+    "Three collisions in <span class=\"chem\">CO(g) + NO2(g) -&gt; CO2(g) + NO(g)</span>. The arrow length stands for the collision energy. Schematic, not to scale.": "<span class=\"chem\">CO(g) + NO2(g) -&gt; CO2(g) + NO(g)</span> 中的三種碰撞。箭嘴的長度代表碰撞的能量。示意圖，並非按比例繪製。",
 
     // Collision theory > h3
     "Kinetic energy and temperature": "動能和溫度",
@@ -530,7 +530,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "<b>Surface area.</b> More solid particles exposed, so more collisions with the other reactant per second.": "<b>表面積。</b>暴露的固體粒子較多，所以每秒與另一反應物的碰撞較多。",
 
     // Factors that change the rate > aria-label attribute
-    "Temperature: particles in a cooler box carry short velocity arrows, and the same particles in a hotter box carry long arrows, so they move faster and have more kinetic energy.": "溫度：較冷的盒子內，粒子帶有短的速度箭頭；同樣的粒子在較熱的盒子內，帶有長的箭頭，表示它們移動較快，動能較大。",
+    "Temperature: particles in a cooler box carry short velocity arrows, and the same particles in a hotter box carry long arrows, so they move faster and have more kinetic energy.": "溫度：較冷的盒子內，粒子帶有短的速度箭嘴；同樣的粒子在較熱的盒子內，帶有長的箭嘴，表示它們移動較快，動能較大。",
 
     // Factors that change the rate > figure label
     "cooler": "較冷",
@@ -548,7 +548,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "<b>Temperature.</b> Faster particles: more frequent collisions, and far more with E ≥ E<sub>a</sub>.": "<b>溫度。</b>粒子較快：碰撞較頻密，而 E ≥ E<sub>a</sub> 的碰撞更是多得多。",
 
     // Factors that change the rate > figcaption
-    "Side-by-side pictures of three factors. In each pair the left box is the slower reaction. Schematic: arrow length stands for speed.": "三個因素的並排圖。每一對圖中，左邊的盒子是較慢的反應。示意圖：箭頭的長度代表速率。",
+    "Side-by-side pictures of three factors. In each pair the left box is the slower reaction. Schematic: arrow length stands for speed.": "三個因素的並排圖。每一對圖中，左邊的盒子是較慢的反應。示意圖：箭嘴的長度代表速率。",
 
     // Factors that change the rate > table > caption
     "How each factor affects rate": "各因素如何影響速率",
@@ -894,10 +894,10 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "Energy profile with and without a catalyst": "有催化劑和沒有催化劑的能量曲線圖",
 
     // Catalysts > widget > figcaption
-    "Switch between exothermic and endothermic. Change ΔH and the two activation energies. ΔH stays the same whatever the catalyst does. Ea arrows always start from the reactants’ level; the reverse reaction starts from the products’ level.": "在放熱和吸熱之間切換。改變 ΔH 和兩個活化能。不論催化劑怎樣作用，ΔH 都不變。Ea 的箭頭一律從反應物的水平開始；逆反應則從產物的水平開始。",
+    "Switch between exothermic and endothermic. Change ΔH and the two activation energies. ΔH stays the same whatever the catalyst does. Ea arrows always start from the reactants’ level; the reverse reaction starts from the products’ level.": "在放熱和吸熱之間切換。改變 ΔH 和兩個活化能。不論催化劑怎樣作用，ΔH 都不變。Ea 的箭嘴一律從反應物的水平開始；逆反應則從產物的水平開始。",
 
     // Catalysts > aria-label attribute
-    "Energy profile of an exothermic reaction: products lie below reactants; a dashed catalysed path has a lower barrier; arrows mark Ea, Ea(cat) and ΔH, which is the same for both.": "放熱反應的能量曲線圖：產物低於反應物；虛線表示有催化劑的途徑，屏障較低；箭頭標出 Ea、Ea(cat) 和 ΔH，兩種途徑的 ΔH 相同。",
+    "Energy profile of an exothermic reaction: products lie below reactants; a dashed catalysed path has a lower barrier; arrows mark Ea, Ea(cat) and ΔH, which is the same for both.": "放熱反應的能量曲線圖：產物低於反應物；虛線表示有催化劑的途徑，屏障較低；箭嘴標出 Ea、Ea(cat) 和 ΔH，兩種途徑的 ΔH 相同。",
 
     // Catalysts > figure label
     // widget string (assets/js/widgets-r2-2.js)
@@ -927,7 +927,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "ΔH is negative. Reverse E<sub>a</sub> = E<sub>a</sub> − ΔH, so it is larger than the forward E<sub>a</sub>.": "ΔH 為負值。逆反應的 E<sub>a</sub> = E<sub>a</sub> − ΔH，所以比正反應的 E<sub>a</sub> 大。",
 
     // Catalysts > aria-label attribute
-    "Energy profile of an endothermic reaction: products lie above reactants; a dashed catalysed path has a lower barrier; arrows mark Ea, Ea(cat) and ΔH, which is the same for both.": "吸熱反應的能量曲線圖：產物高於反應物；虛線表示有催化劑的途徑，屏障較低；箭頭標出 Ea、Ea(cat) 和 ΔH，兩種途徑的 ΔH 相同。",
+    "Energy profile of an endothermic reaction: products lie above reactants; a dashed catalysed path has a lower barrier; arrows mark Ea, Ea(cat) and ΔH, which is the same for both.": "吸熱反應的能量曲線圖：產物高於反應物；虛線表示有催化劑的途徑，屏障較低；箭嘴標出 Ea、Ea(cat) 和 ΔH，兩種途徑的 ΔH 相同。",
 
     // Catalysts > figure label
     // widget string (assets/js/widgets-r2-2.js)
@@ -937,7 +937,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "ΔH is positive. Reverse E<sub>a</sub> = E<sub>a</sub> − ΔH, so it is smaller than the forward E<sub>a</sub>.": "ΔH 為正值。逆反應的 E<sub>a</sub> = E<sub>a</sub> − ΔH，所以比正反應的 E<sub>a</sub> 小。",
 
     // Catalysts > figcaption
-    "With a catalyst (dashed) the barrier is lower in both directions by the same amount, and ΔH is unchanged. Arrows for E<sub>a</sub> always start at the reactant level.": "有催化劑（虛線）時，兩個方向的屏障都降低相同的幅度，而 ΔH 不變。E<sub>a</sub> 的箭頭一律從反應物的水平開始。",
+    "With a catalyst (dashed) the barrier is lower in both directions by the same amount, and ΔH is unchanged. Arrows for E<sub>a</sub> always start at the reactant level.": "有催化劑（虛線）時，兩個方向的屏障都降低相同的幅度，而 ΔH 不變。E<sub>a</sub> 的箭嘴一律從反應物的水平開始。",
 
     // Catalysts > worked example > data-kicker attribute
     "Worked example 4": "例題 4",
@@ -1395,7 +1395,7 @@ S1.i18n.register('zh-Hant', 'r2-2', {
     "Ea of the reverse reaction": "逆反應的 Ea",
 
     // widget string (assets/js/widgets-r2-2.js)
-    "Energy profile: potential energy against reaction progress, from reactants over an energy barrier to products. A second, lower barrier shows the catalysed pathway. Arrows mark Ea and ΔH. The values are in the readout.": "能量曲線圖：勢能對反應進程，由反應物越過能量屏障到產物。第二道較低的屏障表示有催化劑的途徑。箭頭標出 Ea 和 ΔH。數值顯示在讀數欄內。",
+    "Energy profile: potential energy against reaction progress, from reactants over an energy barrier to products. A second, lower barrier shows the catalysed pathway. Arrows mark Ea and ΔH. The values are in the readout.": "能量曲線圖：勢能對反應進程，由反應物越過能量屏障到產物。第二道較低的屏障表示有催化劑的途徑。箭嘴標出 Ea 和 ΔH。數值顯示在讀數欄內。",
 
     // widget string (assets/js/widgets-r2-2.js)
     "catalysed (dashed)": "有催化劑（虛線）",

@@ -224,7 +224,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
         // EN (option A): No radicals go in and two come out: this is initiation.
         "0": "沒有自由基進入，卻有兩個自由基出來：這是起始。",
         // EN (option B): Two radicals go in and none come out: this is a termination step, even though it makes the product.
-        "1": "有兩個自由基進入，沒有自由基出來：這是終止步驟，即使它生成了產物。",
+        "1": "有兩個自由基進入，沒有自由基出來：這是終止步驟，即使它生成了生成物。",
         // EN (option D): Two radicals combine and none are left: termination.
         "3": "兩個自由基結合，沒有自由基剩下：終止。",
       },
@@ -285,7 +285,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     // ── r3-3-q012 · short · foundation · SL · Reactivity 3.3.1 · 2 marks
     "r3-3-q012": {
       // EN: <p>State what is meant by a <strong>radical</strong>, and give the formula of one radical, with its dot.</p>
-      stem: "<p>陳述<strong>自由基</strong>的意思，並寫出一個自由基的化學式，須附上點。</p>",
+      stem: "<p>寫出<strong>自由基</strong>的意思，並寫出一個自由基的化學式，須附上點。</p>",
       hints: [
         // EN: What is special about the electrons of a radical?
         "自由基的電子有甚麼特別之處？",
@@ -303,7 +303,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     // ── r3-3-q013 · mcq · foundation · SL · Reactivity 3.3.3 · 1 mark
     "r3-3-q013": {
       // EN: <p>In the first propagation step of the reaction between ethane and chlorine, a chlorine radical reacts with ethane. What is the inorganic product of this step?</p>
-      stem: "<p>在乙烷與氯反應的第一個傳播步驟中，氯自由基與乙烷反應。這個步驟的無機產物是甚麼？</p>",
+      stem: "<p>在乙烷與氯反應的第一個傳播步驟中，氯自由基與乙烷反應。這個步驟的無機生成物是甚麼？</p>",
       options: [
         // EN: <span class="chem">HCl</span>
         "<span class=\"chem\">HCl</span>",
@@ -405,7 +405,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
         "<span class=\"chem\">CH3+</span>",
       ],
       // EN: <p>HCl forms in every first propagation step. CH<sub>2</sub>Cl<sub>2</sub> and CCl<sub>4</sub> come from further substitution of the products. C<sub>2</sub>H<sub>6</sub> comes from the termination step <span class="chem">•CH3 + •CH3 -> C2H6</span>.</p>
-      solution: "<p>HCl 在每個第一傳播步驟中形成。CH<sub>2</sub>Cl<sub>2</sub> 和 CCl<sub>4</sub> 來自產物的進一步取代。C<sub>2</sub>H<sub>6</sub> 來自終止步驟 <span class=\"chem\">•CH3 + •CH3 -> C2H6</span>。</p>",
+      solution: "<p>HCl 在每個第一傳播步驟中形成。CH<sub>2</sub>Cl<sub>2</sub> 和 CCl<sub>4</sub> 來自生成物的進一步取代。C<sub>2</sub>H<sub>6</sub> 來自終止步驟 <span class=\"chem\">•CH3 + •CH3 -> C2H6</span>。</p>",
       misconception: {
         // EN (option C): Hydrogen would need H• radicals, which are not formed: the chlorine radical always takes an H atom to make HCl.
         "2": "氫需要 H• 自由基，而它們是不會形成的：氯自由基總是取走一個 H 原子，生成 HCl。",
@@ -497,7 +497,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     // ── r3-3-q022 · mcq · exam · SL · Reactivity 3.3.3 · 1 mark
     "r3-3-q022": {
       // EN: <p>Which equation does <strong>not</strong> describe a step in the reaction of methane with chlorine in UV light?</p>
-      stem: "<p>哪一條方程式<strong>不是</strong>甲烷在紫外線下與氯反應中的步驟？</p>",
+      stem: "<p>哪一條方程式<strong>沒有</strong>描述甲烷在紫外線下與氯反應中的一個步驟？</p>",
       options: [
         // EN: <span class="chem">Cl2 -> 2Cl•</span>
         "<span class=\"chem\">Cl2 -> 2Cl•</span>",
@@ -514,7 +514,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
         // EN (option A): This is the initiation step: UV light breaks Cl–Cl homolytically.
         "0": "這是起始步驟：紫外線使 Cl–Cl 均裂。",
         // EN (option C): This is the second propagation step, which makes the product and regenerates Cl•.
-        "2": "這是第二個傳播步驟，生成產物並再生成 Cl•。",
+        "2": "這是第二個傳播步驟，生成生成物並再生成 Cl•。",
         // EN (option D): This is a real propagation step. It leads to further substitution, giving CH<sub>2</sub>Cl<sub>2</sub>.
         "3": "這是真正的傳播步驟，導致進一步取代，生成 CH<sub>2</sub>Cl<sub>2</sub>。",
       },
@@ -549,12 +549,12 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     // ── r3-3-q024 · numeric · exam · SL · Reactivity 3.3.3 · 1 mark
     "r3-3-q024": {
       // EN: <p>Propane, <span class="chem">CH3CH2CH3</span>, reacts with chlorine in UV light. How many different <strong>monochloro</strong> products, <span class="chem">C3H7Cl</span>, can form? (Count structural isomers.)</p>
-      stem: "<p>丙烷 <span class=\"chem\">CH3CH2CH3</span> 在紫外線下與氯反應。可以形成多少種不同的<strong>一氯</strong>產物 <span class=\"chem\">C3H7Cl</span>？（計算結構異構體。）</p>",
+      stem: "<p>丙烷 <span class=\"chem\">CH3CH2CH3</span> 在紫外線下與氯反應。可以形成多少種不同的<strong>一氯</strong>生成物 <span class=\"chem\">C3H7Cl</span>？（計算結構異構體。）</p>",
       hints: [
         // EN: A chlorine atom can replace an H atom on an end carbon or on the middle carbon.
         "氯原子可以取代末端碳或中間碳上的 H 原子。",
         // EN: The two end carbons are equivalent.
-        "兩個末端碳是等同的。",
+        "兩個末端碳是等價的。",
       ],
       // EN: <p>Replacing an H on either end carbon gives 1-chloropropane, <span class="chem">CH3CH2CH2Cl</span>. Replacing an H on the middle carbon gives 2-chloropropane, <span class="chem">CH3CHClCH3</span>. So there are 2.</p>
       solution: "<p>取代任一末端碳上的 H，得到 1-氯丙烷 <span class=\"chem\">CH3CH2CH2Cl</span>。取代中間碳上的 H，得到 2-氯丙烷 <span class=\"chem\">CH3CHClCH3</span>。所以共有 2 種。</p>",
@@ -597,12 +597,12 @@ S1.i18n.register('zh-Hant', 'r3-3', {
         "兩個甲基自由基相遇時會怎樣？",
       ],
       // EN: <p>The chloromethane formed still has C–H bonds, so chlorine radicals attack it too: further substitution gives CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub> and CCl<sub>4</sub>. Termination steps also make other products: two methyl radicals combine to form ethane.</p>
-      answer: "<p>生成的氯甲烷仍有 C–H 鍵，所以氯自由基也會攻擊它：進一步取代生成 CH<sub>2</sub>Cl<sub>2</sub>、CHCl<sub>3</sub> 和 CCl<sub>4</sub>。終止步驟也會生成其他產物：兩個甲基自由基結合，形成乙烷。</p>",
+      answer: "<p>生成的氯甲烷仍有 C–H 鍵，所以氯自由基也會攻擊它：進一步取代生成 CH<sub>2</sub>Cl<sub>2</sub>、CHCl<sub>3</sub> 和 CCl<sub>4</sub>。終止步驟也會生成其他生成物：兩個甲基自由基結合，形成乙烷。</p>",
       markscheme: [
         // EN: Further (multiple) substitution: the product reacts with more Cl• / Cl<sub>2</sub>, giving CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub> or CCl<sub>4</sub>.
-        "進一步（多次）取代：產物與更多 Cl•／Cl<sub>2</sub> 反應，生成 CH<sub>2</sub>Cl<sub>2</sub>、CHCl<sub>3</sub> 或 CCl<sub>4</sub>。",
+        "進一步（多次）取代：生成物與更多 Cl•／Cl<sub>2</sub> 反應，生成 CH<sub>2</sub>Cl<sub>2</sub>、CHCl<sub>3</sub> 或 CCl<sub>4</sub>。",
         // EN: Termination steps between radicals give other products, e.g. <span class="chem">•CH3 + •CH3 -> C2H6</span>.
-        "自由基之間的終止步驟生成其他產物，例如 <span class=\"chem\">•CH3 + •CH3 -> C2H6</span>。",
+        "自由基之間的終止步驟生成其他生成物，例如 <span class=\"chem\">•CH3 + •CH3 -> C2H6</span>。",
       ],
     },
 
@@ -624,7 +624,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
       solution: "<p>Cl• 在第一個傳播步驟中用掉，並在第二個步驟中再生成，所以起始步驟產生的一個自由基可以循環數以千計次。</p>",
       misconception: {
         // EN (option A): The "chain" is a chain of steps, not a chain of carbon atoms. The main product, CH<sub>3</sub>Cl, has one carbon.
-        "0": "這裏的「鏈」是步驟的鏈，不是碳原子的鏈。主要產物 CH<sub>3</sub>Cl 只有一個碳。",
+        "0": "這裏的「鏈」是步驟的鏈，不是碳原子的鏈。主要生成物 CH<sub>3</sub>Cl 只有一個碳。",
         // EN (option B): Only initiation needs UV light. After that, the propagation steps keep going without it.
         "1": "只有起始步驟需要紫外線。之後傳播步驟無需紫外線也會持續進行。",
         // EN (option C): Termination steps remove radicals; they make none.
@@ -638,12 +638,12 @@ S1.i18n.register('zh-Hant', 'r3-3', {
       stem: "<p>2-甲基丁烷 <span class=\"chem\">CH3CH(CH3)CH2CH3</span> 在紫外線下與氯反應。可以形成多少種不同的一氯結構異構體 <span class=\"chem\">C5H11Cl</span>？</p>",
       hints: [
         // EN: Group the hydrogen atoms by the carbon they are on. Two of the CH<sub>3</sub> groups are equivalent.
-        "按氫原子所連的碳把它們分組。其中兩個 CH<sub>3</sub> 是等同的。",
+        "按氫原子所連的碳把它們分組。其中兩個 CH<sub>3</sub> 是等價的。",
         // EN: Look at: the two CH<sub>3</sub> on C2, the H on C2, the CH<sub>2</sub>, and the CH<sub>3</sub> at the other end.
         "看看：C2 上的兩個 CH<sub>3</sub>、C2 上的 H、CH<sub>2</sub>，以及另一端的 CH<sub>3</sub>。",
       ],
       // EN: <p>Four kinds of H atom give four products:</p><ul><li>a CH<sub>3</sub> on C2 (both are the same): 1-chloro-2-methylbutane</li><li>the H on C2: 2-chloro-2-methylbutane</li><li>the CH<sub>2</sub>: 2-chloro-3-methylbutane</li><li>the CH<sub>3</sub> at the far end: 1-chloro-3-methylbutane</li></ul>
-      solution: "<p>四種 H 原子給出四種產物：</p><ul><li>C2 上的一個 CH<sub>3</sub>（兩個相同）：1-氯-2-甲基丁烷</li><li>C2 上的 H：2-氯-2-甲基丁烷</li><li>CH<sub>2</sub>：2-氯-3-甲基丁烷</li><li>遠端的 CH<sub>3</sub>：1-氯-3-甲基丁烷</li></ul>",
+      solution: "<p>四種 H 原子給出四種生成物：</p><ul><li>C2 上的一個 CH<sub>3</sub>（兩個相同）：1-氯-2-甲基丁烷</li><li>C2 上的 H：2-氯-2-甲基丁烷</li><li>CH<sub>2</sub>：2-氯-3-甲基丁烷</li><li>遠端的 CH<sub>3</sub>：1-氯-3-甲基丁烷</li></ul>",
     },
 
     // ── r3-3-q029 · numeric · challenge · SL · Reactivity 3.3.3 · 2 marks
@@ -677,7 +677,7 @@ S1.i18n.register('zh-Hant', 'r3-3', {
     // ── r3-3-q031 · short · challenge · SL · Reactivity 3.3.3 · 3 marks
     "r3-3-q031": {
       // EN: <p>2,2-dimethylpropane, <span class="chem">C(CH3)4</span>, gives only <strong>one</strong> monochloro product when it reacts with chlorine in UV light. Explain why, and write the two propagation steps for its formation.</p>
-      stem: "<p>2,2-二甲基丙烷 <span class=\"chem\">C(CH3)4</span> 在紫外線下與氯反應，只會生成<strong>一種</strong>一氯產物。解釋原因，並寫出生成該產物的兩個傳播步驟。</p>",
+      stem: "<p>2,2-二甲基丙烷 <span class=\"chem\">C(CH3)4</span> 在紫外線下與氯反應，只會生成<strong>一種</strong>一氯生成物。解釋原因，並寫出生成該生成物的兩個傳播步驟。</p>",
       hints: [
         // EN: Draw the molecule. How many different kinds of H atom are there?
         "畫出分子。有多少種不同的 H 原子？",
@@ -685,10 +685,10 @@ S1.i18n.register('zh-Hant', 'r3-3', {
         "傳播步驟的模式與甲烷相同。",
       ],
       // EN: <p>All twelve H atoms are equivalent: each is on one of four identical CH<sub>3</sub> groups joined to the same central carbon. So replacing any one of them gives the same product, <span class="chem">(CH3)3CCH2Cl</span>.</p><p><span class="chem">C(CH3)4 + Cl• -> (CH3)3CCH2• + HCl</span></p><p><span class="chem">(CH3)3CCH2• + Cl2 -> (CH3)3CCH2Cl + Cl•</span></p>
-      answer: "<p>全部十二個 H 原子都是等同的：每一個都在四個相同的 CH<sub>3</sub> 基之一上，而這四個基都連到同一個中心碳。所以取代其中任何一個，都得到同一個產物 <span class=\"chem\">(CH3)3CCH2Cl</span>。</p><p><span class=\"chem\">C(CH3)4 + Cl• -> (CH3)3CCH2• + HCl</span></p><p><span class=\"chem\">(CH3)3CCH2• + Cl2 -> (CH3)3CCH2Cl + Cl•</span></p>",
+      answer: "<p>全部十二個 H 原子都是等價的：每一個都在四個相同的 CH<sub>3</sub> 基之一上，而這四個基都連到同一個中心碳。所以取代其中任何一個，都得到同一個生成物 <span class=\"chem\">(CH3)3CCH2Cl</span>。</p><p><span class=\"chem\">C(CH3)4 + Cl• -> (CH3)3CCH2• + HCl</span></p><p><span class=\"chem\">(CH3)3CCH2• + Cl2 -> (CH3)3CCH2Cl + Cl•</span></p>",
       markscheme: [
         // EN: All the hydrogen atoms are equivalent (all in identical CH<sub>3</sub> groups on the same carbon), so only one monosubstituted product is possible.
-        "所有氫原子都是等同的（全部在連到同一個碳的相同 CH<sub>3</sub> 上），所以只可能有一種單取代產物。",
+        "所有氫原子都是等價的（全部在連到同一個碳的相同 CH<sub>3</sub> 上），所以只可能有一種單取代生成物。",
         // EN: <span class="chem">C(CH3)4 + Cl• -> (CH3)3CCH2• + HCl</span> (or with C<sub>5</sub>H<sub>12</sub> and C<sub>5</sub>H<sub>11</sub>•).
         "<span class=\"chem\">C(CH3)4 + Cl• -> (CH3)3CCH2• + HCl</span>（或使用 C<sub>5</sub>H<sub>12</sub> 和 C<sub>5</sub>H<sub>11</sub>•）。",
         // EN: <span class="chem">(CH3)3CCH2• + Cl2 -> (CH3)3CCH2Cl + Cl•</span> (or with C<sub>5</sub>H<sub>11</sub>• and C<sub>5</sub>H<sub>11</sub>Cl).

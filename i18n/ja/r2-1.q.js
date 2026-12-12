@@ -483,7 +483,7 @@ S1.i18n.register('ja', 'r2-1', {
         "物質量の比は、いつも「わかっているものの物質量」と「求めたいものの物質量」の間に入ります。",
       ],
       // EN: <p>Mean titre → dm<sup>3</sup> → moles of the known solution → mole ratio → concentration of the unknown. It is the three-step spine with a unit conversion at the start.</p>
-      solution: "<p>平均の滴定値 → dm<sup>3</sup> → 濃度既知の溶液の物質量 → 物質量の比 → 未知の濃度、の順です。最初に単位の換算が加わった、3 段階の流れです。</p>",
+      solution: "<p>平均の滴定値 → dm<sup>3</sup> → 濃度既知の溶液の物質量 → 物質量の比 → 未知の濃度、の順です。最初に単位の換算が加わった、3 ステップの流れです。</p>",
     },
 
     // ── r2-1-q023 · mcq · foundation · SL · Reactivity 2.1.3 · 1 mark
@@ -715,349 +715,349 @@ S1.i18n.register('ja', 'r2-1', {
     // ── r2-1-q034 · mcq · foundation · SL · Reactivity 2.1.4 · 1 mark
     "r2-1-q034": {
       // EN: <p>A reaction should give 0.250 mol of product, but only 0.180 mol is obtained. What is the percentage yield?</p>
-      stem: "",
+      stem: "<p>ある反応では生成物 0.250 mol が得られるはずですが、0.180 mol しか得られませんでした。収率 (%) はいくつですか。</p>",
       options: [
         // EN: 28.0 %
-        "",
+        "28.0 %",
         // EN: 72.0 %
-        "",
+        "72.0 %",
         // EN: 139 %
-        "",
+        "139 %",
         // EN: 0.720 %
-        "",
+        "0.720 %",
       ],
       hints: [
         // EN: Experimental on top, theoretical underneath, then × 100.
-        "",
+        "分子が実験収量、分母が理論収量で、そのあと × 100 です。",
       ],
       // EN: <div class="worked__math">percentage yield = 0.180 ÷ 0.250 × 100 = <strong>72.0 %</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">収率 (%) = 0.180 ÷ 0.250 × 100 = <strong>72.0 %</strong></div>",
       misconception: {
         // EN (option A): This is the percentage that was <em>not</em> obtained (100 − 72.0).
-        "0": "",
+        "0": "これは得られ<em>なかった</em>割合 (100 − 72.0) です。",
         // EN (option C): The ratio is upside down: theoretical ÷ experimental. The experimental yield goes on top.
-        "2": "",
+        "2": "比が逆になっています。理論収量 ÷ 実験収量ではありません。実験収量が分子です。",
         // EN (option D): 0.180 ÷ 0.250 = 0.720 is a fraction. Multiply by 100 to make it a percentage.
-        "3": "",
+        "3": "0.180 ÷ 0.250 = 0.720 は分数 (小数) です。100 を掛けて百分率にします。",
       },
     },
 
     // ── r2-1-q035 · numeric · exam · SL · Reactivity 2.1.4 · 3 marks
     "r2-1-q035": {
       // EN: <p>5.00 g of copper(II) carbonate is heated until it has fully decomposed: <span class="chem">CuCO3(s) -> CuO(s) + CO2(g)</span>. 3.02 g of copper(II) oxide is collected.</p><p>Calculate the percentage yield.</p>
-      stem: "",
+      stem: "<p>炭酸銅(II) 5.00 g を、完全に分解するまで加熱します。<span class=\"chem\">CuCO3(s) -> CuO(s) + CO2(g)</span>。酸化銅(II) 3.02 g が得られました。</p><p>収率 (%) を計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>M</i>(CuCO<sub>3</sub>) = 123.56 g mol<sup>−1</sup>; <i>M</i>(CuO) = 79.55 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(CuCO<sub>3</sub>) = 123.56 g mol<sup>−1</sup>、<i>M</i>(CuO) = 79.55 g mol<sup>−1</sup>。",
         // EN: Find the theoretical mass of CuO first, then compare 3.02 g with it.
-        "",
+        "まず CuO の理論上の質量を求め、それと 3.02 g を比べます。",
       ],
       // EN: <div class="worked__math"><i>n</i>(CuCO<sub>3</sub>) = 5.00 ÷ 123.56 = 0.040466 mol = <i>n</i>(CuO)</div><div class="worked__math">theoretical yield = 0.040466 × 79.55 = 3.219 g</div><div class="worked__math">percentage yield = 3.02 ÷ 3.219 × 100 = <strong>93.8 %</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(CuCO<sub>3</sub>) = 5.00 ÷ 123.56 = 0.040466 mol = <i>n</i>(CuO)</div><div class=\"worked__math\">理論収量 = 0.040466 × 79.55 = 3.219 g</div><div class=\"worked__math\">収率 (%) = 3.02 ÷ 3.219 × 100 = <strong>93.8 %</strong></div>",
     },
 
     // ── r2-1-q036 · numeric · exam · SL · Reactivity 2.1.4 · 3 marks
     "r2-1-q036": {
       // EN: <p>Magnesium sulfate is made by reacting magnesium oxide with excess sulfuric acid: <span class="chem">MgO(s) + H2SO4(aq) -> MgSO4(aq) + H2O(l)</span>. The percentage yield is 75.0 %.</p><p>Calculate the mass of magnesium oxide needed to obtain 20.0 g of magnesium sulfate.</p>
-      stem: "",
+      stem: "<p>硫酸マグネシウムは、酸化マグネシウムを過剰な硫酸と反応させてつくります。<span class=\"chem\">MgO(s) + H2SO4(aq) -> MgSO4(aq) + H2O(l)</span>。収率は 75.0 % です。</p><p>硫酸マグネシウム 20.0 g を得るのに必要な酸化マグネシウムの質量を計算しなさい (calculate)。</p>",
       hints: [
         // EN: You must aim for a theoretical yield larger than 20.0 g: 20.0 ÷ 0.750.
-        "",
+        "めざす理論収量は 20.0 g より大きくなければなりません。20.0 ÷ 0.750。",
         // EN: Convert that mass of MgSO<sub>4</sub> (120.38 g mol<sup>−1</sup>) to moles, then use 1 : 1 and <i>M</i>(MgO) = 40.31 g mol<sup>−1</sup>.
-        "",
+        "その MgSO<sub>4</sub> の質量 (120.38 g mol<sup>−1</sup>) を物質量に直し、1 : 1 の比と <i>M</i>(MgO) = 40.31 g mol<sup>−1</sup> を使います。",
       ],
       // EN: <div class="worked__math">theoretical yield needed = 20.0 ÷ 0.750 = 26.667 g of MgSO<sub>4</sub></div><div class="worked__math"><i>n</i>(MgSO<sub>4</sub>) = 26.667 ÷ 120.38 = 0.22152 mol = <i>n</i>(MgO)</div><div class="worked__math"><i>m</i>(MgO) = 0.22152 × 40.31 = <strong>8.93 g</strong></div><p>Multiplying by 0.750 instead of dividing gives 5.02 g, which would make too little product.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">必要な理論収量 = 20.0 ÷ 0.750 = 26.667 g の MgSO<sub>4</sub></div><div class=\"worked__math\"><i>n</i>(MgSO<sub>4</sub>) = 26.667 ÷ 120.38 = 0.22152 mol = <i>n</i>(MgO)</div><div class=\"worked__math\"><i>m</i>(MgO) = 0.22152 × 40.31 = <strong>8.93 g</strong></div><p>割らずに 0.750 を掛けると 5.02 g になり、生成物が足りなくなります。</p>",
     },
 
     // ── r2-1-q037 · short · exam · SL · Reactivity 2.1.4 · 3 marks
     "r2-1-q037": {
       // EN: <p>A student prepares crystals of a salt by reacting a solid with an acid, filtering, evaporating some water and leaving the solution to crystallize. The crystals are filtered and weighed.</p><p>Suggest <strong>two</strong> reasons why the percentage yield was below 100 %, and one reason why another student obtained a yield above 100 %.</p>
-      stem: "",
+      stem: "<p>ある生徒が、固体を酸と反応させ、ろ過し、水を少し蒸発させ、溶液を放置して結晶化させることで、塩の結晶をつくります。結晶をろ過して質量を量ります。</p><p>収率 (%) が 100 % より低かった理由を<strong>2 つ</strong>、別の生徒の収率が 100 % より高かった理由を 1 つ、示しなさい (suggest)。</p>",
       hints: [
         // EN: Think of each step: where could product be lost?
-        "",
+        "それぞれのステップを考えましょう。どこで生成物が失われる可能性があるでしょうか。",
         // EN: A mass above the theoretical maximum means something other than the product was weighed.
-        "",
+        "理論上の最大値を超える質量は、生成物以外のものを量ったことを意味します。",
       ],
       // EN: <p>Answers must be linked to the steps described. “Human error” or “measurement error” are too vague to earn marks.</p>
-      solution: "",
+      solution: "<p>答えは、書かれた手順に結びつけなければなりません。「人為的ミス」や「測定ミス」は、あいまいすぎて点になりません。</p>",
       // EN: <p>Below 100 %: some salt stays dissolved in the solution left after crystallization; crystals are left on the filter paper or in the beaker during transfer; the reaction did not go to completion.</p><p>Above 100 %: the crystals were weighed while still wet, or contained an impurity such as unreacted solid.</p>
-      answer: "",
+      answer: "<p>100 % より低い理由：結晶化のあとに残った溶液に、塩の一部が溶けたままになる。移し替えのときに、結晶がろ紙やビーカーに残る。反応が最後まで進まなかった。</p><p>100 % より高い理由：結晶がまだ湿った状態で量られた、または未反応の固体のような不純物を含んでいた。</p>",
       markscheme: [
         // EN: Any one loss specific to the method: salt left in the solution after crystallizing / lost on filter paper or glassware during transfer / lost during washing.
-        "",
+        "この方法に特有の損失のどれか 1 つ：結晶化のあとの溶液に塩が残る / 移し替えのときにろ紙やガラス器具に失われる / 洗浄のときに失われる。",
         // EN: A second, different reason: reaction incomplete (or reversible) / side reaction / another specific transfer loss.
-        "",
+        "2 つ目の、別の理由：反応が不完全 (または可逆) / 副反応 / 移し替えでの別の具体的な損失。",
         // EN: Above 100 %: product still wet (contains water or solvent) OR contains an impurity, e.g. unreacted solid.
-        "",
+        "100 % より高い理由：生成物がまだ湿っている (水や溶媒を含む)、または不純物 (例：未反応の固体) を含む。",
       ],
     },
 
     // ── r2-1-q038 · multi · exam · SL · Reactivity 2.1.4 · 2 marks
     "r2-1-q038": {
       // EN: <p>Which would make the measured percentage yield of a solid product <strong>higher</strong> than the true value? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>固体の生成物の収率 (%) の測定値を、真の値よりも<strong>高く</strong>するのはどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: The product is weighed before it is completely dry.
-        "",
+        "生成物が完全に乾く前に質量を量る。",
         // EN: The product contains some unreacted solid reactant.
-        "",
+        "生成物に未反応の固体の反応物が混ざっている。",
         // EN: Some product is left on the filter paper.
-        "",
+        "生成物の一部がろ紙に残る。",
         // EN: A side reaction forms a different product.
-        "",
+        "副反応で別の生成物ができる。",
         // EN: The reaction is reversible and does not go to completion.
-        "",
+        "反応が可逆で、最後まで進まない。",
       ],
       hints: [
         // EN: To raise the measured mass, something extra must be weighed along with the product.
-        "",
+        "測定した質量を増やすには、生成物と一緒に何か余分なものを量ることになります。",
       ],
       // EN: <p>Water and impurities add to the mass weighed, so they raise the apparent yield (sometimes above 100 %). The other three lower the yield.</p>
-      solution: "",
+      solution: "<p>水や不純物は、量る質量を増やすので、見かけの収率が高くなります (100 % を超えることもあります)。ほかの 3 つは収率を下げます。</p>",
       misconception: {
         // EN (option C): Product left behind is not weighed, so the measured yield is lower.
-        "2": "",
+        "2": "残った生成物は量られないので、測定した収率は低くなります。",
         // EN (option D): A side reaction uses up reactant, so less of the desired product forms: the yield is lower.
-        "3": "",
+        "3": "副反応は反応物を使うので、目的の生成物は少なくなり、収率は低くなります。",
         // EN (option E): An incomplete reaction gives less product, so the yield is lower.
-        "4": "",
+        "4": "反応が不完全だと生成物が少なくなるので、収率は低くなります。",
       },
     },
 
     // ── r2-1-q039 · numeric · challenge · SL · Reactivity 2.1.4 · 3 marks
     "r2-1-q039": {
       // EN: <p>Compound Z (<i>M</i> = 180.0 g mol<sup>−1</sup>) is made from compound A (<i>M</i> = 120.0 g mol<sup>−1</sup>) in three steps. Each step converts one mole of starting material into one mole of product. The step yields are 80.0 %, 75.0 % and 90.0 %.</p><p>Calculate the mass of Z obtained from 10.0 g of A.</p>
-      stem: "",
+      stem: "<p>化合物 Z (<i>M</i> = 180.0 g mol<sup>−1</sup>) は、化合物 A (<i>M</i> = 120.0 g mol<sup>−1</sup>) から 3 ステップでつくります。どのステップでも、出発物質 1 mol から生成物 1 mol ができます。各ステップの収率は 80.0 %、75.0 %、90.0 % です。</p><p>A 10.0 g から得られる Z の質量を計算しなさい (calculate)。</p>",
       hints: [
         // EN: Overall yield = product of the step yields as decimals.
-        "",
+        "全体の収率 = 各ステップの収率を小数にして掛けたもの。",
         // EN: Theoretical mass of Z = (10.0 ÷ 120.0) × 180.0. Multiply by the overall yield.
-        "",
+        "Z の理論上の質量 = (10.0 ÷ 120.0) × 180.0。これに全体の収率を掛けます。",
       ],
       // EN: <div class="worked__math">overall yield = 0.800 × 0.750 × 0.900 = 0.540 (54.0 %)</div><div class="worked__math">theoretical: <i>n</i>(A) = 10.0 ÷ 120.0 = 0.08333 mol; <i>m</i>(Z) = 0.08333 × 180.0 = 15.0 g</div><div class="worked__math">actual <i>m</i>(Z) = 15.0 × 0.540 = <strong>8.10 g</strong></div><p>Adding the losses (100 − 20 − 25 − 10 = 45 %) is wrong: each step works on what is left from the one before.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">全体の収率 = 0.800 × 0.750 × 0.900 = 0.540 (54.0 %)</div><div class=\"worked__math\">理論値：<i>n</i>(A) = 10.0 ÷ 120.0 = 0.08333 mol；<i>m</i>(Z) = 0.08333 × 180.0 = 15.0 g</div><div class=\"worked__math\">実際の <i>m</i>(Z) = 15.0 × 0.540 = <strong>8.10 g</strong></div><p>損失を足し合わせる (100 − 20 − 25 − 10 = 45 %) のは間違いです。各ステップは、前のステップの残りに対して働きます。</p>",
     },
 
     // ── r2-1-q040 · mcq · challenge · SL · Reactivity 2.1.4 · 2 marks
     "r2-1-q040": {
       // EN: <p>2.00 g of hydrogen reacts with 16.0 g of oxygen: <span class="chem">2H2(g) + O2(g) -> 2H2O(l)</span>. 15.3 g of water is collected.</p><p>What is the percentage yield?</p>
-      stem: "",
+      stem: "<p>水素 2.00 g が酸素 16.0 g と反応します。<span class=\"chem\">2H2(g) + O2(g) -> 2H2O(l)</span>。水 15.3 g が得られました。</p><p>収率 (%) はいくつですか。</p>",
       options: [
         // EN: 84.9 %
-        "",
+        "84.9 %",
         // EN: 85.0 %
-        "",
+        "85.0 %",
         // EN: 85.8 %
-        "",
+        "85.8 %",
         // EN: 117 %
-        "",
+        "117 %",
       ],
       hints: [
         // EN: <i>n</i>(H<sub>2</sub>) = 2.00 ÷ 2.02; <i>n</i>(O<sub>2</sub>) = 16.0 ÷ 32.00. Divide by the coefficients.
-        "",
+        "<i>n</i>(H<sub>2</sub>) = 2.00 ÷ 2.02、<i>n</i>(O<sub>2</sub>) = 16.0 ÷ 32.00。係数で割ります。",
         // EN: With hydrogen limiting, <i>n</i>(H<sub>2</sub>O) = <i>n</i>(H<sub>2</sub>).
-        "",
+        "水素が制限反応物なら、<i>n</i>(H<sub>2</sub>O) = <i>n</i>(H<sub>2</sub>) です。",
       ],
       // EN: <div class="worked__math"><i>n</i>(H<sub>2</sub>) = 0.9901 mol (÷ 2 = 0.4950); <i>n</i>(O<sub>2</sub>) = 0.500 mol (÷ 1 = 0.500)</div><p>H<sub>2</sub> is limiting, only just.</p><div class="worked__math">theoretical <i>m</i>(H<sub>2</sub>O) = 0.9901 × 18.02 = 17.84 g</div><div class="worked__math">percentage yield = 15.3 ÷ 17.84 × 100 = <strong>85.8 %</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i>(H<sub>2</sub>) = 0.9901 mol (÷ 2 = 0.4950)；<i>n</i>(O<sub>2</sub>) = 0.500 mol (÷ 1 = 0.500)</div><p>H<sub>2</sub> が制限反応物です。ただし、わずかな差です。</p><div class=\"worked__math\">理論上の <i>m</i>(H<sub>2</sub>O) = 0.9901 × 18.02 = 17.84 g</div><div class=\"worked__math\">収率 (%) = 15.3 ÷ 17.84 × 100 = <strong>85.8 %</strong></div>",
       misconception: {
         // EN (option A): You took oxygen as limiting (0.500 mol O<sub>2</sub> → 1.000 mol H<sub>2</sub>O). Hydrogen: 0.990 mol ÷ 2 = 0.495, which is smaller, so hydrogen is limiting.
-        "0": "",
+        "0": "酸素を制限反応物にしています (O<sub>2</sub> 0.500 mol → H<sub>2</sub>O 1.000 mol)。水素は 0.990 mol ÷ 2 = 0.495 でこちらのほうが小さいので、水素が制限反応物です。",
         // EN (option B): You compared with the total mass of reactants, 18.0 g. The theoretical yield must come from the limiting reactant and the mole ratio.
-        "1": "",
+        "1": "反応物の質量の合計 18.0 g と比べています。理論収量は、制限反応物と物質量の比から求めなければなりません。",
         // EN (option D): The ratio is inverted: theoretical ÷ experimental.
-        "3": "",
+        "3": "比が逆になっています。理論収量 ÷ 実験収量ではありません。",
       },
     },
 
     // ── r2-1-q041 · numeric · foundation · SL · Reactivity 2.1.5 · 1 mark
     "r2-1-q041": {
       // EN: <p>Calculate the atom economy for the production of calcium oxide by heating calcium carbonate: <span class="chem">CaCO3(s) -> CaO(s) + CO2(g)</span>.</p>
-      stem: "",
+      stem: "<p>炭酸カルシウムの加熱による酸化カルシウムの製造のアトムエコノミーを計算しなさい (calculate)。<span class=\"chem\">CaCO3(s) -> CaO(s) + CO2(g)</span>。</p>",
       hints: [
         // EN: Use the atom economy equation from the data booklet.
-        "",
+        "データブックレットのアトムエコノミーの式を使います。",
         // EN: <i>M</i>(CaO) = 56.08 g mol<sup>−1</sup>; <i>M</i>(CaCO<sub>3</sub>) = 100.09 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(CaO) = 56.08 g mol<sup>−1</sup>、<i>M</i>(CaCO<sub>3</sub>) = 100.09 g mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math">atom economy = 56.08 ÷ 100.09 × 100 = <strong>56.0 %</strong></div><p>The rest of the mass leaves as carbon dioxide.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">アトムエコノミー = 56.08 ÷ 100.09 × 100 = <strong>56.0 %</strong></div><p>残りの質量は二酸化炭素として出ていきます。</p>",
     },
 
     // ── r2-1-q042 · mcq · foundation · SL · Reactivity 2.1.5 · 1 mark
     "r2-1-q042": {
       // EN: <p>Which reaction has an atom economy of 100 % for the product shown first on the right?</p>
-      stem: "",
+      stem: "<p>右辺の最初に示された生成物について、アトムエコノミーが 100 % になる反応はどれですか。</p>",
       options: [
         // EN: <span class="chem">CH4 + Cl2 -> CH3Cl + HCl</span>
-        "",
+        "<span class=\"chem\">CH4 + Cl2 -> CH3Cl + HCl</span>",
         // EN: <span class="chem">C2H5OH -> C2H4 + H2O</span>
-        "",
+        "<span class=\"chem\">C2H5OH -> C2H4 + H2O</span>",
         // EN: <span class="chem">C2H4 + Br2 -> C2H4Br2</span>
-        "",
+        "<span class=\"chem\">C2H4 + Br2 -> C2H4Br2</span>",
         // EN: <span class="chem">NaOH + HCl -> NaCl + H2O</span>
-        "",
+        "<span class=\"chem\">NaOH + HCl -> NaCl + H2O</span>",
       ],
       hints: [
         // EN: 100 % means every reactant atom ends up in one product.
-        "",
+        "100 % とは、反応物の原子がすべて 1 つの生成物になるということです。",
       ],
       // EN: <p>An addition reaction has only one product, so all the reactant mass ends up in it: <strong><span class="chem">C2H4 + Br2 -> C2H4Br2</span></strong>.</p>
-      solution: "",
+      solution: "<p>付加反応は生成物が 1 つしかないので、反応物の質量はすべてその生成物になります。<strong><span class=\"chem\">C2H4 + Br2 -> C2H4Br2</span></strong>。</p>",
       misconception: {
         // EN (option A): Substitution always makes a second product (here HCl), so some reactant mass is wasted.
-        "0": "",
+        "0": "置換反応では、必ずもう 1 つ生成物 (ここでは HCl) ができるので、反応物の質量の一部が無駄になります。",
         // EN (option B): Elimination forms water as well as ethene, so the atom economy is below 100 %.
-        "1": "",
+        "1": "脱離反応では、エテンのほかに水もできるので、アトムエコノミーは 100 % より小さくなります。",
         // EN (option D): Neutralization forms water as well as the salt.
-        "3": "",
+        "3": "中和では、塩のほかに水もできます。",
       },
     },
 
     // ── r2-1-q043 · numeric · exam · SL · Reactivity 2.1.5 · 2 marks
     "r2-1-q043": {
       // EN: <p>Ethanol can be made by fermentation of glucose: <span class="chem">C6H12O6(aq) -> 2C2H5OH(aq) + 2CO2(g)</span>.</p><p>Calculate the atom economy for ethanol.</p>
-      stem: "",
+      stem: "<p>エタノールは、グルコースの発酵でつくれます。<span class=\"chem\">C6H12O6(aq) -> 2C2H5OH(aq) + 2CO2(g)</span>。</p><p>エタノールについてのアトムエコノミーを計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>M</i>(C<sub>2</sub>H<sub>5</sub>OH) = 46.08 g mol<sup>−1</sup> and <i>M</i>(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) = 180.18 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(C<sub>2</sub>H<sub>5</sub>OH) = 46.08 g mol<sup>−1</sup>、<i>M</i>(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) = 180.18 g mol<sup>−1</sup>。",
         // EN: Two moles of ethanol form: include the coefficient.
-        "",
+        "エタノールは 2 mol できます。係数を含めましょう。",
       ],
       // EN: <div class="worked__math">desired product = 2 × 46.08 = 92.16 g mol<sup>−1</sup></div><div class="worked__math">atom economy = 92.16 ÷ 180.18 × 100 = <strong>51.1 %</strong></div><p>Forgetting the coefficient gives 25.6 %.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">目的の生成物 = 2 × 46.08 = 92.16 g mol<sup>−1</sup></div><div class=\"worked__math\">アトムエコノミー = 92.16 ÷ 180.18 × 100 = <strong>51.1 %</strong></div><p>係数を忘れると 25.6 % になります。</p>",
     },
 
     // ── r2-1-q044 · mcq · exam · SL · Reactivity 2.1.5 · 1 mark
     "r2-1-q044": {
       // EN: <p>What is the atom economy for iron in <span class="chem">Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g)</span>?</p><p><i>M</i>(Fe<sub>2</sub>O<sub>3</sub>) = 159.70 g mol<sup>−1</sup>, <i>M</i>(CO) = 28.01 g mol<sup>−1</sup>, <i>A</i><sub>r</sub>(Fe) = 55.85</p>
-      stem: "",
+      stem: "<p><span class=\"chem\">Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g)</span> で、鉄についてのアトムエコノミーはいくつですか。</p><p><i>M</i>(Fe<sub>2</sub>O<sub>3</sub>) = 159.70 g mol<sup>−1</sup>、<i>M</i>(CO) = 28.01 g mol<sup>−1</sup>、<i>A</i><sub>r</sub>(Fe) = 55.85</p>",
       options: [
         // EN: 22.9 %
-        "",
+        "22.9 %",
         // EN: 29.8 %
-        "",
+        "29.8 %",
         // EN: 45.8 %
-        "",
+        "45.8 %",
         // EN: 69.9 %
-        "",
+        "69.9 %",
       ],
       hints: [
         // EN: Numerator: 2 × 55.85. Denominator: 159.70 + 3 × 28.01.
-        "",
+        "分子：2 × 55.85。分母：159.70 + 3 × 28.01。",
       ],
       // EN: <div class="worked__math">atom economy = (2 × 55.85) ÷ (159.70 + 3 × 28.01) × 100</div><div class="worked__math">= 111.70 ÷ 243.73 × 100 = <strong>45.8 %</strong></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">アトムエコノミー = (2 × 55.85) ÷ (159.70 + 3 × 28.01) × 100</div><div class=\"worked__math\">= 111.70 ÷ 243.73 × 100 = <strong>45.8 %</strong></div>",
       misconception: {
         // EN (option A): You used one Fe in the numerator. The equation makes 2 Fe.
-        "0": "",
+        "0": "分子に Fe 1 個分を使っています。化学反応式では Fe が 2 個できます。",
         // EN (option B): You ignored the coefficients (one Fe, one CO). Both sides of the fraction must use the coefficients.
-        "1": "",
+        "1": "係数を無視しています (Fe 1 個、CO 1 個)。分数の分子も分母も、係数を使わなければなりません。",
         // EN (option D): You left CO out of the denominator. Atom economy uses the mass of <em>all</em> reactants.
-        "3": "",
+        "3": "分母に CO を入れ忘れています。アトムエコノミーには<em>すべての</em>反応物の質量を使います。",
       },
     },
 
     // ── r2-1-q045 · short · exam · SL · Reactivity 2.1.5 · 2 marks
     "r2-1-q045": {
       // EN: <p>Distinguish between the <strong>percentage yield</strong> and the <strong>atom economy</strong> of a reaction.</p>
-      stem: "",
+      stem: "<p>反応の<strong>収率</strong>と<strong>アトムエコノミー</strong>を区別しなさい (distinguish)。</p>",
       hints: [
         // EN: Which one needs an experiment, and which needs only the equation?
-        "",
+        "実験が必要なのはどちらで、化学反応式だけで足りるのはどちらでしょうか。",
       ],
       // EN: <p>A reaction can have a high yield and a low atom economy (for example decomposing CaCO<sub>3</sub>: up to 100 % yield, 56.0 % atom economy), or the reverse.</p>
-      solution: "",
+      solution: "<p>反応は、収率が高くてアトムエコノミーが低いこと (たとえば CaCO<sub>3</sub> の分解は、収率は最大 100 %、アトムエコノミーは 56.0 %)、またはその逆になることがあります。</p>",
       // EN: <p>Percentage yield compares the amount of product actually obtained with the theoretical maximum from the limiting reactant; it needs an experimental result. Atom economy compares the molar mass of the desired product with the total molar mass of all reactants in the balanced equation; it is calculated from the equation alone and shows how much of the reactant mass ends up as waste products, even at 100 % yield.</p>
-      answer: "",
+      answer: "<p>収率 (%) は、実際に得られた生成物の量を、制限反応物から求めた理論上の最大量と比べたもので、実験の結果が必要です。アトムエコノミーは、目的の生成物のモル質量を、釣り合った化学反応式のすべての反応物のモル質量の合計と比べたもので、化学反応式だけから計算できます。収率が 100 % でも、反応物の質量のどれだけが廃棄物としての生成物になるかを示します。</p>",
       markscheme: [
         // EN: Percentage yield: experimental (actual) yield ÷ theoretical yield × 100; depends on how well the reaction and method work.
-        "",
+        "収率 (%)：実験収量 (実際の収量) ÷ 理論収量 × 100。反応と方法がどれだけうまくいったかによる。",
         // EN: Atom economy: molar mass of desired product ÷ total molar mass of reactants × 100; from the balanced equation only, measures the proportion of reactant atoms not wasted as by-products.
-        "",
+        "アトムエコノミー：目的の生成物のモル質量 ÷ 反応物のモル質量の合計 × 100。釣り合った化学反応式だけから求め、副生成物として無駄にならない反応物の原子の割合を測る。",
       ],
     },
 
     // ── r2-1-q046 · multi · exam · SL · Reactivity 2.1.5 · 2 marks
     "r2-1-q046": {
       // EN: <p>Which statements about atom economy are correct? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>アトムエコノミーについて、正しい記述はどれですか。当てはまるものを<strong>すべて</strong>選びなさい。</p>",
       options: [
         // EN: A higher atom economy means less of the reactant mass ends up as unwanted products.
-        "",
+        "アトムエコノミーが高いほど、反応物の質量のうち不要な生成物になる分が少ない。",
         // EN: Atom economy can be calculated from the balanced equation without doing the experiment.
-        "",
+        "アトムエコノミーは、実験をしなくても釣り合った化学反応式から計算できる。",
         // EN: A reaction with a 100 % yield must have a 100 % atom economy.
-        "",
+        "収率が 100 % の反応は、アトムエコノミーも必ず 100 % になる。",
         // EN: Using a large excess of one reactant lowers the atom economy calculated from the equation.
-        "",
+        "一方の反応物を大量の過剰にすると、化学反応式から計算するアトムエコノミーは低くなる。",
         // EN: Addition polymerization has an atom economy of 100 %.
-        "",
+        "付加重合のアトムエコノミーは 100 % である。",
       ],
       hints: [
         // EN: Atom economy uses only molar masses and coefficients.
-        "",
+        "アトムエコノミーに使うのは、モル質量と係数だけです。",
       ],
       // EN: <p>Atom economy depends only on the balanced equation. It is 100 % when there is a single product, as in addition polymerization. It is a different measure from percentage yield.</p>
-      solution: "",
+      solution: "<p>アトムエコノミーは、釣り合った化学反応式だけで決まります。付加重合のように生成物が 1 つだけのときは 100 % になります。収率とは別の尺度です。</p>",
       misconception: {
         // EN (option C): Yield and atom economy are independent. A 100 % yield of CaO from CaCO<sub>3</sub> still has an atom economy of 56.0 %.
-        "2": "",
+        "2": "収率とアトムエコノミーは別のものです。CaCO<sub>3</sub> から CaO が 100 % の収率でできても、アトムエコノミーは 56.0 % のままです。",
         // EN (option D): Atom economy is calculated from the stoichiometric equation, not from the amounts actually used. (An excess does waste material, but that is not what this measure records.)
-        "3": "",
+        "3": "アトムエコノミーは、実際に使った量ではなく、化学量論どおりの化学反応式から計算します。(過剰にすると材料は無駄になりますが、この尺度が記録するものではありません。)",
       },
     },
 
     // ── r2-1-q047 · numeric · challenge · SL · Reactivity 2.1.5 · 2 marks
     "r2-1-q047": {
       // EN: <p>Aspirin, <span class="chem">C9H8O4</span>, is made from salicylic acid and ethanoic anhydride:</p><p><span class="chem">C7H6O3 + C4H6O3 -> C9H8O4 + C2H4O2</span></p><p>Calculate the atom economy for aspirin.</p>
-      stem: "",
+      stem: "<p>アスピリン <span class=\"chem\">C9H8O4</span> は、サリチル酸と無水酢酸 (ethanoic anhydride) からつくります。</p><p><span class=\"chem\">C7H6O3 + C4H6O3 -> C9H8O4 + C2H4O2</span></p><p>アスピリンについてのアトムエコノミーを計算しなさい (calculate)。</p>",
       hints: [
         // EN: Work out all three molar masses you need from the data booklet <i>A</i><sub>r</sub> values.
-        "",
+        "データブックレットの <i>A</i><sub>r</sub> の値から、必要な 3 つのモル質量をすべて求めます。",
         // EN: <i>M</i>(C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>) = 180.17; the reactants are 138.13 and 102.10 g mol<sup>−1</sup>.
-        "",
+        "<i>M</i>(C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>) = 180.17。反応物は 138.13 と 102.10 g mol<sup>−1</sup> です。",
       ],
       // EN: <div class="worked__math"><i>M</i>(C<sub>7</sub>H<sub>6</sub>O<sub>3</sub>) = 138.13; <i>M</i>(C<sub>4</sub>H<sub>6</sub>O<sub>3</sub>) = 102.10; <i>M</i>(C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>) = 180.17 g mol<sup>−1</sup></div><div class="worked__math">atom economy = 180.17 ÷ (138.13 + 102.10) × 100 = 180.17 ÷ 240.23 × 100 = <strong>75.0 %</strong></div><p>Check: the by-product, ethanoic acid (60.06), makes up the other 25.0 %. If it can be sold, less is wasted, but the atom economy as defined does not change.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>M</i>(C<sub>7</sub>H<sub>6</sub>O<sub>3</sub>) = 138.13；<i>M</i>(C<sub>4</sub>H<sub>6</sub>O<sub>3</sub>) = 102.10；<i>M</i>(C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>) = 180.17 g mol<sup>−1</sup></div><div class=\"worked__math\">アトムエコノミー = 180.17 ÷ (138.13 + 102.10) × 100 = 180.17 ÷ 240.23 × 100 = <strong>75.0 %</strong></div><p>確認：副生成物のエタン酸 (60.06) が、残りの 25.0 % を占めます。これを売ることができれば無駄は減りますが、定義どおりのアトムエコノミーは変わりません。</p>",
     },
 
     // ── r2-1-q048 · short · challenge · SL · Reactivity 2.1.5 · 2 marks
     "r2-1-q048": {
       // EN: <p>Chloroethane can be made by two routes:</p><p>Route 1: <span class="chem">C2H6 + Cl2 -> C2H5Cl + HCl</span> (yield about 90 %)</p><p>Route 2: <span class="chem">C2H4 + HCl -> C2H5Cl</span> (yield about 85 %)</p><p>Route 1 has the higher yield. Suggest, with a calculation, why route 2 may still be the greener choice.</p>
-      stem: "",
+      stem: "<p>クロロエタンは、2 つの経路でつくれます。</p><p>経路 1：<span class=\"chem\">C2H6 + Cl2 -> C2H5Cl + HCl</span> (収率は約 90 %)</p><p>経路 2：<span class=\"chem\">C2H4 + HCl -> C2H5Cl</span> (収率は約 85 %)</p><p>経路 1 のほうが収率は高くなります。それでも経路 2 のほうがグリーンな選択である可能性があることを、計算を使って示しなさい (suggest)。</p>",
       hints: [
         // EN: Calculate the atom economy of each route.
-        "",
+        "それぞれの経路のアトムエコノミーを計算します。",
         // EN: Yield tells you how much product you get; atom economy tells you how much waste the reaction makes.
-        "",
+        "収率は得られる生成物の量を、アトムエコノミーは反応が出す廃棄物の量を示します。",
       ],
       // EN: <p><i>M</i>(C<sub>2</sub>H<sub>5</sub>Cl) = 64.52, <i>M</i>(C<sub>2</sub>H<sub>6</sub>) = 30.08, <i>M</i>(Cl<sub>2</sub>) = 70.90 g mol<sup>−1</sup>. Green chemistry weighs both measures, as well as energy, hazards and rate.</p>
-      solution: "",
+      solution: "<p><i>M</i>(C<sub>2</sub>H<sub>5</sub>Cl) = 64.52、<i>M</i>(C<sub>2</sub>H<sub>6</sub>) = 30.08、<i>M</i>(Cl<sub>2</sub>) = 70.90 g mol<sup>−1</sup>。グリーンケミストリーは、エネルギー、危険性、反応速度に加えて、この 2 つの尺度の両方を考えます。</p>",
       // EN: <p>Atom economy of route 1 = 64.52 ÷ (30.08 + 70.90) × 100 = 63.9 %; route 2 is an addition reaction, so its atom economy is 100 %. In route 1 over a third of the reactant mass becomes HCl, a by-product that must be separated and disposed of, so route 2 wastes less material even though its yield is slightly lower.</p>
-      answer: "",
+      answer: "<p>経路 1 のアトムエコノミー = 64.52 ÷ (30.08 + 70.90) × 100 = 63.9 %。経路 2 は付加反応なので、アトムエコノミーは 100 % です。経路 1 では、反応物の質量の 3 分の 1 以上が HCl になります。HCl は、分離して廃棄しなければならない副生成物です。したがって、経路 2 は収率がやや低くても、無駄になる物質が少なくなります。</p>",
       markscheme: [
         // EN: Atom economy of route 1 calculated: 63.9 % (accept 64 %); route 2 is 100 % (addition, single product).
-        "",
+        "経路 1 のアトムエコノミーを計算している：63.9 % (64 % も可)。経路 2 は 100 % (付加反応、生成物は 1 つ)。",
         // EN: Route 2 produces no by-product / less waste per kilogram of product, which outweighs the small difference in yield (accept: route 1 also needs the HCl by-product to be separated).
-        "",
+        "経路 2 は副生成物が出ない / 生成物 1 kg あたりの廃棄物が少なく、それが収率のわずかな差を上回る (経路 1 は副生成物の HCl を分離する必要もある、も可)。",
       ],
     },
 
     // ── r2-1-q049 · numeric · challenge · SL · Reactivity 2.1.5 · 3 marks
     "r2-1-q049": {
       // EN: <p>Titanium can be extracted from titanium(IV) chloride by either of two reactions:</p><p><span class="chem">TiCl4 + 2Mg -> Ti + 2MgCl2</span></p><p><span class="chem">TiCl4 + 4Na -> Ti + 4NaCl</span></p><p>Calculate the atom economy of the route with the <strong>higher</strong> atom economy.</p>
-      stem: "",
+      stem: "<p>チタンは、塩化チタン(IV) から次の 2 つの反応のどちらかで取り出せます。</p><p><span class=\"chem\">TiCl4 + 2Mg -> Ti + 2MgCl2</span></p><p><span class=\"chem\">TiCl4 + 4Na -> Ti + 4NaCl</span></p><p>アトムエコノミーが<strong>高いほう</strong>の経路のアトムエコノミーを計算しなさい (calculate)。</p>",
       hints: [
         // EN: <i>M</i>(TiCl<sub>4</sub>) = 189.67 g mol<sup>−1</sup>; <i>A</i><sub>r</sub>: Ti 47.87, Mg 24.31, Na 22.99.
-        "",
+        "<i>M</i>(TiCl<sub>4</sub>) = 189.67 g mol<sup>−1</sup>。<i>A</i><sub>r</sub>：Ti 47.87、Mg 24.31、Na 22.99。",
         // EN: Denominators: 189.67 + 2(24.31) and 189.67 + 4(22.99).
-        "",
+        "分母：189.67 + 2(24.31) と 189.67 + 4(22.99)。",
       ],
       // EN: <div class="worked__math">Mg route: 47.87 ÷ (189.67 + 48.62) × 100 = 47.87 ÷ 238.29 × 100 = 20.1 %</div><div class="worked__math">Na route: 47.87 ÷ (189.67 + 91.96) × 100 = 47.87 ÷ 281.63 × 100 = 17.0 %</div><p>The magnesium route is higher: <strong>20.1 %</strong>. Sodium atoms are lighter, but four are needed instead of two.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">Mg の経路：47.87 ÷ (189.67 + 48.62) × 100 = 47.87 ÷ 238.29 × 100 = 20.1 %</div><div class=\"worked__math\">Na の経路：47.87 ÷ (189.67 + 91.96) × 100 = 47.87 ÷ 281.63 × 100 = 17.0 %</div><p>高いのはマグネシウムの経路で、<strong>20.1 %</strong> です。ナトリウム原子のほうが軽いですが、2 個ではなく 4 個必要です。</p>",
     },
 
   }

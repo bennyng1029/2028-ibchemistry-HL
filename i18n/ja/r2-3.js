@@ -583,7 +583,7 @@ S1.i18n.register('ja', 'r2-3', {
     "no change (equilibrium reached sooner)": "変化しない（平衡に早く達する）",
 
     // Le Châtelier’s principle > widget > data-title attribute
-    "Le Châtelier explorer": "ルシャトリエの原理の実験場",
+    "Le Châtelier explorer": "ルシャトリエの原理を調べよう",
 
     // Le Châtelier’s principle > widget > figcaption
     "Pick a system and make changes one at a time. Each change is numbered on the graph. Watch for a sudden jump (a concentration or pressure change) or a smooth drift (a temperature change), and check the readout to see whether K changed. The numbers come from a simple model and show the direction and rough size of each change, not data to learn.": "系を 1 つ選び、変化を 1 つずつ加えていきます。変化にはグラフ上で番号が付きます。濃度や圧力を変えたときの急な跳ね上がりや、温度を変えたときのなめらかなずれに注目し、表示を見て K が変わったかどうかを確認しましょう。数値は簡単なモデルによるもので、変化の向きとおおよその大きさを示すだけです。覚えるためのデータではありません。",
@@ -1151,7 +1151,7 @@ S1.i18n.register('ja', 'r2-3', {
     "equilibrium constant at T": "温度 T での平衡定数",
 
     // The equilibrium constant and Gibbs energy > data booklet note > Additional HL > p
-    "Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> and <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> are in the data booklet. Rearranged: ln <i>K</i> = −Δ<i>G</i>° / <i>RT</i>, so <i>K</i> = e<sup>−Δ<i>G</i>°/<i>RT</i></sup>.": "Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> と <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> は、データ集 (data booklet) に載っています。変形すると ln <i>K</i> = −Δ<i>G</i>° / <i>RT</i> で、<i>K</i> = e<sup>−Δ<i>G</i>°/<i>RT</i></sup> となります。",
+    "Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> and <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> are in the data booklet. Rearranged: ln <i>K</i> = −Δ<i>G</i>° / <i>RT</i>, so <i>K</i> = e<sup>−Δ<i>G</i>°/<i>RT</i></sup>.": "Δ<i>G</i>° = −<i>RT</i> ln <i>K</i> と <i>R</i> = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> は、データブックレット (data booklet) に載っています。変形すると ln <i>K</i> = −Δ<i>G</i>° / <i>RT</i> で、<i>K</i> = e<sup>−Δ<i>G</i>°/<i>RT</i></sup> となります。",
 
     // The equilibrium constant and Gibbs energy > table > Additional HL > caption
     "Sign of ΔG° and size of K": "ΔG° の符号と K の大きさ",
@@ -1380,10 +1380,10 @@ S1.i18n.register('ja', 'r2-3', {
     "2.3 exam standard": "2.3 試験レベル",
 
     // Exam-style practice > h3
-    "Challenge: level 7 stretch": "挑戦：レベル 7 をめざす",
+    "Challenge: level 7 stretch": "チャレンジ：レベル 7 をめざす",
 
     // Exam-style practice > data-title attribute
-    "2.3 challenge": "2.3 挑戦",
+    "2.3 challenge": "2.3 チャレンジ",
 
     // Exam-style practice > Additional HL > h3
     "Additional HL only": "HL 追加内容のみ",

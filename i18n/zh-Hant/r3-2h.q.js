@@ -537,537 +537,537 @@ S1.i18n.register('zh-Hant', 'r3-2h', {
     // ── r3-2h-q022 · mcq · exam · AHL · Reactivity 3.2.14 · 1 mark
     "r3-2h-q022": {
       // EN: <p>For <span class="chem">Al(s) + 3Ag^+(aq) -> Al^3+(aq) + 3Ag(s)</span>, <i>E</i><sup>⦵</sup><sub>cell</sub> = +2.46 V. What is Δ<i>G</i><sup>⦵</sup>?</p>
-      stem: "",
+      stem: "<p>對於 <span class=\"chem\">Al(s) + 3Ag^+(aq) -> Al^3+(aq) + 3Ag(s)</span>，<i>E</i><sup>⦵</sup><sub>cell</sub> = +2.46 V。Δ<i>G</i><sup>⦵</sup> 是多少？</p>",
       options: [
         // EN: −237 <span class="unit">kJ mol-1</span>
-        "",
+        "−237 <span class=\"unit\">kJ mol-1</span>",
         // EN: −712 <span class="unit">kJ mol-1</span>
-        "",
+        "−712 <span class=\"unit\">kJ mol-1</span>",
         // EN: +712 <span class="unit">kJ mol-1</span>
-        "",
+        "+712 <span class=\"unit\">kJ mol-1</span>",
         // EN: −2140 <span class="unit">kJ mol-1</span>
-        "",
+        "−2140 <span class=\"unit\">kJ mol-1</span>",
       ],
       hints: [
         // EN: <i>n</i> is the number of electrons transferred in the equation as written.
-        "",
+        "<i>n</i> 是按所寫方程式轉移的電子數目。",
       ],
       // EN: <div class="worked__math"><i>n</i> = 3</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −3 × 96 500 × 2.46 = −712 170 J mol<sup>−1</sup> = <b>−712 kJ mol<sup>−1</sup></b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>n</i> = 3</div><div class=\"worked__math\">Δ<i>G</i><sup>⦵</sup> = −3 × 96 500 × 2.46 = −712 170 J mol<sup>−1</sup> = <b>−712 kJ mol<sup>−1</sup></b></div>",
       misconception: {
         // EN (option A): This uses <i>n</i> = 1. Each aluminium atom loses three electrons, one to each of three silver ions, so <i>n</i> = 3.
-        "0": "",
+        "0": "這是用了 <i>n</i> = 1。每個鋁原子失去三個電子，分別給三個銀離子，所以 <i>n</i> = 3。",
         // EN (option C): The minus sign has been lost. A positive <i>E</i><sup>⦵</sup><sub>cell</sub> always gives a negative Δ<i>G</i><sup>⦵</sup>.
-        "2": "",
+        "2": "負號丟失了。正的 <i>E</i><sup>⦵</sup><sub>cell</sub> 一定給出負的 Δ<i>G</i><sup>⦵</sup>。",
         // EN (option D): This multiplies by 3 twice: once in <i>n</i> and once more by tripling <i>E</i><sup>⦵</sup><sub>cell</sub>. <i>E</i><sup>⦵</sup><sub>cell</sub> is never multiplied.
-        "3": "",
+        "3": "這是乘了兩次 3：一次在 <i>n</i> 中，另一次是把 <i>E</i><sup>⦵</sup><sub>cell</sub> 也乘以 3。<i>E</i><sup>⦵</sup><sub>cell</sub> 永遠不用乘。",
       },
     },
 
     // ── r3-2h-q023 · numeric · exam · AHL · Reactivity 3.2.14 · 3 marks
     "r3-2h-q023": {
       // EN: <p>Iron(III) ions oxidize iodide ions:</p><p><span class="chem">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">Fe^3+ + e- <=> Fe^2+</span></td><td class="num">+0.77</td></tr></tbody></table></div><p>Determine Δ<i>G</i><sup>⦵</sup> for this reaction, in <span class="unit">kJ mol-1</span>.</p>
-      stem: "",
+      stem: "<p>鐵(III)離子氧化碘離子：</p><p><span class=\"chem\">2Fe^3+(aq) + 2I^-(aq) -> 2Fe^2+(aq) + I2(aq)</span></p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">Fe^3+ + e- <=> Fe^2+</span></td><td class=\"num\">+0.77</td></tr></tbody></table></div><p>求這個反應的 Δ<i>G</i><sup>⦵</sup>，以 <span class=\"unit\">kJ mol-1</span> 表示。</p>",
       hints: [
         // EN: First find <i>E</i><sup>⦵</sup><sub>cell</sub>. Which species is reduced?
-        "",
+        "先求 <i>E</i><sup>⦵</sup><sub>cell</sub>。哪個物種被還原？",
         // EN: Two electrons are transferred in the equation as written.
-        "",
+        "按所寫的方程式，轉移了兩個電子。",
       ],
       // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.77 − (+0.54) = +0.23 V</div><div class="worked__math"><i>n</i> = 2</div><div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.23 = −44 390 J mol<sup>−1</sup> = <b>−44.4 kJ mol<sup>−1</sup></b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.77 − (+0.54) = +0.23 V</div><div class=\"worked__math\"><i>n</i> = 2</div><div class=\"worked__math\">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.23 = −44 390 J mol<sup>−1</sup> = <b>−44.4 kJ mol<sup>−1</sup></b></div>",
     },
 
     // ── r3-2h-q024 · short · challenge · AHL · Reactivity 3.2.14 · 2 marks
     "r3-2h-q024": {
       // EN: <p>Two equations describe the same reaction:</p><p>(1) <span class="chem">Cu + 2Ag^+ -> Cu^2+ + 2Ag</span></p><p>(2) <span class="chem">2Cu + 4Ag^+ -> 2Cu^2+ + 4Ag</span></p><p>Compare <i>E</i><sup>⦵</sup><sub>cell</sub> and Δ<i>G</i><sup>⦵</sup> for equations (1) and (2). Explain your answer.</p>
-      stem: "",
+      stem: "<p>兩條方程式描述同一個反應：</p><p>(1) <span class=\"chem\">Cu + 2Ag^+ -> Cu^2+ + 2Ag</span></p><p>(2) <span class=\"chem\">2Cu + 4Ag^+ -> 2Cu^2+ + 4Ag</span></p><p>比較方程式 (1) 和 (2) 的 <i>E</i><sup>⦵</sup><sub>cell</sub> 和 Δ<i>G</i><sup>⦵</sup>。解釋 (explain) 你的答案。</p>",
       hints: [
         // EN: Does a voltage depend on how much of the reaction there is?
-        "",
+        "電壓是否取決於反應的量？",
         // EN: Count <i>n</i> in each equation.
-        "",
+        "數一數每條方程式中的 <i>n</i>。",
       ],
       // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = +0.80 − (+0.34) = +0.46 V for both</div><div class="worked__math">(1): Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88.8 kJ mol<sup>−1</sup></div><div class="worked__math">(2): Δ<i>G</i><sup>⦵</sup> = −4 × 96 500 × 0.46 = −178 kJ mol<sup>−1</sup></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">兩者的 <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.80 − (+0.34) = +0.46 V</div><div class=\"worked__math\">(1)：Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88.8 kJ mol<sup>−1</sup></div><div class=\"worked__math\">(2)：Δ<i>G</i><sup>⦵</sup> = −4 × 96 500 × 0.46 = −178 kJ mol<sup>−1</sup></div>",
       // EN: <p><i>E</i><sup>⦵</sup><sub>cell</sub> is the same for both (+0.46 V), because a potential does not depend on the amount of substance. Δ<i>G</i><sup>⦵</sup> for (2) is twice that for (1), because <i>n</i> doubles from 2 to 4: Δ<i>G</i><sup>⦵</sup> is per mole of reaction <em>as written</em>.</p>
-      answer: "",
+      answer: "<p>兩者的 <i>E</i><sup>⦵</sup><sub>cell</sub> 相同（+0.46 V），因為電勢不取決於物質的量。(2) 的 Δ<i>G</i><sup>⦵</sup> 是 (1) 的兩倍，因為 <i>n</i> 由 2 加倍為 4：Δ<i>G</i><sup>⦵</sup> 是按<em>所寫的</em>反應每摩爾計。</p>",
       markscheme: [
         // EN: <i>E</i><sup>⦵</sup><sub>cell</sub> is the same for both equations (it does not depend on the amount / coefficients).
-        "",
+        "兩條方程式的 <i>E</i><sup>⦵</sup><sub>cell</sub> 相同（它不取決於量 / 係數）。",
         // EN: Δ<i>G</i><sup>⦵</sup>(2) = 2 × Δ<i>G</i><sup>⦵</sup>(1), because <i>n</i> is 4 instead of 2 (Δ<i>G</i><sup>⦵</sup> refers to the equation as written).
-        "",
+        "Δ<i>G</i><sup>⦵</sup>(2) = 2 × Δ<i>G</i><sup>⦵</sup>(1)，因為 <i>n</i> 是 4 而不是 2（Δ<i>G</i><sup>⦵</sup> 是指所寫的方程式）。",
       ],
     },
 
     // ── r3-2h-q025 · numeric · challenge · AHL · Reactivity 3.2.14 · 2 marks
     "r3-2h-q025": {
       // EN: <p>For a redox reaction in which two electrons are transferred, Δ<i>G</i><sup>⦵</sup> = −409 <span class="unit">kJ mol-1</span>.</p><p>Calculate <i>E</i><sup>⦵</sup><sub>cell</sub>, in V.</p>
-      stem: "",
+      stem: "<p>某氧化還原反應轉移兩個電子，Δ<i>G</i><sup>⦵</sup> = −409 <span class=\"unit\">kJ mol-1</span>。</p><p>計算 <i>E</i><sup>⦵</sup><sub>cell</sub>，以 V 表示。</p>",
       hints: [
         // EN: Rearrange: <i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>).
-        "",
+        "重新整理：<i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)。",
         // EN: Convert Δ<i>G</i><sup>⦵</sup> to J mol<sup>−1</sup> first.
-        "",
+        "先把 Δ<i>G</i><sup>⦵</sup> 換算成 J mol<sup>−1</sup>。",
       ],
       // EN: <div class="worked__math"><i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)</div><div class="worked__math">= −(−409 000) / (2 × 96 500) = <b>+2.12 V</b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\"><i>E</i><sup>⦵</sup><sub>cell</sub> = −Δ<i>G</i><sup>⦵</sup> / (<i>nF</i>)</div><div class=\"worked__math\">= −(−409 000) / (2 × 96 500) = <b>+2.12 V</b></div>",
     },
 
     // ── r3-2h-q026 · numeric · challenge · AHL · Reactivity 3.2.14 · 3 marks
     "r3-2h-q026": {
       // EN: <p>For <span class="chem">Cu(s) + 2Ag^+(aq) <=> Cu^2+(aq) + 2Ag(s)</span>, <i>E</i><sup>⦵</sup><sub>cell</sub> = +0.46 V.</p><p>Calculate the equilibrium constant, <i>K</i>, at 298 K. Use Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> and Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i> (Reactivity 1.4), with <i>R</i> = 8.31 <span class="unit">J K-1 mol-1</span>.</p>
-      stem: "",
+      stem: "<p>對於 <span class=\"chem\">Cu(s) + 2Ag^+(aq) <=> Cu^2+(aq) + 2Ag(s)</span>，<i>E</i><sup>⦵</sup><sub>cell</sub> = +0.46 V。</p><p>計算 298 K 時的平衡常數 <i>K</i>。使用 Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> 和 Δ<i>G</i><sup>⦵</sup> = −<i>RT</i> ln <i>K</i>（Reactivity 1.4），<i>R</i> = 8.31 <span class=\"unit\">J K-1 mol-1</span>。</p>",
       hints: [
         // EN: First find Δ<i>G</i><sup>⦵</sup> in J mol<sup>−1</sup>, with <i>n</i> = 2.
-        "",
+        "先以 <i>n</i> = 2 求出以 J mol<sup>−1</sup> 表示的 Δ<i>G</i><sup>⦵</sup>。",
         // EN: ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> / (<i>RT</i>). Then <i>K</i> = e<sup>ln <i>K</i></sup>.
-        "",
+        "ln <i>K</i> = −Δ<i>G</i><sup>⦵</sup> / (<i>RT</i>)。然後 <i>K</i> = e<sup>ln <i>K</i></sup>。",
       ],
       // EN: <div class="worked__math">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88 780 J mol<sup>−1</sup></div><div class="worked__math">ln <i>K</i> = 88 780 / (8.31 × 298) = 35.85</div><div class="worked__math"><i>K</i> = e<sup>35.85</sup> = <b>3.7 × 10<sup>15</sup></b></div><p>A very large <i>K</i>: the reaction goes essentially to completion.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">Δ<i>G</i><sup>⦵</sup> = −2 × 96 500 × 0.46 = −88 780 J mol<sup>−1</sup></div><div class=\"worked__math\">ln <i>K</i> = 88 780 / (8.31 × 298) = 35.85</div><div class=\"worked__math\"><i>K</i> = e<sup>35.85</sup> = <b>3.7 × 10<sup>15</sup></b></div><p><i>K</i> 非常大：反應基本上進行至完全。</p>",
     },
 
     // ── r3-2h-q027 · multi · exam · AHL · Reactivity 3.2.14 · 2 marks
     "r3-2h-q027": {
       // EN: <p>Which statements about Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup> are correct? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>關於 Δ<i>G</i><sup>⦵</sup> = −<i>nFE</i><sup>⦵</sup>，以下哪些陳述是正確的？選出<strong>所有</strong>適用的。</p>",
       options: [
         // EN: <i>n</i> is the number of moles of electrons transferred in the equation as written.
-        "",
+        "<i>n</i> 是按所寫方程式轉移的電子的摩爾數。",
         // EN: Using <i>F</i> in <span class="unit">C mol-1</span> and <i>E</i><sup>⦵</sup> in V gives Δ<i>G</i><sup>⦵</sup> in J mol<sup>−1</sup>.
-        "",
+        "<i>F</i> 用 <span class=\"unit\">C mol-1</span>、<i>E</i><sup>⦵</sup> 用 V，得出以 J mol<sup>−1</sup> 表示的 Δ<i>G</i><sup>⦵</sup>。",
         // EN: A negative <i>E</i><sup>⦵</sup><sub>cell</sub> gives a positive Δ<i>G</i><sup>⦵</sup>: the reaction is not spontaneous as written.
-        "",
+        "負的 <i>E</i><sup>⦵</sup><sub>cell</sub> 給出正的 Δ<i>G</i><sup>⦵</sup>：按所寫的方程式，反應不是自發的。",
         // EN: <i>n</i> is the number of moles of ions in the equation.
-        "",
+        "<i>n</i> 是方程式中離子的摩爾數。",
         // EN: The equation gives Δ<i>G</i><sup>⦵</sup> directly in kJ mol<sup>−1</sup>.
-        "",
+        "這條方程式直接給出以 kJ mol<sup>−1</sup> 表示的 Δ<i>G</i><sup>⦵</sup>。",
       ],
       hints: [
         // EN: 1 C × 1 V = 1 J.
-        "",
+        "1 C × 1 V = 1 J。",
       ],
       // EN: <p><i>n</i> is the amount of electrons transferred. Coulombs × volts = joules, so the result is in J mol<sup>−1</sup>; divide by 1000 for kJ mol<sup>−1</sup>. The minus sign means negative <i>E</i><sup>⦵</sup><sub>cell</sub> ↔ positive Δ<i>G</i><sup>⦵</sup>.</p>
-      solution: "",
+      solution: "<p><i>n</i> 是轉移的電子的物質的量。庫侖 × 伏特 = 焦耳，所以結果以 J mol<sup>−1</sup> 表示；除以 1000 得出 kJ mol<sup>−1</sup>。負號表示 <i>E</i><sup>⦵</sup><sub>cell</sub> 為負 ↔ Δ<i>G</i><sup>⦵</sup> 為正。</p>",
       misconception: {
         // EN (option D): <i>n</i> counts electrons, not ions. Find it from the balanced half-equations.
-        "3": "",
+        "3": "<i>n</i> 是數電子，不是數離子。要由配平的半方程式求出。",
         // EN (option E): C mol<sup>−1</sup> × V = J mol<sup>−1</sup>. You must divide by 1000 to get kJ mol<sup>−1</sup>.
-        "4": "",
+        "4": "C mol<sup>−1</sup> × V = J mol<sup>−1</sup>。你必須除以 1000 才得出 kJ mol<sup>−1</sup>。",
       },
     },
 
     // ── r3-2h-q028 · mcq · foundation · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q028": {
       // EN: <p>Aqueous sodium chloride is electrolysed with inert electrodes. What is formed at the cathode?</p>
-      stem: "",
+      stem: "<p>用惰性電極電解氯化鈉水溶液。陰極生成甚麼？</p>",
       options: [
         // EN: sodium
-        "",
+        "鈉",
         // EN: hydrogen
-        "",
+        "氫",
         // EN: chlorine
-        "",
+        "氯",
         // EN: oxygen
-        "",
+        "氧",
       ],
       hints: [
         // EN: Compare <i>E</i><sup>⦵</sup> for <span class="chem">Na^+</span> (−2.71 V) with water (−0.83 V).
-        "",
+        "比較 <span class=\"chem\">Na^+</span>（−2.71 V）和水（−0.83 V）的 <i>E</i><sup>⦵</sup>。",
       ],
       // EN: <p>At the cathode the species with the more positive <i>E</i><sup>⦵</sup> is reduced. Water (−0.83 V) beats <span class="chem">Na^+</span> (−2.71 V): <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.</p>
-      solution: "",
+      solution: "<p>在陰極，<i>E</i><sup>⦵</sup> 較正的物種被還原。水（−0.83 V）勝過 <span class=\"chem\">Na^+</span>（−2.71 V）：<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>。</p>",
       misconception: {
         // EN (option A): Sodium forms only from <em>molten</em> sodium chloride. In water, <span class="chem">H2O</span> (−0.83 V) is reduced much more readily than <span class="chem">Na^+</span> (−2.71 V).
-        "0": "",
+        "0": "只有<em>熔融</em>氯化鈉才會生成鈉。在水中，<span class=\"chem\">H2O</span>（−0.83 V）比 <span class=\"chem\">Na^+</span>（−2.71 V）容易被還原得多。",
         // EN (option C): Chlorine forms by oxidation of chloride ions. Oxidation happens at the anode.
-        "2": "",
+        "2": "氯是由氯離子氧化而生成的。氧化發生在陽極。",
         // EN (option D): Oxygen forms by oxidation of water. Oxidation happens at the anode.
-        "3": "",
+        "3": "氧是由水氧化而生成的。氧化發生在陽極。",
       },
     },
 
     // ── r3-2h-q029 · mcq · foundation · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q029": {
       // EN: <p>Aqueous copper(II) sulfate is electrolysed with inert electrodes. What is formed at the anode?</p>
-      stem: "",
+      stem: "<p>用惰性電極電解硫酸銅(II)水溶液。陽極生成甚麼？</p>",
       options: [
         // EN: copper
-        "",
+        "銅",
         // EN: sulfur dioxide
-        "",
+        "二氧化硫",
         // EN: oxygen
-        "",
+        "氧",
         // EN: hydrogen
-        "",
+        "氫",
       ],
       hints: [
         // EN: Which species can be oxidized at the anode: sulfate ions or water?
-        "",
+        "在陽極，哪個物種可以被氧化：硫酸根離子還是水？",
       ],
       // EN: <p>Sulfate ions are not oxidized, so water is: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. Oxygen forms at the anode.</p>
-      solution: "",
+      solution: "<p>硫酸根離子不會被氧化，所以被氧化的是水：<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span>。陽極生成氧。</p>",
       misconception: {
         // EN (option A): Copper forms by reduction of <span class="chem">Cu^2+</span>, at the cathode.
-        "0": "",
+        "0": "銅是由 <span class=\"chem\">Cu^2+</span> 在陰極被還原而生成的。",
         // EN (option B): Sulfate ions are very hard to oxidize, so they are not discharged. Water is oxidized instead.
-        "1": "",
+        "1": "硫酸根離子非常難氧化，所以不會放電。被氧化的是水。",
         // EN (option D): Hydrogen would come from reduction, at the cathode. Here <span class="chem">Cu^2+</span> is reduced there instead.
-        "3": "",
+        "3": "氫來自還原，在陰極生成。在這裏，陰極上被還原的是 <span class=\"chem\">Cu^2+</span>。",
       },
     },
 
     // ── r3-2h-q030 · mcq · exam · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q030": {
       // EN: <p>Aqueous sodium chloride is electrolysed with inert electrodes, first as a concentrated solution and then as a very dilute solution. What is the main product at the anode in each case?</p>
-      stem: "",
+      stem: "<p>用惰性電極電解氯化鈉水溶液，先用濃溶液，再用很稀的溶液。兩種情況下，陽極的主要產物各是甚麼？</p>",
       options: [
         // EN: concentrated: chlorine; dilute: chlorine
-        "",
+        "濃溶液：氯；稀溶液：氯",
         // EN: concentrated: oxygen; dilute: chlorine
-        "",
+        "濃溶液：氧；稀溶液：氯",
         // EN: concentrated: sodium; dilute: hydrogen
-        "",
+        "濃溶液：鈉；稀溶液：氫",
         // EN: concentrated: chlorine; dilute: oxygen
-        "",
+        "濃溶液：氯；稀溶液：氧",
       ],
       hints: [
         // EN: The <i>E</i><sup>⦵</sup> values for water (+1.23 V) and chloride (+1.36 V) are close.
-        "",
+        "水（+1.23 V）和氯離子（+1.36 V）的 <i>E</i><sup>⦵</sup> 值很接近。",
         // EN: Which ion is present in large amounts in the concentrated solution?
-        "",
+        "濃溶液中哪種離子的含量很多？",
       ],
       // EN: <p><i>E</i><sup>⦵</sup> values favour oxidation of water slightly. In concentrated solution, the high <span class="chem">Cl^-</span> concentration makes chlorine the main product. In dilute solution, mainly oxygen forms.</p>
-      solution: "",
+      solution: "<p><i>E</i><sup>⦵</sup> 值稍為有利於水被氧化。在濃溶液中，<span class=\"chem\">Cl^-</span> 的濃度高，令氯成為主要產物。在稀溶液中，主要生成氧。</p>",
       misconception: {
         // EN (option A): In a very dilute solution there are few chloride ions, and <i>E</i><sup>⦵</sup> favours water (+1.23 V against +1.36 V). Mainly oxygen forms.
-        "0": "",
+        "0": "在很稀的溶液中，氯離子很少，而 <i>E</i><sup>⦵</sup> 有利於水（+1.23 V 對 +1.36 V）。主要生成氧。",
         // EN (option B): This is the wrong way round. A high chloride concentration makes chlorine the main product.
-        "1": "",
+        "1": "這剛好顛倒了。氯離子濃度高，氯才是主要產物。",
         // EN (option C): Sodium and hydrogen would both come from reduction, which happens at the cathode, not the anode.
-        "2": "",
+        "2": "鈉和氫都來自還原，而還原發生在陰極，不是陽極。",
       },
     },
 
     // ── r3-2h-q031 · short · exam · AHL · Reactivity 3.2.15 · 3 marks
     "r3-2h-q031": {
       // EN: <p>Concentrated aqueous potassium chloride is electrolysed with inert electrodes. Hydrogen, not potassium, forms at the cathode.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">K^+ + e- <=> K</span></td><td class="num">−2.93</td></tr><tr><td><span class="chem">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr></tbody></table></div><p>Explain this, and write the half-equation for the reaction at the cathode.</p>
-      stem: "",
+      stem: "<p>用惰性電極電解濃氯化鉀水溶液。陰極生成的是氫，不是鉀。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">K^+ + e- <=> K</span></td><td class=\"num\">−2.93</td></tr><tr><td><span class=\"chem\">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class=\"num\">−0.83</td></tr></tbody></table></div><p>解釋 (explain) 這一點，並寫出陰極反應的半方程式。</p>",
       hints: [
         // EN: Reduction happens at the cathode. Which two species could be reduced?
-        "",
+        "還原發生在陰極。哪兩個物種有可能被還原？",
         // EN: The more positive <i>E</i><sup>⦵</sup> wins.
-        "",
+        "<i>E</i><sup>⦵</sup> 較正的勝出。",
       ],
       // EN: <p>Compare: <span class="chem">K^+</span> −2.93 V; water −0.83 V. Water is reduced: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>. The <span class="chem">OH^-</span> ions formed make the solution alkaline.</p>
-      solution: "",
+      solution: "<p>比較：<span class=\"chem\">K^+</span> −2.93 V；水 −0.83 V。水被還原：<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>。生成的 <span class=\"chem\">OH^-</span> 離子令溶液變成鹼性。</p>",
       // EN: <p>At the cathode, the species that is most easily reduced is discharged: the one with the more positive <i>E</i><sup>⦵</sup>. Water (−0.83 V) has a much more positive <i>E</i><sup>⦵</sup> than <span class="chem">K^+</span> (−2.93 V), so water is reduced: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.</p>
-      answer: "",
+      answer: "<p>在陰極，最容易被還原的物種會放電：即 <i>E</i><sup>⦵</sup> 較正的那個。水（−0.83 V）的 <i>E</i><sup>⦵</sup> 比 <span class=\"chem\">K^+</span>（−2.93 V）正得多，所以水被還原：<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>。</p>",
       markscheme: [
         // EN: Water and <span class="chem">K^+</span> both compete to be reduced at the cathode.
-        "",
+        "水和 <span class=\"chem\">K^+</span> 都在陰極競爭被還原。",
         // EN: <i>E</i><sup>⦵</sup> for water (−0.83 V) is more positive / less negative than for <span class="chem">K^+</span> (−2.93 V), so water is more easily reduced.
-        "",
+        "水的 <i>E</i><sup>⦵</sup>（−0.83 V）比 <span class=\"chem\">K^+</span> 的（−2.93 V）較正 / 較不負，所以水較容易被還原。",
         // EN: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span> (accept <span class="chem">2H^+ + 2e- -> H2</span>).
-        "",
+        "<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>（接受 <span class=\"chem\">2H^+ + 2e- -> H2</span>）。",
       ],
     },
 
     // ── r3-2h-q032 · order · exam · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q032": {
       // EN: <p>Use these values: <span class="chem">Ag^+</span> +0.80 V, <span class="chem">Cu^2+</span> +0.34 V, <span class="chem">H2O</span> (to <span class="chem">H2</span>) −0.83 V, <span class="chem">Na^+</span> −2.71 V.</p><p>Put these species in order of how readily they are reduced at the cathode in aqueous electrolysis, <strong>most readily reduced first</strong>.</p>
-      stem: "",
+      stem: "<p>利用這些數值：<span class=\"chem\">Ag^+</span> +0.80 V、<span class=\"chem\">Cu^2+</span> +0.34 V、<span class=\"chem\">H2O</span>（還原成 <span class=\"chem\">H2</span>）−0.83 V、<span class=\"chem\">Na^+</span> −2.71 V。</p><p>把這些物種按它們在水溶液電解中於陰極被還原的難易程度排序，<strong>最容易被還原的排在最前</strong>。</p>",
       options: [
         // EN: <span class="chem">Ag^+</span>
-        "",
+        "<span class=\"chem\">Ag^+</span>",
         // EN: <span class="chem">Cu^2+</span>
-        "",
+        "<span class=\"chem\">Cu^2+</span>",
         // EN: <span class="chem">H2O</span>
-        "",
+        "<span class=\"chem\">H2O</span>",
         // EN: <span class="chem">Na^+</span>
-        "",
+        "<span class=\"chem\">Na^+</span>",
       ],
       hints: [
         // EN: The more positive <i>E</i><sup>⦵</sup>, the more readily the species is reduced.
-        "",
+        "<i>E</i><sup>⦵</sup> 越正，物種越容易被還原。",
       ],
       // EN: <p><span class="chem">Ag^+</span> (+0.80) &gt; <span class="chem">Cu^2+</span> (+0.34) &gt; <span class="chem">H2O</span> (−0.83) &gt; <span class="chem">Na^+</span> (−2.71). So silver and copper are deposited from their solutions, but sodium never is: water is reduced first.</p>
-      solution: "",
+      solution: "<p><span class=\"chem\">Ag^+</span> (+0.80) &gt; <span class=\"chem\">Cu^2+</span> (+0.34) &gt; <span class=\"chem\">H2O</span> (−0.83) &gt; <span class=\"chem\">Na^+</span> (−2.71)。所以銀和銅會從它們的溶液中析出，但鈉永遠不會：水會先被還原。</p>",
     },
 
     // ── r3-2h-q033 · multi · exam · AHL · Reactivity 3.2.15 · 2 marks
     "r3-2h-q033": {
       // EN: <p>Aqueous copper(II) sulfate is electrolysed using two <strong>copper</strong> electrodes. Which observations are expected? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>用兩支<strong>銅</strong>電極電解硫酸銅(II)水溶液。預期會有哪些觀察結果？選出<strong>所有</strong>適用的。</p>",
       options: [
         // EN: The cathode gains mass.
-        "",
+        "陰極的質量增加。",
         // EN: The anode loses mass.
-        "",
+        "陽極的質量減少。",
         // EN: The blue colour of the solution stays the same.
-        "",
+        "溶液的藍色保持不變。",
         // EN: Bubbles of oxygen form at the anode.
-        "",
+        "陽極生成氧的氣泡。",
         // EN: The solution becomes acidic.
-        "",
+        "溶液變成酸性。",
       ],
       hints: [
         // EN: Which is more easily oxidized at the anode: copper metal (+0.34 V) or water (+1.23 V)?
-        "",
+        "在陽極，哪一個較容易被氧化：銅金屬（+0.34 V）還是水（+1.23 V）？",
         // EN: Copper enters the solution at one electrode and leaves it at the other.
-        "",
+        "銅在一個電極進入溶液，在另一個電極離開溶液。",
       ],
       // EN: <p>Anode: <span class="chem">Cu -> Cu^2+ + 2e-</span> (it dissolves). Cathode: <span class="chem">Cu^2+ + 2e- -> Cu</span> (it gains mass). Copper ions are added and removed at the same rate, so the concentration and colour do not change.</p>
-      solution: "",
+      solution: "<p>陽極：<span class=\"chem\">Cu -> Cu^2+ + 2e-</span>（它溶解）。陰極：<span class=\"chem\">Cu^2+ + 2e- -> Cu</span>（質量增加）。銅離子加入和移走的速率相同，所以濃度和顏色都不變。</p>",
       misconception: {
         // EN (option D): With a copper anode, copper (+0.34 V) is oxidized much more readily than water (+1.23 V), so the anode dissolves instead of making oxygen.
-        "3": "",
+        "3": "用銅陽極時，銅（+0.34 V）比水（+1.23 V）容易被氧化得多，所以陽極溶解，而不是生成氧。",
         // EN (option E): Acid forms only when water is oxidized at the anode. Here the copper anode is oxidized instead.
-        "4": "",
+        "4": "只有水在陽極被氧化時才會生成酸。在這裏，被氧化的是銅陽極。",
       },
     },
 
     // ── r3-2h-q034 · short · challenge · AHL · Reactivity 3.2.15 · 4 marks
     "r3-2h-q034": {
       // EN: <p>Aqueous potassium iodide is electrolysed with inert electrodes.</p><div class="table-scroll"><table class="data"><thead><tr><th scope="col">Half-equation</th><th scope="col" class="num"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class="chem">K^+ + e- <=> K</span></td><td class="num">−2.93</td></tr><tr><td><span class="chem">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class="num">−0.83</td></tr><tr><td><span class="chem">I2 + 2e- <=> 2I^-</span></td><td class="num">+0.54</td></tr><tr><td><span class="chem">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class="num">+1.23</td></tr></tbody></table></div><p>Deduce the product at each electrode, with half-equations, and state what happens to the pH of the solution.</p>
-      stem: "",
+      stem: "<p>用惰性電極電解碘化鉀水溶液。</p><div class=\"table-scroll\"><table class=\"data\"><thead><tr><th scope=\"col\">半方程式</th><th scope=\"col\" class=\"num\"><i>E</i><sup>⦵</sup> / V</th></tr></thead><tbody><tr><td><span class=\"chem\">K^+ + e- <=> K</span></td><td class=\"num\">−2.93</td></tr><tr><td><span class=\"chem\">2H2O + 2e- <=> H2 + 2OH^-</span></td><td class=\"num\">−0.83</td></tr><tr><td><span class=\"chem\">I2 + 2e- <=> 2I^-</span></td><td class=\"num\">+0.54</td></tr><tr><td><span class=\"chem\">O2 + 4H^+ + 4e- <=> 2H2O</span></td><td class=\"num\">+1.23</td></tr></tbody></table></div><p>推斷 (deduce) 每個電極上的產物，並寫出半方程式，然後說明溶液的 pH 會怎樣變化。</p>",
       hints: [
         // EN: At the anode, the half-equation with the less positive <i>E</i><sup>⦵</sup> runs backwards (oxidation).
-        "",
+        "在陽極，<i>E</i><sup>⦵</sup> 較不正的半方程式反方向進行（氧化）。",
         // EN: Which ions are left in solution at the end?
-        "",
+        "最後溶液中剩下哪些離子？",
       ],
       // EN: <div class="worked__math">Cathode: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span></div><div class="worked__math">Anode: <span class="chem">2I^- -> I2 + 2e-</span></div><p><span class="chem">K^+</span> and <span class="chem">OH^-</span> remain, so the solution becomes alkaline. Iodine colours the solution near the anode brown.</p>
-      solution: "",
+      solution: "<div class=\"worked__math\">陰極：<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span></div><div class=\"worked__math\">陽極：<span class=\"chem\">2I^- -> I2 + 2e-</span></div><p><span class=\"chem\">K^+</span> 和 <span class=\"chem\">OH^-</span> 留在溶液中，所以溶液變成鹼性。碘令陽極附近的溶液呈棕色。</p>",
       // EN: <p>Cathode: water (−0.83 V) is reduced rather than <span class="chem">K^+</span> (−2.93 V): <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>. Anode: <span class="chem">I^-</span> (+0.54 V) is oxidized rather than water (+1.23 V): <span class="chem">2I^- -> I2 + 2e-</span>. The pH rises: <span class="chem">OH^-</span> ions build up, so the solution becomes alkaline (KOH forms).</p>
-      answer: "",
+      answer: "<p>陰極：被還原的是水（−0.83 V），不是 <span class=\"chem\">K^+</span>（−2.93 V）：<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>。陽極：被氧化的是 <span class=\"chem\">I^-</span>（+0.54 V），不是水（+1.23 V）：<span class=\"chem\">2I^- -> I2 + 2e-</span>。pH 上升：<span class=\"chem\">OH^-</span> 離子積聚，所以溶液變成鹼性（生成 KOH）。</p>",
       markscheme: [
         // EN: Cathode: hydrogen, because water has the more positive <i>E</i><sup>⦵</sup> than <span class="chem">K^+</span>.
-        "",
+        "陰極：氫，因為水的 <i>E</i><sup>⦵</sup> 比 <span class=\"chem\">K^+</span> 的較正。",
         // EN: <span class="chem">2H2O + 2e- -> H2 + 2OH^-</span>.
-        "",
+        "<span class=\"chem\">2H2O + 2e- -> H2 + 2OH^-</span>。",
         // EN: Anode: iodine, <span class="chem">2I^- -> I2 + 2e-</span>, because <span class="chem">I^-</span> (+0.54 V) is more easily oxidized than water (+1.23 V).
-        "",
+        "陽極：碘，<span class=\"chem\">2I^- -> I2 + 2e-</span>，因為 <span class=\"chem\">I^-</span>（+0.54 V）比水（+1.23 V）容易被氧化。",
         // EN: pH increases / the solution becomes alkaline (OH<sup>−</sup> forms).
-        "",
+        "pH 上升 / 溶液變成鹼性（生成 OH<sup>−</sup>）。",
       ],
     },
 
     // ── r3-2h-q035 · mcq · challenge · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q035": {
       // EN: <p>Aqueous copper(II) sulfate is electrolysed with inert electrodes for a long time. What happens to the solution?</p>
-      stem: "",
+      stem: "<p>用惰性電極長時間電解硫酸銅(II)水溶液。溶液會有甚麼變化？</p>",
       options: [
         // EN: The blue colour fades and the pH rises.
-        "",
+        "藍色褪去，pH 上升。",
         // EN: The blue colour stays the same and the pH stays the same.
-        "",
+        "藍色不變，pH 不變。",
         // EN: The blue colour fades and the pH falls.
-        "",
+        "藍色褪去，pH 下降。",
         // EN: The blue colour stays the same and the pH falls.
-        "",
+        "藍色不變，pH 下降。",
       ],
       hints: [
         // EN: What happens to <span class="chem">Cu^2+</span> at the cathode? Is it replaced?
-        "",
+        "<span class=\"chem\">Cu^2+</span> 在陰極發生甚麼變化？有補充嗎？",
         // EN: Write the anode half-equation. What ion does it produce?
-        "",
+        "寫出陽極的半方程式。它生成哪種離子？",
       ],
       // EN: <p>Cathode: <span class="chem">Cu^2+</span> is deposited, so the blue fades. Anode: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>, so <span class="chem">H^+</span> builds up (with the sulfate ions, sulfuric acid forms) and the pH falls.</p>
-      solution: "",
+      solution: "<p>陰極：<span class=\"chem\">Cu^2+</span> 析出，所以藍色褪去。陽極：<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span>，所以 <span class=\"chem\">H^+</span> 積聚（與硫酸根離子一起形成硫酸），pH 下降。</p>",
       misconception: {
         // EN (option A): The anode makes <span class="chem">H^+</span>, not <span class="chem">OH^-</span>: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. <span class="chem">OH^-</span> would form only if water were reduced at the cathode.
-        "0": "",
+        "0": "陽極生成的是 <span class=\"chem\">H^+</span>，不是 <span class=\"chem\">OH^-</span>：<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span>。只有水在陰極被還原時才會生成 <span class=\"chem\">OH^-</span>。",
         // EN (option B): That is what happens with <em>copper</em> electrodes. With inert electrodes, copper ions are removed and not replaced.
-        "1": "",
+        "1": "那是用<em>銅</em>電極時的情況。用惰性電極時，銅離子被移走而且沒有補充。",
         // EN (option D): Copper ions are deposited on the cathode and not replaced, so the blue colour must fade.
-        "3": "",
+        "3": "銅離子在陰極析出而且沒有補充，所以藍色一定會褪去。",
       },
     },
 
     // ── r3-2h-q036 · numeric · foundation · AHL · Reactivity 3.2.15 · 1 mark
     "r3-2h-q036": {
       // EN: <p>Water acidified with dilute sulfuric acid is electrolysed with inert electrodes. 36.0 <span class="unit">cm3</span> of hydrogen is collected at the cathode.</p><p>Calculate the volume of oxygen collected at the anode at the same temperature and pressure, in <span class="unit">cm3</span>.</p>
-      stem: "",
+      stem: "<p>用惰性電極電解以稀硫酸酸化的水。在陰極收集到 36.0 <span class=\"unit\">cm3</span> 的氫。</p><p>計算在相同的溫度和壓強下，陽極收集到的氧的體積，以 <span class=\"unit\">cm3</span> 表示。</p>",
       hints: [
         // EN: Overall: <span class="chem">2H2O -> 2H2 + O2</span>.
-        "",
+        "總反應：<span class=\"chem\">2H2O -> 2H2 + O2</span>。",
         // EN: Equal amounts of gas have equal volumes at the same temperature and pressure.
-        "",
+        "在相同的溫度和壓強下，相同物質的量的氣體有相同的體積。",
       ],
       // EN: <div class="worked__math">Cathode: <span class="chem">4H^+ + 4e- -> 2H2</span>; anode: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span></div><div class="worked__math">For 4 electrons: 2 mol H<sub>2</sub> and 1 mol O<sub>2</sub></div><div class="worked__math"><i>V</i>(O<sub>2</sub>) = 36.0 / 2 = <b>18.0 cm<sup>3</sup></b></div>
-      solution: "",
+      solution: "<div class=\"worked__math\">陰極：<span class=\"chem\">4H^+ + 4e- -> 2H2</span>；陽極：<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span></div><div class=\"worked__math\">每 4 個電子：2 mol H<sub>2</sub> 和 1 mol O<sub>2</sub></div><div class=\"worked__math\"><i>V</i>(O<sub>2</sub>) = 36.0 / 2 = <b>18.0 cm<sup>3</sup></b></div>",
     },
 
     // ── r3-2h-q037 · mcq · foundation · AHL · Reactivity 3.2.16 · 1 mark
     "r3-2h-q037": {
       // EN: <p>A steel spoon is to be electroplated with silver. Which electrode should the spoon be?</p>
-      stem: "",
+      stem: "<p>要給一隻鋼匙羹電鍍銀。匙羹應該是哪個電極？</p>",
       options: [
         // EN: The anode, connected to the positive terminal
-        "",
+        "陽極，連接到正極接線柱",
         // EN: The cathode, connected to the positive terminal
-        "",
+        "陰極，連接到正極接線柱",
         // EN: Either electrode: it makes no difference
-        "",
+        "任何一個電極都可以：沒有分別",
         // EN: The cathode, connected to the negative terminal
-        "",
+        "陰極，連接到負極接線柱",
       ],
       hints: [
         // EN: <span class="chem">Ag^+ + e- -> Ag</span> is a reduction.
-        "",
+        "<span class=\"chem\">Ag^+ + e- -> Ag</span> 是還原。",
       ],
       // EN: <p>The silver must be deposited by reduction, <span class="chem">Ag^+ + e- -> Ag</span>, which happens at the cathode. In electrolysis the cathode is connected to the negative terminal.</p>
-      solution: "",
+      solution: "<p>銀必須通過還原 <span class=\"chem\">Ag^+ + e- -> Ag</span> 來沉積，而還原發生在陰極。在電解中，陰極連接到負極接線柱。</p>",
       misconception: {
         // EN (option A): Metal ions gain electrons to form metal. That is reduction, which happens at the cathode. As the anode, the spoon would be oxidized and would corrode.
-        "0": "",
+        "0": "金屬離子得到電子而形成金屬，那是還原，發生在陰極。如果匙羹是陽極，它會被氧化而腐蝕。",
         // EN (option B): In an electrolytic cell the cathode is the <em>negative</em> electrode.
-        "1": "",
+        "1": "在電解池中，陰極是<em>負</em>極。",
         // EN (option C): Only the cathode receives the deposit, because only there are metal ions reduced.
-        "2": "",
+        "2": "只有陰極會有沉積物，因為只有在那裏金屬離子才會被還原。",
       },
     },
 
     // ── r3-2h-q038 · multi · foundation · AHL · Reactivity 3.2.16 · 2 marks
     "r3-2h-q038": {
       // EN: <p>A brass key is to be nickel-plated. Which features of the set-up are correct? Select <strong>all</strong> that apply.</p>
-      stem: "",
+      stem: "<p>要給一把黃銅鑰匙鍍鎳。裝置的哪些特點是正確的？選出<strong>所有</strong>適用的。</p>",
       options: [
         // EN: The key is the cathode.
-        "",
+        "鑰匙是陰極。",
         // EN: The anode is a bar of nickel.
-        "",
+        "陽極是一條鎳棒。",
         // EN: The electrolyte is an aqueous solution of a nickel(II) salt.
-        "",
+        "電解質是鎳(II)鹽的水溶液。",
         // EN: The key is connected to the positive terminal.
-        "",
+        "鑰匙連接到正極接線柱。",
         // EN: The electrolyte is aqueous sodium chloride.
-        "",
+        "電解質是氯化鈉水溶液。",
       ],
       hints: [
         // EN: Where does the nickel come from? Where is it deposited?
-        "",
+        "鎳從哪裏來？沉積在哪裏？",
       ],
       // EN: <p>Object = cathode (negative). Anode = nickel bar, which dissolves: <span class="chem">Ni -> Ni^2+ + 2e-</span>. Electrolyte contains <span class="chem">Ni^2+</span>, which is deposited on the key: <span class="chem">Ni^2+ + 2e- -> Ni</span>.</p>
-      solution: "",
+      solution: "<p>物件 = 陰極（負極）。陽極 = 鎳棒，它會溶解：<span class=\"chem\">Ni -> Ni^2+ + 2e-</span>。電解質含有 <span class=\"chem\">Ni^2+</span>，它沉積在鑰匙上：<span class=\"chem\">Ni^2+ + 2e- -> Ni</span>。</p>",
       misconception: {
         // EN (option D): The positive electrode is the anode, where oxidation happens. The key would corrode, not be plated.
-        "3": "",
+        "3": "正極是陽極，氧化在那裏發生。鑰匙會被腐蝕，而不是被電鍍。",
         // EN (option E): There are no nickel ions to deposit. At the cathode, water would be reduced to hydrogen.
-        "4": "",
+        "4": "沒有鎳離子可以沉積。在陰極，被還原成氫的會是水。",
       },
     },
 
     // ── r3-2h-q039 · short · exam · AHL · Reactivity 3.2.16 · 3 marks
     "r3-2h-q039": {
       // EN: <p>Describe how a copper ring could be electroplated with silver. Include the half-equations at both electrodes.</p>
-      stem: "",
+      stem: "<p>描述 (describe) 怎樣給銅戒指電鍍銀。答案要包括兩個電極上的半方程式。</p>",
       hints: [
         // EN: Three things to choose: the electrode the ring is, the other electrode, the electrolyte.
-        "",
+        "有三樣東西要選擇：戒指是哪個電極、另一個電極，以及電解質。",
       ],
       // EN: <p>Ring = cathode (−); silver bar = anode (+); electrolyte = silver nitrate solution. Silver dissolves at the anode and is deposited on the ring, so the concentration of <span class="chem">Ag^+</span> stays constant.</p>
-      solution: "",
+      solution: "<p>戒指 = 陰極 (−)；銀棒 = 陽極 (+)；電解質 = 硝酸銀溶液。銀在陽極溶解，並沉積在戒指上，所以 <span class=\"chem\">Ag^+</span> 的濃度保持不變。</p>",
       // EN: <p>Connect the ring to the negative terminal of a DC supply, so it is the cathode, and a bar of silver to the positive terminal as the anode. Dip both into a solution of a silver salt, such as aqueous silver nitrate. Anode: <span class="chem">Ag -> Ag^+ + e-</span>. Cathode (ring): <span class="chem">Ag^+ + e- -> Ag</span>.</p>
-      answer: "",
+      answer: "<p>把戒指連接到直流電源的負極接線柱，使它成為陰極，並把一條銀棒連接到正極接線柱作為陽極。把兩者都浸入銀鹽的溶液中，例如硝酸銀水溶液。陽極：<span class=\"chem\">Ag -> Ag^+ + e-</span>。陰極（戒指）：<span class=\"chem\">Ag^+ + e- -> Ag</span>。</p>",
       markscheme: [
         // EN: The ring is the cathode / connected to the negative terminal, AND the anode is silver.
-        "",
+        "戒指是陰極 / 連接到負極接線柱，並且陽極是銀。",
         // EN: The electrolyte contains <span class="chem">Ag^+</span> ions (e.g. AgNO<sub>3</sub>(aq)).
-        "",
+        "電解質含有 <span class=\"chem\">Ag^+</span> 離子（例如 AgNO<sub>3</sub>(aq)）。",
         // EN: Both half-equations: anode <span class="chem">Ag -> Ag^+ + e-</span>; cathode <span class="chem">Ag^+ + e- -> Ag</span>.
-        "",
+        "兩條半方程式：陽極 <span class=\"chem\">Ag -> Ag^+ + e-</span>；陰極 <span class=\"chem\">Ag^+ + e- -> Ag</span>。",
       ],
     },
 
     // ── r3-2h-q040 · mcq · exam · AHL · Reactivity 3.2.16 · 1 mark
     "r3-2h-q040": {
       // EN: <p>An iron nail is copper-plated, with a copper anode in aqueous copper(II) sulfate. Which half-equation shows the reaction at the anode?</p>
-      stem: "",
+      stem: "<p>在硫酸銅(II)水溶液中，用銅陽極給鐵釘鍍銅。哪一條半方程式表示陽極的反應？</p>",
       options: [
         // EN: <span class="chem">Cu^2+ + 2e- -> Cu</span>
-        "",
+        "<span class=\"chem\">Cu^2+ + 2e- -> Cu</span>",
         // EN: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>
-        "",
+        "<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span>",
         // EN: <span class="chem">Cu -> Cu^2+ + 2e-</span>
-        "",
+        "<span class=\"chem\">Cu -> Cu^2+ + 2e-</span>",
         // EN: <span class="chem">Fe -> Fe^2+ + 2e-</span>
-        "",
+        "<span class=\"chem\">Fe -> Fe^2+ + 2e-</span>",
       ],
       hints: [
         // EN: The anode is made of copper. Oxidation happens at the anode.
-        "",
+        "陽極是用銅製成的。氧化發生在陽極。",
       ],
       // EN: <p>At the copper anode, copper atoms are oxidized and dissolve: <span class="chem">Cu -> Cu^2+ + 2e-</span>. These ions replace the <span class="chem">Cu^2+</span> deposited on the nail.</p>
-      solution: "",
+      solution: "<p>在銅陽極，銅原子被氧化而溶解：<span class=\"chem\">Cu -> Cu^2+ + 2e-</span>。這些離子補充沉積在鐵釘上的 <span class=\"chem\">Cu^2+</span>。</p>",
       misconception: {
         // EN (option A): This is reduction, the reaction on the nail at the cathode.
-        "0": "",
+        "0": "這是還原，是鐵釘在陰極上的反應。",
         // EN (option B): Water is oxidized only when the anode is inert. Copper (+0.34 V) is oxidized more readily than water (+1.23 V).
-        "1": "",
+        "1": "只有陽極是惰性的，水才會被氧化。銅（+0.34 V）比水（+1.23 V）容易被氧化。",
         // EN (option D): The iron nail is the cathode, so it is not oxidized. This would happen only if it were wrongly connected as the anode.
-        "3": "",
+        "3": "鐵釘是陰極，所以不會被氧化。只有它被錯誤地連接成陽極，才會這樣。",
       },
     },
 
     // ── r3-2h-q041 · mcq · challenge · AHL · Reactivity 3.2.16 · 1 mark
     "r3-2h-q041": {
       // EN: <p>A student copper-plates a key in aqueous copper(II) sulfate, but uses a graphite rod as the anode instead of a copper bar. How does this change the process?</p>
-      stem: "",
+      stem: "<p>一名學生在硫酸銅(II)水溶液中給鑰匙鍍銅，但用石墨棒而不是銅棒作陽極。這會怎樣改變過程？</p>",
       options: [
         // EN: Nothing changes: copper is still deposited and the <span class="chem">Cu^2+</span> concentration stays constant.
-        "",
+        "沒有改變：銅仍然會沉積，<span class=\"chem\">Cu^2+</span> 的濃度保持不變。",
         // EN: Oxygen forms at the anode and the concentration of <span class="chem">Cu^2+</span> falls, so the plating slows down.
-        "",
+        "陽極生成氧，<span class=\"chem\">Cu^2+</span> 的濃度下降，所以電鍍會變慢。",
         // EN: No copper is deposited, because there is no copper anode to supply it.
-        "",
+        "沒有銅沉積，因為沒有銅陽極來供應銅。",
         // EN: The graphite anode dissolves and carbon is deposited on the key.
-        "",
+        "石墨陽極溶解，碳沉積在鑰匙上。",
       ],
       hints: [
         // EN: What is oxidized at an inert anode in copper(II) sulfate solution?
-        "",
+        "在硫酸銅(II)溶液中，惰性陽極上是甚麼被氧化？",
         // EN: Is anything replacing the copper ions deposited on the key?
-        "",
+        "有東西補充沉積在鑰匙上的銅離子嗎？",
       ],
       // EN: <p>At an inert anode water is oxidized: <span class="chem">2H2O -> O2 + 4H^+ + 4e-</span>. Copper ions are still deposited on the key, but nothing replaces them, so their concentration (and the blue colour) falls and the solution becomes acidic.</p>
-      solution: "",
+      solution: "<p>在惰性陽極，水被氧化：<span class=\"chem\">2H2O -> O2 + 4H^+ + 4e-</span>。銅離子仍然沉積在鑰匙上，但沒有東西補充，所以它們的濃度（和藍色）下降，溶液變成酸性。</p>",
       misconception: {
         // EN (option A): A copper anode replaces the copper ions that are deposited. Graphite cannot do this, so the solution is gradually used up.
-        "0": "",
+        "0": "銅陽極會補充被沉積的銅離子。石墨做不到這一點，所以溶液會逐漸被用盡。",
         // EN (option C): The copper ions already in the solution are deposited on the key at first. The anode is not the direct source of the deposit.
-        "2": "",
+        "2": "溶液中原有的銅離子一開始會沉積在鑰匙上。沉積物並不是直接來自陽極。",
         // EN (option D): Graphite is inert in this cell. Water is oxidized at its surface instead.
-        "3": "",
+        "3": "在這個電池中，石墨是惰性的。被氧化的是它表面上的水。",
       },
     },
 
     // ── r3-2h-q042 · order · exam · AHL · Reactivity 3.2.16 · 1 mark
     "r3-2h-q042": {
       // EN: <p>Put these steps for silver-plating a metal spoon in a sensible order.</p>
-      stem: "",
+      stem: "<p>把給金屬匙羹鍍銀的這些步驟，排成合理的次序。</p>",
       options: [
         // EN: Clean and degrease the spoon so the coating will stick.
-        "",
+        "清潔匙羹並除去油脂，使鍍層可以附着。",
         // EN: Connect the spoon to the negative terminal and a silver bar to the positive terminal.
-        "",
+        "把匙羹連接到負極接線柱，把銀棒連接到正極接線柱。",
         // EN: Dip both electrodes into aqueous silver nitrate.
-        "",
+        "把兩個電極都浸入硝酸銀水溶液。",
         // EN: Pass a small direct current for a measured time.
-        "",
+        "通入小的直流電，維持量度好的時間。",
         // EN: Remove the spoon, rinse it with water and dry it.
-        "",
+        "取出匙羹，用水沖洗並弄乾。",
       ],
       hints: [
         // EN: The surface must be ready before any metal is deposited.
-        "",
+        "在沉積任何金屬之前，表面必須準備好。",
         // EN: Current flows only once the circuit is complete through the electrolyte.
-        "",
+        "只有電路經電解質接通了，電流才會流動。",
       ],
       // EN: <p>Clean → connect (spoon = cathode, silver = anode) → immerse in silver nitrate solution → pass a small current → rinse and dry. A small current gives an even coating that sticks well.</p>
-      solution: "",
+      solution: "<p>清潔 → 連接（匙羹 = 陰極，銀 = 陽極）→ 浸入硝酸銀溶液 → 通入小電流 → 沖洗並弄乾。小的電流會形成均勻而附着得牢固的鍍層。</p>",
     },
 
   }
