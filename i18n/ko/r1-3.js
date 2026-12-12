@@ -21,7 +21,7 @@ S1.i18n.register('ko', 'r1-3', {
     "What you need to be able to do": "할 수 있어야 하는 것",
 
     // What you need to be able to do > p
-    "Most of the energy people use still comes from burning things. This topic is about the equations for burning, what goes wrong when there is not enough oxygen, how fuels compare, and two alternatives: biofuels and fuel cells. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.3.": "사람들이 쓰는 에너지의 대부분은 아직도 무언가를 태워서 얻어요. 이 주제에서는 연소 반응식, 산소가 부족할 때 생기는 문제, 연료끼리의 비교, 그리고 대안인 바이오 연료와 연료 전지를 다뤄요. 모두 SL과 HL 핵심 내용이에요. Reactivity 1.3에는 HL 추가 내용이 없어요.",
+    "Most of the energy people use still comes from burning things. This topic is about the equations for burning, what goes wrong when there is not enough oxygen, how fuels compare, and two alternatives: biofuels and fuel cells. All of it is SL and HL core. There is no Additional HL content in Reactivity 1.3.": "사람들이 쓰는 에너지의 대부분은 아직도 무언가를 태워서 얻어요. 이 단원에서는 연소 반응식, 산소가 부족할 때 생기는 문제, 연료끼리의 비교, 그리고 대안인 바이오 연료와 연료 전지를 다뤄요. 모두 SL과 HL 핵심 내용이에요. Reactivity 1.3에는 HL 추가 내용이 없어요.",
 
     // What you need to be able to do > checklist > span
     "Write balanced equations for reactive metals and non-metals burning in oxygen.": "산소 속에서 타는 반응성 큰 금속과 비금속의 균형 맞춘 반응식 쓰기.",
@@ -547,7 +547,7 @@ S1.i18n.register('ko', 'r1-3', {
     "Energy released per unit mass of fuel, for example in kJ g^-1.": "연료의 단위 질량당 방출되는 에너지. 예를 들어 kJ g^-1로 나타낸다.",
 
     // Fossil fuels: coal, crude oil and natural gas > equation > maths line
-    "energy per gram = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>": "1 g당 에너지 = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>",
+    "energy per gram = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>": "그램당 에너지 = <span class=\"frac\"><span>|Δ<i>H</i><sub>c</sub>|</span><span><i>M</i></span></span>",
 
     // Fossil fuels: coal, crude oil and natural gas > equation > dt
     "ΔH<sub>c</sub>": "ΔH<sub>c</sub>",
@@ -682,7 +682,7 @@ S1.i18n.register('ko', 'r1-3', {
     "<i>M</i> = 44.11 g mol<sup>−1</sup>. Divide 2219 by 44.11.": "<i>M</i> = 44.11 g mol<sup>−1</sup>이에요. 2219를 44.11로 나누세요.",
 
     // Fossil fuels: coal, crude oil and natural gas > try it > maths line
-    "energy per gram = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>": "1 g당 에너지 = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>",
+    "energy per gram = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>": "그램당 에너지 = 2219 ÷ 44.11 = <b>50.3 kJ g<sup>−1</sup></b>",
 
     // Fossil fuels: coal, crude oil and natural gas > common mistake > p
     "The biggest Δ<i>H</i><sub>c</sub> per mole is not the “best” fuel. Big molecules release a lot per mole simply because each mole is heavy. Compare per gram (or per unit of CO<sub>2</sub>) before you judge.": "1 mol당 Δ<i>H</i><sub>c</sub>가 가장 크다고 “가장 좋은” 연료는 아니에요. 큰 분자는 1 mol이 그냥 무거워서 mol당 많이 방출해요. 판단하기 전에 1 g당(또는 CO<sub>2</sub> 단위당)으로 비교하세요.",
@@ -748,7 +748,7 @@ S1.i18n.register('ko', 'r1-3', {
     "A ratio makes the comparison clear.": "비로 나타내면 비교가 분명해져요.",
 
     // Carbon dioxide and the greenhouse effect > worked example > p
-    "For the same energy, coal releases about 2.3 times as much CO<sub>2</sub> as natural gas. In methane, much of the energy comes from forming water from the hydrogen, which adds no CO<sub>2</sub>.": "같은 에너지를 얻을 때 석탄은 천연가스보다 <span class=\"chem\">CO2</span>를 약 2.3배 방출해요. methane에서는 에너지의 상당 부분이 수소로 물이 만들어지는 데서 나오고, 이것은 CO<sub>2</sub>를 더하지 않아요.",
+    "For the same energy, coal releases about 2.3 times as much CO<sub>2</sub> as natural gas. In methane, much of the energy comes from forming water from the hydrogen, which adds no CO<sub>2</sub>.": "같은 에너지를 얻을 때 석탄은 천연가스보다 CO<sub>2</sub>를 약 2.3배 방출해요. methane에서는 에너지의 상당 부분이 수소로 물이 만들어지는 데서 나오고, 이것은 CO<sub>2</sub>를 더하지 않아요.",
 
     // Carbon dioxide and the greenhouse effect > try it > data-label attribute
     "Mass of CO₂ per MJ": "MJ당 CO₂의 질량",
@@ -763,7 +763,7 @@ S1.i18n.register('ko', 'r1-3', {
     "8 mol of CO<sub>2</sub> (8 × 44.01 g) come with 5470 kJ. Scale to 1000 kJ.": "CO<sub>2</sub> 8 mol(8 × 44.01 g)이 5470 kJ과 함께 나와요. 1000 kJ로 환산하세요.",
 
     // Carbon dioxide and the greenhouse effect > try it > maths line
-    "mass of CO<sub>2</sub> per mol of octane = 8 × 44.01 = 352.08 g": "octane 1 mol당 CO<sub>2</sub>의 질량 = 8 × 44.01 = 352.08 g",
+    "mass of CO<sub>2</sub> per mol of octane = 8 × 44.01 = 352.08 g": "octane 한 mol당 CO<sub>2</sub>의 질량 = 8 × 44.01 = 352.08 g",
 
     // Carbon dioxide and the greenhouse effect > try it > maths line
     "per MJ = 352.08 g × 1000 kJ ÷ 5470 kJ = <b>64.4 g MJ<sup>−1</sup></b>": "MJ당 = 352.08 g × 1000 kJ ÷ 5470 kJ = <b>64.4 g MJ<sup>−1</sup></b>",
@@ -1168,10 +1168,10 @@ S1.i18n.register('ko', 'r1-3', {
     "Sign": "부호",
 
     // Fuel cells > table > td
-    "Negative (−)": "음극 (−)",
+    "Negative (−)": "(−)극",
 
     // Fuel cells > table > td
-    "Positive (+)": "양극 (+)",
+    "Positive (+)": "(+)극",
 
     // Fuel cells > table > th
     "Electrons": "전자",
@@ -1364,13 +1364,13 @@ S1.i18n.register('ko', 'r1-3', {
     "What is not in 1.3": "1.3에 없는 것",
 
     // Where this topic stops > h2
-    "Where this topic stops": "이 주제가 끝나는 곳",
+    "Where this topic stops": "이 단원가 끝나는 곳",
 
     // Where this topic stops > p
-    "Energy and fuels is a huge subject. This table shows what is in Reactivity 1.3, what belongs to another topic, and what you can leave alone.": "에너지와 연료는 방대한 주제예요. 이 표는 Reactivity 1.3에 들어 있는 것, 다른 주제에 속하는 것, 건너뛰어도 되는 것을 보여 줘요.",
+    "Energy and fuels is a huge subject. This table shows what is in Reactivity 1.3, what belongs to another topic, and what you can leave alone.": "에너지와 연료는 방대한 주제예요. 이 표는 Reactivity 1.3에 들어 있는 것, 다른 단원에 속하는 것, 건너뛰어도 되는 것을 보여 줘요.",
 
     // Where this topic stops > table > caption
-    "In, elsewhere, or not needed": "이 주제에 있음, 다른 곳에 있음, 필요 없음",
+    "In, elsewhere, or not needed": "이 단원에 있음, 다른 곳에 있음, 필요 없음",
 
     // Where this topic stops > table > th
     "Idea": "내용",
@@ -1382,25 +1382,25 @@ S1.i18n.register('ko', 'r1-3', {
     "Combustion equations: metals, non-metals, hydrocarbons, alcohols; complete and incomplete": "연소 반응식: 금속, 비금속, 탄화수소, 알코올. 완전 연소와 불완전 연소",
 
     // Where this topic stops > table > td
-    "In this topic (1.3.1, 1.3.2)": "이 주제에 있음(1.3.1, 1.3.2)",
+    "In this topic (1.3.1, 1.3.2)": "이 단원에 있음(1.3.1, 1.3.2)",
 
     // Where this topic stops > table > th
     "Fossil fuels compared; energy per gram; CO<sub>2</sub> per unit of energy; greenhouse effect": "화석 연료 비교, 1 g당 에너지, 에너지 단위당 CO<sub>2</sub>, 온실 효과",
 
     // Where this topic stops > table > td
-    "In this topic (1.3.3)": "이 주제에 있음(1.3.3)",
+    "In this topic (1.3.3)": "이 단원에 있음(1.3.3)",
 
     // Where this topic stops > table > th
     "Photosynthesis, biofuels, renewable against non-renewable": "광합성, 바이오 연료, 재생 가능과 재생 불가능",
 
     // Where this topic stops > table > td
-    "In this topic (1.3.4)": "이 주제에 있음(1.3.4)",
+    "In this topic (1.3.4)": "이 단원에 있음(1.3.4)",
 
     // Where this topic stops > table > th
     "Hydrogen and methanol fuel cells, half-equations": "수소 연료 전지와 methanol 연료 전지, 반쪽 반응식",
 
     // Where this topic stops > table > td
-    "In this topic (1.3.5)": "이 주제에 있음(1.3.5)",
+    "In this topic (1.3.5)": "이 단원에 있음(1.3.5)",
 
     // Where this topic stops > table > th
     "Measuring Δ<i>H</i><sub>c</sub> with a spirit burner and calorimeter": "알코올 램프와 열량계로 Δ<i>H</i><sub>c</sub> 측정하기",
@@ -1442,7 +1442,7 @@ S1.i18n.register('ko', 'r1-3', {
     "Nuclear fuels, solar cells, octane numbers, cracking, catalytic converters, carbon capture": "핵연료, 태양 전지, 옥테인가, 크래킹, 촉매 변환 장치, 탄소 포집",
 
     // Where this topic stops > table > td
-    "Not in the guide for this topic": "이 주제의 IB 가이드에 없음",
+    "Not in the guide for this topic": "이 단원의 IB 가이드에 없음",
 
     // Linking it up > data-toc attribute
     // Linking it up > h2

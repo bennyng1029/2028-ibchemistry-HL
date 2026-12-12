@@ -331,7 +331,7 @@ S1.i18n.register('ja', 'r1-4', {
     "Fewer moles of gas, so the entropy falls.": "気体の物質量が減るので、エントロピーは減る。",
 
     // Calculating ΔS⦵ from standard entropies > figcaption
-    "The worked example drawn to scale. Each block is a coefficient times S<sup></sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup></sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "例題を縮尺どおりに描いた図。各ブロックは、係数 × S<sup></sup>（単位 J K<sup>−1</sup> mol<sup>−1</sup>）です。生成物の方が反応物より短いので、ΔS<sup></sup> は負です。単体の N<sub>2</sub> と H<sub>2</sub> のブロックが大きく、0 ではないことに注目しましょう。",
+    "The worked example drawn to scale. Each block is a coefficient times S<sup>⦵</sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup>⦵</sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "例題を縮尺どおりに描いた図。各ブロックは、係数 × S<sup>⦵</sup>（単位 J K<sup>−1</sup> mol<sup>−1</sup>）です。生成物の方が反応物より短いので、ΔS<sup>⦵</sup> は負です。単体の N<sub>2</sub> と H<sub>2</sub> のブロックが大きく、0 ではないことに注目しましょう。",
 
     // Calculating ΔS⦵ from standard entropies > try it > p
     "Calculate ΔS<sup>⦵</sup> for the decomposition of calcium carbonate, <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>. Use the data in the table. Include the sign.": "炭酸カルシウムの熱分解 <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span> の ΔS<sup>⦵</sup> を計算しなさい。表のデータを使い、符号も書きます。",
@@ -428,7 +428,7 @@ S1.i18n.register('ja', 'r1-4', {
     "kJ mol⁻¹ (left of 0: negative, right: positive)": "kJ mol⁻¹（0 の左は負、右は正）",
 
     // Gibbs energy: combining ΔH and ΔS > figcaption
-    "ΔG<sup></sup> is the sum of the first two bars (ΔH<sup></sup> and −TΔS<sup></sup>). The entropy term grows with temperature: for water, ΔG<sup></sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup></sup> は、最初の 2 本の棒 (ΔH<sup></sup> と −TΔS<sup></sup>) の和です。エントロピーの項は温度とともに大きくなります。水の ΔG<sup></sup> は 298 K では +8.6 kJ mol<sup>−1</sup> なので沸騰しませんが、373 K (100 °C) ではほぼ 0 になり、液体と蒸気がつり合います。データ：このページの値。",
+    "ΔG<sup>⦵</sup> is the sum of the first two bars (ΔH<sup>⦵</sup> and −TΔS<sup>⦵</sup>). The entropy term grows with temperature: for water, ΔG<sup>⦵</sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup>⦵</sup> は、最初の 2 本の棒 (ΔH<sup>⦵</sup> と −TΔS<sup>⦵</sup>) の和です。エントロピーの項は温度とともに大きくなります。水の ΔG<sup>⦵</sup> は 298 K では +8.6 kJ mol<sup>−1</sup> なので沸騰しませんが、373 K (100 °C) ではほぼ 0 になり、液体と蒸気がつり合います。データ：このページの値。",
 
     // Gibbs energy: combining ΔH and ΔS > try it > p
     "For <span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.": "<span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span> では、ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup>、ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup> です。298 K での ΔG<sup>⦵</sup> を計算しなさい。",
@@ -754,7 +754,7 @@ S1.i18n.register('ja', 'r1-4', {
     "each step of 5.7 kJ mol⁻¹ changes K by a factor of 10": "5.7 kJ mol⁻¹ ごとに K が 10 倍変わる",
 
     // Gibbs energy and equilibrium > figcaption
-    "ΔG<sup></sup> and K at 298 K, from ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup></sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K での ΔG<sup></sup> と K。ΔG<sup></sup> = −<i>RT</i> ln <i>K</i> から求めたもので、R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> です。目盛りは指数的で、5.7 kJ mol<sup>−1</sup> ごとに K が 10 倍または 10 分の 1 になります。±40 kJ mol<sup>−1</sup> という中程度の ΔG<sup></sup> でも、平衡はすでに大きく一方に偏ります。",
+    "ΔG<sup>⦵</sup> and K at 298 K, from ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup>⦵</sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K での ΔG<sup>⦵</sup> と K。ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> から求めたもので、R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> です。目盛りは指数的で、5.7 kJ mol<sup>−1</sup> ごとに K が 10 倍または 10 分の 1 になります。±40 kJ mol<sup>−1</sup> という中程度の ΔG<sup>⦵</sup> でも、平衡はすでに大きく一方に偏ります。",
 
     // Gibbs energy and equilibrium > widget > data-title attribute
     "ΔG⦵ and K converter": "ΔG⦵ と K の変換",

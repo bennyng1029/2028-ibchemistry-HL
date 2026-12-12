@@ -881,7 +881,7 @@ S1.i18n.register('ko', 'r3-1h', {
     "before and after equivalence": "당량점 전과 후",
 
     // pH curves for all four combinations > common mistake > p
-    "Wrong idea: “p<i>K</i><sub>a</sub> is the pH at the equivalence point.” It is the pH at the <em>half</em>-equivalence point. At equivalence there is no HA left, only A<sup>−</sup>.": "잘못된 생각: “p<i>K</i><sub>a</sub>는 당량점의 pH이다.” 반당량점의 pH가 바로 그 값이에요. 당량점에는 HA가 남아 있지 않고 A<sup>−</sup>만 있어요.",
+    "Wrong idea: “p<i>K</i><sub>a</sub> is the pH at the equivalence point.” It is the pH at the <em>half</em>-equivalence point. At equivalence there is no HA left, only A<sup>−</sup>.": "잘못된 생각: “p<i>K</i><sub>a</sub>는 당량점의 pH이다.” pH가 그 값이 되는 곳은 <em>반</em>당량점이에요. 당량점에는 HA가 남아 있지 않고 A<sup>−</sup>만 있어요.",
 
     // pH curves for all four combinations > worked example > data-kicker attribute
     "Worked example 6": "예제 6",

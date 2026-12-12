@@ -331,7 +331,7 @@ S1.i18n.register('ko', 'r1-4', {
     "Fewer moles of gas, so the entropy falls.": "기체의 몰수가 줄어서 엔트로피가 감소한다.",
 
     // Calculating ΔS⦵ from standard entropies > figcaption
-    "The worked example drawn to scale. Each block is a coefficient times S<sup>⦵</sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup>⦵</sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "",
+    "The worked example drawn to scale. Each block is a coefficient times S<sup>⦵</sup>, in J K<sup>−1</sup> mol<sup>−1</sup>. The products are shorter than the reactants, so ΔS<sup>⦵</sup> is negative. Note that the elements N<sub>2</sub> and H<sub>2</sub> have large, non-zero blocks.": "예제를 축척에 맞게 그린 그림입니다. 각 블록은 계수 × S<sup>⦵</sup>이며 단위는 J K<sup>−1</sup> mol<sup>−1</sup>입니다. 생성물이 반응물보다 짧으므로 ΔS<sup>⦵</sup>는 음수입니다. 원소인 N<sub>2</sub>와 H<sub>2</sub>의 블록이 크고 0이 아니라는 점에 주목하세요.",
 
     // Calculating ΔS⦵ from standard entropies > try it > p
     "Calculate ΔS<sup>⦵</sup> for the decomposition of calcium carbonate, <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>. Use the data in the table. Include the sign.": "탄산 칼슘의 분해 <span class=\"chem\">CaCO3(s) -&gt; CaO(s) + CO2(g)</span>의 ΔS<sup>⦵</sup>를 계산하시오 (calculate). 표의 자료를 쓰고, 부호도 포함하세요.",
@@ -428,7 +428,7 @@ S1.i18n.register('ko', 'r1-4', {
     "kJ mol⁻¹ (left of 0: negative, right: positive)": "kJ mol⁻¹ (0의 왼쪽은 음수, 오른쪽은 양수)",
 
     // Gibbs energy: combining ΔH and ΔS > figcaption
-    "ΔG<sup>⦵</sup> is the sum of the first two bars (ΔH<sup>⦵</sup> and −TΔS<sup>⦵</sup>). The entropy term grows with temperature: for water, ΔG<sup>⦵</sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "",
+    "ΔG<sup>⦵</sup> is the sum of the first two bars (ΔH<sup>⦵</sup> and −TΔS<sup>⦵</sup>). The entropy term grows with temperature: for water, ΔG<sup>⦵</sup> is +8.6 kJ mol<sup>−1</sup> at 298 K, so it does not boil, but it is almost zero at 373 K (100 °C), where liquid and vapour are in balance. Data: the values on this page.": "ΔG<sup>⦵</sup>는 처음 두 막대(ΔH<sup>⦵</sup>와 −TΔS<sup>⦵</sup>)의 합입니다. 엔트로피 항은 온도가 높을수록 커집니다. 물의 ΔG<sup>⦵</sup>는 298 K에서 +8.6 kJ mol<sup>−1</sup>이므로 끓지 않지만, 액체와 기체가 평형을 이루는 373 K(100 °C)에서는 거의 0입니다. 자료: 이 쪽의 값을 사용했습니다.",
 
     // Gibbs energy: combining ΔH and ΔS > try it > p
     "For <span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>, ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup> and ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate ΔG<sup>⦵</sup> at 298 K.": "<span class=\"chem\">N2(g) + 3H2(g) -&gt; 2NH3(g)</span>에서 ΔH<sup>⦵</sup> = −91.8 kJ mol<sup>−1</sup>이고 ΔS<sup>⦵</sup> = −198.1 J K<sup>−1</sup> mol<sup>−1</sup>이에요. 298 K에서 ΔG<sup>⦵</sup>를 계산하시오 (calculate).",
@@ -754,7 +754,7 @@ S1.i18n.register('ko', 'r1-4', {
     "each step of 5.7 kJ mol⁻¹ changes K by a factor of 10": "5.7 kJ mol⁻¹마다 K가 10배",
 
     // Gibbs energy and equilibrium > figcaption
-    "ΔG<sup>⦵</sup> and K at 298 K, from ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup>⦵</sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "",
+    "ΔG<sup>⦵</sup> and K at 298 K, from ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i> with R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>. The scale is exponential: every 5.7 kJ mol<sup>−1</sup> multiplies or divides K by 10. A moderate ΔG<sup>⦵</sup> of ±40 kJ mol<sup>−1</sup> already means a very one-sided equilibrium.": "298 K에서의 ΔG<sup>⦵</sup>와 K입니다. ΔG<sup>⦵</sup> = −<i>RT</i> ln <i>K</i>이고 R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>입니다. 눈금은 지수적입니다. 5.7 kJ mol<sup>−1</sup>마다 K가 10배가 되거나 10분의 1이 됩니다. ΔG<sup>⦵</sup>가 ±40 kJ mol<sup>−1</sup> 정도로 크지 않아도 평형은 이미 한쪽으로 크게 치우칩니다.",
 
     // Gibbs energy and equilibrium > widget > data-title attribute
     "ΔG⦵ and K converter": "ΔG⦵와 K 변환기",

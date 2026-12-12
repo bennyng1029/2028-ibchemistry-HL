@@ -48,7 +48,7 @@ S1.i18n.register('ko', 'r3-1', {
     "Explain the difference between strong and weak acids and bases in terms of the extent of ionization, and name the common strong acids and bases.": "이온화 정도를 바탕으로 강산·약산과 강염기·약염기의 차이를 설명하고, 흔한 강산과 강염기의 이름을 쓴다.",
 
     // What you need to be able to do > checklist > span
-    "Describe how pH, conductivity and rate of reaction distinguish a strong acid from a weak acid of the same concentration.": "pH, 전기 전도도, 반응 속도로 농도가 같은 강산과 약산을 어떻게 구별하는지 서술한다.",
+    "Describe how pH, conductivity and rate of reaction distinguish a strong acid from a weak acid of the same concentration.": "pH, 전기 전도성, 반응 속도로 농도가 같은 강산과 약산을 어떻게 구별하는지 서술한다.",
 
     // What you need to be able to do > checklist > span
     "Write equations for the reactions of acids with metal oxides, metal hydroxides, carbonates and hydrogencarbonates.": "산이 금속 산화물, 금속 수산화물, 탄산염, 탄산수소염과 반응하는 반응식을 쓴다.",
@@ -124,7 +124,7 @@ S1.i18n.register('ko', 'r3-1', {
     "Finding the acid and the base": "산과 염기 찾기",
 
     // Brønsted–Lowry acids and bases > p
-    "Follow the proton. Compare each species on the left with the species on the right that has one H<sup>+</sup> more or one H<sup>+</sup> fewer.": "양성자를 따라가 보세요. 왼쪽의 각 화학종을 오른쪽에서 H<sup>+</sup>가 1개 더 많거나 1개 더 적은 화학종과 비교해요.",
+    "Follow the proton. Compare each species on the left with the species on the right that has one H<sup>+</sup> more or one H<sup>+</sup> fewer.": "양성자를 따라가 보세요. 왼쪽의 각 화학종을 오른쪽에서 H<sup>+</sup>가 1개 더 많거나 H<sup>+</sup>가 1개 더 적은 화학종과 비교해요.",
 
     // Brønsted–Lowry acids and bases > p
     "<span class=\"chem\">NH3</span> becomes <span class=\"chem\">NH4+</span>: it gained a proton, so it is the base. <span class=\"chem\">H2O</span> becomes <span class=\"chem\">OH-</span>: it lost a proton, so here water is the acid.": "<span class=\"chem\">NH3</span>는 <span class=\"chem\">NH4+</span>가 돼요. 양성자를 얻었으니 염기예요. <span class=\"chem\">H2O</span>는 <span class=\"chem\">OH-</span>가 돼요. 양성자를 잃었으니 여기서 물은 산이에요.",
@@ -348,7 +348,7 @@ S1.i18n.register('ko', 'r3-1', {
     "The <b>higher</b> the [H<sup>+</sup>], the <b>lower</b> the pH.": "[H<sup>+</sup>]가 <b>높을수록</b> pH는 <b>낮아요</b>.",
 
     // The pH scale > li
-    "A change of <b>one</b> pH unit is a <b>tenfold</b> change in [H<sup>+</sup>]. A solution of pH 3 has ten times the [H<sup>+</sup>] of one with pH 4, and 1000 times the [H<sup>+</sup>] of one with pH 6.": "pH가 <b>1</b> 단위 변하면 [H<sup>+</sup>]는 <b>10배</b> 변해요. pH 3인 용액의 [H<sup>+</sup>]는 pH 4인 용액의 10배이고, pH 6인 용액의 1000배예요.",
+    "A change of <b>one</b> pH unit is a <b>tenfold</b> change in [H<sup>+</sup>]. A solution of pH 3 has ten times the [H<sup>+</sup>] of one with pH 4, and 1000 times the [H<sup>+</sup>] of one with pH 6.": "pH가 <b>1</b> 단위 변하면 [H<sup>+</sup>]는 <b>10배</b> 변해요. pH 3인 용액은 pH 4인 용액보다 [H<sup>+</sup>]가 10배 크고, pH 6인 용액보다 [H<sup>+</sup>]가 1000배 커요.",
 
     // The pH scale > li
     "At 298 K, acidic solutions have pH below 7, neutral solutions pH 7 and alkaline solutions pH above 7.": "298 K에서 산성 용액은 pH가 7보다 작고, 중성 용액은 pH 7이고, 염기성 용액은 pH가 7보다 커요.",
@@ -783,7 +783,7 @@ S1.i18n.register('ko', 'r3-1', {
     "higher [H<sup>+</sup>] in the strong acid": "강산의 [H<sup>+</sup>]가 더 높음",
 
     // Strong and weak acids and bases > table > th
-    "electrical conductivity": "전기 전도도",
+    "electrical conductivity": "전기 전도성",
 
     // Strong and weak acids and bases > table > td
     "more ions carry the current": "더 많은 이온이 전류를 운반함",
@@ -807,7 +807,7 @@ S1.i18n.register('ko', 'r3-1', {
     "same": "같음",
 
     // Strong and weak acids and bases > table > td
-    "same amount of acid; the weak acid’s equilibrium shifts to release more H<sup>+</sup> as it is used up": "산의 양이 같음. 약산은 H<sup>+</sup>가 소모되면 평형이 이동해서 더 많은 H<sup>+</sup>를 내놓음",
+    "same amount of acid; the weak acid’s equilibrium shifts to release more H<sup>+</sup> as it is used up": "산의 양이 같음. 약산은 산이 소모되면 평형이 이동해서 H<sup>+</sup>를 더 내놓음",
 
     // Strong and weak acids and bases > table > th
     "amount of alkali needed to neutralize it": "중화하는 데 필요한 알칼리의 양",
@@ -825,7 +825,7 @@ S1.i18n.register('ko', 'r3-1', {
     "“A weak acid makes less hydrogen gas with magnesium” is wrong if the acid amounts are equal. It makes the same volume, just more slowly. Also, “strong” does not mean “concentrated”, and “weak” does not mean “dilute”.": "“약산은 마그네슘과 반응해서 수소 기체를 더 적게 만든다”는 산의 양이 같으면 틀린 말이에요. 부피는 같고 더 천천히 만들 뿐이에요. 또 “강하다”는 “진하다”는 뜻이 아니고, “약하다”는 “묽다”는 뜻이 아니에요.",
 
     // Strong and weak acids and bases > exam tip (shown in English + translation) > p
-    "When you compare a strong and a weak acid, say “of the <b>same concentration</b>”, and link the observation to [H<sup>+</sup>] or to the number of ions: “HCl is completely ionized, so it has a higher [H<sup>+</sup>] than ethanoic acid of the same concentration. So it has a lower pH, a higher conductivity and reacts faster with magnesium.”": "강산과 약산을 비교할 때는 “<b>같은 농도</b>의”라고 말하고, 관찰한 것을 [H<sup>+</sup>]나 이온 수와 연결하세요. “HCl은 완전히 이온화하므로 같은 농도의 ethanoic acid보다 [H<sup>+</sup>]가 높다. 그래서 pH가 더 낮고 전기 전도도가 더 높으며 마그네슘과 더 빨리 반응한다.”",
+    "When you compare a strong and a weak acid, say “of the <b>same concentration</b>”, and link the observation to [H<sup>+</sup>] or to the number of ions: “HCl is completely ionized, so it has a higher [H<sup>+</sup>] than ethanoic acid of the same concentration. So it has a lower pH, a higher conductivity and reacts faster with magnesium.”": "강산과 약산을 비교할 때는 “<b>같은 농도</b>의”라고 말하고, 관찰한 것을 [H<sup>+</sup>]나 이온 수와 연결하세요. “HCl은 완전히 이온화하므로 같은 농도의 ethanoic acid보다 [H<sup>+</sup>]가 높다. 그래서 pH가 더 낮고 전기 전도성가 더 높으며 마그네슘과 더 빨리 반응한다.”",
 
     // Strong and weak acids and bases > not needed for IB > p
     "At SL, strength is qualitative. Calculating the pH of a weak acid or base with <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub> or p<i>K</i><sub>b</sub> is Additional HL (Reactivity 3.1.10–3.1.11). Do not treat <span class=\"chem\">H2SO4</span> as giving two H<sup>+</sup> ions in a pH calculation unless the question tells you to.": "SL에서 세기는 정성적으로만 다뤄요. <i>K</i><sub>a</sub>, <i>K</i><sub>b</sub>, p<i>K</i><sub>a</sub>, p<i>K</i><sub>b</sub>로 약산이나 약염기의 pH를 계산하는 것은 HL 추가 내용(Reactivity 3.1.10–3.1.11)이에요. 문제에서 지시하지 않는 한, pH 계산에서 <span class=\"chem\">H2SO4</span>가 H<sup>+</sup> 이온 2개를 내놓는 것으로 다루지 마세요.",
@@ -1510,7 +1510,7 @@ S1.i18n.register('ko', 'r3-1', {
     "Ionized, weak": "이온화한 비율, 약한 쪽",
 
     // widget string (assets/js/widgets-r3-1.js)
-    "Conductivity, weak vs strong": "전기 전도도, 약한 쪽과 강한 쪽 비교",
+    "Conductivity, weak vs strong": "전기 전도성, 약한 쪽과 강한 쪽 비교",
 
     // widget string (assets/js/widgets-r3-1.js)
     "Also": "그 밖에",
