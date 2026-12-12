@@ -701,6 +701,36 @@ S1.i18n.register('ja', 'lab-organic', {
     "Check": "答え合わせ",
 
     // widget string (assets/js/widgets-lab-organic.js)
+    "a sharp, vinegar smell": "鋭い酢のようなにおい",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene": "Hex-1-ene",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Ethanol (primary)": "Ethanol（第一級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-1-ol (primary)": "Propan-1-ol（第一級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-2-ol (secondary)": "Propan-2-ol（第二級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "2-Methylpropan-2-ol (tertiary)": "2-Methylpropan-2-ol（第三級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hexane (alkane)": "Hexane（アルカン）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexane (alkane)": "Cyclohexane（アルカン）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene (alkene)": "Hex-1-ene（アルケン）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexene (alkene)": "Cyclohexene（アルケン）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
     "Alcohol (2.0 cm³)": "アルコール (2.0 cm³)",
 
     // widget string (assets/js/widgets-lab-organic.js)

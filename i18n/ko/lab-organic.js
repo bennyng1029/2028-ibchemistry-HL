@@ -701,6 +701,36 @@ S1.i18n.register('ko', 'lab-organic', {
     "Check": "확인",
 
     // widget string (assets/js/widgets-lab-organic.js)
+    "a sharp, vinegar smell": "코를 찌르는 식초 냄새",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene": "Hex-1-ene",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Ethanol (primary)": "Ethanol(1차)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-1-ol (primary)": "Propan-1-ol(1차)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-2-ol (secondary)": "Propan-2-ol(2차)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "2-Methylpropan-2-ol (tertiary)": "2-Methylpropan-2-ol(3차)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hexane (alkane)": "Hexane(알케인)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexane (alkane)": "Cyclohexane(알케인)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene (alkene)": "Hex-1-ene(알켄)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexene (alkene)": "Cyclohexene(알켄)",
+
+    // widget string (assets/js/widgets-lab-organic.js)
     "Alcohol (2.0 cm³)": "알코올 (2.0 cm³)",
 
     // widget string (assets/js/widgets-lab-organic.js)

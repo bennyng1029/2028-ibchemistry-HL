@@ -701,6 +701,36 @@ S1.i18n.register('zh-Hant', 'lab-organic', {
     "Check": "檢查",
 
     // widget string (assets/js/widgets-lab-organic.js)
+    "a sharp, vinegar smell": "刺鼻的醋味",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene": "Hex-1-ene",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Ethanol (primary)": "Ethanol（一級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-1-ol (primary)": "Propan-1-ol（一級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Propan-2-ol (secondary)": "Propan-2-ol（二級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "2-Methylpropan-2-ol (tertiary)": "2-Methylpropan-2-ol（三級）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hexane (alkane)": "Hexane（烷）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexane (alkane)": "Cyclohexane（烷）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Hex-1-ene (alkene)": "Hex-1-ene（烯）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
+    "Cyclohexene (alkene)": "Cyclohexene（烯）",
+
+    // widget string (assets/js/widgets-lab-organic.js)
     "Alcohol (2.0 cm³)": "醇 (2.0 cm³)",
 
     // widget string (assets/js/widgets-lab-organic.js)

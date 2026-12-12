@@ -63,7 +63,7 @@ practice.html               mixed practice across all topics, with filters and m
 labs.html                   the labs, grouped by strand, with progress
 topics/<id>.html            one page per topic: s1-1 … s1-5, s2-1, s2-2, s2-2h, s2-3, s2-4, s3-1, s3-2, s3-2h,
                             r1-1 … r1-4, r2-1, r2-2, r2-2h, r2-3, r3-1, r3-1h, r3-2, r3-2h, r3-3, r3-4, r3-4h
-labs/<id>.html              one page per lab: lab-separation, lab-chromatography … lab-periodicity
+labs/<id>.html              one page per lab: lab-separation, lab-chromatography … lab-organic (18 labs)
 assets/css/site.css         the design system (tokens, light and dark themes, all components)
 assets/js/chem.js           formulas, numbers, sig figs, answer checking, constants, element table (Z = 1–118)
 assets/js/core.js           header and footer, theme, SL/HL switch, languages, progress, components, widget frame

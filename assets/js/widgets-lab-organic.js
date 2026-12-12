@@ -110,6 +110,8 @@
 
   S1.widgets.register('lab-organic.rig', function (w) {
     var F = fonts(w);
+    // Registers strings that are looked up through t(variable) further down, so the translation catalogue lists them.
+    void [t('a sharp, vinegar smell'), t('Hex-1-ene'), t('Ethanol (primary)'), t('Propan-1-ol (primary)'), t('Propan-2-ol (secondary)'), t('2-Methylpropan-2-ol (tertiary)'), t('Hexane (alkane)'), t('Cyclohexane (alkane)'), t('Hex-1-ene (alkene)'), t('Cyclohexene (alkene)')];
     var selAlc = w.select({ label: t('Alcohol (2.0 cm³)'), value: 'ethanol', onChange: clear, options: Object.keys(ALC).map(function (k) { return { value: k, label: t(ALC[k].name) }; }) });
     var selOx = w.select({ label: t('Reagent'), value: 'dich', onChange: clear, options: [
       { value: 'dich', label: t('Acidified potassium dichromate(VI), orange') }, { value: 'acid', label: t('Dilute sulfuric acid only (control)') }] });
