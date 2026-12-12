@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 14 Le Chatelier's principle and K | IB Chem Lab</title>
+<meta name="description" content="A guided virtual practical for IB Chemistry Reactivity 2.3: disturb the iron(III) thiocyanate and cobalt chloride equilibria, explain each colour change with Le Chatelier's principle, and at HL find Kc by colorimetry with an ICE table.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('s1.theme'),l=localStorage.getItem('s1.level');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(l==='sl')d.setAttribute('data-show','sl');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+/* Page-specific pieces for Lab 14. Tokens only. */
+.widget__controls > .control { max-width: 100%; min-width: 0; }
+.widget__controls .select { max-width: 100%; min-width: 0; width: 100%; }
+.labw-note { margin: 0.6rem 0 0; font-size: 0.92rem; color: var(--ink-2); max-width: none; }
+.labw-chart { margin-top: 0.75rem; }
+.labw-log { margin: 0.75rem 0 0; max-height: 18rem; overflow-y: auto; }
+.labw-log table, .labw-work table { margin: 0; }
+.labw-log .data th, .labw-log .data td, .labw-work .data th, .labw-work .data td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+.labw-work { margin-top: 0.75rem; }
+.labw-work:empty { display: none; }
+.labw-work .table-scroll { margin: 0.5rem 0; }
+</style>
+</head>
+<body data-page="lab-equilibrium">
+<div data-s1-header></div>
+<noscript><p class="noscript-note">This site needs JavaScript for its menu, quizzes and interactive diagrams. The explanations below still work without it. <a href="../index.html">Home</a></p></noscript>
+<main id="main">
+
+  <header class="topic-hero wrap">
+    <div data-s1-tile="lab-equilibrium"></div>
+    <div class="topic-hero__text">
+      <p class="eyebrow">Lab 14 · Reactivity 2.3</p>
+      <h1>Le Chatelier’s principle and the equilibrium constant</h1>
+      <p class="guiding"><span class="guiding__label">Guiding question</span>How can the extent of a reversible reaction be influenced, and how can we measure the equilibrium constant from a colour?</p>
+    </div>
+  </header>
+
+  <div class="topic-layout wrap">
+    <nav data-s1-toc aria-label="On this page"></nav>
+
+    <div class="topic-content">
+
+      <section class="topic-section" id="goals">
+        <h2>What you need to be able to do</h2>
+        <p>The qualitative investigation (Parts A and B) is SL and HL core: Reactivity 2.3.4. The reaction quotient <i>Q</i>, the ICE table and the colorimetry in Part C are Additional HL (Reactivity 2.3.5 and 2.3.6) and are marked. Tick each item when you can do it without help.</p>
+        <ul class="checklist" data-s1-checklist="lab-equilibrium">
+          <li data-id="plan" data-level="sl">Plan a qualitative investigation of an equilibrium: name the independent, dependent and controlled variables, and give real safety precautions.</li>
+          <li data-id="predict" data-level="sl">Predict how the position of equilibrium shifts when a concentration or the temperature changes, and say what happens to the colour.</li>
+          <li data-id="explain" data-level="sl">Explain each shift with Le Châtelier’s principle, including the effect of a precipitate that removes an ion.</li>
+          <li data-id="k-temp" data-level="sl">State which change alters the value of <i>K</i> (temperature only) and use the colour change to decide whether the forward reaction is exothermic or endothermic.</li>
+          <li data-id="record" data-level="sl">Record observations as a table of the change made, the colour before and after, and the shift.</li>
+          <li data-id="q-vs-k" data-level="ahl">Calculate <i>Q</i> just after a disturbance and compare it with <i>K</i> to give the direction of net reaction.</li>
+          <li data-id="calibrate" data-level="ahl">Make a calibration graph for a coloured complex, using a large excess of one reagent so that the other is used up.</li>
+          <li data-id="ice" data-level="ahl">Use an ICE table with the absorbance data to find the equilibrium concentrations and <i>K</i><sub>c</sub>.</li>
+          <li data-id="uncertainty" data-level="ahl">Propagate the uncertainties into <i>K</i><sub>c</sub>, and decide whether the percentage error is larger than the percentage uncertainty.</li>
+          <li data-id="evaluate" data-level="sl">Identify systematic and random errors in these methods and suggest realistic improvements.</li>
+        </ul>
+      </section>
+
+      <section class="topic-section" id="background" data-toc="The chemistry behind it">
+        <span class="section-code">Reactivity 2.3.4</span>
+        <h2>The chemistry behind it</h2>
+        <p>Two reversible reactions give colour changes that you can see. In the first, the pale yellow hexaaqua iron(III) ion and thiocyanate ions make a deep red complex ion.</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">Fe^3+(aq) + SCN-(aq) &lt;=&gt; [Fe(SCN)]^2+(aq)</span></div>
+          <dl class="eq__legend">
+            <div><dt>Fe<sup>3+</sup></dt><dd>pale yellow in dilute solution</dd></div>
+            <div><dt>[Fe(SCN)]<sup>2+</sup></dt><dd>red</dd></div>
+          </dl>
+        </div>
+        <p>In the second, the pink hexaaquacobalt(II) ion changes into a blue chloride complex when there is plenty of chloride ion. This is the same system as on the <a href="../topics/r2-3.html#le-chatelier">topic page</a>.</p>
+        <div class="eq">
+          <div class="eq__formula"><span class="chem">[Co(H2O)6]^2+(aq) + 4Cl-(aq) &lt;=&gt; [CoCl4]^2-(aq) + 6H2O(l)</span></div>
+          <dl class="eq__legend">
+            <div><dt>[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></dt><dd>pink</dd></div>
+            <div><dt>[CoCl<sub>4</sub>]<sup>2−</sup></dt><dd>blue</dd></div>
+          </dl>
+        </div>
+        <p>Because the colours are so different, a change in the <em>position of equilibrium</em> can be seen as a change of colour. A tube that deepens in red has more of the complex; a tube that fades has less.</p>
+        <aside class="callout callout--key">
+          <p><dfn data-def="If a system at equilibrium is subjected to a change, the position of equilibrium shifts in the direction that partially counteracts the change.">Le Châtelier’s principle</dfn>: when a change is made to a system at equilibrium, the position of equilibrium shifts so as to partly oppose the change. Only a change of temperature alters the value of <i>K</i>.</p>
+        </aside>
+        <ul>
+          <li><strong>Adding a reactant</strong> (or removing a product) shifts the position to the right. Removing a reactant, for example by precipitating it, shifts the position to the left.</li>
+          <li><strong>Raising the temperature</strong> favours the endothermic direction; lowering it favours the exothermic direction. <i>K</i> changes, because it depends on temperature.</li>
+          <li><strong>Diluting</strong> lowers all the concentrations. The side with more dissolved particles is favoured.</li>
+        </ul>
+        <p>The full story is in <a href="../topics/r2-3.html#le-chatelier">Le Châtelier’s principle</a> and, for the equilibrium law, <a href="../topics/r2-3.html">Reactivity 2.3</a>.</p>
+
+        <div data-level="ahl">
+          <h3>Q and K</h3>
+          <p>Straight after a disturbance the mixture is no longer at equilibrium. The <dfn data-def="The equilibrium expression evaluated with the concentrations at any moment, not only at equilibrium.">reaction quotient</dfn>, <i>Q</i>, uses the same expression as <i>K</i> with the concentrations at that moment.</p>
+          <div class="eq">
+            <div class="eq__formula"><i>Q</i> = [[Fe(SCN)]<sup>2+</sup>] ÷ ([Fe<sup>3+</sup>][SCN<sup>−</sup>])</div>
+            <dl class="eq__legend">
+              <div><dt>Q &lt; K</dt><dd>net reaction goes to the right (forward)</dd></div>
+              <div><dt>Q = K</dt><dd>the system is at equilibrium</dd></div>
+              <div><dt>Q &gt; K</dt><dd>net reaction goes to the left (reverse)</dd></div>
+            </dl>
+          </div>
+          <p>Adding Fe<sup>3+</sup> makes the denominator bigger, so <i>Q</i> &lt; <i>K</i> and the forward reaction runs. Removing SCN<sup>−</sup> makes the denominator smaller, so <i>Q</i> &gt; <i>K</i> and the reverse reaction runs. Le Châtelier’s principle gives the same answers: <i>Q</i> against <i>K</i> is the quantitative version.</p>
+          <p>The equilibrium constant can also be found from experiment. The complex is the only coloured species that matters, so its concentration at equilibrium can be read from the absorbance of the solution in a colorimeter. An ICE table then gives the other concentrations and <i>K</i><sub>c</sub>.</p>
+        </div>
+      </section>
+
+      <section class="topic-section" id="plan" data-toc="Aim, variables and safety">
+        <h2>Aim, variables and safety</h2>
+        <p><strong>Aim:</strong> to investigate how changes in concentration and temperature shift the position of two equilibria, to explain the observations with Le Châtelier’s principle, and (HL) to determine <i>K</i><sub>c</sub> for the iron(III) thiocyanate equilibrium from absorbance measurements.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Variables</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Parts A and B: qualitative tests</th><th scope="col" data-level="ahl" data-no-badge>Part C (HL): colorimetry</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Independent</th><td>the disturbance made to the tube (reagent added, or temperature)</td><td data-level="ahl" data-no-badge>the starting concentration of SCN<sup>−</sup> (calibration) and of Fe<sup>3+</sup> (mixtures)</td></tr>
+              <tr><th scope="row">Dependent</th><td>the colour of the solution, and so the position of equilibrium</td><td data-level="ahl" data-no-badge>the absorbance of the solution at one wavelength</td></tr>
+              <tr><th scope="row">Controlled</th><td>the volume and composition of the starting mixture; the same volume of each reagent; a white background and the same lighting; the same time left to reach equilibrium</td><td data-level="ahl" data-no-badge>the same filter and cuvette; the temperature (25 °C); the total volume (10.00 cm<sup>3</sup>) and acid concentration; zeroing with the right blank each time</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Equipment</h3>
+        <ul>
+          <li>Test tubes in a rack, a white tile or sheet of paper as background, droppers or 1 cm<sup>3</sup> graduated pipettes, a thermometer</li>
+          <li>Water baths at about 50 °C and 80 °C (a kettle and beakers), and an ice–water bath</li>
+          <li>Iron(III) nitrate solution, 0.0200 mol dm<sup>−3</sup> (in 0.1 mol dm<sup>−3</sup> nitric acid), and a stronger one, 0.100 mol dm<sup>−3</sup>; potassium thiocyanate solutions, 0.00200 and 0.0100 mol dm<sup>−3</sup>; silver nitrate, 0.00500 mol dm<sup>−3</sup>; sodium hydroxide, 1.00 mol dm<sup>−3</sup></li>
+          <li>A violet solution of cobalt(II) chloride (about 0.02 mol dm<sup>−3</sup>) in 2 mol dm<sup>−3</sup> chloride; concentrated hydrochloric acid; silver nitrate, 2.0 mol dm<sup>−3</sup> (all dispensed by your teacher)</li>
+          <li><span data-level="ahl" data-no-badge>HL: colorimeter with a blue filter (about 450 nm) and 1.00 cm cuvettes, a burette, a 1 cm<sup>3</sup> graduated pipette, 10.00 cm<sup>3</sup> volumetric flasks, 0.100 mol dm<sup>−3</sup> nitric acid</span></li>
+        </ul>
+
+        <aside class="callout callout--safety">
+          <p>Wear eye protection throughout. <b>Concentrated hydrochloric acid</b> is corrosive and its fumes irritate the lungs: use it only in a fume cupboard, one or two drops at a time, and wear gloves.</p>
+          <p><b>Cobalt(II) chloride</b> is toxic if swallowed, can cause an allergic skin reaction and may cause cancer if inhaled. Use only the solution, avoid skin contact, and wash your hands afterwards. <b>Silver nitrate</b> stains skin black; the 0.00500 mol dm<sup>−3</sup> solution irritates the eyes and skin, but the 2.0 mol dm<sup>−3</sup> solution is corrosive and oxidising, so wear gloves. <b>Sodium hydroxide</b> solution (1.00 mol dm<sup>−3</sup>) is corrosive to the eyes and skin: wear gloves. <b>Potassium thiocyanate</b> is harmful if swallowed, and it gives off toxic gases with strong acid: never pour thiocyanate waste into a container that holds acid.</p>
+          <p>Hot water baths (up to 80 °C) can scald. Warm tubes in the bath in a rack or with a holder; do not heat the tubes over a flame. Put cobalt and silver waste in the labelled waste container, not down the sink.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="method" data-toc="Method">
+        <h2>Method</h2>
+        <h3>Part A: iron(III) thiocyanate</h3>
+        <ol>
+          <li>Mix 5.0 cm<sup>3</sup> of 0.0200 mol dm<sup>−3</sup> Fe<sup>3+</sup> with 5.0 cm<sup>3</sup> of 0.00200 mol dm<sup>−3</sup> SCN<sup>−</sup> in a test tube. Record the colour against a white background. <em>Why:</em> this is the control tube you compare everything with.</li>
+          <li>Make the same 10 cm<sup>3</sup> mixture in eight tubes in all. Keep one unchanged as a colour reference.</li>
+          <li>Add, one change per tube, 1 cm<sup>3</sup> of Fe<sup>3+</sup> (0.100 mol dm<sup>−3</sup>); 1 cm<sup>3</sup> of SCN<sup>−</sup> (0.0100 mol dm<sup>−3</sup>); 1 cm<sup>3</sup> of Ag<sup>+</sup> (0.00500 mol dm<sup>−3</sup>); 1 cm<sup>3</sup> of OH<sup>−</sup> (1.00 mol dm<sup>−3</sup>); and 4 cm<sup>3</sup> of water. <em>Why:</em> one change at a time. The four reagent tubes each get the same volume (1 cm<sup>3</sup>); the 4 cm<sup>3</sup> of water shows how much fading is only dilution.</li>
+          <li>Mix gently, wait about 30 s, and compare each tube with the reference. Record the colour and any precipitate.</li>
+          <li>Warm one tube in the 50 °C bath and cool another in the ice bath, for 2 min each. Compare with the reference at room temperature.</li>
+        </ol>
+        <h3>Part B: cobalt(II) chloride</h3>
+        <ol>
+          <li>Pour 10 cm<sup>3</sup> of the violet cobalt solution into each of four tubes. Keep one as a reference.</li>
+          <li>In a fume cupboard add 1 cm<sup>3</sup> of concentrated hydrochloric acid to one tube; add 1 cm<sup>3</sup> of 2.0 mol dm<sup>−3</sup> silver nitrate to another; add 4 cm<sup>3</sup> of water to a third. Mix and compare each with the reference.</li>
+          <li>Warm a further tube in the 80 °C bath and cool another in ice, for 2 min each. <em>Why:</em> the temperature is changed without adding anything, so the concentrations do not change and any colour change is a change of <i>K</i>.</li>
+        </ol>
+        <div data-level="ahl">
+          <h3>Part C (HL): finding <i>K</i><sub>c</sub> by colorimetry</h3>
+          <ol>
+            <li><strong>Calibration.</strong> Make five standards. Each contains 5.00 cm<sup>3</sup> of 0.400 mol dm<sup>−3</sup> Fe<sup>3+</sup> (in 0.1 mol dm<sup>−3</sup> HNO<sub>3</sub>) and 0.20, 0.40, 0.60, 0.80 or 1.00 cm<sup>3</sup> of 2.00 × 10<sup>−3</sup> mol dm<sup>−3</sup> SCN<sup>−</sup>, made up to 10.00 cm<sup>3</sup> with the acid. <em>Why:</em> with such a large excess of Fe<sup>3+</sup> almost all the SCN<sup>−</sup> is converted, so [[Fe(SCN)]<sup>2+</sup>] is very close to the starting [SCN<sup>−</sup>].</li>
+            <li>Zero the colorimeter with a blank that has the same Fe<sup>3+</sup> and acid but no SCN<sup>−</sup>. Measure the absorbance of each standard and plot absorbance against starting [SCN<sup>−</sup>].</li>
+            <li><strong>Mixtures.</strong> Make five more tubes, each with 1.00 cm<sup>3</sup> of 2.00 × 10<sup>−3</sup> mol dm<sup>−3</sup> SCN<sup>−</sup> and 1.00, 2.00, 3.00, 4.00 or 5.00 cm<sup>3</sup> of 0.0200 mol dm<sup>−3</sup> Fe<sup>3+</sup>, made up to 10.00 cm<sup>3</sup> with the acid. Leave them at 25 °C for 10 min, zero with a matching blank for each, and read the absorbance. <em>Why:</em> here Fe<sup>3+</sup> is not in huge excess, so there is a real equilibrium mixture.</li>
+            <li>Use the calibration line to turn each absorbance into the equilibrium [[Fe(SCN)]<sup>2+</sup>], then use an ICE table to find the other two concentrations and <i>K</i><sub>c</sub>.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="topic-section" id="experiment" data-toc="Run the experiment">
+        <h2>Run the experiment</h2>
+        <h3>Parts A and B: disturb the equilibrium</h3>
+        <p>Choose a system, a disturbance and an amount. Say what you expect, then press “Apply the change”. The three tubes show the mixture before the change, just after the change (before it has had time to shift) and at the new equilibrium. The colour is also written in words and the graph shows the concentrations against time. Change the tube again to build up a log.</p>
+
+        <figure data-s1-widget="lab-equilibrium.rig" data-title="Disturbing an equilibrium" data-system="fe">
+          <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It lets you add reagents, dilute, heat or cool an equilibrium mixture, and shows the colour change and the shift.</p>
+          <figcaption>The solution colours in the drawing are computed from the concentrations in the tube, with made-up absorptivities that give the familiar hues; they are an approximation of what you would see. Each run gives a slightly different value of <i>K</i>, as in a real sample. The graph’s sloping part is drawn with an illustrative time constant: both equilibria in real tubes settle in seconds. The model uses illustrative enthalpy changes of −20 kJ mol<sup>−1</sup> (iron) and +50 kJ mol<sup>−1</sup> (cobalt); they are not data-booklet values.</figcaption>
+        </figure>
+
+        <h3>Runs to try</h3>
+        <ol>
+          <li>Iron system. Predict, then add Fe<sup>3+</sup>. Repeat with SCN<sup>−</sup>. Both shift the same way. Why?</li>
+          <li>Add Ag<sup>+</sup>, then OH<sup>−</sup>. Neither is in the equation, yet the red colour fades. Which species does each remove?</li>
+          <li>Add water. The colour fades. How much of that is only dilution? Compare with the “much paler” or “paler” wording and with the sloping part of the graph.</li>
+          <li>Warm to 75 °C, then cool to 5 °C. Does <i>K</i> change? Is the forward reaction exothermic or endothermic?</li>
+          <li>Cobalt system. Add Cl<sup>−</sup>, Ag<sup>+</sup> and water to a fresh tube, one at a time. Then heat and cool a fresh tube. Which direction is endothermic?</li>
+        </ol>
+
+        <aside class="callout callout--key">
+          <p>Adding a reagent can change the colour in two ways: by shifting the equilibrium and by diluting the mixture. The shift is what Le Châtelier’s principle predicts. The final colour of a diluted mixture is paler than it was before even when the shift is to the right. Look at the direction, not only at the depth of colour.</p>
+        </aside>
+
+        <div data-level="ahl">
+          <h3>Q against K</h3>
+          <p>Set concentrations and a temperature and see which way the net reaction goes. Start with the equilibrium values from the rig, then change one slider as if a reagent had just been added.</p>
+          <figure data-s1-widget="lab-equilibrium.qk" data-title="Q against K for the iron(III) thiocyanate system" data-no-badge>
+            <p class="widget__fallback">An interactive calculator appears here when JavaScript is on. It works out Q from three concentrations and compares it with K at the chosen temperature.</p>
+            <figcaption>K is 1.4 × 10<sup>2</sup> at 25 °C (a textbook value) and changes with temperature using an illustrative enthalpy change of −20 kJ mol<sup>−1</sup>. The scale is logarithmic.</figcaption>
+          </figure>
+
+          <h3>Part C: colorimetry and <i>K</i><sub>c</sub></h3>
+          <p>Measure the calibration standards, then the five mixtures. Draw the best-fit line and show the working. Try the other filters, and try zeroing with distilled water to see what goes wrong. A reading above 1.0 is marked, because colorimeters are not reliable there.</p>
+          <figure data-s1-widget="lab-equilibrium.colorimetry" data-title="Calibration and Kc by colorimetry" data-no-badge>
+            <p class="widget__fallback">An interactive experiment appears here when JavaScript is on. It measures the absorbance of calibration standards and equilibrium mixtures and calculates Kc with an ICE table.</p>
+            <figcaption>The colorimeter model gives absorbance proportional to the concentration of the complex, at a path length of 1.00 cm, with random noise and a small contribution from the Fe<sup>3+</sup> itself. The molar absorptivity at 447 nm is 4.7 × 10<sup>3</sup> dm<sup>3</sup> mol<sup>−1</sup> cm<sup>−1</sup> (a textbook-level value); at the other filters the values are model values. Each run uses a slightly different true <i>K</i>, and the pipettes deliver slightly different volumes.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="topic-section" id="processing" data-toc="Processing the data">
+        <h2>Processing the data</h2>
+
+        <div class="worked" data-s1-worked>
+          <h3 class="worked__title">Predicting and explaining a shift</h3>
+          <div class="worked__problem">
+            <p>A student adds a few drops of silver nitrate to a red equilibrium mixture of Fe<sup>3+</sup>, SCN<sup>−</sup> and [Fe(SCN)]<sup>2+</sup>. A white precipitate forms and the solution turns pale orange. Explain the observations.</p>
+          </div>
+          <ol class="worked__steps">
+            <li data-title="Say what the added ion does">
+              <p class="worked__why">Silver ions are not in the equilibrium, so look for a reaction with one of the species that is.</p>
+              <div class="worked__math">Ag<sup>+</sup>(aq) + SCN<sup>−</sup>(aq) → AgSCN(s)</div>
+            </li>
+            <li data-title="State the change to the equilibrium">
+              <p class="worked__why">The precipitate is the white solid you see, and it removes one reactant from the solution.</p>
+              <div class="worked__math">[SCN<sup>−</sup>] decreases</div>
+            </li>
+            <li data-title="Apply Le Châtelier">
+              <p class="worked__why">The system opposes the change by making more of what was removed. That is the reverse reaction.</p>
+              <div class="worked__math">position shifts to the left: [Fe(SCN)]<sup>2+</sup> → Fe<sup>3+</sup> + SCN<sup>−</sup></div>
+            </li>
+            <li data-title="Link to the observation and to K">
+              <p class="worked__why">Less red complex means a paler colour. Only temperature changes <i>K</i>.</p>
+              <div class="worked__math">colour fades to pale orange; <i>K</i> unchanged</div>
+            </li>
+          </ol>
+          <div class="worked__answer"><p>Ag<sup>+</sup> removes SCN<sup>−</sup> as AgSCN. The position shifts to the left, so there is less [Fe(SCN)]<sup>2+</sup> and the colour fades. <i>K</i> is unchanged because the temperature is the same.</p></div>
+        </div>
+
+        <div data-s1-numeric data-answer="0.007143" data-tolerance="2%" data-sigfigs="2-3" >
+          <div class="tryit__q">
+            <p>For Fe<sup>3+</sup>(aq) + SCN<sup>−</sup>(aq) ⇌ [Fe(SCN)]<sup>2+</sup>(aq), <i>K</i> = 1.4 × 10<sup>2</sup> at 25 °C. Calculate <i>K</i> for [Fe(SCN)]<sup>2+</sup>(aq) ⇌ Fe<sup>3+</sup>(aq) + SCN<sup>−</sup>(aq) at the same temperature.</p>
+          </div>
+          <ol class="tryit__hints">
+            <li>The reverse reaction has the reciprocal expression for <i>K</i>.</li>
+            <li><i>K</i>′ = 1 ÷ 1.4 × 10<sup>2</sup>.</li>
+          </ol>
+          <div class="tryit__solution">
+            <div class="worked__math"><i>K</i>′ = 1 ÷ <i>K</i> = 1 ÷ 140 = 7.1 × 10<sup>−3</sup></div>
+            <p>A value much smaller than 1: the complex dissociates only a little, which agrees with a forward <i>K</i> much larger than 1.</p>
+          </div>
+        </div>
+
+        <div data-level="ahl">
+          <h3>Worked example: <i>K</i><sub>c</sub> from absorbance</h3>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Calibration standards (Fe<sup>3+</sup> 0.200 mol dm<sup>−3</sup> in each; blue filter; absorbance ±0.005)</caption>
+              <thead><tr><th scope="col" class="num">[SCN<sup>−</sup>] / 10<sup>−5</sup> mol dm<sup>−3</sup></th><th scope="col" class="num">Absorbance</th></tr></thead>
+              <tbody>
+                <tr><td class="num">4.00</td><td class="num">0.181</td></tr>
+                <tr><td class="num">8.00</td><td class="num">0.364</td></tr>
+                <tr><td class="num">12.0</td><td class="num">0.545</td></tr>
+                <tr><td class="num">16.0</td><td class="num">0.727</td></tr>
+                <tr><td class="num">20.0</td><td class="num">0.905</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="worked" data-s1-worked data-no-badge>
+            <h3 class="worked__title">The equilibrium constant of Fe<sup>3+</sup> + SCN<sup>−</sup> ⇌ [Fe(SCN)]<sup>2+</sup></h3>
+            <div class="worked__problem">
+              <p>The line of best fit through the calibration data passes through the origin and has a gradient of 4.53 × 10<sup>3</sup> dm<sup>3</sup> mol<sup>−1</sup>. A mixture is made from 2.00 cm<sup>3</sup> of 0.0200 mol dm<sup>−3</sup> Fe<sup>3+</sup> and 1.00 cm<sup>3</sup> of 2.00 × 10<sup>−3</sup> mol dm<sup>−3</sup> SCN<sup>−</sup>, made up to 10.00 cm<sup>3</sup>. Its absorbance is 0.333. Calculate <i>K</i><sub>c</sub>, and the percentage error if the textbook value is 1.4 × 10<sup>2</sup>.</p>
+            </div>
+            <ol class="worked__steps">
+              <li data-title="Starting concentrations">
+                <p class="worked__why">Dilution into 10.00 cm<sup>3</sup>: <i>c</i> = <i>c</i><sub>stock</sub> × <i>V</i> ÷ 10.00.</p>
+                <div class="worked__math">[Fe<sup>3+</sup>]<sub>0</sub> = 0.0200 × 2.00 ÷ 10.00 = 4.00 × 10<sup>−3</sup> mol dm<sup>−3</sup></div>
+                <div class="worked__math">[SCN<sup>−</sup>]<sub>0</sub> = 2.00 × 10<sup>−3</sup> × 1.00 ÷ 10.00 = 2.00 × 10<sup>−4</sup> mol dm<sup>−3</sup></div>
+              </li>
+              <li data-title="Equilibrium [Fe(SCN)²⁺] from the line">
+                <p class="worked__why">The calibration line gives concentration = absorbance ÷ gradient.</p>
+                <div class="worked__math"><i>x</i> = 0.333 ÷ 4.53 × 10<sup>3</sup> = 7.35 × 10<sup>−5</sup> mol dm<sup>−3</sup></div>
+              </li>
+              <li data-title="Fill in the ICE table">
+                <p class="worked__why">One mole of complex uses up one mole each of Fe<sup>3+</sup> and SCN<sup>−</sup>.</p>
+                <div class="worked__math">[Fe<sup>3+</sup>]<sub>eq</sub> = 4.00 × 10<sup>−3</sup> − 7.35 × 10<sup>−5</sup> = 3.93 × 10<sup>−3</sup></div>
+                <div class="worked__math">[SCN<sup>−</sup>]<sub>eq</sub> = 2.00 × 10<sup>−4</sup> − 7.35 × 10<sup>−5</sup> = 1.27 × 10<sup>−4</sup></div>
+              </li>
+              <li data-title="Substitute into the expression">
+                <p class="worked__why">Use the equilibrium concentrations, in mol dm<sup>−3</sup>. The units work out as dm<sup>3</sup> mol<sup>−1</sup>, but equilibrium constants are normally quoted without units at this level.</p>
+                <div class="worked__math"><i>K</i><sub>c</sub> = 7.35 × 10<sup>−5</sup> ÷ (3.93 × 10<sup>−3</sup> × 1.27 × 10<sup>−4</sup>) = 148</div>
+              </li>
+              <li data-title="Percentage error and rounding">
+                <p class="worked__why">The textbook value has two significant figures and the method is less precise than the data, so quote <i>K</i><sub>c</sub> to two.</p>
+                <div class="worked__math">% error = (148 − 140) ÷ 140 × 100 = 5.7 %</div>
+                <div class="worked__math"><i>K</i><sub>c</sub> = <b>1.5 × 10<sup>2</sup></b>, 5.7 % above the textbook value</div>
+              </li>
+            </ol>
+            <div class="worked__answer"><p><i>K</i><sub>c</sub> ≈ 1.5 × 10<sup>2</sup> (148), 5.7 % higher than 1.4 × 10<sup>2</sup>.</p></div>
+          </div>
+
+          <div data-s1-numeric data-answer="149.6" data-tolerance="3%" data-sigfigs="2-3" >
+            <div class="tryit__q">
+              <p>Another mixture has [Fe<sup>3+</sup>]<sub>0</sub> = 2.00 × 10<sup>−3</sup> mol dm<sup>−3</sup> and [SCN<sup>−</sup>]<sub>0</sub> = 2.00 × 10<sup>−4</sup> mol dm<sup>−3</sup>. Its absorbance is 0.205. Use the same calibration gradient, 4.53 × 10<sup>3</sup> dm<sup>3</sup> mol<sup>−1</sup>, to calculate <i>K</i><sub>c</sub>.</p>
+            </div>
+            <ol class="tryit__hints">
+              <li>Find the equilibrium concentration of the complex first: absorbance ÷ gradient.</li>
+              <li><i>x</i> = 4.53 × 10<sup>−5</sup> mol dm<sup>−3</sup>. Subtract it from both initial concentrations.</li>
+            </ol>
+            <div class="tryit__solution">
+              <div class="worked__math"><i>x</i> = 0.205 ÷ 4.53 × 10<sup>3</sup> = 4.53 × 10<sup>−5</sup></div>
+              <div class="worked__math">[Fe<sup>3+</sup>]<sub>eq</sub> = 2.00 × 10<sup>−3</sup> − 4.53 × 10<sup>−5</sup> = 1.955 × 10<sup>−3</sup>; [SCN<sup>−</sup>]<sub>eq</sub> = 2.00 × 10<sup>−4</sup> − 4.53 × 10<sup>−5</sup> = 1.547 × 10<sup>−4</sup></div>
+              <div class="worked__math"><i>K</i><sub>c</sub> = 4.53 × 10<sup>−5</sup> ÷ (1.955 × 10<sup>−3</sup> × 1.547 × 10<sup>−4</sup>) = 150</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>Do not use the starting concentrations in the expression for <i>K</i><sub>c</sub>. The expression needs the concentrations <em>at equilibrium</em>, which come from the ICE table.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="uncertainty" data-toc="Uncertainties">
+        <span class="section-code">Tool 3</span>
+        <h2>Uncertainties</h2>
+        <p>Parts A and B are qualitative. They have no numerical result, so there is nothing to propagate. The uncertainty is in the judgement of a colour. Reduce it by comparing every tube with an unchanged reference tube against a white background, and by warming and cooling to temperatures read from a thermometer (±0.5 °C).</p>
+
+        <div data-level="ahl">
+          <p>For Part C, work out the percentage uncertainty of each quantity in the worked example and add them. This is the rule for a quotient: add percentage uncertainties.</p>
+          <div class="table-scroll">
+            <table class="data">
+              <caption>Percentage uncertainties for the worked example</caption>
+              <thead><tr><th scope="col">Quantity</th><th scope="col">Absolute uncertainty</th><th scope="col" class="num">Percentage uncertainty</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">[Fe<sup>3+</sup>]<sub>0</sub>: 2.00 cm<sup>3</sup> from a burette, flask 10.00 cm<sup>3</sup></th><td>±0.05 cm<sup>3</sup>, ±0.02 cm<sup>3</sup></td><td class="num">2.5 % + 0.2 % = 2.7 %</td></tr>
+                <tr><th scope="row">[SCN<sup>−</sup>]<sub>0</sub>: 1.00 cm<sup>3</sup> pipette, flask 10.00 cm<sup>3</sup></th><td>±0.01 cm<sup>3</sup>, ±0.02 cm<sup>3</sup></td><td class="num">1.0 % + 0.2 % = 1.2 %</td></tr>
+                <tr><th scope="row">Absorbance 0.333</th><td>±0.005</td><td class="num">1.5 %</td></tr>
+                <tr><th scope="row">[SCN<sup>−</sup>]<sub>eq</sub> = 1.27 × 10<sup>−4</sup></th><td>±2.4 × 10<sup>−6</sup> from [SCN<sup>−</sup>]<sub>0</sub> and ±1.1 × 10<sup>−6</sup> from <i>x</i> (the two add): ±3.5 × 10<sup>−6</sup></td><td class="num">2.8 %</td></tr>
+                <tr><th scope="row">[Fe<sup>3+</sup>]<sub>eq</sub> = 3.93 × 10<sup>−3</sup></th><td>almost the same as [Fe<sup>3+</sup>]<sub>0</sub></td><td class="num">2.7 %</td></tr>
+                <tr><th scope="row"><i>K</i><sub>c</sub> = <i>x</i> ÷ ([Fe<sup>3+</sup>][SCN<sup>−</sup>])</th><td>±10</td><td class="num">1.5 + 2.7 + 2.8 = 7.0 %</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>So <i>K</i><sub>c</sub> = 148 ± 10, or 1.5 × 10<sup>2</sup> ± 7 %. The percentage error (5.7 %) is smaller than the percentage uncertainty (7.0 %), so the result agrees with the textbook value within the uncertainty of the method. The calibration gradient has its own uncertainty, which this simple treatment leaves out, and the textbook value itself depends on the acid concentration and the ionic strength of the solution.</p>
+          <p>The set of five values of <i>K</i><sub>c</sub> from the five tubes also shows the random error directly: half the range gives an uncertainty in the mean. A single tube with a small [Fe<sup>3+</sup>]<sub>0</sub> has a small absorbance and so a large percentage uncertainty.</p>
+          <aside class="callout callout--exam">
+            <p>Give the final answer with a number of significant figures that matches the least precise data (usually 2 or 3 here). Compare the percentage error with the percentage uncertainty and say which is larger, and what that suggests: if the error is larger, there is a systematic error.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="topic-section" id="evaluation" data-toc="Errors and improvements">
+        <h2>Evaluation: errors and improvements</h2>
+        <p><dfn data-def="Errors that scatter readings unpredictably above and below the true value. Repeating and averaging reduces their effect.">Random errors</dfn> are reduced by repeating and averaging. <dfn data-def="Errors that shift every reading in the same direction. Repeating does not reduce them: the method or apparatus must change.">Systematic errors</dfn> need a change of method.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <caption>Errors and improvements</caption>
+            <thead><tr><th scope="col">Source of error</th><th scope="col">Type and effect on the result</th><th scope="col">Realistic improvement</th></tr></thead>
+            <tbody>
+              <tr><td>Judging colour by eye (Parts A and B)</td><td>Random and subjective. A small shift may not be seen, and two people may disagree.</td><td>Compare with an unchanged reference tube on a white background; use a colorimeter to put a number on the change.</td></tr>
+              <tr><td>Adding a large volume of a reagent</td><td>The dilution also makes the solution paler, which can be mistaken for a shift to the left.</td><td>Add the same small volume of water to the reference tube, so that the dilution is the same.</td></tr>
+              <tr><td>Thiocyanate has not reached equilibrium, or the temperature has drifted</td><td>Systematic. The complex concentration is off, and so is <i>K</i><sub>c</sub>.</td><td>Leave the tubes for 10 min in a water bath at a fixed temperature, read the bath with a thermometer.</td></tr>
+              <tr data-level="ahl" data-no-badge><td>Calibration assumes all the SCN<sup>−</sup> becomes complex</td><td>Systematic. With 0.200 mol dm<sup>−3</sup> Fe<sup>3+</sup>, about 3 % of the SCN<sup>−</sup> is left over, so each concentration found from the line is about 3 % too large and <i>K</i><sub>c</sub> comes out high.</td><td>Use a larger excess of Fe<sup>3+</sup>, or correct the calibration for the fraction converted, using a first estimate of <i>K</i><sub>c</sub>.</td></tr>
+              <tr data-level="ahl" data-no-badge><td>Colorimeter zeroed with water instead of a blank</td><td>Systematic. Fe<sup>3+</sup> itself absorbs a little light, so every absorbance is raised, and by different amounts in different tubes.</td><td>Zero with a blank that has the same Fe<sup>3+</sup> and acid but no SCN<sup>−</sup>.</td></tr>
+              <tr data-level="ahl" data-no-badge><td>Small volumes of stock solution (0.20 cm<sup>3</sup>)</td><td>Random. ±0.01 cm<sup>3</sup> is a 5 % uncertainty in that standard.</td><td>Use a more dilute stock solution so that larger volumes are measured, or a more precise pipette.</td></tr>
+              <tr data-level="ahl" data-no-badge><td>Absorbance above 1.0, or the wrong filter</td><td>Readings become unreliable, or the sensitivity is low, so the percentage uncertainty is large.</td><td>Choose the filter that the solution absorbs most (blue for this red complex) and dilute any tube that reads above 1.0.</td></tr>
+              <tr data-level="ahl" data-no-badge><td>Textbook <i>K</i><sub>c</sub> measured under different conditions</td><td>The acid concentration and ionic strength change the value, so a difference is not necessarily an error in the experiment.</td><td>Say what conditions the literature value applies to, and keep the acid concentration the same in all tubes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="callout callout--mistake">
+          <p>“The reaction went to completion” is wrong for an equilibrium. The position shifts, but there is always some of each species. And “K increased” is wrong for a change of concentration: only temperature changes K.</p>
+        </aside>
+      </section>
+
+      <section class="topic-section" id="exam" data-toc="Exam practice">
+        <h2>Exam practice</h2>
+        <p>These questions are in the style of Paper 1B: they are built on the experiments you have just done. Work on paper first, then check. Questions marked Additional HL need <i>Q</i> or the ICE table.</p>
+        <div data-s1-quiz data-topic="lab-equilibrium" data-count="0" data-title="Lab 14 exam practice"></div>
+
+        <aside class="callout callout--scope">
+          <p>The guide asks you to apply Le Châtelier’s principle to concentration, pressure and temperature, and to know that a catalyst does not change the position or <i>K</i>. It does not ask you to know the colours of these particular complexes or their <i>K</i> values: in an exam they are given. The equilibrium constants in this lab are illustrative. Quadratic equations are not assessed in equilibrium calculations; the approximation for a very small <i>K</i> is.</p>
+        </aside>
+      </section>
+
+      <div data-s1-pager></div>
+    </div>
+  </div>
+</main>
+<div data-s1-footer></div>
+<script src="../assets/js/chem.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/quiz.js"></script>
+<script src="../assets/js/chart.js"></script>
+<script src="../data/questions-lab-equilibrium.js"></script>
+<script src="../assets/js/widgets-lab-equilibrium.js"></script>
+</body>
+</html>
