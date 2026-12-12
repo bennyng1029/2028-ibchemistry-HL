@@ -1,6 +1,6 @@
 /* ==========================================================================
    Question bank: Reactivity 3.1 Proton transfer reactions — Additional HL (r3-1h)
-   41 original questions, all level 'ahl' (understandings 3.1.9–3.1.17).
+   45 original questions, all level 'ahl' (understandings 3.1.9–3.1.17).
    Schema and rules: docs/AUTHORING.md.
    Values: Kw = 1.00 × 10^-14 at 298 K; pH + pOH = 14.00 at 298 K.
    Every pKa / pKb used is GIVEN in the stem (values agree with the data booklet
@@ -526,6 +526,56 @@
       ],
       hints: ['What sets the pH of a buffer: the concentrations, or their ratio?', 'What does a buffer use up when acid is added?'],
       solution: '<p>Ratio unchanged → pH unchanged (to a good approximation). Amount of base per cm<sup>3</sup> reduced → less acid can be absorbed before the buffer is overwhelmed.</p>'
+    },
+    /* ---------------------------------------------------------------- 3.1.14 indicators (added in the second pass) */
+    {
+      id: 'r3-1h-q042', level: 'ahl', tier: 'foundation', type: 'mcq', marks: 1, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Bromothymol blue is an indicator with ' + pKa + ' = 7.0. Its acid form, HIn, is yellow and its conjugate base, In<sup>−</sup>, is blue. What colour does it show in a solution of pH 7.0?</p>',
+      options: ['yellow', 'blue', 'green, a mixture of the two colours', 'colourless'],
+      answer: 2,
+      misconception: {
+        0: 'Yellow is the colour of HIn alone. It is seen well below the ' + pKa + ', when HIn is at least ten times In<sup>−</sup>.',
+        1: 'Blue is the colour of In<sup>−</sup> alone. It is seen well above the ' + pKa + '.',
+        3: 'Both forms are coloured, so the mixture is never colourless. (Phenolphthalein, whose acid form is colourless, is a different case.)'
+      },
+      hints: ['When pH = ' + pKa + ', [H<sup>+</sup>] = ' + Ka + ' of the indicator. What does that say about the amounts of HIn and In<sup>−</sup>?'],
+      solution: '<p>At pH = ' + pKa + ' the two forms are present in equal amounts, [HIn] = [In<sup>−</sup>]. You see a mixture of yellow and blue: <strong>green</strong>.</p>'
+    },
+    {
+      id: 'r3-1h-q043', level: 'ahl', tier: 'exam', type: 'numeric', marks: 2, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Methyl red is a weak acid, HIn, with ' + pKa + ' = 5.1. Calculate the ratio [In<sup>−</sup>] / [HIn] in a solution of pH 4.50. Give your answer to 2 significant figures.</p>',
+      answer: 0.2512, tolerance: '2%', sigfigs: [2, 3],
+      hints: ['Rearrange ' + Ka + ' = [H<sup>+</sup>][In<sup>−</sup>] / [HIn] to give [In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>].', 'Or use log([In<sup>−</sup>] / [HIn]) = pH − ' + pKa + '.'],
+      solution: m('[In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>] = 10<sup>−5.1</sup> / 10<sup>−4.50</sup> = 10<sup>−0.60</sup> = <strong>0.25</strong>') +
+        '<p>The ratio is below 1, so more of the red acid form is present than of the yellow base form: the solution looks red-orange.</p>'
+    },
+    {
+      id: 'r3-1h-q044', level: 'ahl', tier: 'exam', type: 'short', marks: 2, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Only two or three drops of indicator are added to the flask in a titration. Explain why a large volume of indicator should not be used.</p>',
+      answer: '<p>An indicator is itself a weak acid (or base), so it reacts with the alkali (or acid) being added. A large amount would use up some of the titrant, so the volume at the end point would no longer match the equivalence point. A few drops contain a negligible amount.</p>',
+      markscheme: [
+        'The indicator is itself a weak acid / base, so it reacts with the titrant.',
+        'A large amount would change the volume of titrant needed, so the end point would not match the equivalence point (a few drops have a negligible effect).'
+      ],
+      hints: ['Remember what an indicator is chemically: HIn ⇌ H<sup>+</sup> + In<sup>−</sup>.'],
+      solution: '<p>Think of HIn as a very small extra amount of acid in the flask. A few drops contain a tiny amount, which is negligible. A large volume would not be.</p>'
+    },
+    {
+      id: 'r3-1h-q045', level: 'ahl', tier: 'exam', type: 'multi', marks: 1, syllabus: 'Reactivity 3.1.14',
+      stem: '<p>Which statements about an indicator HIn with ' + pKa + ' = 6.0 are correct? Select all that apply.</p>',
+      options: [
+        'At pH 6.0, [HIn] = [In<sup>−</sup>].',
+        'At pH 7.0, [In<sup>−</sup>] is ten times [HIn].',
+        'The colour changes sharply at exactly pH 6.0, with no mixed colour.',
+        'A strong acid would make a better indicator, because it ionizes completely.'
+      ],
+      answer: [0, 1],
+      misconception: {
+        2: 'Near the ' + pKa + ' both forms are present, so the colour passes through a mixed colour. The eye sees a change over about 2 pH units, around the ' + pKa + '.',
+        3: 'A strong acid is fully ionized, so there is no equilibrium between HIn and In<sup>−</sup> to respond to [H<sup>+</sup>]. An indicator must be a weak acid.'
+      },
+      hints: ['Use [In<sup>−</sup>] / [HIn] = ' + Ka + ' / [H<sup>+</sup>] = 10<sup>pH − ' + pKa + '</sup>.'],
+      solution: '<p>At pH = ' + pKa + ' the ratio is 10<sup>0</sup> = 1, so the amounts are equal. One pH unit higher, the ratio is 10<sup>1</sup> = 10.</p>'
     }
   ]);
 })();
