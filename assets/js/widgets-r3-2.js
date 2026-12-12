@@ -369,11 +369,11 @@
     var setBal = w.readoutItem(t('Balance check'), { text: true });
 
     function stepText(r, s) {
-      if (s === 0) return t('Start with the species that changes. Write it on the left and what it becomes on the right. The solution is acidic or neutral, so you may add H2O and H+.');
+      if (s === 0) return t('Start with the species that changes. Write it on the left and what it becomes on the right. The solution is acidic or neutral, so you may add {w} and {h}.', { w: f('H2O'), h: f('H+') });
       if (s === 1) return r.X === 'O' ? t('Step 1. There is no element other than O and H, so balance the oxygen atoms with the coefficients of the two species.') + (r.a === 1 && r.b === 1 ? ' ' + t('They already balance.') : '') :
         (r.a === 1 && r.b === 1 ? t('Step 1. Balance the atoms that are not O or H. There is one {x} atom on each side already.', { x: r.X }) : t('Step 1. Balance the atoms that are not O or H: put {a} in front of {A} and {b} in front of {B}, so there are {n} {x} atoms on each side.', { a: r.a, b: r.b, A: f(r.A), B: f(r.B), n: r.a * chem.parseFormula(r.A).counts[r.X], x: r.X }));
-      if (s === 2) return r.wat ? t('Step 2. Balance oxygen by adding H2O to the side that is short of oxygen: {n} H2O on the {side}.', { n: r.wat, side: r.watSide === 'L' ? t('left') : t('right') }) : t('Step 2. The oxygen atoms already balance (or there are none), so no H2O is needed.');
-      if (s === 3) return r.hp ? t('Step 3. Balance hydrogen by adding H+ to the side that is short of hydrogen: {n} H+ on the {side}.', { n: r.hp, side: r.hSide === 'L' ? t('left') : t('right') }) : t('Step 3. The hydrogen atoms already balance (or there are none), so no H+ is needed.');
+      if (s === 2) return r.wat ? t('Step 2. Balance oxygen by adding {w} to the side that is short of oxygen: {n} {w} on the {side}.', { w: f('H2O'), n: r.wat, side: r.watSide === 'L' ? t('left') : t('right') }) : t('Step 2. The oxygen atoms already balance (or there are none), so no {w} is needed.', { w: f('H2O') });
+      if (s === 3) return r.hp ? t('Step 3. Balance hydrogen by adding {h} to the side that is short of hydrogen: {n} {h} on the {side}.', { h: f('H+'), n: r.hp, side: r.hSide === 'L' ? t('left') : t('right') }) : t('Step 3. The hydrogen atoms already balance (or there are none), so no {h} is needed.', { h: f('H+') });
       return t('Step 4. Balance the charge by adding electrons to the more positive side: {n} e− on the {side}. Electrons {gain}, so this is {kind}.', { n: r.e, side: r.eSide === 'L' ? t('left') : t('right'), gain: r.eSide === 'L' ? t('are gained') : t('are lost'), kind: r.kind === 'reduction' ? t('a reduction') : t('an oxidation') });
     }
     function tallyTable(st) {
@@ -420,7 +420,7 @@
         '<div class="r32-line" data-i18n="off">' + eqHtml(mult(r1.final, m1)) + '</div>',
         '<div class="r32-line" data-i18n="off">' + eqHtml(mult(r2.final, m2)) + '</div>',
         '<h4 class="r32-h4">' + t('3. Add them and cancel what appears on both sides') + '</h4>',
-        p(t('The electrons cancel completely. H2O and H+ that appear on both sides cancel too.')),
+        p(t('The electrons cancel completely. Any {w} and {h} that appear on both sides cancel too.', { w: f('H2O'), h: f('H+') })),
         '<div class="r32-bigeq" data-i18n="off">' + f(side(Lt) + ' -> ' + side(Rt)) + '</div>'
       ];
       box.innerHTML = lines.join('');
@@ -555,10 +555,10 @@
       var head = list.map(function (x) { return '<th scope="col">' + (mode === 'metal' ? uni(ION[x]) : uni(x + '-')) + '</th>'; }).join('');
       var rows = list.map(function (r, i) {
         return '<tr><th scope="row">' + (mode === 'metal' ? r : uni(r + '2')) + '</th>' + list.map(function (c, j) {
-          return '<td>' + (i === j ? '—' : i < j ? '✓ ' + t('reacts') : '✗ ' + t('no reaction')) + '</td>';
+          return '<td>' + (i === j ? '—' : i < j ? '✓ ' + t('yes') : '✗ ' + t('no')) + '</td>';
         }).join('') + '</tr>';
       }).join('');
-      wrap.appendChild(el('div', { class: 'table-scroll r32-gap', html: '<table class="data r32-grid"><caption>' + (mode === 'metal' ? t('Metal (rows) added to a solution of the ion (columns)') : t('Halogen (rows) added to a solution of the halide (columns)')) + '</caption><thead><tr><th scope="col"></th>' + head + '</tr></thead><tbody>' + rows + '</tbody></table></div>' }));
+      wrap.appendChild(el('div', { class: 'table-scroll r32-gap', html: '<table class="data r32-grid"><caption>' + (mode === 'metal' ? t('Does the metal (row) react with the ion (column)?') : t('Does the halogen (row) react with the halide (column)?')) + '</caption><thead><tr><th scope="col"></th>' + head + '</tr></thead><tbody>' + rows + '</tbody></table></div>' }));
       wrap.appendChild(el('p', { class: 'small muted', html: t('Count the ticks in each row. The more ticks, the more reactive the element. That ranking is an activity series.') }));
     }
     function render() {
@@ -591,15 +591,16 @@
 
   S1.widgets.register('r3-2.voltaic', function (w) {
     var NAMES = { Mg: t('magnesium'), Zn: t('zinc'), Fe: t('iron'), Ni: t('nickel'), Pb: t('lead'), Cu: t('copper'), Ag: t('silver') };
-    var left = 'Zn', right = 'Cu', playing = false, phase = 0;
+    var left = 'Zn', right = 'Cu', playing = false, phase = 0, CX = 260;
     w.select({ label: t('Left half-cell'), options: CELLM.map(function (m) { return { value: m, label: m + ' / ' + uni(ION[m]) + ' (' + NAMES[m] + ')' }; }), value: left, onChange: function (v) { left = v; draw(); } });
     w.select({ label: t('Right half-cell'), options: CELLM.map(function (m) { return { value: m, label: m + ' / ' + uni(ION[m]) + ' (' + NAMES[m] + ')' }; }), value: right, onChange: function (v) { right = v; draw(); } });
     var playBtn = w.button(t('Animate electrons'), function () {
       playing = !playing;
       if (playing) loop.start(true); else loop.stop();
+      dots.forEach(function (d) { d.setAttribute('visibility', playing ? 'visible' : 'hidden'); });
       playBtn.textContent = playing ? t('Pause') : t('Animate electrons');
     });
-    var svg = w.svg('0 0 640 390', { label: t('Voltaic cell made of two metal half-cells joined by a wire and a salt bridge') });
+    var svg = w.svg('0 0 520 390', { label: t('Voltaic cell made of two metal half-cells joined by a wire and a salt bridge') });
     svg.classList.add('r32-svg');
     var setAn = w.readoutItem(t('Anode (−), oxidation'), { text: true });
     var setCa = w.readoutItem(t('Cathode (+), reduction'), { text: true });
@@ -612,11 +613,11 @@
       dots.forEach(function (d, i) { var q = along(wirePts, (phase + i / dots.length) % 1); d.setAttribute('cx', q[0]); d.setAttribute('cy', q[1]); });
     });
 
-    function beaker(x, metal, role) {
-      svgEl('path', { d: 'M' + (x - 85) + ' 170 L' + (x - 85) + ' 330 L' + (x + 85) + ' 330 L' + (x + 85) + ' 170', fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('rect', { x: x - 83, y: 200, width: 166, height: 128, fill: 'var(--accent-soft)' }, svg);
+    function beaker(x, metal, role, outer) {
+      svgEl('path', { d: 'M' + (x - 72) + ' 170 L' + (x - 72) + ' 330 L' + (x + 72) + ' 330 L' + (x + 72) + ' 170', fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      svgEl('rect', { x: x - 70, y: 200, width: 140, height: 128, fill: 'var(--accent-soft)' }, svg);
       svgEl('rect', { x: x - 12, y: 120, width: 24, height: 175, fill: 'var(--surface-2)', stroke: 'var(--ink-2)', 'stroke-width': 1.5 }, svg);
-      stxt(svg, x, 112, metal, 'r32-svg-big');
+      stxt(svg, x + 18 * outer, 142, metal, 'r32-svg-big', outer > 0 ? 'start' : 'end');
       stxt(svg, x, 318, uni(ION[metal] + '(aq)'), 'r32-svg-label');
       if (role) {
         stxt(svg, x, 352, role === 'an' ? t('anode (−)') : t('cathode (+)'), 'r32-svg-label');
@@ -626,43 +627,43 @@
     function draw() {
       while (svg.firstChild) svg.removeChild(svg.firstChild);
       dots = []; wirePts = null;
-      var xl = 140, xr = 500;
+      var xl = 110, xr = 410;
       if (left === right) {
-        beaker(xl, left, null); beaker(xr, right, null);
-        stxt(svg, 320, 60, t('Choose two different metals.'), 'r32-svg-label');
+        beaker(xl, left, null, -1); beaker(xr, right, null, 1);
+        stxt(svg, CX, 60, t('Choose two different metals.'), 'r32-svg-label');
         setAn('—'); setCa('—'); setOv(t('No cell: both half-cells are the same, so there is no tendency for electrons to flow.')); setFl('—');
         return;
       }
       var anL = CELLM.indexOf(left) < CELLM.indexOf(right);
       var an = anL ? left : right, ca = anL ? right : left;
-      beaker(xl, left, anL ? 'an' : 'ca'); beaker(xr, right, anL ? 'ca' : 'an');
+      beaker(xl, left, anL ? 'an' : 'ca', -1); beaker(xr, right, anL ? 'ca' : 'an', 1);
       // wire and voltmeter
       svgEl('polyline', { points: [xl, 120, xl, 40, xr, 40, xr, 120].join(' '), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('circle', { cx: 320, cy: 40, r: 20, fill: 'var(--surface)', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      stxt(svg, 320, 46, 'V', 'r32-svg-big');
+      svgEl('circle', { cx: CX, cy: 40, r: 20, fill: 'var(--surface)', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      stxt(svg, CX, 46, 'V', 'r32-svg-big');
       // electron arrows on the wire
       var dir = anL ? 1 : -1;
-      [[230, 'e⁻'], [410, 'e⁻']].forEach(function (a) {
+      [[CX - 95, 'e⁻'], [CX + 95, 'e⁻']].forEach(function (a) {
         arrowLine(svg, a[0] - 22 * dir, 22, a[0] + 22 * dir, 22, 'var(--accent-ink)', 2.5);
         stxt(svg, a[0], 14, a[1], 'r32-svg-acc');
       });
-      stxt(svg, 320, 84, t('electrons flow in the wire'), 'r32-svg-note');
+      stxt(svg, CX, 84, t('electrons flow in the wire'), 'r32-svg-note');
       // salt bridge
-      svgEl('path', { d: 'M' + (xl + 45) + ' 260 L' + (xl + 45) + ' 150 L' + (xr - 45) + ' 150 L' + (xr - 45) + ' 260', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 22, 'stroke-linejoin': 'round' }, svg);
-      svgEl('path', { d: 'M' + (xl + 45) + ' 260 L' + (xl + 45) + ' 150 L' + (xr - 45) + ' 150 L' + (xr - 45) + ' 260', fill: 'none', stroke: 'var(--surface)', 'stroke-width': 16, 'stroke-linejoin': 'round' }, svg);
-      stxt(svg, 320, 132, t('salt bridge, KNO₃(aq)'), 'r32-svg-note');
+      svgEl('path', { d: 'M' + (xl + 38) + ' 260 L' + (xl + 38) + ' 150 L' + (xr - 38) + ' 150 L' + (xr - 38) + ' 260', fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 22, 'stroke-linejoin': 'round' }, svg);
+      svgEl('path', { d: 'M' + (xl + 38) + ' 260 L' + (xl + 38) + ' 150 L' + (xr - 38) + ' 150 L' + (xr - 38) + ' 260', fill: 'none', stroke: 'var(--surface)', 'stroke-width': 16, 'stroke-linejoin': 'round' }, svg);
+      stxt(svg, CX, 132, t('salt bridge, KNO₃(aq)'), 'r32-svg-note');
       // ions in the bridge: anions to the anode side, cations to the cathode side
-      var anX = anL ? xl + 45 : xr - 45, caX = anL ? xr - 45 : xl + 45;
-      arrowLine(svg, 320 + (anX > 320 ? -30 : 30), 172, 320 + (anX > 320 ? 50 : -50), 172, 'var(--ink-2)', 2);
-      stxt(svg, 320 + (anX > 320 ? -40 : 40), 177, 'NO₃⁻', 'r32-svg-label', anX > 320 ? 'end' : 'start');
-      arrowLine(svg, 320 + (caX > 320 ? -30 : 30), 200, 320 + (caX > 320 ? 50 : -50), 200, 'var(--ink-2)', 2);
-      stxt(svg, 320 + (caX > 320 ? -40 : 40), 205, 'K⁺', 'r32-svg-label', caX > 320 ? 'end' : 'start');
+      var anX = anL ? xl + 38 : xr - 38, caX = anL ? xr - 38 : xl + 38;
+      arrowLine(svg, CX + (anX > CX ? -30 : 30), 172, CX + (anX > CX ? 50 : -50), 172, 'var(--ink-2)', 2);
+      stxt(svg, CX + (anX > CX ? -40 : 40), 177, 'NO₃⁻', 'r32-svg-label', anX > CX ? 'end' : 'start');
+      arrowLine(svg, CX + (caX > CX ? -30 : 30), 200, CX + (caX > CX ? 50 : -50), 200, 'var(--ink-2)', 2);
+      stxt(svg, CX + (caX > CX ? -40 : 40), 205, 'K⁺', 'r32-svg-label', caX > CX ? 'end' : 'start');
       void caX;
       // moving electrons (hidden until animated)
       wirePts = anL ? [[xl, 120], [xl, 40], [xr, 40], [xr, 120]] : [[xr, 120], [xr, 40], [xl, 40], [xl, 120]];
       for (var i = 0; i < 8; i++) {
         var q = along(wirePts, (phase + i / 8) % 1);
-        dots.push(svgEl('circle', { cx: q[0], cy: q[1], r: 4.5, fill: 'var(--accent)', stroke: 'var(--paper)', 'stroke-width': 1 }, svg));
+        dots.push(svgEl('circle', { cx: q[0], cy: q[1], r: 4.5, fill: 'var(--accent)', stroke: 'var(--paper)', 'stroke-width': 1, visibility: playing ? 'visible' : 'hidden' }, svg));
       }
       var a = CHG[an], b = CHG[ca], L = lcm(a, b);
       setAn(uni(an + ' -> ' + ION[an] + ' + ' + term(a, 'e-')) + ' — ' + t('{m} is more reactive, so it is oxidized.', { m: NAMES[an] }));
@@ -695,13 +696,13 @@
       if (playing) loop.start(true); else loop.stop();
       playBtn.textContent = playing ? t('Pause') : t('Move the ions');
     });
-    var svg = w.svg('0 0 640 400', { label: t('Electrolytic cell: two inert electrodes dip into a salt, connected to a power supply') });
+    var svg = w.svg('0 0 520 400', { label: t('Electrolytic cell: two inert electrodes dip into a salt, connected to a power supply') });
     svg.classList.add('r32-svg');
     var setC = w.readoutItem(t('Cathode (−), reduction'), { text: true });
     var setA = w.readoutItem(t('Anode (+), oxidation'), { text: true });
     var setO = w.readoutItem(t('Overall'), { text: true });
     var setI = w.readoutItem(t('How the current flows'), { text: true });
-    var ions = [], XL = 170, XR = 470, TOP = 200, BOT = 345;
+    var ions = [], XL = 140, XR = 380, TOP = 200, BOT = 345;
     var loop = w.loop(function (dt) {
       if (!molten) return;
       ions.forEach(function (o) {
@@ -722,49 +723,53 @@
       ions = [];
       var s = SALTS[salt], catL = uni(s.m + (s.q > 1 ? '^' + s.q + '+' : '+')), anL = uni(s.x + '-');
       // power supply: long line = positive terminal
-      svgEl('polyline', { points: [XL - 60, 190, XL - 60, 50, 300, 50].join(' '), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('polyline', { points: [340, 50, XR + 60, 50, XR + 60, 190].join(' '), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('line', { x1: 312, y1: 34, x2: 312, y2: 66, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);      // short line: negative
-      svgEl('line', { x1: 328, y1: 24, x2: 328, y2: 76, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);      // long line: positive
-      svgEl('line', { x1: 300, y1: 50, x2: 312, y2: 50, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('line', { x1: 328, y1: 50, x2: 340, y2: 50, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      stxt(svg, 300, 20, '−', 'r32-svg-big'); stxt(svg, 342, 20, '+', 'r32-svg-big');
-      stxt(svg, 320, 98, t('power supply (d.c.)'), 'r32-svg-note');
+      svgEl('polyline', { points: [XL - 60, 190, XL - 60, 50, 240, 50].join(' '), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      svgEl('polyline', { points: [280, 50, XR + 60, 50, XR + 60, 190].join(' '), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      svgEl('line', { x1: 252, y1: 34, x2: 252, y2: 66, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);      // short line: negative
+      svgEl('line', { x1: 268, y1: 24, x2: 268, y2: 76, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);      // long line: positive
+      svgEl('line', { x1: 240, y1: 50, x2: 252, y2: 50, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      svgEl('line', { x1: 268, y1: 50, x2: 280, y2: 50, stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      stxt(svg, 240, 20, '−', 'r32-svg-big'); stxt(svg, 282, 20, '+', 'r32-svg-big');
+      stxt(svg, 260, 98, t('power supply (d.c.)'), 'r32-svg-note');
       // electrodes
       svgEl('line', { x1: XL - 60, y1: 190, x2: XL - 60, y2: 190, stroke: 'var(--ink)' }, svg);
       svgEl('rect', { x: XL - 72, y: 150, width: 24, height: 175, fill: 'var(--ink-2)' }, svg);
       svgEl('rect', { x: XR + 48, y: 150, width: 24, height: 175, fill: 'var(--ink-2)' }, svg);
       // container and melt
-      svgEl('path', { d: 'M' + (XL - 110) + ' 170 L' + (XL - 110) + ' 360 L' + (XR + 110) + ' 360 L' + (XR + 110) + ' 170', fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
-      svgEl('rect', { x: XL - 108, y: 185, width: XR - XL + 216, height: 173, fill: molten ? 'var(--accent-soft)' : 'var(--surface-2)', 'fill-opacity': 0.7 }, svg);
+      svgEl('path', { d: 'M' + (XL - 105) + ' 170 L' + (XL - 105) + ' 360 L' + (XR + 105) + ' 360 L' + (XR + 105) + ' 170', fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2 }, svg);
+      svgEl('rect', { x: XL - 103, y: 185, width: XR - XL + 206, height: 173, fill: molten ? 'var(--accent-soft)' : 'var(--surface-2)', 'fill-opacity': 0.7 }, svg);
       stxt(svg, XL - 60, 385, t('cathode (−)'), 'r32-svg-label');
       stxt(svg, XR + 60, 385, t('anode (+)'), 'r32-svg-label');
       // electrons in the wires: from the anode to the + terminal; from the − terminal to the cathode
       if (molten) {
-        arrowLine(svg, 200, 36, 150, 36, 'var(--accent-ink)', 2.5); stxt(svg, 175, 28, 'e⁻', 'r32-svg-acc');
+        arrowLine(svg, 190, 36, 140, 36, 'var(--accent-ink)', 2.5); stxt(svg, 165, 28, 'e⁻', 'r32-svg-acc');
         arrowLine(svg, XR + 60 + 14, 110, XR + 60 + 14, 70, 'var(--accent-ink)', 2.5);
-        arrowLine(svg, 470, 36, 420, 36, 'var(--accent-ink)', 2.5); stxt(svg, 445, 28, 'e⁻', 'r32-svg-acc');
+        arrowLine(svg, 390, 36, 340, 36, 'var(--accent-ink)', 2.5); stxt(svg, 365, 28, 'e⁻', 'r32-svg-acc');
         arrowLine(svg, XL - 60 - 14, 80, XL - 60 - 14, 120, 'var(--accent-ink)', 2.5);
       }
-      var rows = [215, 250, 285, 320];
       if (molten) {
-        for (var i = 0; i < 12; i++) {
-          var isCat = s.q === 1 ? i % 2 === 0 : i % 3 === 0;
-          var x = XL + 30 + ((i * 53) % (XR - XL - 60)), y = rows[i % 4] + (i % 3) * 4;
-          var g = ion(x, y, isCat ? catL : anL, isCat ? 'c' : 'a');
-          ions.push({ g: g, x: x, y: y, dir: isCat ? -1 : 1 });
-        }
-        arrowLine(svg, 300, 205, 250, 205, 'var(--ink-2)', 1.8); stxt(svg, 255, 198, t('cations'), 'r32-svg-note', 'end');
-        arrowLine(svg, 340, 205, 390, 205, 'var(--ink-2)', 1.8); stxt(svg, 385, 198, t('anions'), 'r32-svg-note', 'start');
-        stxt(svg, XL - 60, 140, t('{m} forms', { m: s.m }), 'r32-svg-label');
-        stxt(svg, XR + 60, 140, t('{x} forms', { x: uni(s.x + '2') }), 'r32-svg-label');
+        var nCat = s.q === 1 ? 6 : 4, nAn = s.q === 1 ? 6 : 8, lanes = [226, 262, 298, 334];
+        [[nCat, 'c', [0, 2]], [nAn, 'a', [1, 3]]].forEach(function (spec) {
+          var per = spec[0] / 2, span = XR - XL - 60;
+          for (var i = 0; i < spec[0]; i++) {
+            var lane = spec[2][i % 2], k = Math.floor(i / 2);
+            var x = XL + 30 + (k + 0.5 + (i % 2) * 0.5) * span / per, y = lanes[lane];
+            if (x > XR - 22) x -= span;
+            var g = ion(x, y, spec[1] === 'c' ? catL : anL, spec[1]);
+            ions.push({ g: g, x: x, y: y, dir: spec[1] === 'c' ? -1 : 1 });
+          }
+        });
+        arrowLine(svg, 240, 205, 190, 205, 'var(--ink-2)', 1.8); stxt(svg, 195, 198, t('cations'), 'r32-svg-note', 'end');
+        arrowLine(svg, 280, 205, 330, 205, 'var(--ink-2)', 1.8); stxt(svg, 325, 198, t('anions'), 'r32-svg-note', 'start');
+        stxt(svg, XL - 48, 140, t('{m} forms', { m: s.m }), 'r32-svg-label', 'start');
+        stxt(svg, XR + 48, 140, t('{x} forms', { x: uni(s.x + '2') }), 'r32-svg-label', 'end');
         for (var b = 0; b < 4; b++) svgEl('circle', { cx: XR + 38 - (b % 2) * 6, cy: 300 - b * 28, r: 5 + (b % 2), fill: 'none', stroke: 'var(--ink-2)', 'stroke-width': 1.5 }, svg);
       } else {
         for (var r = 0; r < 4; r++) for (var c = 0; c < 8; c++) {
           var cat = (r + c) % 2 === 0;
-          ion(XL + 5 + c * 37, 215 + r * 36, cat ? catL : anL, cat ? 'c' : 'a');
+          ion(XL + 2 + c * 34, 215 + r * 36, cat ? catL : anL, cat ? 'c' : 'a');
         }
-        stxt(svg, 320, 140, t('solid: ions fixed in the lattice'), 'r32-svg-label');
+        stxt(svg, 260, 140, t('solid: ions fixed in the lattice'), 'r32-svg-label');
       }
       var tot = lcm(s.q, 2);
       setC(molten ? uni(s.m + (s.q > 1 ? '^' + s.q + '+' : '+') + ' + ' + term(s.q, 'e-') + ' -> ' + s.m + '(l)') + ' — ' + t('{m} ions gain electrons.', { m: uni(s.m + (s.q > 1 ? '^' + s.q + '+' : '+')) }) : '—');

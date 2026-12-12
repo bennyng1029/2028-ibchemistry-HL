@@ -124,7 +124,7 @@
     var eqP = el('p', { class: 'r12-eq' }); w.stage.appendChild(eqP);
     var tables = el('div', { class: 'r12-two' }); w.stage.appendChild(tables);
     var svg = w.svg('0 0 360 250', { label: t('Energy-level diagram: reactants, an upward arrow for the energy absorbed to break bonds, a higher level of separated atoms, a downward arrow for the energy released when new bonds form, and the products; a third arrow shows ΔH from reactants to products') });
-    svg.classList.add('r12-svg');
+    svg.classList.add('r12-svg', 'r12-svg--big');
     var note = el('p', { class: 'r12-note' }); w.stage.appendChild(note);
     var setB = w.readoutItem(t('Bonds broken (absorbed)')), setF = w.readoutItem(t('Bonds formed (released)')), setH = w.readoutItem('ΔH'), setS = w.readoutItem(t('So'), { text: true });
 
@@ -361,7 +361,7 @@
 
     var eqP = el('p', { class: 'r12-eq' }); w.stage.appendChild(eqP);
     var svg = w.svg('0 0 360 230', { label: t('Hess cycle. Top left: reactants. Top right: products. A horizontal arrow between them is the ΔH wanted. With formation data, arrows go up from the elements at the bottom to the reactants and to the products. With combustion data, arrows go down from the reactants and from the products to the combustion products at the bottom.') });
-    svg.classList.add('r12-svg', 'r12-svg--route');
+    svg.classList.add('r12-svg', 'r12-svg--big');
     var tableBox = el('div', { class: 'table-scroll' }); w.stage.appendChild(tableBox);
     var work = el('div', { class: 'r12-work' }); w.stage.appendChild(work);
     var setR = w.readoutItem(t('Σ reactants')), setP = w.readoutItem(t('Σ products')), setH = w.readoutItem('ΔH'), setN = w.readoutItem(t('Check'), { text: true });

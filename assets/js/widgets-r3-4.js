@@ -19,7 +19,7 @@
   var SUBS = '₀₁₂₃₄₅₆₇₈₉';
 
   /* ---------- shared helpers -------------------------------------------- */
-  function f(s) { return '<span class="chem">' + S1.chem.formula(s) + '</span>'; }
+  function f(s) { return '<span class="chem' + (/\s/.test(s) ? ' chem--eq' : '') + '">' + S1.chem.formula(s) + '</span>'; }
   function subs(s) { return s.replace(/([A-Za-z)])(\d+)/g, function (_, a, d) { return a + d.split('').map(function (c) { return SUBS[c]; }).join(''); }); }
   function say(box, tone, html) {
     box.className = 'feedback r34-fb' + (tone === 'right' ? ' feedback--right' : tone === 'wrong' ? ' feedback--wrong' : tone === 'partial' ? ' feedback--partial' : '');
@@ -64,7 +64,6 @@
       { f: 'CN-', kind: 'nu', spec: { atoms: [{ el: 'C', x: 0, y: 0, lone: 1 }, { el: 'N', x: 1.2, y: 0, lone: 1 }], bonds: [{ a: 0, b: 1, order: 3 }], bracket: true, charge: '-' }, why: t('The cyanide ion has a lone pair on carbon and a negative charge. It donates a pair.') },
       { f: 'H+', kind: 'el', spec: { atoms: [{ el: 'H', x: 0, y: 0 }], bonds: [], bracket: true, charge: '+' }, why: t('A hydrogen ion has no electrons at all. It accepts a pair of electrons to form a bond.') },
       { f: 'NO2+', kind: 'el', spec: { atoms: [{ el: 'O', x: -1.25, y: 0, lone: 2 }, { el: 'N', x: 0, y: 0 }, { el: 'O', x: 1.25, y: 0, lone: 2 }], bonds: [{ a: 0, b: 1, order: 2 }, { a: 1, b: 2, order: 2 }], bracket: true, charge: '+' }, why: t('A positive ion that can accept a pair of electrons from a nucleophile.') },
-      { f: 'BF3', kind: 'el', spec: { central: 'B', outer: ['F', 'F', 'F'], outerLone: [3, 3, 3] }, why: t('Boron has only six electrons around it, so it can accept a pair. It has no lone pair to donate.') },
       { f: 'HBr', kind: 'el', spec: { central: 'H', outer: ['Br'], outerLone: [3] }, why: t('Br is more electronegative, so the H end of the bond is δ+. That H accepts a pair of electrons, for example from the C=C bond of an alkene.') },
       { f: 'CH3Br', kind: 'el', spec: { central: 'C', outer: ['Br', 'H', 'H', 'H'], outerLone: [3, 0, 0, 0] }, why: t('The carbon bonded to Br is δ+. A nucleophile donates a pair to this carbon, so the halogenoalkane is the electrophile in nucleophilic substitution.') },
       { f: 'Br2', kind: 'el', spec: { atoms: [{ el: 'Br', x: 0, y: 0, lone: 3 }, { el: 'Br', x: 1.2, y: 0, lone: 3 }], bonds: [{ a: 0, b: 1 }] }, why: t('Br–Br is non-polar on its own. Near the electron-rich C=C bond of an alkene it becomes polarized, and the δ+ Br atom accepts a pair. It acts as an electrophile.') },
@@ -101,7 +100,8 @@
           setAcc(cur.kind === 'el' ? t('yes') : t('no'));
           say(fb, 'right', t('Correct: {k}.', { k: NAMES[cur.kind] }) + ' ' + cur.why);
         } else {
-          say(fb, 'wrong', v === 'nu' ? t('A nucleophile must have a lone pair that it can donate to form a new bond. Look again at the drawing.')
+          say(fb, 'wrong', v === 'nu' && cur.kind === 'el' && (cur.f === 'HBr' || cur.f === 'CH3Br' || cur.f === 'Br2') ? t('It does have lone pairs on Br, but that is not how it reacts. Look for a δ+ atom that can accept a pair from a partner.')
+            : v === 'nu' ? t('A nucleophile must have a lone pair that it can donate to form a new bond. Look again at the drawing.')
             : v === 'el' ? t('An electrophile accepts a pair of electrons: it is positive, δ+, or short of electrons. Is that true here?')
             : t('Look for a lone pair to donate, or a positive or δ+ atom that could accept a pair.'));
         }
@@ -198,7 +198,7 @@
       var cls = nk === 'nh3' ? t('an amine') : r.deg === 3 ? t('a tertiary alcohol') : r.deg === 0 ? t('an alcohol (methanol)') : t('a primary alcohol');
       out.innerHTML = '<p class="r34-lab">' + t('Equations') + '</p>' + lines.map(function (l) { return '<p class="r34-eqline" data-i18n="off">' + l + '</p>'; }).join('') +
         '<p>' + t('Product: {p}, {c}. Conditions: {cond}.', { p: '<b>' + (nk === 'nh3' ? f(prod) : r.alc) + '</b>', c: cls, cond: n.cond }) + '</p>';
-      if (shown) say(fb, '', '');
+      if (shown) say(fb, '', ''); else say(fb, 'right', t('Correct. The nucleophile has replaced the halogen, giving {p}.', { p: f(prod) }));
       if (nk === 'oh' && r.deg < 3) {
         drawArrows(r);
       } else {
@@ -216,7 +216,7 @@
       s += txt(262, 130, 'C') + line(262, 98, 262, 68) + txt(262, 58, r.top, { size: 26 }) +
         line(250, 136, 222, 172) + txt(212, 198, 'H', { size: 26 }) + line(274, 136, 302, 172) + txt(312, 198, 'H', { size: 26 }) +
         line(282, 120, 378, 120) + txt(408, 130, r.x) +
-        txt(296, 100, 'δ+', { size: 20, weight: 600, fill: 'var(--ink-2)' }) + txt(410, 92, 'δ−', { size: 20, weight: 600, fill: 'var(--ink-2)' });
+        txt(296, 100, 'δ+', { size: 20, weight: 600, fill: 'var(--ink-2)' }) + txt(450, 106, 'δ−', { size: 20, weight: 600, fill: 'var(--ink-2)' });
       // arrows: lone pair -> C ; C–X bond -> X
       s += '<path d="M122 110 C 150 54, 214 50, 244 98" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + id + ')"/>';
       s += '<path d="M330 114 C 340 62, 386 58, 402 94" style="fill:none;stroke:var(--accent);stroke-width:3" marker-end="url(#' + id + ')"/>';
@@ -292,7 +292,7 @@
         : t('Predict the product first: which atoms add to each carbon of the C=C bond? Then press Show the product.');
       var bits = [];
       if (shown) {
-        bits.push(t('The double bond becomes a single bond and the two new atoms or groups add one to each carbon of the old C=C. The product is saturated: {cls}.', { cls: R.cls }));
+        bits.push(t('The double bond becomes a single bond and the two new atoms or groups add one to each carbon of the old C=C. The product is saturated (type: {cls}).', { cls: R.cls }));
         if (P.length > 1) bits.push(t('Propene is unsymmetrical, so the H and the other group can add either way round, and two products are possible. Deciding which one is the major product is Additional HL (Reactivity 3.4).'));
         if (rg === 'Br2') bits.push(t('Bromine water test: orange bromine water turns colourless with an alkene, because the bromine is used up as it adds across the C=C bond. An alkane gives no change in the dark.'));
         if (rg === 'H2') bits.push(t('Hydrogenation is covered in Reactivity 3.2.11 as a reduction.'));

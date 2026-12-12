@@ -19,7 +19,7 @@
   var NS = 'http://www.w3.org/2000/svg';
 
   /* ---------- shared helpers -------------------------------------------- */
-  function f(s) { return '<span class="chem">' + S1.chem.formula(s) + '</span>'; }
+  function f(s) { return '<span class="chem' + (/\s/.test(s) ? ' chem--eq' : '') + '">' + S1.chem.formula(s) + '</span>'; }
   function say(box, tone, html) {
     box.className = 'feedback r33-fb' + (tone === 'right' ? ' feedback--right' : tone === 'wrong' ? ' feedback--wrong' : tone === 'partial' ? ' feedback--partial' : '');
     box.innerHTML = html ? '<p>' + html + '</p>' : '';
@@ -133,6 +133,7 @@
     w.button(t('Start again'), function () { step = 0; render(); });
 
     var svg = w.svg('60 0 480 230', { label: t('Two atoms joined by a shared pair of electrons, and the arrows that show how the bond breaks') });
+    svg.style.maxWidth = '36rem'; svg.style.display = 'block'; svg.style.margin = '0 auto';
     var say1 = el('p', { class: 'r33-say' }), eqn = el('p', { class: 'r33-eq' });
     w.stage.appendChild(say1); w.stage.appendChild(eqn);
     var setStep = w.readoutItem(t('Step'));
@@ -164,7 +165,7 @@
           }
         }
       } else {
-        var wa = m.a.length * 10 + 12, wb = m.b.length * 10 + 12;
+        var wa = m.a.length * 9 + 8, wb = m.b.length * 9 + 8;
         if (homo) {
           s += dot(ax + wa + 4, y) + dot(bx - wb - 4, y);
           s += txt(ax, 205, t('radical'), { size: 20, weight: 400, fill: 'var(--ink-2)' }) + txt(bx, 205, t('radical'), { size: 20, weight: 400, fill: 'var(--ink-2)' });

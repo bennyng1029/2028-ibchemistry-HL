@@ -125,8 +125,8 @@
   /* --- SN2: hydroxide + bromoethane ------------------------------------------ */
   FR.sn2React = function (svg, g, a) {
     // nucleophile
-    txt(g, 38, 120, 'H'); txt(g, 60, 120, 'O'); lp(g, 60, 101, 90); lp(g, 60, 139, 270); lp(g, 78, 120, 0);
-    txt(g, 74, 100, '−', { size: 18 });
+    txt(g, 24, 120, 'H'); bond(g, 24, 120, 60, 120, 1, 9, 11); txt(g, 60, 120, 'O'); lp(g, 60, 101, 90); lp(g, 60, 139, 270); lp(g, 78, 120, 0);
+    txt(g, 76, 100, '−', { size: 18 });
     // substrate: C at (205,120); groups point left (towards the nucleophile)
     var C = { x: 205, y: 120 };
     txt(g, C.x, C.y, 'C');
@@ -135,10 +135,10 @@
     bond(g, C.x, C.y, hw.x, hw.y, 'wedge', 12, 10); txt(g, hw.x - 6, hw.y + 4, 'H');
     bond(g, C.x, C.y, hh.x, hh.y, 'hash', 12, 10); txt(g, hh.x - 3, hh.y + 8, 'H');
     bond(g, C.x, C.y, 318, 120, 1, 12, 15); txt(g, 330, 120, 'Br');
-    txt(g, 226, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 334, 94, 'δ−', { size: 15, cls: 'r34h-soft' });
+    txt(g, 226, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 356, 102, 'δ−', { size: 15, cls: 'r34h-soft' });
     if (a[0]) curly(svg, g, 84, 113, 190, 112, 34);
     if (a[1]) curly(svg, g, 262, 113, 324, 103, 22);
-    return { lpO: [80, 120], OH: [49, 120], O: [60, 120], C: [C.x, C.y], CBr: [262, 120], Br: [330, 120], CH: [hw.x + 20, hw.y - 7] };
+    return { lpO: [80, 120], OH: [42, 120], O: [60, 120], C: [C.x, C.y], CBr: [262, 120], Br: [330, 120], CH: [hw.x + 20, hw.y - 7] };
   };
   FR.sn2TS = function (svg, g) {
     brackets(g, 22, 40, 410, 200);
@@ -185,8 +185,8 @@
     var C = { x: 180, y: 120 };
     tBuC(g, C, false, false);
     bond(g, C.x, C.y, 300, 120, 1, 12, 15); txt(g, 312, 120, 'Br');
-    txt(g, 196, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 316, 94, 'δ−', { size: 15, cls: 'r34h-soft' });
-    if (a[0]) curly(svg, g, 240, 113, 306, 103, 24);
+    txt(g, 196, 98, 'δ+', { size: 15, cls: 'r34h-soft' }); txt(g, 338, 102, 'δ−', { size: 15, cls: 'r34h-soft' });
+    if (a[0]) curly(svg, g, 240, 113, 305, 106, 24);
     return { C: [C.x, C.y], CBr: [240, 120], Br: [312, 120], CC: [C.x, C.y - 32], Me: [C.x, C.y - 58] };
   };
   FR.sn1Cation = function (svg, g) {
@@ -194,8 +194,8 @@
     halide(g, 360, 125, 'Br');
   };
   FR.sn1Attack = function (svg, g, a) {
-    txt(g, 30, 120, 'H'); txt(g, 52, 120, 'O'); lp(g, 52, 101, 90); lp(g, 52, 139, 270); lp(g, 70, 120, 0);
-    txt(g, 66, 100, '−', { size: 18 });
+    txt(g, 18, 120, 'H'); bond(g, 18, 120, 52, 120, 1, 9, 11); txt(g, 52, 120, 'O'); lp(g, 52, 101, 90); lp(g, 52, 139, 270); lp(g, 70, 120, 0);
+    txt(g, 68, 100, '−', { size: 18 });
     tBuC(g, { x: 230, y: 125 }, true, true);
     if (a[0]) curly(svg, g, 76, 113, 216, 116, 34);
     txt(g, 410, 125, '+ Br^−', { anchor: 'middle' });
@@ -251,8 +251,8 @@
     var u = pos(C2.x, C2.y, 60, 44), d = pos(C2.x, C2.y, 300, 44);
     bond(g, C2.x, C2.y, u.x, u.y, 1, 12, c2up === 'CH3' ? 14 : 9); txt(g, u.x + (c2up === 'CH3' ? 12 : 4), u.y - 6, c2up || 'H');
     bond(g, C2.x, C2.y, d.x, d.y, 1, 12, 9); txt(g, d.x + 4, d.y + 6, 'H');
-    txt(g, C2.x - 2, C2.y - 22, '+', { size: 20 });
-    var out = { C: [C2.x, C2.y], plus: [C2.x - 2, C2.y - 22], C1: [C1.x, C1.y] };
+    txt(g, C2.x - 16, C2.y - 20, '+', { size: 20 });
+    var out = { C: [C2.x, C2.y], plus: [C2.x - 16, C2.y - 20], C1: [C1.x, C1.y] };
     if (nuc === 'Br') {
       halide(g, 350, 130, 'Br');
       if (a[0]) curly(svg, g, 329, 124, 214, 126, 34);
@@ -263,9 +263,10 @@
       var h1 = pos(340, 130, 50, 42), h2 = pos(340, 130, 310, 42);
       bond(g, 340, 130, h1.x, h1.y, 1, 12, 9); txt(g, h1.x + 4, h1.y - 4, 'H');
       bond(g, 340, 130, h2.x, h2.y, 1, 12, 9); txt(g, h2.x + 4, h2.y + 4, 'H');
-      lp(g, 322, 120, 160); lp(g, 324, 144, 210);
-      if (a[0]) curly(svg, g, 318, 117, 214, 124, 36);
-      out.lpO = [320, 120]; out.O = [340, 130];
+      var l1 = pos(340, 130, 150, 20), l2 = pos(340, 130, 210, 20);
+      lp(g, l1.x, l1.y, 150); lp(g, l2.x, l2.y, 210);
+      if (a[0]) curly(svg, g, l1.x - 4, l1.y - 3, 214, 124, 36);
+      out.lpO = [l1.x, l1.y]; out.O = [340, 130];
     }
     return out;
   };
@@ -285,14 +286,13 @@
       // protonated alcohol: O+ with two H; arrow O–H bond → O
       txt(g, 290, 130, 'O'); bond(g, C2.x, C2.y, 290, 130, 1, 12, 12);
       lp(g, 290, 111, 90);
-      txt(g, 304, 112, '+', { size: 18 });
-      var h1 = pos(290, 130, 330, 44);
+      txt(g, 308, 150, '+', { size: 18 });
       bond(g, 290, 130, 290, 174, 1, 12, 9); txt(g, 290, 182, 'H');
-      bond(g, 290, 130, h1.x, h1.y, 1, 12, 9); txt(g, h1.x + 5, h1.y + 4, 'H');
-      if (a[0]) curly(svg, g, 312, 146, 302, 128, -28);
-      out.OH = [312, 145]; out.O = [290, 130]; out.H = [h1.x + 5, h1.y + 4];
+      bond(g, 290, 130, 356, 130, 1, 12, 9); txt(g, 364, 130, 'H');
+      if (a[0]) curly(svg, g, 326, 124, 300, 116, 16);
+      out.OH = [326, 130]; out.O = [290, 130]; out.H = [364, 130];
     } else {
-      bond(g, C2.x, C2.y, 300, 130, 1, 12, nu === 'OH' ? 20 : 15); txt(g, nu === 'OH' ? 318 : 312, 130, nu);
+      bond(g, C2.x, C2.y, 296, 130, 1, 12, 8); txt(g, 291, 130, nu, { anchor: 'start' });
     }
     if (extra) txt(g, 410, 130, extra);
     return out;
@@ -312,9 +312,9 @@
   FR.bzReact = function (svg, g, a, E) {
     hexagon(g, BZ);
     sv('circle', { cx: BZ.x, cy: BZ.y, r: 32, class: 'r34h-line' }, g);
-    txt(g, 330, 60, E + '^+');
-    if (a[0]) curly(svg, g, 182, 117, 312, 64, 34);
-    return { ring: [BZ.x, BZ.y + 10], E: [330, 60], C: [BZ.x - 47, BZ.y - 27] };
+    txt(g, 318, 60, E + '^+', { anchor: 'start' });
+    if (a[0]) curly(svg, g, 182, 117, 312, 62, 34);
+    return { ring: [BZ.x, BZ.y + 10], E: [326, 60], C: [BZ.x - 47, BZ.y - 27] };
   };
   FR.bzInter = function (svg, g, a, E) {
     var p = hexagon(g, BZ), top = p[0];
@@ -325,7 +325,7 @@
     var h = pos(top.x, top.y, 130, 46), ee = pos(top.x, top.y, 50, 46);
     bond(g, top.x, top.y, h.x, h.y, 1, 2, 9); txt(g, h.x - 4, h.y - 4, 'H');
     bond(g, top.x, top.y, ee.x, ee.y, 1, 2, 16); txt(g, ee.x + 14, ee.y - 6, E);
-    if (a[0]) curly(svg, g, top.x - 14, top.y - 17, BZ.x - 6, BZ.y - 18, 40);
+    if (a[0]) curly(svg, g, top.x - 15, top.y - 19, top.x - 13, top.y + 29, -22);
     return { CH: [top.x - 15, top.y - 17], H: [h.x - 4, h.y - 4], CE: [top.x + 15, top.y - 17], E: [ee.x + 14, ee.y - 6], ring: [BZ.x, BZ.y - 12] };
   };
   FR.bzProd = function (svg, g, a, E, extra) {
@@ -474,10 +474,11 @@
           txt(g, 290, 120, 'B');
           [90, 330, 210].forEach(function (ang) { var q = pos(290, 120, ang, 48); bond(g, 290, 120, q.x, q.y, 1, 12, 12); txt(g, q.x, q.y, 'F'); });
           var f1 = pos(290, 120, 90, 48), f2 = pos(290, 120, 330, 48), f3 = pos(290, 120, 210, 48);
-          lp(g, f1.x - 18, f1.y, 180); lp(g, f1.x + 18, f1.y, 0); lp(g, f1.x, f1.y - 18, 90);
-          lp(g, f2.x + 18, f2.y, 0); lp(g, f2.x, f2.y + 18, 270); lp(g, f2.x + 10, f2.y - 15, 60);
-          lp(g, f3.x, f3.y + 18, 270); lp(g, f3.x - 18, f3.y, 180); lp(g, f3.x - 10, f3.y - 15, 120);
-          return { lpN: [131, 120], N: [110, 120], NH: [110, 98], B: [290, 120], F: [f2.x, f2.y], lpF: [f3.x - 18, f3.y] };
+          [[f1, 90], [f2, 330], [f3, 210]].forEach(function (fa) {
+            [0, 90, -90].forEach(function (d) { var q = pos(fa[0].x, fa[0].y, fa[1] + d, 18); lp(g, q.x, q.y, fa[1] + d); });
+          });
+          var lf = pos(f3.x, f3.y, 210, 18);
+          return { lpN: [131, 120], N: [110, 120], NH: [110, 98], B: [290, 120], F: [f2.x, f2.y], lpF: [lf.x, lf.y] };
         },
         arrows: [{ from: 'lpN', to: 'B', path: [134, 112, 276, 112, 30] }],
         spots: [['lpN', t('lone pair on N')], ['N', t('N atom')], ['NH', t('N–H bond')], ['B', t('B atom')], ['F', t('F atom')], ['lpF', t('lone pair on F')]],
@@ -494,7 +495,7 @@
           bond(g, 120, 120, h1.x, h1.y, 1, 12, 9); txt(g, h1.x - 4, h1.y - 4, 'H');
           bond(g, 120, 120, h2.x, h2.y, 1, 12, 9); txt(g, h2.x - 4, h2.y + 4, 'H');
           txt(g, 310, 120, 'Cu^2+');
-          return { lpO: [141, 112], O: [120, 120], OH: [101, 102], H: [h1.x - 4, h1.y - 4], Cu: [302, 120] };
+          return { lpO: [141, 112], O: [120, 120], OH: [105, 135], H: [h1.x - 4, h1.y - 4], Cu: [302, 120] };
         },
         arrows: [{ from: 'lpO', to: 'Cu', path: [146, 106, 288, 112, 30] }],
         spots: [['lpO', t('lone pair on O')], ['O', t('O atom')], ['OH', t('O–H bond')], ['H', t('H atom')], ['Cu', t('Cu²⁺ ion')]],
@@ -518,7 +519,7 @@
         id: 'sn1', name: t('SN1 step 1: heterolytic fission'),
         intro: t('Draw the curly arrow for the slow first step of the SN1 mechanism of 2-bromo-2-methylpropane.'),
         draw: function (svg, g) { return FR.sn1React(svg, g, []); },
-        arrows: [{ from: 'CBr', to: 'Br', path: [240, 113, 306, 103, 24] }],
+        arrows: [{ from: 'CBr', to: 'Br', path: [240, 113, 305, 106, 24] }],
         spots: [['C', t('central C atom')], ['CBr', t('C–Br bond')], ['Br', t('Br atom')], ['CC', t('C–CH₃ bond')]],
         start: { C: t('Start at the bond that breaks, not at an atom.'), Br: t('Br is where the electrons go, so the arrow ends here.'), CC: t('The C–C bonds stay. Only the polar C–Br bond breaks.') },
         end: { C: t('Br is more electronegative, so it takes both electrons. The arrow points to Br.'), CC: t('The pair moves onto the leaving group, Br.') },
@@ -550,7 +551,7 @@
         id: 'bz', name: t('Benzene + E⁺'),
         intro: t('Draw the curly arrow for the attack of benzene on the electrophile E⁺.'),
         draw: function (svg, g) { return FR.bzReact(svg, g, [], 'E'); },
-        arrows: [{ from: 'ring', to: 'E', path: [182, 117, 312, 64, 34] }],
+        arrows: [{ from: 'ring', to: 'E', path: [182, 117, 312, 62, 34] }],
         spots: [['ring', t('delocalized ring (π electrons)')], ['C', t('a ring C atom')], ['E', t('E⁺')]],
         start: { C: t('The electrons that attack are the delocalized π electrons. Start at the ring, not at one atom.'), E: t('E⁺ is the electron-pair acceptor, so the arrow ends here.') },
         end: { C: t('The arrow ends at the electrophile.'), ring: t('That is where the arrow starts.') },
@@ -560,7 +561,7 @@
         id: 'bzH', name: t('Benzene intermediate loses H⁺'),
         intro: t('Draw the curly arrow that restores the delocalized ring.'),
         draw: function (svg, g) { return FR.bzInter(svg, g, [], 'E'); },
-        arrows: [{ from: 'CH', to: 'ring', path: [151, 74, 159, 127, 40] }],
+        arrows: [{ from: 'CH', to: 'ring', path: [150, 72, 152, 120, -22] }],
         spots: [['CH', t('C–H bond')], ['H', t('H atom')], ['CE', t('C–E bond')], ['E', t('E atom')], ['ring', t('the ring')]],
         start: { H: t('Start at the bond that breaks, not at the H atom.'), CE: t('E stays. It is H that leaves.'), E: t('E stays bonded to the ring.'), ring: t('The ring receives the pair; that is where the arrow ends.') },
         end: { H: t('H leaves as H⁺, without the electrons. The pair stays in the ring.'), E: t('The pair moves into the ring, not to E.'), CE: t('The pair moves into the ring.'), CH: t('That is where the arrow starts.') },
@@ -674,7 +675,7 @@
       { value: 'H2O', label: t('H₂O (charge 0)') }, { value: 'NH3', label: t('NH₃ (charge 0)') },
       { value: 'Cl', label: t('Cl⁻ (charge −1)') }, { value: 'CN', label: t('CN⁻ (charge −1)') }, { value: 'OH', label: t('OH⁻ (charge −1)') }
     ];
-    var mSel = w.select({ label: t('Metal ion'), options: MET.map(function (m) { return { value: m.id, label: m.sym + (m.ox > 1 ? m.ox : '') + '+  (' + t('oxidation state {s}', { s: sgn(m.ox) }) + ')' }; }), value: 'Fe3', onChange: update });
+    var mSel = w.select({ label: t('Metal ion'), options: MET.map(function (m) { return { value: m.id, label: m.sym + (m.ox > 1 ? '⁰¹²³⁴'.charAt(m.ox) : '') + '⁺  (' + t('oxidation state {s}', { s: sgn(m.ox) }) + ')' }; }), value: 'Fe3', onChange: update });
     var l1 = w.select({ label: t('Ligand 1'), options: ligOpts, value: 'H2O', onChange: update });
     var n1 = w.slider({ label: t('How many of ligand 1'), min: 0, max: 6, step: 1, value: 6, onInput: function () { limit(); update(); } });
     var l2 = w.select({ label: t('Ligand 2'), options: ligOpts, value: 'Cl', onChange: update });
@@ -813,7 +814,8 @@
 
     function cationSvg(parent, gr, label) {
       var s = newSvg(parent, '0 0 220 160', label), gg = sv('g', null, s), C = { x: 110, y: 78 };
-      txt(gg, C.x, C.y, 'C'); txt(gg, C.x + 15, C.y - 16, '+', { size: 18 });
+      var pl = pos(C.x, C.y, 30, 20);
+      txt(gg, C.x, C.y, 'C'); txt(gg, pl.x, pl.y, '+', { size: 18 });
       [90, 210, 330].forEach(function (ang, i) {
         var lab = gr[i], far = pos(C.x, C.y, ang, 48), alkyl = lab !== 'H';
         bond(gg, C.x, C.y, far.x, far.y, 1, 12, alkyl ? 14 : 9);
@@ -835,7 +837,7 @@
         b.appendChild(el('span', { class: 'r34h-card__name', text: t('Carbocation {l}', { l: L }) }));
         cationSvg(b, c.g, t('Carbocation {l}: C⁺ bonded to {groups}', { l: L, groups: c.g.join(', ') }));
         b.appendChild(el('span', { class: 'r34h-card__f', html: fmH(c.f) }));
-        b.appendChild(el('span', { class: 'r34h-card__cls', text: picked ? t('{cls}: {n} alkyl groups on C⁺', { cls: className(n), n: n }) : t('Which is more stable?') }));
+        b.appendChild(el('span', { class: 'r34h-card__cls', text: picked ? (n === 1 ? t('{cls}: 1 alkyl group on C⁺', { cls: className(n) }) : t('{cls}: {n} alkyl groups on C⁺', { cls: className(n), n: n })) : t('Which is more stable?') }));
         b.addEventListener('click', function () { choose(L); });
         grid.appendChild(b);
       });
