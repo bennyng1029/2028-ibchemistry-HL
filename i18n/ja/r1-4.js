@@ -193,7 +193,7 @@ S1.i18n.register('ja', 'r1-4', {
     "no change at all:": "変化がまったくない：",
 
     // Entropy: how spread out matter and energy are > figure label
-    "ΔS small: use data": "ΔS は小さい：データを使う",
+    "ΔS small: use data": "ΔS 小：データ要",
 
     // Entropy: how spread out matter and energy are > figcaption
     "Predicting the sign of ΔS. Always count the moles of gas first: it settles most questions. Only when the moles of gas are unchanged do the states and dissolving matter.": "ΔS の符号の予測。いつも最初に気体の物質量を数えましょう。それだけで、たいていの問題が決まります。気体の物質量が変わらないときだけ、状態や溶解が関わってきます。",
@@ -497,7 +497,7 @@ S1.i18n.register('ja', 'r1-4', {
     "at <strong>all</strong> temperatures": "<strong>すべての</strong>温度で",
 
     // Spontaneity and the effect of temperature > table > td
-    "at <strong>no</strong> temperature": "<strong>どの</strong>温度でも<strong>ならない</strong>",
+    "at <strong>no</strong> temperature": "<strong>どの</strong>温度でもない",
 
     // Spontaneity and the effect of temperature > table > td
     "at <strong>low</strong> temperatures, below <i>T</i> = ΔH ÷ ΔS": "<strong>低い</strong>温度、<i>T</i> = ΔH ÷ ΔS より下",
