@@ -118,7 +118,7 @@
         3: '1 mol of gas becomes 1 mol of gas. The entropy change is close to zero.'
       },
       hints: ['Find the change in the number of moles of gas for each reaction.', 'The largest increase in moles of gas gives the largest increase in entropy.'],
-      solution: P('Moles of gas: A 0 → 1; B 0 → 2; C 2 → 2; D 1 → 1. Reaction B makes 2 mol of gas from a solid, so it has the largest increase in entropy.')
+      solution: P('Moles of gas: A 0 → 2; B 0 → 1; C 2 → 2; D 1 → 1. Reaction A makes 2 mol of gas from a solid, so it has the largest increase in entropy.')
     },
     {
       id: 'r1-4-q006', level: 'ahl', tier: 'exam', type: 'order', marks: 2,
