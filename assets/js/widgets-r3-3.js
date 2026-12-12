@@ -198,7 +198,7 @@
             { x: tk === 'b' ? m.b : m.a, y: tk === 'b' ? m.a : m.b, e1: tk === 'b' ? m.enb : m.ena, e2: tk === 'b' ? m.ena : m.enb })));
       if (step === 2) lines.push(homo ? t('Each fragment now has one unpaired electron. Two radicals form. They have no charge.')
         : t('One fragment has both electrons and becomes a negative ion. The other has lost its share and becomes a positive ion.'));
-      if (step === 3) lines.push(homo ? t('Homolytic fission of a halogen needs energy: ultraviolet (UV) light or heat. This is the initiation step of radical substitution (Reactivity 3.3).')
+      if (step === 3) lines.push(homo ? t('Homolytic fission needs energy: ultraviolet (UV) light or heat. For a halogen molecule such as Cl₂ or Br₂, this is the initiation step of radical substitution (Reactivity 3.3).')
         : t('Heterolytic fission forms ions. It is the kind of bond breaking you meet in Reactivity 3.4, with nucleophiles and electrophiles.'));
       say1.innerHTML = lines.join(' ');
       eqn.innerHTML = step === 3 ? '<span data-i18n="off">' + f(mol + ' -> ') + ' ' + (homo ? prodHomo : prodHet) + '</span>' + (homo ? ' <span class="muted">' + t('(UV light or heat)') + '</span>' : '') : '';
